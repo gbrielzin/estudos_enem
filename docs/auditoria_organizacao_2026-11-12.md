@@ -145,3 +145,25 @@ Status: **T** = commitado, **A** = staged por mim, **??** = novo não rastreado,
    3. `-Blocos M` — commit separado; rodar `cd core; python -m unittest discover -p "test_*.py"` e o `ruff`; revisar a lista amarela.
    4. D3 e D5 (mexem em código de gerador), depois J1-J6, um PR pequeno por item.
 3. Simular primeiro sempre: `powershell -ExecutionPolicy Bypass -File scripts\organizar_proposta.ps1` (sem `-Aplicar` não muda nada).
+
+---
+
+## Aplicado em 17/11/2026 (pós-ENEM)
+
+Rodei os blocos L, D e M do script (o P1 já tinha sido feito antes) e tomei as decisões que estavam em aberto. Cada linha diz o que saiu, por quê e onde recuperar.
+
+| Decisão | Por quê | Onde ficou / como recuperar |
+|---|---|---|
+| Commit de todo o pendente antes da limpeza (`c973f27`) | O script só roda com a árvore limpa; cada bloco virou um commit separado | — |
+| **P2:** vision board pessoal saiu do git | Fotos pessoais, mesma regra do `core/vision_board/` | `Desktop/ENEM_arquivo_2026/materiais/vision_board/` |
+| Material de estudo do ENEM saiu do repositório: `estudo_citologia_bloco1-4`, `plano_50_dias_v1`, `sessao_estudo_chat`, `proposta_topicos_biologia`, `core/inep_ppl/` (PDFs PPL, 225 MB) | A prova passou; era dado pessoal ou fonte local, nada disso era versionado | `Desktop/ENEM_arquivo_2026/` (docs/, core/, materiais/). A skill `/estudo` ainda lê `docs/sessao_estudo_chat.md`: se voltar a usar, trazer o arquivo de volta |
+| `docs/redacao_pesquisa/04_treinos/` no `.gitignore` | Tem meus textos e nota real; mesma regra do `registro_estudo.csv` | Continua no disco |
+| **L:** apagados `rows.pkl`, `.playwright-mcp/`, 25 `scratch_enunciados_*.txt`, 3 `.log`, 2 backups idênticos, `docs/powerbi/` (só pastas vazias); `enem.db.bak_pre_import` foi pra `core/backups/` | Lixo regenerável, nada versionado | Os scripts recriam. Os 16 backups antigos do banco **não** foram apagados (L6b continua opcional) |
+| **D1-D4:** imagens duplicadas fora; `gerar_portoes.py` aponta pra `core/enunciados/` em vez de copiar 27 PNGs; `lista_organica_1.html` sem `file:///C:/...`; `treino_geometria_1110/` apagada (a página já usa base64); `2021_azul_172_original_torta.png` apagada (versão torta de uma imagem já corrigida) | Cópia byte a byte (hash conferido) | Commit `d62e720` |
+| **App Streamlit removido**: `cartao_resposta.py`, `ui_theme.py`, `enem_theme.py`, `theme.css`, `triagem.py`, `core/.streamlit/`, `streamlit` do `requirements.txt`; parte do Streamlit Cloud saiu do `DEPLOY.md` | Gatilho do ADR-0007 aconteceu: o app de verdade é API + Expo (Railway) | Commit `cfa40ba`; antes dele, `git show d62e720:core/<arquivo>`. Perda: triagem manual de matéria não tem tela na API (ver ADR-0007, "Atualização 2026-11-17") |
+| **Scripts de uma vez só apagados**: `classificar_2024`, `corrigir_proxima_revisao`, `popular_banco_pratica_natureza`, `importar_corpus_antigo`, `copiar_enunciado_entre_cadernos` | Já rodaram, hardcodam números de uma falha específica | `git show d62e720:core/<nome>.py` |
+| **M:** docs soltos agrupados em `docs/historico/`, `docs/dados_prova/`, `docs/negocio/`, `docs/bi/`, `docs/questoes/arquitetura/`; `materiais/questoes_desenhadas/` e `materiais/cadernos/`; `prompt_extracao_gabarito.md` e `prompt_banco_pratica.md` (só o Streamlit exibia) foram de `core/` pra `docs/historico/` | 20 `.md` soltos sobre 4 assuntos diferentes | Commit `97dfaf8`. Referências com caminho completo foram trocadas (código só em comentário); menções só pelo nome em docs históricos ficaram como estavam |
+
+Conferido depois de cada bloco: `ruff check . --select F,E9` limpo e 248 testes passando em `core/`.
+
+**Continua em aberto:** J1-J6 (juntar textos, exige ler e decidir), N3 (`admin_uso.html` × `uso_admin.py`), L6b (backups antigos), P3 (resumo da live do Assaad no git), e os parágrafos históricos do `core/CLAUDE.md` que ainda citam `cartao_resposta.py` (o topo do arquivo já avisa que ele saiu).
