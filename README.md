@@ -140,12 +140,6 @@ cd mobile
 npm test
 ```
 
-Ferramenta pessoal (Streamlit, legado — ver [`core/CLAUDE.md`](core/CLAUDE.md)):
-```
-cd core
-streamlit run cartao_resposta.py
-```
-
 **Banco de dados:** `core/enem.db` não é versionado no repositório
 (dado pessoal de uso real). Pra recriar do zero, a partir dos gabaritos
 oficiais já versionados em `core/gabaritos_reais/`:

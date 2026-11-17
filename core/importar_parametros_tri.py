@@ -7,7 +7,7 @@ fácil/média/difícil sem palpite (ver db.nivel_tri()).
 
 Ligação questão -> item: para cada (ano, caderno, área) do banco, escolhe
 o CO_PROVA da mesma cor cujo gabarito por CO_POSICAO mais bate com o do
-banco (mesma ideia de copiar_enunciado_entre_cadernos.py). Exige >= 90%
+banco (mesma ideia do antigo copiar_enunciado_entre_cadernos.py). Exige >= 90%
 de concordância (o resto costuma ser item anulado, gabarito "X"); abaixo
 disso o caderno é pulado e listado. Questão cujo gabarito diverge do item
 nunca é gravada.

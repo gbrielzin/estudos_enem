@@ -82,7 +82,7 @@ print(f"TOTAL: {resumo_total['classificadas']} classificadas, {resumo_total['nao
 # ============================================================
 # 1b. REAPLICA CORREÇÕES MANUAIS DE TRIAGEM (sobrevivem à reconstrução)
 # ============================================================
-# triagem.py grava aqui toda vez que você classifica uma questão à mão
+# Classificação manual de matéria (antes feita pelo triagem.py do Streamlit, removido em 17/11/2026)
 # na tela de Triagem. Sem isso, a reconstrução acima recria o banco só
 # a partir dos CSVs de gabarito oficial -- que nunca souberam da sua
 # correção manual -- e a questão volta pra 'nao_classificado' como se

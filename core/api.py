@@ -168,7 +168,7 @@ def health() -> dict:
 
 # ============================================================
 # FASE 1 — Banco de Questões / trilha (ver render_banco_pratica em
-# core/cartao_resposta.py, a versão Streamlit já validada desta mesma
+# core/cartao_resposta.py, a versão Streamlit (removida em 17/11/2026) desta mesma
 # tela -- estes endpoints só expõem as MESMAS funções de db.py que
 # aquela tela já usa, nenhuma regra nova).
 # ============================================================
@@ -188,7 +188,7 @@ def materias_com_banco_pratica(grande_area: str) -> list[str]:
     """Matérias da área ordenadas da com MAIS questão de banco de
     prática pra com menos -- mesma função que a versão Streamlit usa
     pra escolher um padrão sensato (`_padrao_materia_banco_pratica` em
-    cartao_resposta.py) em vez de cair na 1a matéria em ordem
+    antigo cartao_resposta.py) em vez de cair na 1a matéria em ordem
     alfabética da taxonomia inteira (a maioria sem nenhuma questão
     ainda). O app mobile usa isto pra entrar direto na trilha (pedido
     explícito do usuário, mesma mudança que a versão Streamlit já
