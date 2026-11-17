@@ -1,0 +1,79 @@
+questões com 5 alternativas em texto: 2606 {'CN': 689, 'CH': 670, 'LC': 609, 'MT': 638}
+H1 maior alternativa | LC: 24% de 563 | CH: 21% de 593 | CN: 22% de 490 | MT: 18% de 207 | TODAS: 22% de 1853
+H2 menor alternativa | LC: 17% de 565 | CH: 19% de 590 | CN: 16% de 467 | MT: 16% de 180 | TODAS: 17% de 1802
+H3 mais palavras do texto/enunciado | LC: 20% de 399 | CH: 22% de 235 | CN: 14% de 235 | MT: 18% de 39 | TODAS: 19% de 908
+H3b menos palavras do texto | LC: 23% de 186 | CH: 17% de 65 | CN: 22% de 132 | MT: 6% de 18 | TODAS: 21% de 401
+H4 alternativa mais "parecida" com as outras (convergência) | LC: 25% de 245 | CH: 27% de 118 | CN: 22% de 200 | MT: 28% de 18 | TODAS: 25% de 581
+H4b alternativa mais diferente das outras (outlier) | LC: 19% de 221 | CH: 16% de 98 | CN: 13% de 223 | MT: 8% de 53 | TODAS: 16% de 595
+H5 alternativa com palavra absoluta | LC: 14% certa (49 alternativas) | CH: 17% certa (24 alternativas) | CN: 14% certa (78 alternativas) | MT: 16% certa (44 alternativas)   [base = 20%]
+H6 alternativa com negação | LC: 24% certa (88 alternativas) | CH: 15% certa (33 alternativas) | CN: 22% certa (83 alternativas) | MT: 30% certa (10 alternativas)   [base = 20%]
+H7 alternativa com palavra "suave" (pode/contribui/sugere...) | LC: 22% certa (58 alternativas) | CH: 31% certa (13 alternativas) | CN: 25% certa (24 alternativas) | MT: n/a   [base = 20%]
+H8 letras LC: {'A': '21%', 'B': '20%', 'C': '19%', 'D': '21%', 'E': '19%'}
+H8 letras CH: {'A': '20%', 'B': '20%', 'C': '20%', 'D': '19%', 'E': '21%'}
+H8 letras CN: {'A': '19%', 'B': '21%', 'C': '19%', 'D': '22%', 'E': '19%'}
+H8 letras MT: {'A': '16%', 'B': '21%', 'C': '24%', 'D': '24%', 'E': '17%'}
+H9 mesma letra da questão anterior: 17% (aleatório = 20%); maior sequência igual = 5
+H10 LC: correlação tamanho do texto x dificuldade b = +0.07 (n=513)
+H10 CH: correlação tamanho do texto x dificuldade b = -0.02 (n=573)
+H10 CN: correlação tamanho do texto x dificuldade b = -0.01 (n=586)
+H10 MT: correlação tamanho do texto x dificuldade b = +0.18 (n=576)
+
+TEMAS/COMANDOS em LC e CH: nº de questões, nº de anos em que aparece, dificuldade média b (b<0 fácil, b>1,5 difícil) e % de questões fáceis (b<1)
+
+LC:
+  arte                    105 questões  15 anos  b médio +0.91  fáceis  63%
+  cultura                  91 questões  15 anos  b médio +0.73  fáceis  66%
+  corpo                    77 questões  15 anos  b médio +0.78  fáceis  60%
+  recurso                  54 questões  14 anos  b médio +0.88  fáceis  57%
+  mulher                   51 questões  15 anos  b médio +0.95  fáceis  59%
+  objetivo                 49 questões  15 anos  b médio +0.55  fáceis  68%
+  função                   48 questões  15 anos  b médio +0.67  fáceis  70%
+  poema                    45 questões  14 anos  b médio +1.22  fáceis  37%
+  gênero                   45 questões  14 anos  b médio +0.76  fáceis  64%
+  trabalho                 44 questões  15 anos  b médio +0.90  fáceis  56%
+  tecnologia               39 questões  15 anos  b médio +0.60  fáceis  74%
+  dança                    39 questões  13 anos  b médio +0.80  fáceis  74%
+  argument                 38 questões  13 anos  b médio +0.60  fáceis  76%
+  estado                   37 questões  14 anos  b médio +0.76  fáceis  65%
+  internet                 31 questões  13 anos  b médio +0.39  fáceis  74%
+  esporte                  26 questões  11 anos  b médio +0.33  fáceis  78%
+  contribui                26 questões  14 anos  b médio +0.58  fáceis  83%
+  evidencia                19 questões  12 anos  b médio +0.87  fáceis  59%
+  fronteira                18 questões  10 anos  b médio +1.07  fáceis  33%
+  literári                 17 questões  10 anos  b médio +1.24  fáceis  47%
+  propaganda               15 questões   9 anos  b médio +0.58  fáceis  71%
+  crítica                  15 questões  10 anos  b médio +0.81  fáceis  54%
+  indígena                 14 questões  11 anos  b médio +0.48  fáceis  83%
+  tese                     13 questões   8 anos  b médio +0.76  fáceis  67%
+  finalidade               12 questões  10 anos  b médio +0.65  fáceis  78%
+
+CH:
+  cultura                 107 questões  15 anos  b médio +1.31  fáceis  35%
+  arte                     96 questões  15 anos  b médio +1.09  fáceis  45%
+  estado                   91 questões  15 anos  b médio +1.08  fáceis  43%
+  trabalho                 52 questões  14 anos  b médio +0.83  fáceis  57%
+  dança                    49 questões  15 anos  b médio +1.06  fáceis  49%
+  objetivo                 35 questões  14 anos  b médio +0.97  fáceis  50%
+  mulher                   35 questões  12 anos  b médio +0.97  fáceis  56%
+  democracia               28 questões  13 anos  b médio +1.08  fáceis  43%
+  crítica                  28 questões  13 anos  b médio +1.25  fáceis  30%
+  território               27 questões  13 anos  b médio +1.33  fáceis  26%
+  direitos                 26 questões  10 anos  b médio +1.16  fáceis  41%
+  ambiental                24 questões  14 anos  b médio +0.95  fáceis  45%
+  tecnologia               23 questões  13 anos  b médio +1.13  fáceis  40%
+  revolução                23 questões  11 anos  b médio +1.35  fáceis  36%
+  recurso                  23 questões  11 anos  b médio +1.18  fáceis  37%
+  função                   23 questões  12 anos  b médio +1.04  fáceis  48%
+  evidencia                22 questões  11 anos  b médio +1.09  fáceis  42%
+  migra                    21 questões  11 anos  b médio +1.30  fáceis  53%
+  indígena                 21 questões  13 anos  b médio +1.09  fáceis  40%
+  corpo                    20 questões  11 anos  b médio +1.15  fáceis  47%
+  contribui                19 questões  13 anos  b médio +0.90  fáceis  61%
+  indústria                17 questões   9 anos  b médio +1.28  fáceis  36%
+  globaliza                17 questões   9 anos  b médio +1.27  fáceis  23%
+  fronteira                17 questões  11 anos  b médio +1.12  fáceis  42%
+  agricultura              17 questões  12 anos  b médio +1.00  fáceis  38%
+
+PALAVRAS-SINAL nas alternativas (LC+CH): % das vezes em que a alternativa com a palavra é a certa (base 20%), mín. 25 ocorrências
+  mais associadas à CERTA: identidade 50% (34), corpo 42% (31), informação 39% (36), modo 38% (34), ideias 38% (29), crítica 38% (32), discurso 37% (27), gênero 36% (33), situação 36% (25), respeito 34% (32), mesmo 34% (32), nacional 33% (52), realidade 32% (31), informações 32% (56), possibilidade 32% (28), interesses 32% (25), culturais 32% (44), político 32% (38), humana 31% (32), trabalhadores 31% (26), imagem 31% (26), estética 31% (26), valores 30% (53), violência 30% (37), exploração 30% (27), elementos 29% (51), populares 29% (31), cidade 29% (31), caráter 29% (31), sociais 29% (112)
+  mais associadas à ERRADA: área 3% (32), regras 6% (34), personagens 7% (28), mercado 8% (38), línguas 8% (25), parte 8% (25), falta 8% (37), mulher 9% (34), naturais 9% (33), países 10% (30), fatos 11% (38), brasileiros 11% (27), grande 11% (27), ação 11% (36), indígenas 11% (36), valorização 11% (72), mas 12% (26), redução 12% (34), porque 12% (32), presença 12% (32), tradicionais 12% (32), pessoas 13% (63), contra 13% (38), portuguesa 14% (37), diminuição 14% (29), produtos 14% (35), região 14% (35), recursos 14% (42), mulheres 15% (41), políticos 15% (27)

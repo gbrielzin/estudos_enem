@@ -1,0 +1,337 @@
+<title>Caixa do Show</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout: uma coluna de leitura; a "conta do evento" é a peça larga (barras numa escala de 0 a 50 mil, controles ao lado; empilha no celular).
+   Cor: o que entra em azul, o que sai em cinza, o bar em âmbar, o lucro em verde; a meta é uma linha vermelha. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#1b2130; --muted:#586174; --line:#d8dce4; --track:#eceff4;
+  --meia:#2456c4; --inteira:#7f9fe6; --cost:#7a8294; --bar:#c27a00; --barcost:#e9c98f;
+  --profit:#1b7a3a; --goal:#c8322b; --ok:#1b7a3a; --bad:#b3261e; --chip:#eef1f6; --okbg:rgba(27,122,58,.12);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --track:#232a35;
+  --meia:#7ea4ff; --inteira:#3f5f9e; --cost:#8d96a8; --bar:#f0a830; --barcost:#6b5320;
+  --profit:#62d68d; --goal:#ff6e61; --ok:#62d68d; --bad:#ff8a80; --chip:#232a35; --okbg:rgba(98,214,141,.14); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --track:#232a35;
+  --meia:#7ea4ff; --inteira:#3f5f9e; --cost:#8d96a8; --bar:#f0a830; --barcost:#6b5320;
+  --profit:#62d68d; --goal:#ff6e61; --ok:#62d68d; --bad:#ff8a80; --chip:#232a35; --okbg:rgba(98,214,141,.14); color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-inline:16px;padding-block:24px 64px;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+h2{font-size:1.35rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.lead{color:var(--muted);max-width:62ch}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+section{display:grid;gap:14px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:12px}
+.qtext{max-width:70ch}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.alts b{display:inline-block;width:1.6em}
+/* conta do evento */
+.board{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:20px;align-items:start}
+.bars{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;display:grid;gap:16px;min-width:0}
+.brow{display:grid;gap:5px}
+.brow .lbl{font-weight:700;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.brow .lbl .tot{font-variant-numeric:tabular-nums}
+.track{position:relative;height:30px;background:var(--track);border-radius:4px;display:flex;overflow:visible}
+.seg{height:100%;transition:width .25s ease}
+.seg:first-child{border-radius:4px 0 0 4px}
+.s-meia{background:var(--meia)}.s-int{background:var(--inteira)}.s-cost{background:var(--cost)}
+.s-bar{background:var(--bar)}
+.s-barcost{background:repeating-linear-gradient(135deg,var(--barcost) 0 6px,var(--track) 6px 10px)}
+.s-sobra{background:var(--profit)}
+.s-lbar{background:var(--bar)}
+.goal{position:absolute;top:-6px;bottom:-6px;width:0;border-left:3px solid var(--goal)}
+.goal span{position:absolute;top:-20px;left:-4px;white-space:nowrap;font-size:.75rem;font-weight:700;color:var(--goal)}
+.costmark{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px dashed var(--cost)}
+.cap{font-size:.9rem;color:var(--muted)}
+.axis{position:relative;height:18px;font-size:.75rem;color:var(--muted)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.8rem;color:var(--muted)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+.total-row.hit .track{outline:3px solid var(--ok);outline-offset:3px}
+.panel{display:grid;gap:14px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px)}
+.ctrl{display:grid;gap:6px}
+.ctrl label{font-weight:700}
+input[type=range]{width:100%;accent-color:var(--bar);height:28px}
+.big{font-family:var(--display);font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+.status{padding:8px 12px;border-radius:6px;background:var(--chip);font-weight:700}
+.status.hit{background:var(--okbg);color:var(--ok)}
+.hint{font-size:.9rem;color:var(--muted)}
+/* passos */
+.steps{display:grid;gap:12px;max-width:72ch}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;gap:8px}
+.step .tag{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.step ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.calc{font-variant-numeric:tabular-nums;background:var(--chip);border-radius:6px;padding:10px 12px;display:grid;gap:2px}
+.tip{border-left:3px solid var(--bar);padding:4px 0 4px 12px}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:6px;padding:10px 16px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg)}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--meia);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* variações */
+.vars{display:grid;gap:18px;max-width:760px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px}
+.choices button{background:transparent;color:var(--ink);border:1.5px solid var(--line);padding:8px 6px;font-weight:400}
+.choices button[aria-pressed="true"]{border-color:var(--meia);background:var(--chip);font-weight:700}
+.choices button.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+.choices button.wrong{border-color:var(--bad);color:var(--bad);font-weight:700}
+.result{display:grid;gap:8px}
+.verdict{font-weight:700}.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+@media (max-width:760px){.board{grid-template-columns:1fr}.panel{position:static}}
+@media (prefers-reduced-motion:reduce){.seg{transition:none}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="eyebrow">ENEM 2024 · caderno azul · 2º dia · questão 143</span>
+    <h1>Caixa do Show</h1>
+    <p class="lead">Lucro é o que sobra no caixa: o que entra menos o que sai. Nenhuma resposta aparece sozinha: você clica quando quiser ver.</p>
+  </header>
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">A questão</h2>
+    <div class="paper">
+      <p class="qtext">Uma casa de shows terá um evento cujo custo total de produção é de R$ 34 350,00, sendo que comporta 500 pessoas. O preço do ingresso será de R$ 130,00 e, normalmente, 60% das pessoas adquirem meia-entrada, pagando R$ 65,00 pelo ingresso. Além do faturamento proveniente da venda de ingressos, a casa de shows vende, com 60% de lucro, bebidas e petiscos ao público no dia do evento.</p>
+      <p class="qtext">Após ter vendido todos os 500 ingressos, constatou-se que a quantidade de meias-entradas vendidas superou em 50% o que estava previsto, impactando o faturamento estimado com a venda de ingressos.</p>
+      <p class="qtext">No dia do evento, decidiu-se manter o percentual de 60% de lucro sobre as bebidas e petiscos, pois todo o público que comprou ingresso compareceu ao show. Com isso, espera-se ter lucro de R$ 17 000,00 nesse evento.</p>
+      <p class="qtext">Para que se alcance o lucro esperado, o gasto médio por pessoa com bebidas e petiscos, em real, deverá ser de</p>
+      <ul class="alts num"><li><b>A</b>19,50.</li><li><b>B</b>28,80.</li><li><b>C</b>34,00.</li><li><b>D</b>52,00.</li><li><b>E</b>68,70.</li></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-board">
+    <h2 id="t-board">A conta do evento</h2>
+    <p class="lead">Cada barra está na mesma régua de dinheiro. Mexa no gasto do bar e veja o lucro total chegar (ou não) na meta.</p>
+    <div class="board">
+      <div class="bars" id="bars">
+        <div class="brow">
+          <div class="lbl"><span>Entra: ingressos</span><span class="tot" id="tIng"></span></div>
+          <div class="track"><div class="seg s-meia" id="bMeia"></div><div class="seg s-int" id="bInt"></div><div class="costmark" id="mCost" title="custo do evento"></div></div>
+          <p class="cap num" id="cIng"></p>
+        </div>
+        <div class="brow">
+          <div class="lbl"><span>Sai: custo do evento</span><span class="tot num" id="tCost"></span></div>
+          <div class="track"><div class="seg s-cost" id="bCost"></div></div>
+          <p class="cap num" id="cSobra"></p>
+        </div>
+        <div class="brow">
+          <div class="lbl"><span>Bar: o que o público gasta</span><span class="tot" id="tBar"></span></div>
+          <div class="track"><div class="seg s-bar" id="bBarL"></div><div class="seg s-barcost" id="bBarC"></div></div>
+          <p class="cap num" id="cBar"></p>
+        </div>
+        <div class="brow total-row" id="rowTotal">
+          <div class="lbl"><span>Lucro total</span><span class="tot" id="tLucro"></span></div>
+          <div class="track"><div class="seg s-sobra" id="bSobra"></div><div class="seg s-lbar" id="bLBar"></div><div class="goal" id="mGoal"><span>meta 17 mil</span></div></div>
+          <p class="cap num" id="cLucro"></p>
+        </div>
+        <div class="axis num" id="axis"></div>
+        <div class="key">
+          <span><i class="sw" style="background:var(--meia)"></i>meias</span>
+          <span><i class="sw" style="background:var(--inteira)"></i>inteiras</span>
+          <span><i class="sw" style="background:var(--cost)"></i>custo do evento</span>
+          <span><i class="sw" style="background:var(--bar)"></i>lucro do bar</span>
+          <span><i class="sw" style="background:repeating-linear-gradient(135deg,var(--barcost) 0 3px,var(--track) 3px 5px)"></i>parte do bar que paga as bebidas</span>
+          <span><i class="sw" style="background:var(--profit)"></i>sobra dos ingressos</span>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="ctrl">
+          <label for="sG">Gasto médio por pessoa no bar</label>
+          <div class="big" id="gVal">R$ ?</div>
+          <input id="sG" type="range" min="0" max="80" step="0.5" value="30">
+          <p class="hint" id="hintG">Os números só aparecem depois que você mexer no controle ou no botão abaixo.</p>
+        </div>
+        <div class="ctrl">
+          <span style="font-weight:700">Meias-entradas</span>
+          <button type="button" class="ghost" id="tgl">Ver o previsto (300 meias)</button>
+          <p class="hint" id="meiaInfo">Agora: o que aconteceu de verdade.</p>
+        </div>
+        <div class="status" id="status" aria-live="polite">Lucro total: ?</div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-steps">
+    <h2 id="t-steps">Passo a passo</h2>
+    <p class="lead">Um passo de cada vez. Tente fazer a conta antes de abrir o próximo.</p>
+    <div class="steps" id="steps"></div>
+    <div class="row"><button id="next">Mostrar próximo passo</button><span class="hint num" id="stepCount"></span></div>
+  </section>
+
+  <section aria-labelledby="t-vars">
+    <h2 id="t-vars">Agora você sozinho</h2>
+    <p class="lead">Mesmo evento, números trocados. Leia com cuidado: a última pede outra coisa. Escolha uma alternativa e clique em Conferir.</p>
+    <div class="vars" id="vars"></div>
+  </section>
+</div>
+
+<script>
+// ---------- utilidades ----------
+function money(v, dec){ const neg=v<0; v=Math.abs(v); const d=dec===undefined?(Number.isInteger(v)?0:(Number.isInteger(v*10)?1:2)):dec;
+  let [i,f]=v.toFixed(d).split('.'); i=i.replace(/\B(?=(\d{3})+(?!\d))/g,' '); return (neg?'−':'')+i+(f?','+f:''); }
+const R=v=>'R$ '+money(v,2);
+const $=id=>document.getElementById(id);
+
+// ---------- conta do evento ----------
+const Q={N:500,P:130,pm:60,s:50,C:34350,G:17000,b:60};
+const st={g:30,real:true,touched:false};
+const SCALE=50000, pct=v=>Math.max(0,v)/SCALE*100+'%';
+$('axis').innerHTML=[0,10000,20000,30000,40000,50000].map(v=>`<span style="left:${v/SCALE*100}%">${v?v/1000+' mil':'0'}</span>`).join('');
+$('mGoal').style.left=pct(Q.G); $('mCost').style.left=pct(Q.C);
+function draw(){
+  const meias=st.real?450:300, ints=Q.N-meias, fm=meias*65, fi=ints*130, fat=fm+fi, sobra=fat-Q.C;
+  const bar=Q.N*st.g, lbar=bar*Q.b/100, cbar=bar-lbar, total=sobra+lbar;
+  $('bMeia').style.width=pct(fm); $('bInt').style.width=pct(fi); $('bCost').style.width=pct(Q.C);
+  $('bBarL').style.width=pct(lbar); $('bBarC').style.width=pct(cbar);
+  $('bSobra').style.width=pct(sobra); $('bLBar').style.width=pct(lbar);
+  const hit=Math.abs(total-Q.G)<0.001;
+  if(!st.touched){
+    ['tIng','tCost','tBar','tLucro'].forEach(i=>$(i).textContent='R$ ?');
+    $('cIng').textContent=`${meias} meias e ${ints} inteiras`; $('cSobra').textContent='Sobra dos ingressos: ?';
+    $('cBar').textContent='60% do que o público gasta é lucro.'; $('cLucro').textContent='Sobra dos ingressos + lucro do bar';
+    return;
+  }
+  $('gVal').textContent=R(st.g);
+  $('tIng').textContent=R(fat); $('tCost').textContent=R(Q.C); $('tBar').textContent=R(bar); $('tLucro').textContent=R(total);
+  $('cIng').textContent=`Meias: ${meias} × 65 = ${money(fm)} · Inteiras: ${ints} × 130 = ${money(fi)}`;
+  $('cSobra').textContent=`Sobra dos ingressos: ${money(fat)} − ${money(Q.C)} = ${money(sobra)}`;
+  $('cBar').textContent=`500 × ${money(st.g,2)} = ${money(bar)} · lucro (60%) = ${money(lbar)} · ${money(cbar)} pagam as bebidas`;
+  $('cLucro').textContent=`${money(sobra)} + ${money(lbar)} = ${money(total)}`;
+  $('rowTotal').classList.toggle('hit',hit);
+  const s=$('status'); s.classList.toggle('hit',hit);
+  s.textContent= hit?`Bateu a meta: lucro de exatamente R$ 17 000,00`:
+    total<Q.G?`Lucro total ${R(total)}: faltam ${R(Q.G-total)}`:`Lucro total ${R(total)}: passou ${R(total-Q.G)} da meta`;
+}
+function touch(){ if(!st.touched){ st.touched=true; $('hintG').textContent='O lucro total acende em verde quando bate R$ 17 000,00.'; } }
+$('sG').addEventListener('input',e=>{ st.g=parseFloat(e.target.value); touch(); draw(); });
+$('tgl').addEventListener('click',()=>{ st.real=!st.real; touch();
+  $('tgl').textContent=st.real?'Ver o previsto (300 meias)':'Ver o real (450 meias)';
+  $('meiaInfo').textContent=st.real?'Agora: o que aconteceu de verdade (450 meias).':'Agora: o que estava previsto (300 meias). Repare que os ingressos rendem mais.';
+  draw(); });
+draw();
+
+// ---------- passos ----------
+const STEPS=[
+ {tag:'Gatilho',html:`<h3>Palavras que pedem a conta do caixa</h3>
+  <p>Apareceram <b>lucro</b>, <b>faturamento</b>, <b>custo</b> e <b>"superou em 50%"</b>. Isso pede uma conta de caixa: o que entra e o que sai.</p>`},
+ {tag:'Regra',html:`<h3>Duas regras</h3>
+  <ul>
+   <li><b>Lucro = faturamento − custo.</b> Faturamento é tudo o que entra. Lucro é o que sobra.</li>
+   <li><b>"Superou em 50%"</b> fala da <b>quantidade</b> de meias: multiplique por 1,5. Não some as porcentagens (60% + 50% = 110% não existe aqui).</li>
+   <li><b>"60% de lucro" no bar</b>: de cada real que o público gasta, R$ 0,60 é lucro. Lucro do bar = 0,6 × o que entrou no bar.</li>
+  </ul>`},
+ {tag:'Passo 1',html:`<h3>Quantas meias foram vendidas?</h3>
+  <div class="calc"><span>Previsto: 60% de 500 = 300 meias</span><span>Superou em 50%: 300 × 1,5 = <b>450 meias</b></span><span>Inteiras: 500 − 450 = <b>50</b></span></div>
+  <p class="hint">No quadro: aperte "Ver o previsto" e "Ver o real" para ver a barra dos ingressos encolher.</p>`},
+ {tag:'Passo 2',html:`<h3>Quanto entrou com ingressos?</h3>
+  <div class="calc"><span>Meias: 450 × 65 = 450 × 60 + 450 × 5 = 27 000 + 2 250 = 29 250</span><span>Inteiras: 50 × 130 = 6 500</span><span>Faturamento dos ingressos: 29 250 + 6 500 = <b>35 750</b></span></div>
+  <p class="tip"><b>Dica de conta:</b> 65 é chato. Quebre em 60 + 5: 450 × 60 = 27 000 e 450 × 5 = 2 250.</p>`},
+ {tag:'Passo 3',html:`<h3>Quanto sobrou dos ingressos?</h3>
+  <div class="calc"><span>Lucro dos ingressos = 35 750 − 34 350 = <b>1 400</b></span></div>
+  <p>Só R$ 1 400,00. A meta é R$ 17 000,00, então quase tudo tem que vir do bar.</p>`},
+ {tag:'Passo 4',html:`<h3>Quanto falta e quem paga?</h3>
+  <div class="calc"><span>Falta de lucro: 17 000 − 1 400 = <b>15 600</b></span></div>
+  <p>Esses R$ 15 600,00 têm que ser o <b>lucro</b> do bar (não o que o bar vende).</p>`},
+ {tag:'Passo 5',html:`<h3>Achar o gasto médio</h3>
+  <p>Chame de <b>g</b> o gasto de cada pessoa. O público gasta 500 × g. O lucro é 60% disso:</p>
+  <div class="calc"><span>0,6 × 500 × g = 15 600</span><span>300 × g = 15 600</span><span>g = 15 600 ÷ 300 = 156 ÷ 3 = <b>52</b></span></div>
+  <p class="tip"><b>Dica de conta:</b> corte os dois zeros: 15 600 ÷ 300 = 156 ÷ 3 = 52.</p>
+  <p>Resposta: <b>R$ 52,00 (D)</b>.</p>`},
+ {tag:'Estimativa e conferência',html:`<h3>Confira de volta</h3>
+  <p><b>Antes da conta:</b> faltam uns 15 mil e cada pessoa deixa 60% do que gasta. 15 mil ÷ 500 = 30 por pessoa de lucro, então o gasto fica bem acima de 30 (em torno de 50). Só C, D e E passam de 30, e C (34) é baixo demais.</p>
+  <div class="calc"><span>52 × 500 = 26 000 gastos no bar</span><span>60% de 26 000 = 15 600 de lucro</span><span>15 600 + 1 400 = <b>17 000</b> ✓</span></div>
+  <p class="hint">No quadro: coloque o gasto em 52 e veja a barra acender.</p>`},
+ {tag:'Armadilhas',html:`<h3>De onde vêm as erradas</h3>
+  <ul>
+   <li><b>A (19,50)</b>: esqueceu o aumento das meias. Com 300 meias, o lucro dos ingressos seria 11 150, faltariam 5 850, e 5 850 ÷ 300 = 19,50.</li>
+   <li><b>C (34,00)</b>: 17 000 ÷ 500. Ignorou o que os ingressos já deram e ignorou os 60%.</li>
+   <li><b>E (68,70)</b>: 34 350 ÷ 500. É o custo por pessoa, não o gasto no bar.</li>
+   <li><b>B (28,80)</b>: não sai de nenhum raciocínio comum. A única conta que encontramos que dá 28,80 é bem torta: (faturamento com 250 meias − custo) ÷ 500 = 14 400 ÷ 500. Trate como erro de conta.</li>
+  </ul>`},
+ {tag:'Apelido',html:`<h3>O lucro é o que sobra no caixa</h3>
+  <p>Entra − sai. E "X% de lucro" no bar quer dizer: o lucro é X% do que entrou no bar.</p>`}
+];
+let shown=0;
+const nextBtn=$('next');
+function updCount(){ $('stepCount').textContent= shown<STEPS.length?`${shown} de ${STEPS.length} abertos`:'Todos os passos abertos'; nextBtn.disabled=shown>=STEPS.length;
+  nextBtn.textContent= shown<STEPS.length?`Mostrar próximo passo (${STEPS[shown].tag})`:'Fim'; }
+nextBtn.addEventListener('click',()=>{ const s=STEPS[shown]; if(!s) return;
+  const d=document.createElement('div'); d.className='step'; d.innerHTML=`<span class="tag">${s.tag}</span>`+s.html; $('steps').appendChild(d);
+  shown++; updCount(); });
+updCount();
+
+// ---------- variações ----------
+function calc(o){ const prev=o.N*o.pm/100, meias=prev*(1+o.s/100), ints=o.N-meias, meia=o.P/2;
+  const fat=meias*meia+ints*o.P, L=fat-o.C, falta=o.G-L, g=falta/(o.b/100*o.N);
+  return {prev,meias,ints,meia,fat,L,falta,g}; }
+function enun(o, ask){
+  return `Uma casa de shows terá um evento com custo total de produção de R$ ${money(o.C,2)}, para ${o.N} pessoas. O ingresso custa R$ ${money(o.P,2)} e, normalmente, ${o.pm}% das pessoas compram meia-entrada, pagando R$ ${money(o.P/2,2)}. A casa também vende bebidas e petiscos com ${o.b}% de lucro. Todos os ${o.N} ingressos foram vendidos, a quantidade de meias-entradas superou em ${o.s}% o previsto e todo o público compareceu. ${ask}`;
+}
+function caminho(o){ const c=calc(o);
+  return `<div class="calc">
+   <span>Meias: ${o.pm}% de ${o.N} = ${c.prev} → × ${money(1+o.s/100)} = <b>${c.meias}</b> · inteiras: ${c.ints}</span>
+   <span>Ingressos: ${c.meias} × ${money(c.meia)} + ${c.ints} × ${money(o.P)} = ${money(c.meias*c.meia)} + ${money(c.ints*o.P)} = <b>${money(c.fat)}</b></span>
+   <span>Sobra dos ingressos: ${money(c.fat)} − ${money(o.C)} = <b>${money(c.L)}</b></span>
+   <span>Falta: ${money(o.G)} − ${money(c.L)} = <b>${money(c.falta)}</b> (lucro que o bar precisa dar)</span>
+   <span>${money(o.b/100)} × ${o.N} × g = ${money(c.falta)} → ${money(o.b/100*o.N)} × g = ${money(c.falta)} → g = <b>${money(c.g,2)}</b></span>
+   <span>Conferência: ${money(c.g,2)} × ${o.N} × ${money(o.b/100)} + ${money(c.L)} = ${money(c.g*o.N*o.b/100+c.L)} ✓</span></div>`; }
+const V5={N:500,P:100,pm:40,s:50,C:32000,b:50,g:40};
+const VARS=[
+ {o:{N:400,P:100,pm:50,s:20,C:25000,G:12000,b:50}, alts:[30,35,45,55,62.5], right:2,
+  traps:['12 000 ÷ 400: ignorou os ingressos e os 50% do bar.','Esqueceu que as meias aumentaram (usou 200 meias).',null,'Somou as porcentagens (50% + 20% = 70% de meias) em vez de fazer 200 × 1,2.','25 000 ÷ 400: é o custo por pessoa.']},
+ {o:{N:600,P:120,pm:50,s:40,C:40800,G:15000,b:40}, alts:[7.5,15,25,37.5,67.5], right:3,
+  traps:['Esqueceu que as meias aumentaram (usou 300 meias).','Esqueceu os 40%: tratou tudo o que o bar vende como lucro (9 000 ÷ 600).','15 000 ÷ 600: ignorou os ingressos e os 40% do bar.',null,'Somou as porcentagens (50% + 40% = 90% de meias) em vez de fazer 300 × 1,4.']},
+ {o:{N:300,P:80,pm:40,s:25,C:15000,G:7500,b:50}, alts:[7.5,15,22,25,30], right:4,
+  traps:['Multiplicou pelos 50% em vez de dividir (4 500 × 0,5 ÷ 300).','Esqueceu os 50%: tratou tudo o que o bar vende como lucro (4 500 ÷ 300).','Esqueceu que as meias aumentaram (usou 120 meias).','7 500 ÷ 300: ignorou os ingressos e os 50% do bar.',null]},
+ {o:{N:400,P:150,pm:50,s:30,C:36000,G:11700,b:60}, alts:[30,45,48.75,67.5,90], right:0,
+  traps:[null,'Usou 40% (a parte que paga as bebidas) em vez dos 60% de lucro: 7 200 ÷ 160.','Somou as porcentagens (50% + 30% = 80% de meias) em vez de fazer 200 × 1,3.','Somou o lucro dos ingressos à meta em vez de descontar: (11 700 + 4 500) ÷ 240.','36 000 ÷ 400: é o custo por pessoa.']},
+ {o:V5, special:true, alts:[10000,13000,18000,23000,45000], right:1,
+  traps:['Esse é só o lucro do bar. Faltou somar a sobra dos ingressos.',null,'Esqueceu que as meias aumentaram (usou 200 meias, e os ingressos dariam 8 000 de sobra).','Contou os 20 000 do bar inteiros como lucro. Só 50% é lucro.','Esqueceu de tirar o custo de 32 000: somou o faturamento dos ingressos com o lucro do bar.']}
+];
+const L='ABCDE';
+VARS.forEach((v,k)=>{
+  const el=document.createElement('div'); el.className='paper';
+  const o=v.o;
+  const ask = v.special ? `No dia, o gasto médio por pessoa com bebidas e petiscos foi de R$ ${money(o.g,2)}. Qual foi o lucro total do evento, em real?`
+                        : `Espera-se ter lucro de R$ ${money(o.G,2)}. Para isso, o gasto médio por pessoa com bebidas e petiscos, em real, deverá ser de`;
+  el.innerHTML=`<span class="eyebrow">Variação ${k+1}${v.special?' · pede o lucro total':''}</span>
+    <p class="qtext">${enun(o,ask)}</p>
+    <div class="choices num" role="group" aria-label="Alternativas">${v.alts.map((a,i)=>`<button type="button" id="v${k}-${i}" aria-pressed="false">${L[i]}) ${money(a,2)}</button>`).join('')}</div>
+    <div class="row"><button type="button" id="v${k}-ok" disabled>Conferir</button></div>
+    <div class="result" id="v${k}-res" hidden></div>`;
+  $('vars').appendChild(el);
+  let pick=null; const ok=$(`v${k}-ok`), res=$(`v${k}-res`);
+  v.alts.forEach((_,i)=>$(`v${k}-${i}`).addEventListener('click',()=>{
+    if(ok.dataset.done) return; pick=i;
+    v.alts.forEach((_,j)=>$(`v${k}-${j}`).setAttribute('aria-pressed',j===i?'true':'false')); ok.disabled=false; }));
+  ok.addEventListener('click',()=>{
+    if(pick===null) return; ok.dataset.done='1'; ok.disabled=true;
+    const right=pick===v.right;
+    $(`v${k}-${v.right}`).classList.add('right'); if(!right) $(`v${k}-${pick}`).classList.add('wrong');
+    let conta;
+    if(v.special){ const prev=o.N*o.pm/100, m=prev*(1+o.s/100), ints=o.N-m, fat=m*o.P/2+ints*o.P, Lg=fat-o.C, bar=o.N*o.g, lb=bar*o.b/100;
+      conta=`<div class="calc"><span>Meias: ${o.pm}% de ${o.N} = ${prev} → × 1,5 = <b>${m}</b> · inteiras: ${ints}</span>
+        <span>Ingressos: ${m} × ${money(o.P/2)} + ${ints} × ${money(o.P)} = <b>${money(fat)}</b></span>
+        <span>Sobra dos ingressos: ${money(fat)} − ${money(o.C)} = <b>${money(Lg)}</b></span>
+        <span>Bar: ${o.N} × ${money(o.g)} = ${money(bar)} → lucro de ${o.b}% = <b>${money(lb)}</b></span>
+        <span>Lucro total: ${money(Lg)} + ${money(lb)} = <b>${money(Lg+lb)}</b></span></div>`;
+    } else conta=caminho(o);
+    res.hidden=false;
+    res.innerHTML=`<p class="verdict ${right?'ok':'no'}">${right?'Certo!':'Ainda não. A certa é '+L[v.right]+'.'}</p>
+      ${right?'':`<p><b>Por que ${L[pick]} engana:</b> ${v.traps[pick]}</p>`}${conta}
+      <div class="row"><button type="button" class="ghost" id="v${k}-again">Tentar de novo</button></div>`;
+    $(`v${k}-again`).addEventListener('click',()=>{ delete ok.dataset.done; pick=null; res.hidden=true; res.innerHTML='';
+      v.alts.forEach((_,j)=>{const b=$(`v${k}-${j}`); b.classList.remove('right','wrong'); b.setAttribute('aria-pressed','false');}); ok.disabled=true; });
+  });
+});
+</script>

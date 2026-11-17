@@ -1,0 +1,211 @@
+<title>Fogueira na Célula</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: coluna única de leitura no celular; cada parte é um capítulo numerado (a ordem é a história). Acento = brasa. */
+:root{
+  --bg:#f7f5f2; --fg:#221d1a; --muted:#6b625c; --line:#e3ddd6; --card:#ffffff;
+  --ember:#c4471b; --ember-soft:#fbe7dd; --o2:#1f6fb2; --o2-soft:#e2eef9; --co2:#5d5f66; --co2-soft:#ebebee;
+  --display:"Fraunces",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171412; --fg:#efe9e4; --muted:#a79d95; --line:#332d29; --card:#211c19;
+  --ember:#f07a45; --ember-soft:#3a2219; --o2:#6fb2ec; --o2-soft:#182a3a; --co2:#b4b6bd; --co2-soft:#26272b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171412; --fg:#efe9e4; --muted:#a79d95; --line:#332d29; --card:#211c19;
+  --ember:#f07a45; --ember-soft:#3a2219; --o2:#6fb2ec; --o2-soft:#182a3a; --co2:#b4b6bd; --co2-soft:#26272b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:400 18px/1.65 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 64px}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,8vw,2.8rem);font-weight:800}
+h2{font-size:1.45rem;font-weight:600;display:flex;gap:12px;align-items:baseline}
+h2 .n{font-family:var(--mono);font-size:.8rem;color:var(--ember);letter-spacing:.06em}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:14px}
+.kicker{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ember)}
+.lede{color:var(--muted);font-size:1.05rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.85rem}
+.meta span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--muted)}
+b{font-weight:700}
+.o2{color:var(--o2);font-weight:700}.co2{color:var(--co2);font-weight:700}.atp{color:var(--ember);font-weight:700}
+ul,ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.cast{display:grid;gap:10px}
+.cast div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.cast b{display:block}
+.eq{font-family:var(--mono);font-size:.95rem;background:var(--ember-soft);border-radius:10px;padding:14px;text-align:center;line-height:1.5}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.compare div{border-radius:10px;padding:14px;text-align:center}
+.compare .f{background:var(--co2-soft)}.compare .r{background:var(--ember-soft)}
+.compare .big{font-family:var(--display);font-size:2.2rem;font-weight:800;display:block;line-height:1.1}
+.compare small{color:var(--muted)}
+.trap{border-left:3px solid var(--ember);padding-left:12px}
+.flow{overflow-x:auto}
+.flow svg{display:block;width:100%;min-width:320px;height:auto}
+.script{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.beat{display:grid;grid-template-columns:64px 1fr;gap:10px}
+.beat .t{font-family:var(--mono);font-size:.8rem;color:var(--ember);padding-top:3px}
+.beat p{font-size:.98rem}
+.beat em{color:var(--muted);font-style:normal;display:block;font-size:.9rem}
+.timer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.timer output{font-family:var(--mono);font-size:2rem;font-variant-numeric:tabular-nums;min-width:5ch}
+button{font:600 1rem var(--body);background:var(--ember);color:#fff;border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+button.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+button:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted)}
+</style>
+
+<main>
+<header style="display:flex;flex-direction:column;gap:14px">
+  <span class="kicker">História 01 · Natureza · Biologia</span>
+  <h1>A fogueira dentro da célula</h1>
+  <p class="lede">Respiração celular, fermentação, ATP, insulina e glucagon. Cai no ENEM com outros nomes ("oxidação da glicose", "metabolismo energético", "anabolismo e catabolismo"), mas é sempre a mesma história.</p>
+  <div class="meta"><span>Leitura ~10 min</span><span>Gravar: 3 min</span><span>Questões: 2018 D2 · 94, 114, 123</span></div>
+</header>
+
+<section>
+  <h2><span class="n">01</span>O problema</h2>
+  <p>Seu corpo tem uns 30 trilhões de células, e cada uma precisa de energia o tempo todo: o músculo pra contrair, o neurônio pra mandar sinal, o coração pra bater 100 mil vezes por dia. Se a energia some por poucos minutos, o neurônio morre. É o que acontece num AVC ou num afogamento.</p>
+  <p>Só que a energia não chega pronta. Você come pão, arroz, feijão, e a célula não consegue "usar o pão". O desafio é este: <b>como transformar comida numa energia que a célula gasta na hora, em qualquer lugar do corpo?</b></p>
+</section>
+
+<section>
+  <h2><span class="n">02</span>Os personagens</h2>
+  <div class="cast">
+    <div><b>Glicose · o combustível</b>O açúcar mais simples. Quase todo carboidrato (pão, arroz, macarrão) vira glicose no intestino.</div>
+    <div><b>Sangue · o caminhão de entrega</b>Leva a glicose do intestino até cada célula.</div>
+    <div><b>Mitocôndria · a fogueira</b>Uma pecinha dentro da célula onde a glicose é queimada.</div>
+    <div><b class="o2">O₂ · o ar da fogueira</b>Entra pelo pulmão quando você inspira. O sangue entrega na célula.</div>
+    <div><b>Hemácia · o entregador do ar</b>O glóbulo vermelho do sangue. Tem hemoglobina (com ferro), que gruda o O₂ no pulmão e entrega na célula. Pouca hemácia = anemia = cansaço.</div>
+    <div><b class="co2">CO₂ · a fumaça</b>O que sobra da queima. Volta pelo sangue até o pulmão e sai quando você expira.</div>
+    <div><b class="atp">ATP · a moeda</b>A energia da queima é guardada em moedinhas de ATP, que a célula gasta onde precisar.</div>
+    <div><b>Insulina e glucagon · os gerentes do estoque</b>Hormônios que decidem se a glicose vai ser guardada ou gasta.</div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">03</span>A primeira tentativa: queimar sem ar</h2>
+  <p>O jeito mais antigo de tirar energia da glicose é quebrá-la <b>sem oxigênio</b>. Isso se chama <b>fermentação</b>. Os primeiros seres vivos viviam num planeta quase sem O₂, então era o único jeito.</p>
+  <p>A glicose é partida ao meio fora da mitocôndria, no "corpo" da célula (citoplasma). Sai um pouquinho de ATP e sobra um resto:</p>
+  <ul>
+    <li>no seu <b>músculo</b>, o resto é <b>ácido lático</b> (a queimação do exercício muito rápido);</li>
+    <li>no <b>fermento</b> do pão e da cerveja, o resto é <b>álcool + CO₂</b>. O CO₂ é o que faz a massa crescer e a cerveja ter gás.</li>
+  </ul>
+  <p><b>Por que não bastou:</b> rende muito pouco. É como queimar papel em vez de lenha: acaba rápido e esquenta pouco. Um corpo grande como o nosso não sobreviveria só disso.</p>
+</section>
+
+<section>
+  <h2><span class="n">04</span>A solução que venceu: a fogueira com ar</h2>
+  <p>Quando as plantas e algas encheram a atmosfera de oxigênio (pela fotossíntese), surgiu um jeito muito melhor. Cada passo provoca o próximo:</p>
+  <ol>
+    <li><b>Você come.</b> O carboidrato é cortado pelas enzimas e vira <b>glicose</b> no intestino.</li>
+    <li>A glicose <b>passa pro sangue</b> pelas vilosidades do intestino, e o açúcar no sangue sobe.</li>
+    <li>O sangue <b>entrega a glicose</b> em cada célula.</li>
+    <li>Ao mesmo tempo você <b>inspira</b>: o <span class="o2">O₂</span> entra no pulmão (alvéolos), a hemoglobina do sangue carrega e ele chega na mesma célula.</li>
+    <li>Na <b>mitocôndria</b>, a glicose é <b>queimada usando o O₂</b>.</li>
+    <li>A energia vira <span class="atp">muito ATP</span>, que a célula gasta.</li>
+    <li>A <span class="co2">CO₂</span> (fumaça) volta pro sangue, vai ao pulmão e você <b>expira</b>.</li>
+  </ol>
+  <div class="eq">glicose + <span class="o2">O₂</span> → <span class="co2">CO₂</span> + água + <span class="atp">energia (ATP)</span></div>
+  <div class="flow" aria-label="Diagrama: o O2 entra pelo pulmão, a glicose vem do intestino, os dois se encontram na mitocôndria, sai ATP e o CO2 volta ao pulmão">
+    <svg viewBox="0 0 360 200" role="img">
+      <rect x="8" y="20" width="96" height="44" rx="8" fill="var(--o2-soft)"/><text x="56" y="47" text-anchor="middle" font-size="13" fill="var(--o2)" font-weight="700">Pulmão: O₂</text>
+      <rect x="8" y="136" width="96" height="44" rx="8" fill="var(--co2-soft)"/><text x="56" y="163" text-anchor="middle" font-size="13" fill="var(--fg)">Intestino: glicose</text>
+      <rect x="140" y="74" width="112" height="52" rx="26" fill="var(--ember-soft)" stroke="var(--ember)"/><text x="196" y="105" text-anchor="middle" font-size="13" fill="var(--ember)" font-weight="700">Mitocôndria 🔥</text>
+      <path d="M104 42 L150 82" stroke="var(--o2)" stroke-width="2" fill="none"/><path d="M104 158 L150 118" stroke="var(--muted)" stroke-width="2" fill="none"/>
+      <rect x="282" y="20" width="72" height="44" rx="8" fill="var(--co2-soft)"/><text x="318" y="47" text-anchor="middle" font-size="13" fill="var(--co2)" font-weight="700">CO₂ sai</text>
+      <rect x="282" y="136" width="72" height="44" rx="8" fill="var(--ember-soft)"/><text x="318" y="163" text-anchor="middle" font-size="13" fill="var(--ember)" font-weight="700">ATP</text>
+      <path d="M252 88 L284 50" stroke="var(--co2)" stroke-width="2" fill="none"/><path d="M252 112 L284 150" stroke="var(--ember)" stroke-width="2" fill="none"/>
+    </svg>
+  </div>
+  <p>O <span class="o2">O₂</span> que você inspira e o <span class="co2">CO₂</span> que você expira são <b>as duas pontas da mesma fogueira</b>. Por isso, quando você corre, respira mais rápido: a fogueira precisa de mais ar e solta mais fumaça.</p>
+</section>
+
+<section>
+  <h2><span class="n">05</span>Os números</h2>
+  <div class="compare">
+    <div class="f"><span class="big">2</span>ATP por glicose<br><small>fermentação (sem ar)</small></div>
+    <div class="r"><span class="big">~30</span>ATP por glicose<br><small>respiração (com ar)</small></div>
+  </div>
+  <p>Com ar rende <b>umas 15 vezes mais</b> (livros antigos dizem 36 ou 38 ATP). Foi essa diferença que permitiu existir animal grande, com um cérebro que gasta muita energia. O cérebro sozinho gasta cerca de 20% da sua energia com 2% do peso do corpo, e por isso é o primeiro a sofrer sem glicose ou sem O₂.</p>
+</section>
+
+<section>
+  <h2><span class="n">06</span>Quando quebra</h2>
+  <ul>
+    <li><b>Falta O₂</b> (afogamento, altitude, exercício muito intenso): a mitocôndria para e a célula cai pra fermentação, com pouco ATP e ácido lático. Na altitude, o corpo responde fabricando <b>mais hemácias</b> pra pegar mais O₂.</li>
+    <li><b>Falta glicose</b> (jejum): entra o <b>glucagon</b>, que manda o fígado <b>quebrar o estoque</b> (glicogênio) e soltar glicose no sangue.</li>
+    <li><b>Sobra glicose</b> (depois de comer): entra a <b>insulina</b>, que manda as células <b>pegarem</b> a glicose e o fígado <b>montar o estoque</b> (glicogênio). Sem insulina funcionando é <b>diabetes</b>: a glicose sobra no sangue e a célula passa fome no meio da fartura.</li>
+    <li><b>Veneno na mitocôndria</b> (cianeto): a fogueira apaga mesmo com O₂ e glicose sobrando. O ENEM já cobrou "desacoplador" e "termogenina": a fogueira queima, mas a energia vira <b>calor</b> em vez de ATP. É assim que bebês e animais que hibernam se aquecem.</li>
+  </ul>
+  <p><b>Montar × quebrar:</b> <b>catabolismo</b> = quebrar (glicose → energia; glicogênio → glicose), a fogueira acesa. <b>Anabolismo</b> = montar (glicose → glicogênio; aminoácido → proteína), guardar lenha.</p>
+  <p class="eq" style="background:var(--o2-soft)"><b>I</b>nsulina <b>I</b>nveste (guarda) · <b>G</b>lucagon <b>G</b>asta (solta)</p>
+</section>
+
+<section>
+  <h2><span class="n">07</span>Como o ENEM conta essa história</h2>
+  <p><b>Cenários:</b> atleta, alpinista na altitude, fermento do pão, cerveja e etanol, pessoa diabética, veneno ou remédio que age na mitocôndria, animal que hiberna.</p>
+  <p><b>O que a certa costuma dizer:</b> "produção de ATP", "liberação de energia", "consumo de O₂ e liberação de CO₂", "menor rendimento energético" (fermentação), "glicogênio" (estoque).</p>
+  <p><b>Armadilhas que se repetem:</b></p>
+  <ul>
+    <li class="trap">A respiração celular <b>produz</b> O₂. Errado: ela <b>consome</b>. Quem produz O₂ é a fotossíntese.</li>
+    <li class="trap">Confundir <b>respiração celular</b> (na mitocôndria) com <b>respirar</b> (o pulmão só troca o gás).</li>
+    <li class="trap">Achar que a fermentação rende <b>mais</b> porque é "mais rápida".</li>
+    <li class="trap">Trocar insulina e glucagon.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">08</span>Conexões</h2>
+  <ul>
+    <li><b>Fotossíntese</b> é esta história ao contrário: a planta pega CO₂ + água + luz, faz glicose e solta O₂. Uma fabrica a lenha, a outra queima.</li>
+    <li><b>Digestão</b> (história 02, amanhã) é o começo: como o pão vira glicose.</li>
+    <li><b>Pulmão e sangue</b> (alvéolos, hemoglobina) são o caminho do O₂ e do CO₂.</li>
+    <li><b>Efeito estufa</b>: a mesma reação fora do corpo. Motor de carro = fogueira com gasolina, e a fumaça é CO₂.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">09</span>Grave explicando (3 min)</h2>
+  <p>A fala abaixo está do seu jeito, em primeira pessoa. Leia em voz alta 1 vez. Depois feche a página e grave falando com as suas palavras. Se travar num passo, esse é o elo que falta: volte só nele.</p>
+  <div class="script">
+    <div class="beat"><span class="t">0:00</span><p><b>Gancho</b><em>"Velho, você já parou pra pensar por que você respira mais rápido quando corre? Tipo, o que que o ar tem a ver com a sua perna?"</em></p></div>
+    <div class="beat"><span class="t">0:15</span><p><b>O problema</b><em>"Basicamente, toda célula do corpo precisa de energia o tempo todo, né? Só que ela não consegue usar o pão que eu comi. Ou seja, alguém tem que transformar comida em energia que a célula consiga gastar."</em></p></div>
+    <div class="beat"><span class="t">0:35</span><p><b>Os personagens</b><em>"Então pensa numa fogueira. A glicose é a lenha, a mitocôndria é a fogueira, o O₂ é o ar que mantém o fogo, o CO₂ é a fumaça, e o ATP é tipo a moeda de energia que a célula gasta."</em></p></div>
+    <div class="beat"><span class="t">1:00</span><p><b>A tentativa que não bastou</b><em>"O jeito mais antigo é queimar sem ar, que é a fermentação. Só que rende muito pouco, é tipo queimar papel. No músculo sobra ácido lático, que é aquela queimação. No pão sobra álcool e CO₂, que é o que faz a massa crescer."</em></p></div>
+    <div class="beat"><span class="t">1:30</span><p><b>A solução</b><em>"Aí o que venceu foi a fogueira com ar. Eu como, o pão vira glicose no intestino, a glicose vai pro sangue e chega na célula. Ao mesmo tempo eu inspiro, o O₂ vai pro sangue e chega na mesma célula. Na mitocôndria os dois se encontram, a glicose queima, sai ATP, e a fumaça, que é o CO₂, volta pro pulmão e eu expiro. Entendeu? O O₂ que entra e o CO₂ que sai são as duas pontas da mesma fogueira."</em></p></div>
+    <div class="beat"><span class="t">2:10</span><p><b>O número</b><em>"E a diferença é absurda: sem ar dá 2 ATP, com ar dá uns 30. Umas 15 vezes mais."</em></p></div>
+    <div class="beat"><span class="t">2:25</span><p><b>Quando quebra</b><em>"Se falta ar, tipo na altitude, a célula volta pra fermentação e o corpo fabrica mais hemácia. E tem os gerentes do estoque: depois que eu como, a insulina guarda a glicose; no jejum, o glucagon solta. Insulina investe, glucagon gasta."</em></p></div>
+    <div class="beat"><span class="t">2:45</span><p><b>Fecho</b><em>"E a pegadinha do ENEM: se a alternativa falar que a respiração celular produz O₂, é mentira, velho. Ela consome. Quem produz O₂ é a planta, na fotossíntese."</em></p></div>
+  </div>
+  <div class="timer">
+    <output id="clock">0:00</output>
+    <button id="go" type="button">Começar</button>
+    <button id="reset" class="ghost" type="button">Zerar</button>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">✓</span>Confira depois de gravar</h2>
+  <details><summary>1. Por que a célula não usa o pão direto? O que ele vira?</summary><p>O pão é grande demais. As enzimas cortam o carboidrato até virar glicose, no intestino.</p></details>
+  <details><summary>2. Onde fica a fogueira? O que são o ar e a fumaça?</summary><p>Na mitocôndria. O ar é o O₂ (entra quando você inspira). A fumaça é o CO₂ (sai quando você expira).</p></details>
+  <details><summary>3. Por que a fermentação perdeu? Números.</summary><p>Rende 2 ATP por glicose, contra cerca de 30 da respiração celular: umas 15 vezes menos.</p></details>
+  <details><summary>4. Depois do almoço, qual hormônio age? E no jejum?</summary><p>Depois de comer: insulina, que guarda a glicose (glicogênio). No jejum: glucagon, que solta a glicose do estoque.</p></details>
+  <details><summary>5. Sem O₂, o que acontece? E na altitude?</summary><p>A célula cai pra fermentação: pouco ATP e ácido lático. Na altitude, o corpo fabrica mais hemácias.</p></details>
+</section>
+</main>
+
+<script>
+(function(){
+  var out=document.getElementById('clock'),go=document.getElementById('go'),rs=document.getElementById('reset');
+  var t0=0,acc=0,id=null;
+  function show(ms){var s=Math.floor(ms/1000);out.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');out.style.color=s>=180?'var(--ember)':''}
+  go.addEventListener('click',function(){
+    if(id){acc+=Date.now()-t0;clearInterval(id);id=null;go.textContent='Continuar';return}
+    t0=Date.now();id=setInterval(function(){show(acc+Date.now()-t0)},250);go.textContent='Pausar';
+  });
+  rs.addEventListener('click',function(){clearInterval(id);id=null;acc=0;show(0);go.textContent='Começar'});
+})();
+</script>

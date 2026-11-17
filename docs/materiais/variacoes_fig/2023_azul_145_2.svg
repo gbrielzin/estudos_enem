@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<rect x="20.0" y="10.0" width="520.0" height="330.0" rx="0" fill="none" stroke="#666" stroke-width="1.5"/>
+<rect x="150.0" y="230.0" width="260.0" height="100.0" rx="0" fill="none" stroke="#666" stroke-width="1.2"/>
+<line x1="230.0" y1="330.0" x2="330.0" y2="330.0" stroke="#000" stroke-width="4"/>
+<circle cx="230.0" cy="330.0" r="5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="230.0" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">A</text>
+<circle cx="330.0" cy="330.0" r="5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="330.0" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">B</text>
+<circle cx="261.8" cy="122.4" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="271.8" y="114.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Q2</text>
+<circle cx="420.0" cy="150.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="430.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Q3</text>
+<circle cx="374.2" cy="209.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="384.2" y="201.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Q4</text>
+<circle cx="148.8" cy="105.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="158.8" y="97.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Q6</text>
+<circle cx="342.1" cy="108.8" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="352.1" y="100.8" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Q5</text>
+<circle cx="175.0" cy="150.0" r="6" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="165.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#000" font-weight="bold">Q1 (bola)</text>
+</svg>

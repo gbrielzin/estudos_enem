@@ -1,0 +1,339 @@
+<title>Lata vira Cubo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout: uma coluna; o "derrame" (lata → cubo) é a peça visual; a tabela de cubos fica sempre à vista ao lado da ferramenta de raiz.
+   Cor: cilindro em azul, cubo em laranja, líquido em verde-água; raiz cúbica em roxo. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#1b2130; --muted:#586174; --line:#d8dce4; --chip:#eef1f6;
+  --cyl:#2456c4; --cube:#c25e00; --liquid:#1aa59a; --liquid-soft:rgba(26,165,154,.22); --root:#8a3db6;
+  --ok:#1b7a3a; --bad:#b3261e; --okbg:rgba(27,122,58,.12);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --chip:#232a35;
+  --cyl:#7ea4ff; --cube:#ff9f4a; --liquid:#3ccfbd; --liquid-soft:rgba(60,207,189,.22); --root:#cf9dff;
+  --ok:#62d68d; --bad:#ff8a80; --okbg:rgba(98,214,141,.14); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --chip:#232a35;
+  --cyl:#7ea4ff; --cube:#ff9f4a; --liquid:#3ccfbd; --liquid-soft:rgba(60,207,189,.22); --root:#cf9dff;
+  --ok:#62d68d; --bad:#ff8a80; --okbg:rgba(98,214,141,.14); color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-inline:16px;padding-block:24px 64px;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+h2{font-size:1.35rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.lead{color:var(--muted);max-width:62ch}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+section{display:grid;gap:14px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:12px}
+.qtext{max-width:70ch}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.alts b{display:inline-block;width:1.6em}
+.rad{white-space:nowrap}
+.rad .ov{border-top:1.5px solid currentColor;padding:0 2px;margin-left:1px}
+svg{width:100%;height:auto;display:block}
+svg text{font-family:var(--body)}
+.fig{max-width:520px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.two>*{min-width:0}
+.cubes{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%}
+.cubes th,.cubes td{border-bottom:1px solid var(--line);padding:4px 8px;text-align:right}
+.cubes th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.cubes tr.hl td{color:var(--root);font-weight:700}
+.tool{display:grid;gap:10px}
+.tool input{font:inherit;padding:8px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:8em}
+.calc{font-variant-numeric:tabular-nums;background:var(--chip);border-radius:6px;padding:10px 12px;display:grid;gap:2px}
+.hint{font-size:.9rem;color:var(--muted)}
+.tip{border-left:3px solid var(--root);padding:4px 0 4px 12px}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:6px;padding:10px 16px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg)}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--cyl);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.steps{display:grid;gap:12px;max-width:72ch}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;gap:8px}
+.step .tag{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.step ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.score{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:2;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.score .big{font-family:var(--display);font-size:1.3rem;font-weight:800}
+.dots{display:flex;gap:5px}
+.dot{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line);background:transparent}
+.dot.ok{background:var(--ok);border-color:var(--ok)}.dot.no{background:var(--bad);border-color:var(--bad)}
+.vars{display:grid;gap:18px;max-width:760px}
+.lvl{font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.choices button{background:transparent;color:var(--ink);border:1.5px solid var(--line);padding:8px 4px;font-weight:400}
+.choices button[aria-pressed="true"]{border-color:var(--cyl);background:var(--chip);font-weight:700}
+.choices button.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+.choices button.wrong{border-color:var(--bad);color:var(--bad);font-weight:700}
+.result{display:grid;gap:8px}
+.verdict{font-weight:700}.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+@media (max-width:440px){.choices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="eyebrow">ENEM 2024 · caderno azul · 2º dia · questão 149</span>
+    <h1>Lata vira Cubo</h1>
+    <p class="lead">Volume de cilindro, porcentagem e raiz cúbica. No final tem 8 variações para treinar até ficar automático. Nenhuma resposta aparece sem você clicar.</p>
+  </header>
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">A questão</h2>
+    <div class="paper">
+      <p class="qtext">Em uma empresa é comercializado um produto em embalagens em formato de cilindro circular reto, com raio medindo 3 cm, e altura medindo 15 cm. Essa empresa planeja comercializar o mesmo produto em embalagens em formato de cubo, com capacidade igual a 80% da capacidade da embalagem cilíndrica utilizada atualmente.</p>
+      <p class="qtext">Use 3 como valor aproximado para π.</p>
+      <div class="fig"><svg id="figQ" viewBox="0 0 480 250" role="img" aria-label="Cilindro de raio 3 cm e altura 15 cm ao lado de um cubo de aresta a"></svg></div>
+      <p class="qtext">A medida da aresta da nova embalagem, em centímetro, deve ser</p>
+      <ul class="alts num" id="altsQ"></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-pour">
+    <h2 id="t-pour">Derrame a lata no cubo</h2>
+    <p class="lead">O cubo leva só 80% do que cabe na lata. Aperte o botão para ver os volumes.</p>
+    <div class="paper">
+      <div class="fig" style="max-width:640px"><svg id="pour" viewBox="0 0 520 260" role="img" aria-label="Animação: o líquido da lata passa para o cubo"></svg></div>
+      <div class="row"><button type="button" id="pourBtn">Derramar 80% no cubo</button><button type="button" class="ghost" id="pourReset" hidden>Encher a lata de novo</button></div>
+      <div class="calc" id="pourCalc" hidden></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-root">
+    <h2 id="t-root">Raiz cúbica sem calculadora</h2>
+    <div class="two">
+      <div class="paper">
+        <h3>Tabela de cubos</h3>
+        <table class="cubes"><thead><tr><th>n</th><th>n³</th></tr></thead><tbody id="cubeTable"></tbody></table>
+        <p class="hint">Decore até o 6: 1, 8, 27, 64, 125, 216.</p>
+      </div>
+      <div class="paper tool">
+        <h3>Receita</h3>
+        <ol style="margin:0;padding-left:1.2em;display:grid;gap:4px">
+          <li>Procure na tabela o <b>maior cubo</b> que divide o número.</li>
+          <li>Escreva o número como cubo × resto.</li>
+          <li>A raiz do cubo sai pra fora. O resto fica dentro.</li>
+        </ol>
+        <p class="calc">Exemplo: 54 = 27 × 2 → ∛54 = 3∛2</p>
+        <label for="rootIn" style="font-weight:700">Teste com um número seu</label>
+        <div class="row"><input id="rootIn" type="number" min="1" max="100000" inputmode="numeric" placeholder="ex.: 128"><button type="button" id="rootBtn">Simplificar</button></div>
+        <div class="calc" id="rootOut" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-steps">
+    <h2 id="t-steps">Passo a passo</h2>
+    <p class="lead">Um passo de cada vez. Tente fazer a conta antes de abrir o próximo.</p>
+    <div class="steps" id="steps"></div>
+    <div class="row"><button id="next">Mostrar próximo passo</button><span class="hint num" id="stepCount"></span></div>
+  </section>
+
+  <section aria-labelledby="t-vars">
+    <h2 id="t-vars">Treino: 8 variações</h2>
+    <p class="lead">Começam fáceis e vão ficando mais difíceis. Use π = 3 em todas. O placar conta a primeira tentativa de cada uma.</p>
+    <div class="score" aria-live="polite">
+      <span><span class="big num" id="scoreN">0 de 8</span> certas</span>
+      <div class="dots" id="dots"></div>
+      <button type="button" class="ghost" id="resetScore">Zerar placar</button>
+    </div>
+    <div class="vars" id="vars"></div>
+  </section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+// "6∛4" → HTML com traço em cima do radicando
+function rad(s){ return String(s).replace(/(\d*)([∛√])(\d+)/g,(m,c,r,n)=>`<span class="rad">${c}${r}<span class="ov">${n}</span></span>`).replace(/(\d)\.(\d)/g,'$1,$2'); }
+
+// ---------- figura da questão ----------
+function cylSVG(cx,top,rx,ry,h,color,labels){
+  let s=`<path d="M${cx-rx} ${top} V${top+h} A${rx} ${ry} 0 0 0 ${cx+rx} ${top+h} V${top}" fill="var(--surface)" stroke="${color}" stroke-width="2.5"/>`;
+  s+=`<ellipse cx="${cx}" cy="${top}" rx="${rx}" ry="${ry}" fill="var(--surface)" stroke="${color}" stroke-width="2.5"/>`;
+  s+=`<path d="M${cx-rx} ${top+h} A${rx} ${ry} 0 0 1 ${cx+rx} ${top+h}" fill="none" stroke="${color}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+  if(labels){
+    s+=`<line x1="${cx}" y1="${top}" x2="${cx+rx}" y2="${top}" stroke="${color}" stroke-width="2"/><circle cx="${cx}" cy="${top}" r="3" fill="${color}"/>`;
+    s+=`<text x="${cx+rx/2}" y="${top-8}" text-anchor="middle" font-size="15" font-weight="700" fill="${color}">${labels[0]}</text>`;
+    s+=`<line x1="${cx+rx+14}" y1="${top}" x2="${cx+rx+14}" y2="${top+h}" stroke="${color}" stroke-width="1.5"/>`;
+    s+=`<text x="${cx+rx+20}" y="${top+h/2+5}" font-size="15" font-weight="700" fill="${color}">${labels[1]}</text>`;
+  }
+  return s;
+}
+function cubeSVG(x,y,a,d,color,label){ // x,y = canto de cima-esquerda da face da frente; d = profundidade
+  let s=`<path d="M${x} ${y} L${x+d} ${y-d} H${x+a+d} V${y+a-d} L${x+a} ${y+a}" fill="var(--surface)" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  s+=`<path d="M${x} ${y} H${x+a} L${x+a+d} ${y-d} M${x+a} ${y} V${y+a}" fill="none" stroke="${color}" stroke-width="2.5"/>`;
+  s+=`<rect x="${x}" y="${y}" width="${a}" height="${a}" fill="none" stroke="${color}" stroke-width="2.5"/>`;
+  s+=`<path d="M${x} ${y+a} L${x+d} ${y+a-d} H${x+a+d} M${x+d} ${y+a-d} V${y-d}" fill="none" stroke="${color}" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+  if(label) s+=`<text x="${x+a/2}" y="${y+a+22}" text-anchor="middle" font-size="15" font-weight="700" fill="${color}">${label}</text>`;
+  return s;
+}
+$('figQ').innerHTML = cylSVG(110,40,55,16,180,'var(--cyl)',['r = 3','h = 15']) +
+  `<text x="110" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">hoje: cilindro</text>` +
+  `<text x="245" y="135" text-anchor="middle" font-size="22" fill="var(--muted)">→</text>` +
+  cubeSVG(300,90,110,30,'var(--cube)','a = ?') +
+  `<text x="370" y="244" text-anchor="middle" font-size="13" fill="var(--muted)">nova: cubo com 80%</text>`;
+$('altsQ').innerHTML=['6','18','6√6','6∛6','3∛12'].map((a,i)=>`<li><b>${'ABCDE'[i]}</b>${rad(a)}.</li>`).join('');
+
+// ---------- derrame ----------
+const PC={cx:120,top:40,rx:60,ry:16,h:180}, CB={x:330,y:80,a:140,d:34};
+let level=1, cubeLevel=0, poured=false;
+function drawPour(){
+  const lt=PC.top+PC.h*(1-level), cubeTop=CB.y+CB.a*(1-cubeLevel);
+  let s=`<defs><clipPath id="cc"><path d="M${PC.cx-PC.rx} ${PC.top} V${PC.top+PC.h} A${PC.rx} ${PC.ry} 0 0 0 ${PC.cx+PC.rx} ${PC.top+PC.h} V${PC.top} Z"/></clipPath></defs>`;
+  s+=cylSVG(PC.cx,PC.top,PC.rx,PC.ry,PC.h,'var(--cyl)',null);
+  if(level>0.001){
+    s+=`<rect x="${PC.cx-PC.rx}" y="${lt}" width="${PC.rx*2}" height="${PC.top+PC.h-lt+PC.ry}" fill="var(--liquid-soft)" clip-path="url(#cc)"/>`;
+    s+=`<ellipse cx="${PC.cx}" cy="${lt}" rx="${PC.rx}" ry="${PC.ry}" fill="var(--liquid-soft)" stroke="var(--liquid)" stroke-width="1.5"/>`;
+  }
+  s+=cubeSVG(CB.x,CB.y,CB.a,CB.d,'var(--cube)',null);
+  if(cubeLevel>0.001){
+    s+=`<rect x="${CB.x}" y="${cubeTop}" width="${CB.a}" height="${CB.y+CB.a-cubeTop}" fill="var(--liquid-soft)"/>`;
+    s+=`<path d="M${CB.x} ${cubeTop} L${CB.x+CB.d} ${cubeTop-CB.d} H${CB.x+CB.a+CB.d} L${CB.x+CB.a} ${cubeTop} Z" fill="var(--liquid-soft)" stroke="var(--liquid)" stroke-width="1.5"/>`;
+  }
+  if(cubeLevel>0.001 && cubeLevel<0.999){ // fio de líquido
+    s+=`<path d="M${PC.cx+PC.rx-6} ${PC.top-2} C ${PC.cx+PC.rx+90} ${PC.top-60}, ${CB.x+30} ${CB.y-90}, ${CB.x+CB.a/2+20} ${cubeTop-12}" fill="none" stroke="var(--liquid)" stroke-width="5" stroke-linecap="round" opacity=".8"/>`;
+  }
+  s+=`<text x="${PC.cx}" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="var(--cyl)">${poured&&cubeLevel>=0.999?'V = 405 cm³ (cheia antes)':'lata: r = 3, h = 15'}</text>`;
+  s+=`<text x="${CB.x+CB.a/2+CB.d/2}" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="var(--cube)">${poured&&cubeLevel>=0.999?'a³ = 324 cm³':'cubo: a = ?'}</text>`;
+  if(poured&&cubeLevel>=0.999) s+=`<text x="${PC.cx}" y="${PC.top+PC.h-12}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--liquid)">sobram 20% = 81</text>`;
+  $('pour').innerHTML=s;
+}
+drawPour();
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('pourBtn').addEventListener('click',()=>{
+  $('pourBtn').disabled=true; poured=true;
+  const done=()=>{ level=0.2; cubeLevel=1; drawPour(); $('pourReset').hidden=false;
+    $('pourCalc').hidden=false;
+    $('pourCalc').innerHTML=`<span>Lata: V = π · r² · h = 3 · 3² · 15 = 3 · 9 · 15 = <b>405 cm³</b></span><span>Cubo: 80% de 405 = 405 − 81 = <b>324 cm³</b></span><span>No cubo, V = a · a · a = a³. Então a³ = 324. Falta tirar a raiz cúbica (veja a receita abaixo).</span>`; };
+  if(reduce){ done(); return; }
+  const t0=performance.now(), D=1800;
+  (function tick(t){ const k=Math.min(1,(t-t0)/D); level=1-0.8*k; cubeLevel=k; drawPour(); if(k<1) requestAnimationFrame(tick); else done(); })(t0);
+});
+$('pourReset').addEventListener('click',()=>{ level=1; cubeLevel=0; poured=false; drawPour(); $('pourBtn').disabled=false; $('pourReset').hidden=true; $('pourCalc').hidden=true; });
+
+// ---------- raiz cúbica ----------
+$('cubeTable').innerHTML=Array.from({length:10},(_,i)=>i+1).map(n=>`<tr id="cube${n}"><td>${n}</td><td>${n**3}</td></tr>`).join('');
+function simpCube(N){ let c=1,r=N; for(let p=2;p**3<=r;p++){ while(r%(p**3)===0){ r/=p**3; c*=p; } } return [c,r]; }
+$('rootBtn').addEventListener('click',()=>{
+  const N=parseInt($('rootIn').value,10), out=$('rootOut');
+  document.querySelectorAll('.cubes tr').forEach(tr=>tr.classList.remove('hl'));
+  if(!N||N<1||N>100000){ out.hidden=false; out.textContent='Digite um número inteiro de 1 a 100 000.'; return; }
+  const [c,r]=simpCube(N), cube=c**3;
+  if(c<=10 && $('cube'+c)) $('cube'+c).classList.add('hl');
+  out.hidden=false;
+  out.innerHTML = c===1 ? `<span>${N} não tem cubo perfeito (maior que 1) dentro dele. A raiz fica ${rad('∛'+N)}.</span>`
+    : r===1 ? `<span>${N} é cubo perfeito: ${c}³ = ${N}. Então ∛${N} = <b>${c}</b>.</span>`
+    : `<span>Maior cubo que divide ${N}: <b>${cube}</b> (= ${c}³)</span><span>${N} = ${cube} × ${r}</span><span>${rad('∛'+N)} = ${rad('∛'+cube)} · ${rad('∛'+r)} = <b>${rad(c+'∛'+r)}</b></span>`;
+});
+
+// ---------- passos ----------
+const STEPS=[
+ {tag:'Gatilho',html:`<h3>Três sinais no texto</h3><ul>
+   <li><b>"Capacidade"</b> = volume (quanto cabe dentro).</li>
+   <li><b>Troca de embalagem</b>: o volume da nova vem da antiga (aqui, 80% dela).</li>
+   <li><b>"Aresta do cubo"</b>: o volume do cubo é a³. Vai aparecer uma raiz cúbica.</li></ul>`},
+ {tag:'Regra',html:`<h3>As fórmulas</h3>
+   <div class="calc"><span>Cilindro: V = π · r² · h (área do círculo × altura)</span><span>Cubo: V = a · a · a = a³</span></div>
+   <p>Se você sabe o volume do cubo e quer a aresta, tire a <b>raiz cúbica</b> (a de 3 andares), não a quadrada.</p>`},
+ {tag:'Passo 1',html:`<h3>Volume da lata</h3>
+   <div class="calc"><span>V = 3 · 3² · 15 = 3 · 9 · 15</span><span>9 · 15 = 135</span><span>135 · 3 = <b>405 cm³</b></span></div>
+   <p class="tip"><b>Dica de conta:</b> faça 9 × 15 primeiro (= 90 + 45 = 135) e só depois × 3.</p>`},
+ {tag:'Passo 2',html:`<h3>80% da lata</h3>
+   <div class="calc"><span>10% de 405 = 40,5 → 20% = 81</span><span>80% = 405 − 81 = <b>324 cm³</b></span></div>
+   <p class="tip"><b>Dica de conta:</b> 80% é "tudo menos 20%". Achar 20% e subtrair é mais fácil que multiplicar por 0,8.</p>`},
+ {tag:'Passo 3',html:`<h3>Raiz cúbica de 324</h3>
+   <div class="calc"><span>a³ = 324</span><span>Maior cubo da tabela que divide 324: 27 (324 ÷ 27 = 12)</span><span>324 = 27 × 12 → a = ∛27 · ∛12 = <b>${rad('3∛12')}</b></span></div>
+   <p>Resposta: <b>E</b>.</p>`},
+ {tag:'Conferência',html:`<h3>Confira de volta</h3>
+   <div class="calc"><span>∛12 fica entre 2 (8) e 3 (27), perto de 2,3</span><span>${rad('3∛12')} ≈ 3 × 2,29 ≈ 6,9</span><span>6,9³ ≈ 6,9 × 6,9 × 6,9 ≈ 47,6 × 6,9 ≈ 328 ≈ 324 ✓</span></div>`},
+ {tag:'Armadilhas',html:`<h3>De onde vêm as erradas</h3><ul>
+   <li><b>B (18)</b>: tirou raiz <b>quadrada</b> de 324 (18 × 18 = 324). Isso seria um quadrado de lado a, não um cubo.</li>
+   <li><b>D (${rad('6∛6')})</b>: usou 6 (o diâmetro) como raio. 3 · 36 · 15 · 0,8 = 1 296 = 216 × 6.</li>
+   <li><b>A (6)</b> e <b>C (${rad('6√6')})</b>: saem de 216, que é 80% da <b>área lateral</b> (2 · π · r · h = 2 · 3 · 3 · 15 = 270; 80% = 216), e não do volume. ∛216 = 6 e √216 = ${rad('6√6')}.</li></ul>`},
+ {tag:'Apelido',html:`<h3>Cubo pede raiz de 3 andares</h3><p>Viu "aresta do cubo" e um volume? a³ = volume, e você tira a raiz <b>cúbica</b>. Quadrada é para área.</p>`}
+];
+let shown=0; const nextBtn=$('next');
+function updCount(){ $('stepCount').textContent= shown<STEPS.length?`${shown} de ${STEPS.length} abertos`:'Todos os passos abertos'; nextBtn.disabled=shown>=STEPS.length;
+  nextBtn.textContent= shown<STEPS.length?`Mostrar próximo passo (${STEPS[shown].tag})`:'Fim'; }
+nextBtn.addEventListener('click',()=>{ const s=STEPS[shown]; if(!s) return; const d=document.createElement('div'); d.className='step';
+  d.innerHTML=`<span class="tag">${s.tag}</span>`+s.html; $('steps').appendChild(d); shown++; updCount(); });
+updCount();
+
+// ---------- variações ----------
+const VARS=[
+ {lvl:'fácil', q:'Uma lata cilíndrica tem raio 2 cm e altura 18 cm. A nova embalagem será um cubo com a <b>mesma</b> capacidade. A aresta do cubo, em cm, deve ser',
+  alts:['6','6∛4','6√6','72','216'], right:0,
+  traps:[null,'Usou 4 (o diâmetro) como raio: 3 · 16 · 18 = 864 = 216 × 4.','Tirou raiz quadrada de 216. Cubo pede raiz cúbica.','Dividiu 216 por 3. Raiz cúbica não é dividir por 3.','Esse é o volume. Faltou tirar a raiz cúbica.'],
+  conta:['V = 3 · 2² · 18 = 3 · 4 · 18 = 216','Mesma capacidade: a³ = 216','216 é cubo perfeito (6³) → a = <b>6</b>']},
+ {lvl:'fácil', q:'Uma lata cilíndrica tem raio 2 cm e altura 12 cm. A nova embalagem será um cubo com <b>75%</b> da capacidade da lata. A aresta do cubo, em cm, deve ser',
+  alts:['∛36','3∛2','3∛4','2∛18','6√3'], right:2,
+  traps:['Esqueceu o π: 4 · 12 · 0,75 = 36.','Esqueceu de elevar o raio ao quadrado: 3 · 2 · 12 · 0,75 = 54 = 27 × 2.',null,'Esqueceu os 75%: 144 = 8 × 18.','Tirou raiz quadrada de 108. Cubo pede raiz cúbica.'],
+  conta:['V = 3 · 4 · 12 = 144','75% de 144 = 144 − 36 = 108','108 = 27 × 4 → a = <b>3∛4</b>']},
+ {lvl:'médio', q:'Uma lata cilíndrica tem raio 3 cm e altura 20 cm. A empresa vai lançar um cubo com capacidade <b>20% maior</b> que a da lata (120%). A aresta do cubo, em cm, deve ser',
+  alts:['3∛4','6','6∛2','3∛20','6∛3'], right:4,
+  traps:['Usou só os 20%: 540 · 0,2 = 108 = 27 × 4.','Esqueceu o π: 9 · 20 · 1,2 = 216.','Fez 80% em vez de 120% (tirou 20% em vez de somar): 432 = 216 × 2.','Esqueceu os 20% a mais: 540 = 27 × 20.',null],
+  conta:['V = 3 · 9 · 20 = 540','120% de 540 = 540 + 108 = 648','648 = 216 × 3 → a = <b>6∛3</b>']},
+ {lvl:'médio', q:'Uma embalagem em forma de cubo tem aresta 12 cm. A nova embalagem será um cilindro de raio 4 cm com <b>50%</b> da capacidade do cubo. A altura do cilindro, em cm, deve ser',
+  alts:['1.5','4.5','18','36','54'], right:2,
+  traps:['Usou a área da face (12² = 144) em vez do volume do cubo (12³).','Usou 8 (o diâmetro) como raio: 864 ÷ (3 · 64) = 4,5.',null,'Esqueceu os 50%: 1 728 ÷ 48 = 36.','Esqueceu o π: 864 ÷ 16 = 54.'],
+  conta:['Cubo: 12³ = 1 728','50% de 1 728 = 864','Cilindro: 3 · 4² · h = 48 · h = 864 → h = 864 ÷ 48 = <b>18</b>']},
+ {lvl:'médio', q:'Uma lata cilíndrica tem raio 3 cm e altura 16 cm. A nova embalagem será uma caixa (paralelepípedo) de base quadrada com lado 6 cm e <b>75%</b> da capacidade da lata. A altura da caixa, em cm, deve ser',
+  alts:['3','9','12','36','54'], right:1,
+  traps:['Esqueceu o π: 9 · 16 · 0,75 = 108; 108 ÷ 36 = 3.',null,'Esqueceu os 75%: 432 ÷ 36 = 12.','Usou 6 (o diâmetro) como raio: 1 296 ÷ 36 = 36.','Dividiu pelo lado (6) em vez da área da base (6 · 6 = 36).'],
+  conta:['Lata: 3 · 9 · 16 = 432','75% de 432 = 432 − 108 = 324','Caixa: V = 6 · 6 · h = 36 · h = 324 → h = <b>9</b>']},
+ {lvl:'difícil', q:'Uma lata cilíndrica tem raio 2 cm e altura 27 cm. A nova lata, também cilíndrica, terá raio 3 cm e <b>75%</b> da capacidade da antiga. A altura da nova lata, em cm, deve ser',
+  alts:['2.25','3','9','12','13.5'], right:2,
+  traps:['Usou 6 (o diâmetro) como raio da nova lata: 243 ÷ (3 · 36) = 2,25.','Esqueceu o π só na lata antiga: 81 ÷ 27 = 3. Use π nas duas (ou em nenhuma).',null,'Esqueceu os 75%: 324 ÷ 27 = 12.','Achou que o raio 1,5 vez maior divide a altura por 1,5. Mas o raio entra ao quadrado: a área da base fica 2,25 vezes maior.'],
+  conta:['Antiga: 3 · 2² · 27 = 324','75% de 324 = 243','Nova: 3 · 3² · h = 27 · h = 243 → h = <b>9</b>']},
+ {lvl:'difícil', q:'Uma lata cilíndrica tem raio 4 cm e altura 10 cm. A nova embalagem será um cubo com <b>90%</b> da capacidade da lata. A aresta do cubo, em cm, deve ser',
+  alts:['6∛2','2∛60','12','12√3','144'], right:0,
+  traps:[null,'Esqueceu os 90%: 480 = 8 × 60.','Usou 8 (o diâmetro) como raio: 3 · 64 · 10 · 0,9 = 1 728 = 12³.','Tirou raiz quadrada de 432. Cubo pede raiz cúbica.','Dividiu 432 por 3. Raiz cúbica não é dividir por 3.'],
+  conta:['V = 3 · 16 · 10 = 480','90% de 480 = 480 − 48 = 432','432 = 216 × 2 → a = <b>6∛2</b>']},
+ {lvl:'difícil', q:'Uma embalagem em forma de cubo tem aresta 12 cm. A nova embalagem será um cilindro de altura 16 cm com <b>50%</b> da capacidade do cubo. O <b>raio</b> do cilindro, em cm, deve ser',
+  alts:['∛18','3√2','6','3√6','18'], right:1,
+  traps:['Tirou raiz cúbica. Aqui quem está ao quadrado é o raio (r²), então a raiz é quadrada.',null,'Esqueceu os 50%: r² = 1 728 ÷ 48 = 36.','Esqueceu o π: r² = 864 ÷ 16 = 54.','Parou em r² = 18. Faltou tirar a raiz quadrada.'],
+  conta:['Cubo: 12³ = 1 728 → 50% = 864','Cilindro: 3 · r² · 16 = 48 · r² = 864 → r² = 18','18 = 9 × 2 → r = √9 · √2 = <b>3√2</b>']}
+];
+const L='ABCDE', KEY='q149_placar_v1';
+let score={};
+try{ score=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ score={}; }
+function saveScore(){ try{ localStorage.setItem(KEY,JSON.stringify(score)); }catch(e){} }
+function drawScore(){
+  const n=Object.values(score).filter(v=>v===true).length;
+  $('scoreN').textContent=`${n} de 8`;
+  $('dots').innerHTML=VARS.map((_,k)=>`<span class="dot ${score[k]===true?'ok':score[k]===false?'no':''}" title="Variação ${k+1}"></span>`).join('');
+}
+$('resetScore').addEventListener('click',()=>{ score={}; saveScore(); drawScore(); });
+drawScore();
+VARS.forEach((v,k)=>{
+  const el=document.createElement('div'); el.className='paper';
+  el.innerHTML=`<div class="row"><span class="eyebrow">Variação ${k+1}</span><span class="lvl">${v.lvl}</span></div>
+    <p class="qtext">${v.q}</p>
+    <div class="choices num" role="group" aria-label="Alternativas">${v.alts.map((a,i)=>`<button type="button" id="v${k}-${i}" aria-pressed="false">${L[i]}) ${rad(a)}</button>`).join('')}</div>
+    <div class="row"><button type="button" id="v${k}-ok" disabled>Conferir</button></div>
+    <div class="result" id="v${k}-res" hidden></div>`;
+  $('vars').appendChild(el);
+  let pick=null; const ok=$(`v${k}-ok`), res=$(`v${k}-res`);
+  v.alts.forEach((_,i)=>$(`v${k}-${i}`).addEventListener('click',()=>{ if(ok.dataset.done) return; pick=i;
+    v.alts.forEach((_,j)=>$(`v${k}-${j}`).setAttribute('aria-pressed',j===i?'true':'false')); ok.disabled=false; }));
+  ok.addEventListener('click',()=>{
+    if(pick===null) return; ok.dataset.done='1'; ok.disabled=true;
+    const right=pick===v.right;
+    if(!(k in score)){ score[k]=right; saveScore(); drawScore(); }
+    $(`v${k}-${v.right}`).classList.add('right'); if(!right) $(`v${k}-${pick}`).classList.add('wrong');
+    res.hidden=false;
+    res.innerHTML=`<p class="verdict ${right?'ok':'no'}">${right?'Certo!':'Ainda não. A certa é '+L[v.right]+'.'}</p>
+      ${right?'':`<p><b>Por que ${L[pick]} engana:</b> ${v.traps[pick]}</p>`}
+      <div class="calc">${v.conta.map(c=>`<span>${rad(c)}</span>`).join('')}</div>
+      <div class="row"><button type="button" class="ghost" id="v${k}-again">Tentar de novo</button></div>`;
+    $(`v${k}-again`).addEventListener('click',()=>{ delete ok.dataset.done; pick=null; res.hidden=true; res.innerHTML='';
+      v.alts.forEach((_,j)=>{const b=$(`v${k}-${j}`); b.classList.remove('right','wrong'); b.setAttribute('aria-pressed','false');}); ok.disabled=true; });
+  });
+});
+</script>

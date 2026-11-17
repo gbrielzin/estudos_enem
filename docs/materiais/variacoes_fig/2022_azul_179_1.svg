@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="360" fill="#fff"/>
+<line x1="75.0" y1="290.0" x2="80.0" y2="290.0" stroke="#000" stroke-width="1.5"/>
+<text x="71.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">68</text>
+<line x1="80.0" y1="230.0" x2="520.0" y2="230.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="75.0" y1="230.0" x2="80.0" y2="230.0" stroke="#000" stroke-width="1.5"/>
+<text x="71.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">68,5</text>
+<line x1="80.0" y1="170.0" x2="520.0" y2="170.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="75.0" y1="170.0" x2="80.0" y2="170.0" stroke="#000" stroke-width="1.5"/>
+<text x="71.0" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">69</text>
+<line x1="80.0" y1="110.0" x2="520.0" y2="110.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="75.0" y1="110.0" x2="80.0" y2="110.0" stroke="#000" stroke-width="1.5"/>
+<text x="71.0" y="115.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">69,5</text>
+<line x1="80.0" y1="50.0" x2="520.0" y2="50.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="75.0" y1="50.0" x2="80.0" y2="50.0" stroke="#000" stroke-width="1.5"/>
+<text x="71.0" y="55.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">70</text>
+<line x1="135.0" y1="50.0" x2="135.0" y2="290.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="135.0" y1="290.0" x2="135.0" y2="295.0" stroke="#000" stroke-width="1.5"/>
+<text x="135.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">2011</text>
+<line x1="245.0" y1="50.0" x2="245.0" y2="290.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="245.0" y1="290.0" x2="245.0" y2="295.0" stroke="#000" stroke-width="1.5"/>
+<text x="245.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">2012</text>
+<line x1="355.0" y1="50.0" x2="355.0" y2="290.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="355.0" y1="290.0" x2="355.0" y2="295.0" stroke="#000" stroke-width="1.5"/>
+<text x="355.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">2013</text>
+<line x1="465.0" y1="50.0" x2="465.0" y2="290.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="465.0" y1="290.0" x2="465.0" y2="295.0" stroke="#000" stroke-width="1.5"/>
+<text x="465.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">2014</text>
+<line x1="80.0" y1="290.0" x2="534.0" y2="290.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="534.0,290.0 525.7,293.5 525.7,286.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="80.0" y1="290.0" x2="80.0" y2="36.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="80.0,36.0 83.5,44.3 76.5,44.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="300.0" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold"></text>
+<text x="72.0" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Anos</text>
+<polyline points="135.0,227.6 245.0,182.0 355.0,136.4" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="135.0" cy="227.6" r="3.8" fill="#333" stroke="#333" stroke-width="1.5"/>
+<circle cx="245.0" cy="182.0" r="3.8" fill="#333" stroke="#333" stroke-width="1.5"/>
+<circle cx="355.0" cy="136.4" r="3.8" fill="#333" stroke="#333" stroke-width="1.5"/>
+<text x="135.0" y="217.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#333">68,52</text>
+<text x="245.0" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#333">68,90</text>
+<text x="355.0" y="126.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#333">69,28</text>
+<text x="540.0" y="22.0" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="end" fill="#000" font-weight="bold">Esperança de vida ao nascer</text>
+</svg>

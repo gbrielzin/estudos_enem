@@ -1,0 +1,2050 @@
+{
+ "2019_azul_148": [
+  {
+   "tipo": "numeros",
+   "ctx": "O rótulo de um sal de banho informa que o conteúdo de uma embalagem, depois de dissolvido, rende 3,2 litros de produto pronto para o uso. Uma pessoa vai tomar um banho de imersão com esse produto numa banheira de capacidade 0,4 m³, que será preenchida em 75% de sua capacidade para não transbordar.\nPara esse banho, o número mínimo de embalagens desse sal de banho é",
+   "alts": [
+    "9",
+    "10",
+    "93",
+    "94",
+    "125"
+   ],
+   "gab": "D",
+   "exp": "0,4 m³ = 400 L; 75% de 400 = 300 L; 300 ÷ 3,2 = 93,75 → arredonda pra cima: 94 (D).\nC arredonda pra baixo (93 não enche). E esquece os 75% (400 ÷ 3,2 = 125).\nB converte 0,4 m³ como 40 L (75% = 30 L; 30 ÷ 3,2 → 10); A faz o mesmo e ainda arredonda pra baixo."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma embalagem de espuma para banho rende 2,5 litros de produto pronto. Uma banheira tem capacidade de 0,25 m³ e será preenchida em 80% de sua capacidade.\nQuantas embalagens, no mínimo, são necessárias para esse banho?",
+   "alts": [
+    "8",
+    "64",
+    "80",
+    "100",
+    "800"
+   ],
+   "gab": "C",
+   "exp": "0,25 m³ = 250 L; 80% de 250 = 200 L; 200 ÷ 2,5 = 80 (C).\nD ignora os 80% (250 ÷ 2,5). A converte 0,25 m³ como 25 L. E converte como 2.500 L.\nB aplica os 80% duas vezes (80 × 0,8)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção às unidades: a capacidade da banheira está em metro cúbico, mas o rendimento do produto está em litro (1 m³ = 1.000 L). E a pergunta é o número MÍNIMO de embalagens inteiras que garante o volume.\nCada embalagem de um sal terapêutico rende 1,6 L de solução. A banheira tem 0,3 m³ de capacidade e será preenchida em 70%.\nO número mínimo de embalagens é",
+   "alts": [
+    "14",
+    "57",
+    "131",
+    "132",
+    "188"
+   ],
+   "gab": "D",
+   "exp": "0,3 m³ = 300 L; 70% de 300 = 210 L; 210 ÷ 1,6 = 131,25 → 132 embalagens (D).\nC arredonda pra baixo (131 embalagens dão só 209,6 L). E usa a banheira cheia (300 ÷ 1,6).\nA converte 0,3 m³ como 30 L. B usa os 30% que ficam vazios (90 ÷ 1,6 → 57)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Para um banho de imersão, foram usadas exatamente 96 embalagens de um sal de banho, cada uma rendendo 2,5 litros de produto pronto. Com isso, a banheira ficou preenchida em 80% de sua capacidade.\nA capacidade total dessa banheira, em metro cúbico, é",
+   "alts": [
+    "0,03",
+    "0,24",
+    "0,3",
+    "2,4",
+    "3"
+   ],
+   "gab": "C",
+   "exp": "96 × 2,5 = 240 L, que são 80% da banheira; 240 ÷ 0,8 = 300 L = 0,3 m³ (C).\nB esquece de dividir por 0,8 (dá só o volume usado, 0,24 m³).\nE e D erram a conversão (dividem por 100 em vez de 1.000). A divide por 10.000."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma família vai encher uma piscina inflável de capacidade 1,2 m³ usando galões de 18 litros de água de um poço. Para a água não transbordar quando as crianças entrarem, a piscina será preenchida em 85% de sua capacidade.\nO número mínimo de galões cheios necessários é",
+   "alts": [
+    "6",
+    "7",
+    "56",
+    "57",
+    "67"
+   ],
+   "gab": "D",
+   "exp": "1,2 m³ = 1.200 L; 85% de 1.200 = 1.020 L; 1.020 ÷ 18 = 56,7 → 57 galões (D).\nC arredonda pra baixo. E enche a piscina toda (1.200 ÷ 18 → 67).\nA converte 1,2 m³ como 120 L e usa 85% (102 ÷ 18 → 6); B converte como 120 L sem os 85%."
+  }
+ ],
+ "2020_azul_153": [
+  {
+   "tipo": "numeros",
+   "ctx": "Depois do metrô, um estudante pode ir à faculdade de ônibus, percorrendo 2 km, ou de bicicleta pela ciclovia, percorrendo 3 km. As velocidades médias em cada dia são: segunda: ônibus 10 km/h, bicicleta 14 km/h; terça: ônibus 16 km/h, bicicleta 26 km/h; quarta: ônibus 12 km/h, bicicleta 20 km/h; quinta: ônibus 20 km/h, bicicleta 18 km/h; sexta: ônibus 8 km/h, bicicleta 13 km/h; sábado: ônibus 14 km/h, bicicleta 20 km/h.\nPara gastar menos tempo, em quais dias ele deve ir de bicicleta?",
+   "alts": [
+    "Segunda, quarta e sexta.",
+    "Segunda, terça, quarta, sexta e sábado.",
+    "Segunda, quinta e sábado.",
+    "Terça, quarta e sexta.",
+    "Terça e sexta."
+   ],
+   "gab": "D",
+   "exp": "Tempo = distância ÷ velocidade. A bicicleta ganha quando 3/vb < 2/vo, ou seja, vb > 1,5·vo.\nTerça 26 > 24, quarta 20 > 18, sexta 13 > 12 → terça, quarta e sexta.\nA alternativa com cinco dias compara só as velocidades (ignora que a ciclovia é mais longa); a de segunda, quinta e sábado são os dias do ônibus.",
+   "fig": "variacoes_fig/2020_azul_153_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma estudante sai do metrô e pode seguir de ônibus por 4 km ou de bicicleta por 5 km. As velocidades médias em cada dia da semana são: segunda: ônibus 16 km/h, bicicleta 22 km/h; terça: ônibus 20 km/h, bicicleta 24 km/h; quarta: ônibus 12 km/h, bicicleta 14 km/h; quinta: ônibus 24 km/h, bicicleta 32 km/h; sexta: ônibus 18 km/h, bicicleta 21 km/h; sábado: ônibus 10 km/h, bicicleta 15 km/h.\nEm quais dias ela gasta menos tempo indo de bicicleta?",
+   "alts": [
+    "Terça, quarta e sexta.",
+    "Segunda e quinta.",
+    "Segunda, quinta e sábado.",
+    "Todos os dias.",
+    "Terça, quinta e sábado."
+   ],
+   "gab": "C",
+   "exp": "A bicicleta ganha quando 5/vb < 4/vo, isto é, vb > 1,25·vo.\nSegunda 22 > 20, quinta 32 > 30, sábado 15 > 12,5 → segunda, quinta e sábado.\n'Todos os dias' vem de quem só olha que a bicicleta é mais veloz; terça, quarta e sexta são os dias do ônibus.",
+   "fig": "variacoes_fig/2020_azul_153_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Cuidado: ser mais veloz não garante chegar antes, porque os caminhos têm tamanhos diferentes. Um estudante pode ir de ônibus por 1,5 km ou de bicicleta por 2,5 km. Em TODOS os dias a bicicleta tem velocidade média maior que a do ônibus: segunda: ônibus 9 km/h, bicicleta 16 km/h; terça: ônibus 12 km/h, bicicleta 18 km/h; quarta: ônibus 6 km/h, bicicleta 12 km/h; quinta: ônibus 15 km/h, bicicleta 24 km/h; sexta: ônibus 10 km/h, bicicleta 18 km/h; sábado: ônibus 18 km/h, bicicleta 20 km/h.\nEm quais dias a bicicleta realmente faz o trajeto em menos tempo?",
+   "alts": [
+    "Todos os dias.",
+    "Terça, quinta e sábado.",
+    "Segunda, quarta e sexta.",
+    "Quarta e sexta.",
+    "Segunda, quarta e quinta."
+   ],
+   "gab": "C",
+   "exp": "Compare tempos, não velocidades: bicicleta ganha se 2,5/vb < 1,5/vo, ou seja, vb > (5/3)·vo.\nSegunda 16 > 15, quarta 12 > 10, sexta 18 > 16,7 → segunda, quarta e sexta.\n'Todos os dias' é a armadilha de olhar só a velocidade; terça, quinta e sábado são os dias do ônibus.",
+   "fig": "variacoes_fig/2020_azul_153_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Numa segunda-feira, o ônibus percorre os 2 km entre o metrô e a universidade a uma velocidade média de 12 km/h. A alternativa é ir de bicicleta pela ciclovia, que tem 3 km.\nA partir de qual velocidade média da bicicleta, em km/h, o trajeto pela ciclovia passa a ser mais rápido que o de ônibus?",
+   "alts": [
+    "8 km/h",
+    "12 km/h",
+    "15 km/h",
+    "18 km/h",
+    "24 km/h"
+   ],
+   "gab": "D",
+   "exp": "Ônibus: 2 ÷ 12 = 1/6 h (10 min). Bicicleta empata se 3 ÷ vb = 1/6 → vb = 18 km/h; acima disso, ela ganha (D).\nA inverte a razão das distâncias (12 × 2/3). B acha que basta igualar a velocidade do ônibus.\nC soma 3 ao 12 (diferença de km em vez de proporção); E dobra a velocidade sem conta."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um motoboy entrega pedidos e pode escolher entre a avenida central, com 5 km, ou o anel viário, com 8 km. As velocidades médias, conforme o horário de saída, são: 7h: avenida 20 km/h, anel 36 km/h; 9h: avenida 30 km/h, anel 40 km/h; 12h: avenida 25 km/h, anel 45 km/h; 15h: avenida 35 km/h, anel 50 km/h; 18h: avenida 15 km/h, anel 30 km/h.\nEm quais horários compensa, em tempo, ir pelo anel viário?",
+   "alts": [
+    "Em todos os horários.",
+    "9h e 15h.",
+    "7h, 12h e 18h.",
+    "7h e 18h.",
+    "9h, 12h e 15h."
+   ],
+   "gab": "C",
+   "exp": "O anel ganha quando 8/va < 5/vc, ou seja, va > 1,6·vc.\n7h: 36 > 32; 12h: 45 > 40; 18h: 30 > 24 → 7h, 12h e 18h. Nos outros, 40 < 48 e 50 < 56.\n'Em todos os horários' sai de quem compara só as velocidades; 9h e 15h são os horários em que a avenida ganha.",
+   "fig": "variacoes_fig/2020_azul_153_4.svg"
+  }
+ ],
+ "2019_azul_158": [
+  {
+   "tipo": "numeros",
+   "ctx": "A maquete de um condomínio foi feita na escala 1 : 100. Nela, o reservatório de água tem capacidade de 60 cm³. Com todos os apartamentos ocupados, o condomínio deve consumir 15.000 litros de água por dia.\nO reservatório real, cheio, abastece o condomínio por quantos dias?",
+   "alts": [
+    "0,04",
+    "0,4",
+    "4",
+    "40",
+    "4.000"
+   ],
+   "gab": "C",
+   "exp": "Volume escala ao cubo: 60 × 100³ = 60.000.000 cm³ = 60.000 L; 60.000 ÷ 15.000 = 4 dias (C).\nA usa a escala ao quadrado (60 × 100² = 600 L). D divide cm³ por 100 para virar litro.\nE esquece de converter cm³ em litro; B divide por 10.000 na conversão."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Na maquete de um prédio, feita na escala 1 : 50, a caixa-d'água tem 80 cm³. O prédio consome 2.000 litros de água por dia.\nCheia, a caixa-d'água real abastece o prédio por quantos dias?",
+   "alts": [
+    "0,002",
+    "0,1",
+    "5",
+    "50",
+    "5.000"
+   ],
+   "gab": "C",
+   "exp": "80 × 50³ = 80 × 125.000 = 10.000.000 cm³ = 10.000 L; 10.000 ÷ 2.000 = 5 dias (C).\nB usa a escala ao quadrado (80 × 2.500 = 200 L). A usa a escala linear (80 × 50 = 4 L).\nD converte cm³ em litro dividindo por 100; E não converte cm³ em litro."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a escala 1 : 200 vale para comprimentos. Para volumes, cada uma das três dimensões é ampliada 200 vezes. Além disso, 1 L = 1.000 cm³.\nNa maquete de um condomínio, nessa escala, o reservatório tem 25 cm³. O consumo previsto é de 25.000 litros por dia.\nO reservatório real cheio abastece o condomínio por quantos dias?",
+   "alts": [
+    "0,000",
+    "0,04",
+    "8",
+    "80",
+    "8.000"
+   ],
+   "gab": "C",
+   "exp": "25 × 200³ = 25 × 8.000.000 = 200.000.000 cm³ = 200.000 L; 200.000 ÷ 25.000 = 8 dias (C).\nB amplia só duas dimensões (200²). A amplia só uma (× 200).\nD divide por 100 na conversão; E esquece de passar cm³ para litro."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O reservatório real de um condomínio, cheio, abastece os moradores por 12 dias, com consumo de 30.000 litros por dia. A construtora vai fazer uma maquete na escala 1 : 200.\nNa maquete, a capacidade desse reservatório, em cm³, deve ser",
+   "alts": [
+    "4,5",
+    "45",
+    "450",
+    "9.000",
+    "1.800.000"
+   ],
+   "gab": "B",
+   "exp": "Volume real: 12 × 30.000 = 360.000 L = 360.000.000 cm³. Reduz ao cubo: ÷ 200³ = ÷ 8.000.000 → 45 cm³ (B).\nD reduz só ao quadrado (÷ 40.000). E reduz só linearmente (÷ 200).\nA e C erram a conversão de litro para cm³ (× 100 ou × 10.000 no lugar de × 1.000)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma miniatura de caminhão-pipa foi feita na escala 1 : 40, e o tanque da miniatura comporta 250 cm³. O caminhão real abastece cisternas de 2.000 litros.\nCom o tanque real cheio, quantas cisternas o caminhão consegue encher?",
+   "alts": [
+    "0,005",
+    "0,2",
+    "8",
+    "80",
+    "8.000"
+   ],
+   "gab": "C",
+   "exp": "250 × 40³ = 250 × 64.000 = 16.000.000 cm³ = 16.000 L; 16.000 ÷ 2.000 = 8 cisternas (C).\nB usa 40² (400 L). A usa só × 40 (10 L).\nD divide por 100 para virar litro; E esquece de converter cm³ em litro."
+  }
+ ],
+ "2022_azul_162": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja tem meta de vender R$ 96.000,00 em um mês de 30 dias e possui só dois setores. Nos dias 1 a 10, o setor adulto vendeu R$ 25.000,00 e o infantil, R$ 10.000,00. Nos dias 10 a 20, o adulto vendeu R$ 21.000,00 e o infantil, R$ 9.000,00. Suponha que as vendas de cada setor continuem variando de forma linear (mesma queda a cada dez dias) nos dez dias finais.\nAo final do 30º dia, quanto faltará, em real, para a meta ser atingida?",
+   "alts": [
+    "R$ 1.000,00",
+    "R$ 6.000,00",
+    "R$ 31.000,00",
+    "R$ 33.000,00",
+    "R$ 71.000,00"
+   ],
+   "gab": "B",
+   "exp": "Queda por período: adulto −4.000 (fica 17.000) e infantil −1.000 (fica 8.000). Total: 35.000 + 30.000 + 25.000 = 90.000; faltam 96.000 − 90.000 = 6.000 (B).\nA repete o 2º período em vez de continuar a queda. C esquece os últimos dez dias.\nE desconta da meta só o último período; D soma só o setor adulto.",
+   "fig": "variacoes_fig/2022_azul_162_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A meta mensal (30 dias) de uma loja é de R$ 120.000,00, somando seus dois setores. Nos dias 1 a 10: setor adulto R$ 30.000,00 e setor infantil R$ 14.000,00. Nos dias 10 a 20: adulto R$ 26.000,00 e infantil R$ 10.000,00. A variação de cada setor é linear e se mantém nos dez dias seguintes.\nQuanto faltará para a meta ao fim do mês?",
+   "alts": [
+    "R$ 4.000,00",
+    "R$ 12.000,00",
+    "R$ 40.000,00",
+    "R$ 42.000,00",
+    "R$ 92.000,00"
+   ],
+   "gab": "B",
+   "exp": "Adulto cai 4.000 (vai a 22.000); infantil cai 4.000 (vai a 6.000). Total: 44.000 + 36.000 + 28.000 = 108.000; faltam 12.000 (B).\nA repete o 2º período (sem continuar a queda). C ignora os dias 20 a 30.\nE subtrai só o último período da meta; D considera só o setor adulto.",
+   "fig": "variacoes_fig/2022_azul_162_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Cuidado com duas armadilhas: (1) a queda nas vendas continua no último período, ela não para; (2) o total do mês é a soma dos três períodos de dez dias, dos dois setores.\nUma loja quer vender R$ 80.000,00 no mês. Dias 1 a 10: adulto R$ 20.000,00, infantil R$ 9.000,00. Dias 10 a 20: adulto R$ 17.000,00, infantil R$ 8.000,00. A tendência linear se mantém nos dias 20 a 30.\nQuanto faltará para a meta?",
+   "alts": [
+    "R$ 1.000,00",
+    "R$ 5.000,00",
+    "R$ 26.000,00",
+    "R$ 29.000,00",
+    "R$ 59.000,00"
+   ],
+   "gab": "B",
+   "exp": "Adulto: 20 → 17 → 14 mil; infantil: 9 → 8 → 7 mil. Total: 29 + 25 + 21 = 75 mil; faltam 5.000 (B).\nA repete os valores do 2º período (para a queda). C esquece o 3º período.\nE só desconta o 3º período da meta; D soma só o setor adulto.",
+   "fig": "variacoes_fig/2022_azul_162_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma loja de dois setores registrou: dias 1 a 10, adulto R$ 18.000,00 e infantil R$ 8.000,00; dias 10 a 20, adulto R$ 15.000,00 e infantil R$ 7.000,00. As vendas seguiram caindo de forma linear nos dias 20 a 30. No fim do mês, o gerente percebeu que faltaram R$ 11.000,00 para atingir a meta.\nQual era a meta de vendas do mês?",
+   "alts": [
+    "R$ 29.000,00",
+    "R$ 55.000,00",
+    "R$ 59.000,00",
+    "R$ 77.000,00",
+    "R$ 81.000,00"
+   ],
+   "gab": "D",
+   "exp": "3º período: adulto 12.000 e infantil 6.000. Vendido: 26.000 + 22.000 + 18.000 = 66.000; meta = 66.000 + 11.000 = 77.000 (D).\nE repete o 2º período (70.000 + 11.000). C esquece o 3º período (48.000 + 11.000).\nB subtrai o que faltou em vez de somar (66.000 − 11.000); A usa só o último período (18.000 + 11.000).",
+   "fig": "variacoes_fig/2022_azul_162_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma cooperativa quer colher 50 toneladas de café num mês de 30 dias, em dois talhões. Nos dias 1 a 10, o talhão A rendeu 12 t e o talhão B, 6 t. Nos dias 10 a 20, o talhão A rendeu 10 t e o B, 5 t. A colheita de cada talhão continua caindo de forma linear nos dez dias finais.\nQuantas toneladas faltarão para a meta ao fim do mês?",
+   "alts": [
+    "2 t",
+    "5 t",
+    "17 t",
+    "20 t",
+    "38 t"
+   ],
+   "gab": "B",
+   "exp": "A: 12 → 10 → 8 t; B: 6 → 5 → 4 t. Total: 18 + 15 + 12 = 45 t; faltam 5 t (B).\nA repete o 2º período (para a queda). C esquece os últimos dez dias.\nE desconta só o 3º período; D considera só o talhão A.",
+   "fig": "variacoes_fig/2022_azul_162_4.svg"
+  }
+ ],
+ "2021_azul_172": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma corredora de 40 anos mediu sua frequência cardíaca máxima em quatro tipos de treino: caminhada, 100 bpm; trote, 125 bpm; corrida leve, 150 bpm; tiro de velocidade, 165 bpm. A faixa ideal para ganho de condicionamento fica entre 65% e 85% da frequência cardíaca máxima, dada por Fc máx = 220 − idade (em bpm).\nEm quais treinos ela fica dentro da faixa ideal?",
+   "alts": [
+    "Caminhada e trote.",
+    "Trote e corrida leve.",
+    "Corrida leve e tiro de velocidade.",
+    "Trote, corrida leve e tiro de velocidade.",
+    "Caminhada, trote, corrida leve e tiro de velocidade."
+   ],
+   "gab": "B",
+   "exp": "Fc máx = 220 − 40 = 180. Faixa: 0,65 × 180 = 117 a 0,85 × 180 = 153 bpm. Dentro: trote (125) e corrida leve (150) → B.\nA C sai de quem calcula a faixa sobre 220 (143 a 187).\nA D inclui o tiro (165 > 153); a E não confere a faixa."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um ciclista de 20 anos registrou estas frequências cardíacas máximas: plano leve, 135 bpm; plano forte, 150 bpm; subida moderada, 160 bpm; subida forte, 175 bpm. A faixa ideal de treino vai de 65% a 85% da frequência máxima, calculada por Fc máx = 220 − idade.\nEm quais trechos ele fica dentro da faixa ideal?",
+   "alts": [
+    "Plano forte e subida moderada.",
+    "Plano forte, subida moderada e subida forte.",
+    "Plano leve, plano forte, subida moderada e subida forte.",
+    "Plano leve, plano forte e subida moderada.",
+    "Plano leve e subida forte."
+   ],
+   "gab": "D",
+   "exp": "Fc máx = 220 − 20 = 200. Faixa: 130 a 170 bpm. Dentro: 135, 150 e 160 → plano leve, plano forte e subida moderada (D).\nA B usa 220 como Fc máx (faixa 143 a 187), tirando o plano leve e colocando a subida forte.\nA C esquece o teto de 85%; a A esquece que 135 > 130."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: os percentuais 65% e 85% incidem sobre a frequência máxima DA PESSOA (220 − idade), e não sobre 220.\nUma ciclista de 50 anos registrou: aquecimento, 105 bpm; pedal leve, 115 bpm; pedal forte, 140 bpm; sprint, 150 bpm. A faixa ideal fica entre 65% e 85% de Fc máx = 220 − idade.\nEm quais trechos ela fica na faixa ideal?",
+   "alts": [
+    "Apenas sprint.",
+    "Pedal leve e pedal forte.",
+    "Pedal forte e sprint.",
+    "Aquecimento, pedal leve e pedal forte.",
+    "Aquecimento, pedal leve, pedal forte e sprint."
+   ],
+   "gab": "B",
+   "exp": "Fc máx = 220 − 50 = 170. Faixa: 110,5 a 144,5 bpm → pedal leve (115) e pedal forte (140) → B.\nA A aplica os percentuais sobre 220 (143 a 187): sobra só o sprint.\nA D inclui o aquecimento (105 < 110,5); a C troca o pedal leve pelo sprint (150 > 144,5)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um treinador calculou para um aluno a faixa aeróbica ideal, que vai de 65% a 85% da frequência cardíaca máxima (Fc máx = 220 − idade). A faixa obtida foi de 104 bpm a 136 bpm.\nQual é a idade desse aluno, em anos?",
+   "alts": [
+    "60 anos",
+    "65 anos",
+    "84 anos",
+    "116 anos",
+    "160 anos"
+   ],
+   "gab": "A",
+   "exp": "104 é 65% da Fc máx: 104 ÷ 0,65 = 160 bpm (confere: 0,85 × 160 = 136). Idade = 220 − 160 = 60 (A).\nE para na Fc máx e esquece de subtrair de 220.\nC faz 220 − 136 e D faz 220 − 104 (tratam o limite como Fc máx); B confunde a idade com o percentual 65."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Em um galpão, a carga ideal de uma empilhadeira fica entre 50% e 80% de sua carga máxima, que diminui com o uso: Cmáx = 2.000 − 10·t, em kg, sendo t os anos de uso. Uma empilhadeira com 20 anos de uso levantou quatro paletes: palete 1, 700 kg; palete 2, 950 kg; palete 3, 1.300 kg; palete 4, 1.500 kg.\nQuais paletes ficaram dentro da faixa ideal?",
+   "alts": [
+    "Palete 3 e palete 4.",
+    "Palete 1 e palete 2.",
+    "Palete 2, palete 3 e palete 4.",
+    "Palete 2 e palete 3.",
+    "Palete 1, palete 2 e palete 3."
+   ],
+   "gab": "D",
+   "exp": "Cmáx = 2.000 − 10 × 20 = 1.800 kg. Faixa: 900 a 1.440 kg → paletes 2 (950) e 3 (1.300) → D.\nA A usa 2.000 kg como carga máxima (faixa 1.000 a 1.600).\nA C esquece o teto de 80% (1.500 > 1.440); a E inclui o palete 1 (700 < 900)."
+  }
+ ],
+ "2022_azul_144": [
+  {
+   "tipo": "numeros",
+   "ctx": "Em um banco, o número de cada agência tem quatro dígitos N1 N2 N3 N4, seguidos de um dígito verificador N5. Calcula-se S = 5·N1 + 4·N2 + 3·N3 + 2·N4; depois, encontra-se o resto R da divisão de S por 11, e N5 = 11 − R.\nQual é o dígito verificador da agência cujos quatro primeiros dígitos são 1234?",
+   "alts": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "8"
+   ],
+   "gab": "C",
+   "exp": "S = 5·1 + 4·2 + 3·3 + 2·4 = 30; 30 = 2·11 + 8, logo R = 8 e N5 = 11 − 8 = 3 (C).\nE para no resto e esquece o 11 − R. D aplica os pesos na ordem inversa (S = 40, R = 7).\nA soma os dígitos sem pesos (S = 10, R = 10, 11 − 10 = 1); B divide S por 10 e entrega o resto 0."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em um banco, o número de cada agência tem quatro dígitos N1 N2 N3 N4, seguidos de um dígito verificador N5. Calcula-se S = 5·N1 + 4·N2 + 3·N3 + 2·N4; depois, encontra-se o resto R da divisão de S por 11, e N5 = 11 − R.\nPara a agência de número 2005, o dígito verificador é",
+   "alts": [
+    "0",
+    "1",
+    "2",
+    "5",
+    "9"
+   ],
+   "gab": "C",
+   "exp": "S = 5·2 + 4·0 + 3·0 + 2·5 = 20; resto de 20 por 11 é 9; N5 = 11 − 9 = 2 (C).\nE é o resto R (esqueceu o 11 − R). A divide S por 10 e entrega o resto 0; B entrega o quociente 1 da divisão por 11; D só copia o último dígito N4."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Em um banco, o número de cada agência tem quatro dígitos N1 N2 N3 N4, seguidos de um dígito verificador N5. Calcula-se S = 5·N1 + 4·N2 + 3·N3 + 2·N4; depois, encontra-se o resto R da divisão de S por 11, e N5 = 11 − R.\nAtenção: o dígito não é o resto R, e sim 11 − R; e os pesos 5, 4, 3, 2 vão da esquerda para a direita.\nQual é o dígito verificador da agência 4310?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "gab": "E",
+   "exp": "S = 5·4 + 4·3 + 3·1 + 2·0 = 35; 35 = 3·11 + 2 → R = 2; N5 = 11 − 2 = 9 (E).\nB entrega o resto R. A usa os pesos ao contrário (S = 21, R = 10, 11 − 10 = 1).\nD divide por 10 em vez de 11 (11 − 5); C usa o quociente 3 da divisão."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em um banco, o número de cada agência tem quatro dígitos N1 N2 N3 N4, seguidos de um dígito verificador N5. Calcula-se S = 5·N1 + 4·N2 + 3·N3 + 2·N4; depois, encontra-se o resto R da divisão de S por 11, e N5 = 11 − R.\nUma agência tem número 0 1 N3 0 e dígito verificador N5 = 5, mas o dígito N3 está apagado.\nQual é o valor de N3?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "gab": "E",
+   "exp": "N5 = 5 → R = 11 − 5 = 6. S = 4·1 + 3·N3 = 4 + 3·N3 deve deixar resto 6 na divisão por 11. Testando: N3 = 8 → S = 28 = 2·11 + 6 (E).\nC usa R = 5 (confunde N5 com o resto). A esquece o peso 3 (4 + N3 = 6).\nD responde o próprio R; B vem de 4 + 3·N3 = 13 sem conferir o resto."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um mercado gera o código de cada produto com três dígitos A B C e um dígito de controle D. Calcula-se S = 3·A + 2·B + 1·C; R é o resto da divisão de S por 7, e D = 7 − R.\nQual é o dígito de controle do produto de código 526?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "gab": "C",
+   "exp": "S = 3·5 + 2·2 + 1·6 = 25; 25 = 3·7 + 4 → R = 4; D = 7 − 4 = 3 (C).\nD é o resto, sem fazer 7 − R. A aplica os pesos ao contrário (S = 27, R = 6, D = 1).\nB divide por 10 (7 − 5); E soma os dígitos sem peso e para no resto (13 → 6)."
+  }
+ ],
+ "2021_azul_146": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma ração atual deixa os coelhos com massa média de 20 kg e desvio padrão de 2 kg. Com uma nova ração, uma amostra de coelhos teve desvio padrão de 2,4 kg. O coeficiente de variação é CV = s/x̄, em que s é o desvio padrão e x̄ é a média. A nova ração só substituirá a atual se o CV das massas com ela for menor que o da ração atual.\nA troca acontecerá se a média das massas com a nova ração, em kg, for superior a",
+   "alts": [
+    "16,7",
+    "20,0",
+    "20,4",
+    "24,0",
+    "48,0"
+   ],
+   "gab": "D",
+   "exp": "CV atual = 2 ÷ 20 = 0,1. Nova: 2,4 ÷ x̄ < 0,1 → x̄ > 24 kg (D).\nB acha que basta igualar a média atual. A inverte a razão (20 × 2 ÷ 2,4 ≈ 16,7).\nC soma a diferença dos desvios (20 + 0,4); E multiplica 2,4 × 20."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Com a ração usada hoje, a massa média de um lote de frangos é 12 kg, com desvio padrão de 1,5 kg. Uma nova ração gerou desvio padrão de 2 kg. O coeficiente de variação é CV = s/x̄, em que s é o desvio padrão e x̄ é a média. A troca será feita se o CV com a nova ração for menor que o atual.\nA média com a nova ração deve ser superior a quantos quilogramas?",
+   "alts": [
+    "9",
+    "12",
+    "12,5",
+    "16",
+    "24"
+   ],
+   "gab": "D",
+   "exp": "CV atual = 1,5 ÷ 12 = 0,125. Nova: 2 ÷ x̄ < 0,125 → x̄ > 16 kg (D).\nA inverte a razão (12 × 1,5 ÷ 2). B mantém a média atual.\nC soma a diferença dos desvios (12 + 0,5); E faz 2 × 12."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Cuidado: CV menor significa massas mais uniformes. Como o desvio padrão da nova ração é MAIOR, a média também precisa ser maior, na mesma proporção, para o CV ficar menor.\nCom a ração atual, a massa média é 8 kg e o desvio padrão, 0,8 kg. Com a nova, o desvio padrão foi 1,2 kg. O coeficiente de variação é CV = s/x̄, em que s é o desvio padrão e x̄ é a média. A troca ocorre se o CV da nova for menor.\nA média com a nova ração precisa ser superior a",
+   "alts": [
+    "5,3 kg",
+    "8,0 kg",
+    "8,4 kg",
+    "9,6 kg",
+    "12,0 kg"
+   ],
+   "gab": "E",
+   "exp": "CV atual = 0,8 ÷ 8 = 0,1. Nova: 1,2 ÷ x̄ < 0,1 → x̄ > 12 kg (E).\nA inverte a proporção (8 × 0,8 ÷ 1,2 ≈ 5,3). B só repete a média atual.\nC soma a diferença dos desvios (8 + 0,4); D faz 8 × 1,2."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Com a ração atual, os coelhos têm massa média de 10 kg e desvio padrão de 1 kg. Com uma nova ração, a massa média da amostra foi de 15 kg. O coeficiente de variação é CV = s/x̄, em que s é o desvio padrão e x̄ é a média. A nova ração só substituirá a atual se seu CV for menor.\nPara haver a troca, o desvio padrão das massas com a nova ração, em kg, deve ser inferior a",
+   "alts": [
+    "0,67",
+    "1,00",
+    "1,50",
+    "2,25",
+    "5,00"
+   ],
+   "gab": "C",
+   "exp": "CV atual = 1 ÷ 10 = 0,1. Nova: s ÷ 15 < 0,1 → s < 1,5 kg (C).\nB exige o mesmo desvio da ração atual. A inverte (10 ÷ 15).\nD multiplica 1,5 por 1,5; E usa a diferença das médias (15 − 10)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma fábrica produz parafusos com comprimento médio de 50 mm e desvio padrão de 2 mm. Uma nova máquina, em teste, apresentou desvio padrão de 3 mm. A empresa compara a uniformidade pelo coeficiente de variação, CV = desvio padrão ÷ média, e só troca de máquina se o CV da nova for menor.\nA troca acontecerá se o comprimento médio produzido pela nova máquina, em mm, for superior a",
+   "alts": [
+    "33,3",
+    "50,0",
+    "51,0",
+    "75,0",
+    "150,0"
+   ],
+   "gab": "D",
+   "exp": "CV atual = 2 ÷ 50 = 0,04. Nova: 3 ÷ x̄ < 0,04 → x̄ > 75 mm (D).\nA inverte a razão (50 × 2 ÷ 3 ≈ 33,3). B mantém a média atual.\nC soma a diferença dos desvios (50 + 1); E faz 3 × 50."
+  }
+ ],
+ "2019_azul_170": [
+  {
+   "tipo": "numeros",
+   "ctx": "A bula de um xarope recomenda, no máximo, 250 mg do medicamento por quilograma de massa do paciente, por dia. Um médico receitou a dose máxima para uma criança de 16 kg, durante 5 dias. Os pais querem comprar exatamente a quantidade necessária. Considere que 1 g do medicamento ocupa 1 cm³ (1 mL).\nQuantos mililitros de xarope serão necessários?",
+   "alts": [
+    "4 mL",
+    "20 mL",
+    "100 mL",
+    "200 mL",
+    "2.000 mL"
+   ],
+   "gab": "B",
+   "exp": "Por dia: 250 × 16 = 4.000 mg; em 5 dias: 20.000 mg = 20 g = 20 mL (B).\nA calcula só um dia. D divide mg por 100 para virar grama.\nE divide por 10; C multiplica pelos 5 dias duas vezes."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um antibiótico em xarope deve ser dado na dose máxima de 400 mg por quilograma de massa do paciente, por dia. Um paciente de 25 kg fará o tratamento por 10 dias. Considere que 1 g do medicamento ocupa 1 mL.\nO volume total do medicamento para o tratamento, em mL, é",
+   "alts": [
+    "4 mL",
+    "10 mL",
+    "100 mL",
+    "1.000 mL",
+    "10.000 mL"
+   ],
+   "gab": "C",
+   "exp": "Por dia: 400 × 25 = 10.000 mg; em 10 dias: 100.000 mg = 100 g = 100 mL (C).\nB conta só um dia. D divide mg por 100; E divide por 10.\nA ignora a massa do paciente (400 mg × 10 dias = 4 g)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a dose é POR QUILOGRAMA e POR DIA, e está em miligrama (1 g = 1.000 mg).\nA dose máxima de um xarope é de 300 mg por kg de massa por dia. Uma criança de 15 kg fará 6 dias de tratamento. Considere que 1 g do medicamento ocupa 1 mL.\nQuantos mililitros serão consumidos no tratamento completo?",
+   "alts": [
+    "1,8 mL",
+    "4,5 mL",
+    "27 mL",
+    "270 mL",
+    "2.700 mL"
+   ],
+   "gab": "C",
+   "exp": "300 × 15 = 4.500 mg por dia; × 6 dias = 27.000 mg = 27 g = 27 mL (C).\nB esquece os 6 dias. D divide por 100 para passar mg a g; E divide por 10.\nA esquece a massa da criança (300 mg × 6 = 1,8 g)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Os pais de uma criança de 20 kg compraram exatamente um frasco de 50 mL de um antibiótico, quantidade certa para 5 dias de tratamento com a dose máxima diária. Considere que 1 mL corresponde a 1 g do medicamento.\nQual é a dose máxima diária indicada na bula, em mg por quilograma de massa?",
+   "alts": [
+    "0,5 mg/kg",
+    "50 mg/kg",
+    "500 mg/kg",
+    "2.500 mg/kg",
+    "10.000 mg/kg"
+   ],
+   "gab": "C",
+   "exp": "50 mL = 50 g = 50.000 mg. Por dia: 50.000 ÷ 5 = 10.000 mg; por kg: 10.000 ÷ 20 = 500 mg/kg (C).\nD esquece de dividir pelos 5 dias. E esquece de dividir pela massa.\nA não converte g em mg; B converte multiplicando por 100."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma veterinária recomendou um suplemento em pó para um cachorro de 30 kg: 150 mg por quilograma de massa do animal, por dia, durante 20 dias. O tutor quer comprar só a quantidade exata.\nQuantos gramas de suplemento serão usados no tratamento?",
+   "alts": [
+    "3 g",
+    "4,5 g",
+    "90 g",
+    "900 g",
+    "9.000 g"
+   ],
+   "gab": "C",
+   "exp": "150 × 30 = 4.500 mg por dia; × 20 dias = 90.000 mg = 90 g (C).\nB calcula só um dia. D divide mg por 100; E divide por 10.\nA ignora a massa do cachorro (150 mg × 20 = 3 g)."
+  }
+ ],
+ "2022_azul_151": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um médico observou que pessoas de um grupo perdem, em média, 1,2 kg de massa por hora de atividade física. Sabendo que 1 L de água tem massa de 1 kg, ele recomendou ingerir, após a atividade, um total de água 50% maior que a massa perdida. Certo dia, uma pessoa seguiu a recomendação e ingeriu 1,5 L de água.\nA atividade física dessa pessoa nesse dia durou",
+   "alts": [
+    "30 minutos ou menos.",
+    "Mais de 30 e menos de 40 minutos.",
+    "Mais de 45 e menos de 55 minutos.",
+    "Mais de 70 e menos de 80 minutos.",
+    "110 minutos ou mais."
+   ],
+   "gab": "C",
+   "exp": "1,5 L = 1,5 × massa perdida → massa = 1,5 ÷ 1,5 = 1 kg. Tempo = 1 ÷ 1,2 h = 50 min → C.\nA D esquece os 50% (1,5 ÷ 1,2 h = 75 min). A E multiplica em vez de dividir (2,25 ÷ 1,2 h = 112,5 min).\nA B tira 50% de 1,5 L (0,75 ÷ 1,2 h = 37,5 min)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em um treino, cada atleta perde em média 2 kg de massa por hora. A orientação é beber, depois do treino, um volume de água 25% maior que a massa perdida (1 L de água tem 1 kg). Um atleta seguiu a orientação e bebeu 2 L de água.\nQuanto tempo durou o treino desse atleta?",
+   "alts": [
+    "40 minutos ou menos.",
+    "Mais de 40 e menos de 46 minutos.",
+    "Mais de 46 e menos de 50 minutos.",
+    "Mais de 55 e menos de 65 minutos.",
+    "70 minutos ou mais."
+   ],
+   "gab": "C",
+   "exp": "2 L = 1,25 × massa perdida → massa = 2 ÷ 1,25 = 1,6 kg. Tempo = 1,6 ÷ 2 h = 0,8 h = 48 min → C.\nA D esquece os 25% (2 ÷ 2 h = 60 min). A E multiplica por 1,25 (2,5 ÷ 2 h = 75 min).\nA B tira 25% de 2 L (1,5 ÷ 2 h = 45 min)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Cuidado: se a água ingerida é 40% MAIOR que a massa perdida, então água = 1,4 × massa. Para voltar à massa perdida, divida por 1,4; tirar 40% da água não dá o mesmo resultado.\nUm grupo perde 1,5 kg de massa por hora de exercício. A recomendação é beber 40% a mais de água que a massa perdida (1 L tem 1 kg). Uma pessoa seguiu a recomendação e bebeu 2,1 L.\nO exercício dessa pessoa durou",
+   "alts": [
+    "45 minutos ou menos.",
+    "Mais de 50 e menos de 55 minutos.",
+    "Mais de 55 e menos de 65 minutos.",
+    "Mais de 80 e menos de 90 minutos.",
+    "110 minutos ou mais."
+   ],
+   "gab": "C",
+   "exp": "Massa = 2,1 ÷ 1,4 = 1,5 kg; tempo = 1,5 ÷ 1,5 = 1 h = 60 min → C.\nA B tira 40% de 2,1 (1,26 kg → 50,4 min). A D ignora os 40% (2,1 ÷ 1,5 h = 84 min).\nA E multiplica por 1,4 (2,94 kg → 117,6 min)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um grupo perde, em média, 1,5 kg de massa por hora de atividade física. A recomendação médica é beber, depois da atividade, 40% a mais de água do que a massa perdida (1 L de água tem 1 kg). Uma pessoa fez 40 minutos de atividade.\nQuantos litros de água ela deve beber para seguir a recomendação?",
+   "alts": [
+    "0,4 L",
+    "0,6 L",
+    "1,0 L",
+    "1,4 L",
+    "2,1 L"
+   ],
+   "gab": "D",
+   "exp": "40 min = 2/3 h; massa perdida = 1,5 × 2/3 = 1 kg; água = 1 × 1,4 = 1,4 L (D).\nC esquece os 40% a mais. B tira 40% em vez de somar.\nE usa 1 hora inteira (1,5 × 1,4); A dá só o acréscimo de 40%."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma costureira gasta R$ 12,00 de material por hora de trabalho e vende cada peça por um preço 50% maior que o custo do material usado nela. Uma peça foi vendida por R$ 15,00.\nO tempo de trabalho gasto nessa peça foi de",
+   "alts": [
+    "30 minutos ou menos.",
+    "Mais de 30 e menos de 40 minutos.",
+    "Mais de 45 e menos de 55 minutos.",
+    "Mais de 70 e menos de 80 minutos.",
+    "110 minutos ou mais."
+   ],
+   "gab": "C",
+   "exp": "Preço = 1,5 × custo → custo = 15 ÷ 1,5 = R$ 10,00. Tempo = 10 ÷ 12 h = 50 min → C.\nA D esquece a margem (15 ÷ 12 h = 75 min). A E multiplica por 1,5 (22,5 ÷ 12 h = 112,5 min).\nA B tira 50% do preço (7,5 ÷ 12 h = 37,5 min)."
+  }
+ ],
+ "2021_azul_165": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um carro faz, em média, 12 km por litro. Um novo motor economiza, em relação ao anterior, 0,2 L de combustível a cada 24 km percorridos.\nO desempenho médio com o novo motor, em km/L, com uma casa decimal, é",
+   "alts": [
+    "10,9",
+    "12,2",
+    "13,2",
+    "13,3",
+    "14,4"
+   ],
+   "gab": "D",
+   "exp": "Antes: 24 km gastam 24 ÷ 12 = 2 L. Agora: 2 − 0,2 = 1,8 L. Desempenho: 24 ÷ 1,8 ≈ 13,3 km/L (D).\nA soma a economia ao consumo (24 ÷ 2,2). B soma 0,2 direto nos km/L.\nC acha que 10% a menos de combustível dá 10% a mais de km/L; E faz 12 × 1,2."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma moto faz, em média, 15 km/L. Uma regulagem no motor passou a economizar 0,25 L de combustível a cada 30 km rodados.\nCom uma casa decimal, o novo desempenho médio, em km/L, é",
+   "alts": [
+    "13,3",
+    "15,3",
+    "16,9",
+    "17,1",
+    "20,0"
+   ],
+   "gab": "D",
+   "exp": "Antes: 30 km gastam 30 ÷ 15 = 2 L. Agora: 2 − 0,25 = 1,75 L. Desempenho: 30 ÷ 1,75 ≈ 17,1 km/L (D).\nA soma a economia ao consumo (30 ÷ 2,25). B soma 0,25 aos km/L.\nC aplica 12,5% a mais nos km/L (15 × 1,125); E desconta 0,5 L em vez de 0,25 (30 ÷ 1,5)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: economizar combustível diminui os LITROS gastos e aumenta os QUILÔMETROS POR LITRO, mas não na mesma porcentagem.\nUm carro faz 10 km/L. Um novo motor economiza 0,2 L a cada 10 km percorridos, em relação ao motor antigo.\nQual o novo desempenho médio, em km/L?",
+   "alts": [
+    "8,0",
+    "8,3",
+    "10,2",
+    "12,0",
+    "12,5"
+   ],
+   "gab": "E",
+   "exp": "Antes: 10 km gastam 1 L. Agora: 1 − 0,2 = 0,8 L. Desempenho: 10 ÷ 0,8 = 12,5 km/L (E).\nD aplica 20% a mais nos km/L (10 × 1,2), a armadilha da porcentagem. B divide por 1,2.\nC só soma 0,2 aos km/L; A multiplica por 0,8 (piora o carro)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um carro fazia 16 km/L. Depois da troca do motor, passou a fazer 20 km/L.\nQuantos litros de combustível o novo motor economiza a cada 80 km percorridos?",
+   "alts": [
+    "0,05 L",
+    "0,25 L",
+    "1,00 L",
+    "4,00 L",
+    "5,00 L"
+   ],
+   "gab": "C",
+   "exp": "Antes: 80 ÷ 16 = 5 L. Agora: 80 ÷ 20 = 4 L. Economia: 5 − 4 = 1 L a cada 80 km (C).\nD é o consumo novo e E, o antigo (não fazem a diferença).\nB é a economia a cada 20 km; A divide a diferença de desempenho por 80 (4 ÷ 80)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma impressora usa um cartucho de tinta a cada 400 páginas. No novo modo econômico, ela gasta 0,2 cartucho a menos a cada 400 páginas impressas.\nNo modo econômico, quantas páginas ela imprime com um cartucho?",
+   "alts": [
+    "320",
+    "333",
+    "400",
+    "480",
+    "500"
+   ],
+   "gab": "E",
+   "exp": "Antes: 400 páginas gastam 1 cartucho. Agora: 0,8 cartucho. Páginas por cartucho: 400 ÷ 0,8 = 500 (E).\nD aplica 20% a mais nas páginas (400 × 1,2). B divide por 1,2.\nC soma 0,2 às páginas; A multiplica por 0,8."
+  }
+ ],
+ "2021_azul_163": [
+  {
+   "tipo": "numeros",
+   "ctx": "A energia cinética de um corpo é diretamente proporcional à sua massa, em quilograma (kg), e ao quadrado de sua velocidade, em metro por segundo (m/s), com constante de proporcionalidade adimensional.\nA unidade de medida adequada para a energia cinética, nessas condições, é",
+   "alts": [
+    "kg·m·s⁻¹",
+    "kg·m²·s⁻¹",
+    "kg·m²·s⁻²",
+    "kg⁻¹·m²·s²",
+    "kg·m⁻²·s²"
+   ],
+   "gab": "C",
+   "exp": "E = k·m·v² → kg · (m/s)² = kg · m² · s⁻² → C.\nA A esquece o quadrado da velocidade; a B eleva ao quadrado só o metro.\nA D inverte tudo e a E inverte só a velocidade (s²/m²)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A pressão exercida por uma coluna de líquido é diretamente proporcional à densidade do líquido (em kg/m³), à aceleração da gravidade (em m/s²) e à profundidade (em m), com constante adimensional.\nNessa relação, a unidade de medida adequada para a pressão é",
+   "alts": [
+    "kg·m⁻²·s⁻²",
+    "kg⁻¹·m⁵·s⁻²",
+    "kg·m·s⁻²",
+    "kg·m⁻¹·s⁻²",
+    "kg·m⁻³·s⁻²"
+   ],
+   "gab": "D",
+   "exp": "kg·m⁻³ · m·s⁻² · m = kg·m⁻³⁺¹⁺¹·s⁻² = kg·m⁻¹·s⁻² → D.\nA A esquece a profundidade. A B usa a densidade invertida (m³/kg).\nA C esquece o m⁻³ da densidade; a E soma errado os expoentes do metro."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o quadrado vale para a unidade INTEIRA da velocidade, (m/s)² = m²·s⁻², e kg/m³ = kg·m⁻³.\nA pressão dinâmica de um fluido em movimento é diretamente proporcional à densidade do fluido (kg/m³) e ao quadrado de sua velocidade (m/s), com constante adimensional.\nA unidade de medida adequada para a pressão dinâmica é",
+   "alts": [
+    "kg·m⁻²·s⁻¹",
+    "kg·m⁻¹·s⁻²",
+    "kg·m⁻⁵·s²",
+    "kg⁻¹·m·s²",
+    "kg⁻¹·m⁵·s⁻²"
+   ],
+   "gab": "B",
+   "exp": "kg·m⁻³ · m²·s⁻² = kg·m⁻¹·s⁻² → B.\nA A esquece o quadrado (fica kg·m⁻²·s⁻¹). A C divide pela velocidade ao quadrado em vez de multiplicar.\nA D é o inverso da resposta; a E usa a densidade invertida."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O módulo volumétrico K de um fluido, medido em kg·m⁻¹·s⁻², é diretamente proporcional ao quadrado da velocidade do som no fluido (em m/s) e a uma grandeza ρ do fluido, com constante adimensional.\nQual é a unidade de medida de ρ?",
+   "alts": [
+    "kg·m⁻²·s⁻¹",
+    "kg·m·s⁻⁴",
+    "kg⁻¹·m³",
+    "kg·m⁻³·s⁻²",
+    "kg·m⁻³"
+   ],
+   "gab": "E",
+   "exp": "ρ = K ÷ v² = kg·m⁻¹·s⁻² ÷ (m²·s⁻²) = kg·m⁻³ (densidade) → E.\nA A divide por v sem elevar ao quadrado. A B multiplica por v² em vez de dividir.\nA C é o inverso (m³/kg); a D não cancela o s⁻²."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Em um sistema de irrigação, o volume de água gasto, em litro (L), é diretamente proporcional à área regada, em metro quadrado (m²), e ao tempo de funcionamento, em minuto (min). A constante de proporcionalidade k é a taxa de rega do sistema.\nA unidade de medida adequada para k é",
+   "alts": [
+    "L·m⁻²·min⁻¹",
+    "L·m²·min",
+    "L·m⁻¹·min⁻¹",
+    "L⁻¹·m²·min",
+    "L·m⁻²·min"
+   ],
+   "gab": "A",
+   "exp": "V = k · área · tempo → k = V ÷ (área · tempo) = L ÷ (m² · min) = L·m⁻²·min⁻¹ → A.\nA B multiplica em vez de dividir. A C usa metro em vez de metro quadrado.\nA D é o inverso; a E divide pela área mas multiplica pelo tempo."
+  }
+ ],
+ "pratica_00354": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma peça de argila tinha base retangular com lados de 40 cm e 25 cm. Após o cozimento, cada lado diminuiu 10%.\nEm relação à área original, a área da base ficou reduzida em",
+   "alts": [
+    "1%",
+    "10%",
+    "19%",
+    "20%",
+    "81%"
+   ],
+   "gab": "C",
+   "exp": "Cada lado vira 0,9 do original; a área vira 0,9 × 0,9 = 0,81 → redução de 19% (C).\nB acha que a área cai o mesmo que os lados. D soma 10% + 10%.\nE é a área que SOBROU, não a redução; A faz só 10% × 10%."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A base retangular de um vaso de argila media 20 cm por 12 cm. No forno, cada lado encolheu 30%.\nA área da base, em relação à original, diminuiu",
+   "alts": [
+    "9%",
+    "30%",
+    "49%",
+    "51%",
+    "60%"
+   ],
+   "gab": "D",
+   "exp": "Fator de cada lado: 0,7; fator da área: 0,7² = 0,49 → redução de 51% (D).\nB repete a redução dos lados. E soma 30% + 30%.\nC é a área restante (49%), não a redução; A faz 30% × 30%."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a pergunta é quanto a área DIMINUIU (não quanto sobrou), e reduzir os dois lados reduz a área mais do que cada lado.\nUma peça retangular de argila tinha lados de 32 cm e 16 cm. Após secar, cada lado ficou 25% menor.\nEm relação à área original, a área ficou reduzida em",
+   "alts": [
+    "6,25%",
+    "25,00%",
+    "43,75%",
+    "50,00%",
+    "56,25%"
+   ],
+   "gab": "C",
+   "exp": "Fator da área: 0,75 × 0,75 = 0,5625 → sobrou 56,25%; redução = 43,75% (C).\nB acha que a área cai o mesmo que os lados. D soma as duas reduções.\nE é a área que restou; A multiplica só as reduções (0,25 × 0,25)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Após o cozimento, a área da base retangular de uma peça de argila ficou 19% menor que a original. Os dois lados da base encolheram na mesma porcentagem.\nCada lado da base encolheu",
+   "alts": [
+    "9,5%",
+    "10,0%",
+    "19,0%",
+    "81,0%",
+    "90,0%"
+   ],
+   "gab": "B",
+   "exp": "Área restante: 81% = 0,81. Fator de cada lado: √0,81 = 0,9 → cada lado encolheu 10% (B).\nA divide os 19% por 2. C repete a redução da área nos lados.\nD é a área que sobrou; E é o fator do lado (90%), não a redução."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma toalha retangular de 1,2 m por 0,8 m encolheu 5% no comprimento e 5% na largura depois da primeira lavagem.\nEm relação à área original, a área da toalha diminuiu",
+   "alts": [
+    "0,25%",
+    "5,00%",
+    "9,75%",
+    "10,00%",
+    "90,25%"
+   ],
+   "gab": "C",
+   "exp": "Fator da área: 0,95 × 0,95 = 0,9025 → redução de 9,75% (C).\nB acha que a área encolhe o mesmo que os lados. D soma 5% + 5%.\nE é a área que restou; A faz 5% × 5%."
+  }
+ ],
+ "pratica_00357": [
+  {
+   "tipo": "numeros",
+   "ctx": "Num ano, a produção mundial de um biocombustível foi de 50 bilhões de litros. O país A produziu 20% desse total e o país B, 60%. Suponha que, no ano seguinte, a produção mundial seja a mesma e o país B produza apenas metade do que produziu. Para que A e B juntos continuem respondendo por 80% da produção mundial, o país A deve aumentar sua produção em",
+   "alts": [
+    "30%",
+    "50%",
+    "60%",
+    "150%",
+    "250%"
+   ],
+   "gab": "D",
+   "exp": "A = 10 bi, B = 30 bi. Novo B = 15 bi; A precisa de 40 − 15 = 25 bi, aumento de 15 bi sobre 10 bi = 150% (D).\nA calcula o aumento sobre a produção mundial (15 ÷ 50). B só repete a 'metade'.\nC divide pela nova produção de A (15 ÷ 25); E é a nova produção como % da antiga (25 ÷ 10)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em certo ano, o mundo produziu 40 bilhões de litros de etanol; o país A produziu 30% e o país B, 50% desse total. Considere que, anos depois, a produção mundial continue a mesma e que B passe a produzir só a metade do que produzia. Para A e B juntos manterem 80% da produção mundial, a produção de A precisa aumentar, aproximadamente,",
+   "alts": [
+    "25,0%",
+    "45,5%",
+    "50,0%",
+    "83,3%",
+    "183,3%"
+   ],
+   "gab": "D",
+   "exp": "A = 12 bi, B = 20 bi. Novo B = 10 bi; A precisa de 32 − 10 = 22 bi, aumento de 10 bi sobre 12 bi ≈ 83,3% (D).\nA divide o aumento pela produção mundial (10 ÷ 40). C só copia a 'metade'.\nB divide pelo valor novo (10 ÷ 22); E é 22 ÷ 12 (novo como % do antigo)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o aumento percentual é calculado sobre a produção ANTIGA do próprio país, e não sobre a produção mundial nem sobre o valor novo.\nUm ano teve produção mundial de 50 bilhões de litros de etanol: o país A fez 40% e o país B, 50%. No ano seguinte, a produção mundial é a mesma, mas B produz só metade do que produziu. Para A e B continuarem com 90% do total mundial, A deve aumentar sua produção em",
+   "alts": [
+    "25,0%",
+    "38,5%",
+    "50,0%",
+    "62,5%",
+    "162,5%"
+   ],
+   "gab": "D",
+   "exp": "A = 20 bi, B = 25 bi. Novo B = 12,5 bi; A precisa de 45 − 12,5 = 32,5 bi; aumento de 12,5 ÷ 20 = 62,5% (D).\nA divide pela produção mundial (12,5 ÷ 50). C só repete a 'metade'.\nB divide pelo valor novo (12,5 ÷ 32,5); E é 32,5 ÷ 20."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em certo ano, o país A produziu 30% e o país B, 50% de todo o etanol do mundo. No ano seguinte, a produção mundial foi a mesma, A aumentou sua produção em 50% e, ainda assim, A e B juntos continuaram com exatamente 80% da produção mundial.\nEm quanto, percentualmente, B reduziu sua produção?",
+   "alts": [
+    "15,0%",
+    "30,0%",
+    "42,9%",
+    "50,0%",
+    "70,0%"
+   ],
+   "gab": "B",
+   "exp": "Tomando o mundo = 100: A = 30 → 45. B precisa ser 80 − 45 = 35; caiu 15 sobre 50 = 30% (B).\nA mede a queda em pontos da produção mundial. D acha que B cai o mesmo que A sobe.\nC divide a queda pelo valor novo (15 ÷ 35); E é o valor novo de B como % do antigo."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma loja vende 2.000 produtos por mês. O vendedor A responde por 25% das vendas e o vendedor B, por 60%. No próximo mês, as vendas totais serão as mesmas, mas B vai trabalhar meio período e venderá só metade do que vende hoje. Para que A e B juntos continuem com 85% das vendas da loja, as vendas de A devem aumentar em",
+   "alts": [
+    "30,0%",
+    "50,0%",
+    "54,5%",
+    "120,0%",
+    "220,0%"
+   ],
+   "gab": "D",
+   "exp": "A = 500 e B = 1.200. Novo B = 600; A precisa de 1.700 − 600 = 1.100, aumento de 600 sobre 500 = 120% (D).\nA divide o aumento pelo total da loja (600 ÷ 2.000). B só repete a 'metade'.\nC divide pelo valor novo (600 ÷ 1.100); E é 1.100 ÷ 500."
+  }
+ ],
+ "pratica_00355": [
+  {
+   "tipo": "numeros",
+   "ctx": "O tanque de um carro de corrida comporta 90 kg de gasolina, de densidade 800 gramas por litro. O carro largou com o tanque cheio e, na parada, já havia consumido um terço da gasolina. A equipe reabasteceu com metade do que restava no tanque.\nA quantidade de gasolina colocada no reabastecimento, em litro, foi",
+   "alts": [
+    "30 ÷ 0,08",
+    "30 × 0,8",
+    "30 ÷ 8",
+    "30 × 0,08",
+    "30 ÷ 0,8"
+   ],
+   "gab": "E",
+   "exp": "Restaram 90 − 30 = 60 kg; metade = 30 kg. Densidade: 800 g/L = 0,8 kg/L. Litros = 30 ÷ 0,8 → E.\nA A e a C erram a conversão de g para kg (0,08 e 8).\nA B e a D multiplicam massa pela densidade, quando o certo é dividir."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um carro de corrida tem tanque para 120 kg de gasolina, de densidade 720 g/L, e larga com o tanque cheio. Na parada, havia consumido um quarto da gasolina e a equipe repôs a terça parte do que restou.\nQuantos litros de gasolina foram colocados?",
+   "alts": [
+    "30 × 0,72",
+    "30 ÷ 0,072",
+    "30 ÷ 0,72",
+    "30 ÷ 7,2",
+    "30 × 0,072"
+   ],
+   "gab": "C",
+   "exp": "Restaram 120 − 30 = 90 kg; terça parte = 30 kg. 720 g/L = 0,72 kg/L. Litros = 30 ÷ 0,72 → C.\nA B e a D erram a conversão de 720 g/L para kg/L.\nA A e a E multiplicam pela densidade em vez de dividir."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção a duas armadilhas: a densidade está em grama por litro, mas a massa está em quilograma; e a reposição é a terça parte do que RESTOU, não do tanque cheio.\nUm carro de corrida larga com 100 kg de gasolina (densidade 750 g/L). Na parada, havia consumido quatro décimos da gasolina, e a equipe repôs a terça parte do que restava.\nA quantidade de gasolina reposta, em litro, foi",
+   "alts": [
+    "40 ÷ 0,75",
+    "(100 ÷ 3) ÷ 0,75",
+    "20 × 0,75",
+    "20 ÷ 750",
+    "20 ÷ 0,75"
+   ],
+   "gab": "E",
+   "exp": "Restaram 60 kg; terça parte = 20 kg. 750 g/L = 0,75 kg/L. Litros = 20 ÷ 0,75 → E.\nA B usa a terça parte do tanque cheio. A A repõe tudo o que foi consumido (40 kg).\nA D não converte g para kg (daria litros mil vezes menor); a C multiplica pela densidade."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um carro de corrida largou com o tanque cheio, com 100 kg de gasolina de densidade 750 g/L. Na parada, havia consumido quatro décimos da gasolina. A equipe colocou 32 litros dessa gasolina no reabastecimento.\nQue fração do que havia restado no tanque foi reposta?",
+   "alts": [
+    "6/25",
+    "8/25",
+    "2/5",
+    "8/15",
+    "3/5"
+   ],
+   "gab": "C",
+   "exp": "32 L × 0,75 kg/L = 24 kg. Restavam 60 kg. Fração = 24/60 = 2/5 → C.\nA A compara com o tanque cheio (24/100). A B usa os litros como se fossem kg e o tanque cheio (32/100).\nA D usa 32 L como 32 kg (32/60); a E compara com o consumido (24/40)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma fritadeira industrial tem reservatório para 60 kg de óleo, de densidade 900 gramas por litro. No início do dia, o reservatório estava cheio; ao fim do almoço, metade do óleo tinha sido usada, e o cozinheiro completou com a quarta parte do que restava.\nA quantidade de óleo colocada, em litro, foi",
+   "alts": [
+    "7,5 ÷ 0,9",
+    "7,5 × 0,9",
+    "7,5 ÷ 9",
+    "7,5 ÷ 0,09",
+    "7,5 × 0,09"
+   ],
+   "gab": "A",
+   "exp": "Restaram 30 kg; a quarta parte = 7,5 kg. 900 g/L = 0,9 kg/L. Litros = 7,5 ÷ 0,9 → A.\nA C e a D erram a conversão de g/L para kg/L.\nA B e a E multiplicam pela densidade em vez de dividir."
+  }
+ ],
+ "2020_azul_137": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma empresa de ônibus vende passagens por um sistema que mostra todos os assentos: os já vendidos aparecem em cor escura e os disponíveis, em cor clara. Num certo instante, um ônibus de 44 assentos tinha 18 assentos escuros e 26 claros.\nA razão entre o número de assentos já vendidos e o total de assentos do ônibus, nesse instante, é",
+   "alts": [
+    "18/26",
+    "26/44",
+    "44/18",
+    "18/44",
+    "44/26"
+   ],
+   "gab": "D",
+   "exp": "Vendidos = 18; total = 44. Razão vendidos/total = 18/44 → D.\nA A compara vendidos com disponíveis (18/26). A B usa disponíveis/total.\nA C e a E invertem as razões (total no numerador).",
+   "fig": "variacoes_fig/2020_azul_137_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "No sistema de vendas de uma viação, o mapa de um ônibus de 50 lugares mostra 35 poltronas já vendidas e 15 ainda livres.\nA razão entre o número de poltronas vendidas e o total de poltronas, na forma simplificada, é",
+   "alts": [
+    "3/10",
+    "7/10",
+    "10/7",
+    "3/7",
+    "7/3"
+   ],
+   "gab": "B",
+   "exp": "Vendidas/total = 35/50 = 7/10 → B.\nA A é livres/total (15/50 = 3/10). A E é vendidas/livres (35/15 = 7/3).\nA C inverte a resposta (total/vendidas); a D é livres/vendidas (15/35).",
+   "fig": "variacoes_fig/2020_azul_137_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a pergunta compara os vendidos com o TOTAL de assentos, não com os assentos que ainda estão livres.\nO mapa de um ônibus de 40 assentos mostra 12 assentos já vendidos (cor escura) e 28 disponíveis (cor clara).\nA razão entre os assentos vendidos e o total de assentos é",
+   "alts": [
+    "12/28",
+    "28/40",
+    "12/40",
+    "28/12",
+    "40/12"
+   ],
+   "gab": "C",
+   "exp": "Vendidos/total = 12/40 → C.\nA A é a armadilha: compara vendidos com disponíveis (12/28).\nA B usa disponíveis/total; a D e a E invertem as razões.",
+   "fig": "variacoes_fig/2020_azul_137_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O sistema de vendas de uma viação mostra que, num ônibus de 48 assentos, 20 assentos já foram vendidos.\nA razão entre o número de assentos ainda disponíveis e o número de assentos já vendidos é",
+   "alts": [
+    "20/28",
+    "28/48",
+    "20/48",
+    "28/20",
+    "48/20"
+   ],
+   "gab": "D",
+   "exp": "Disponíveis = 48 − 20 = 28. Disponíveis/vendidos = 28/20 → D.\nA A inverte (vendidos/disponíveis). A B é disponíveis/total.\nA C é vendidos/total (a pergunta 'de sempre'); a E é total/vendidos.",
+   "fig": "variacoes_fig/2020_azul_137_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O aplicativo de um cinema mostra o mapa da sala com 120 poltronas: 45 já estão reservadas e as demais, livres.\nA razão entre o número de poltronas reservadas e o total de poltronas da sala, na forma simplificada, é",
+   "alts": [
+    "3/5",
+    "5/8",
+    "8/3",
+    "3/8",
+    "5/3"
+   ],
+   "gab": "D",
+   "exp": "Reservadas/total = 45/120 = 3/8 → D.\nA A é reservadas/livres (45/75 = 3/5). A B é livres/total (75/120 = 5/8).\nA C inverte a resposta; a E é livres/reservadas (75/45).",
+   "fig": "variacoes_fig/2020_azul_137_4.svg"
+  }
+ ],
+ "2019_azul_179": [
+  {
+   "tipo": "numeros",
+   "ctx": "Numa casa, cada cômodo tem uma lâmpada que acende quando alguém entra e apaga quando sai: cômodo 1 (sala), 18 W; cômodo 2 (quarto), 12 W; cômodo 3 (banheiro), 4 W; cômodo 4 (cozinha), 9 W; cômodo 5 (lavanderia), 6 W. Um morador ficou exatamente 1 minuto em cada cômodo visitado. O consumo acumulado de energia (em W·min) ao fim de cada minuto t foi, nos pontos (t; energia): (0; 0), (1; 18), (2; 30), (3; 34), (4; 46), (5; 64), (6; 73), (7; 79), (8; 88), (9; 106).\nQual foi a sequência de cômodos visitados?",
+   "alts": [
+    "1 → 2 → 3 → 2 → 1 → 4 → 5 → 1",
+    "1 → 2 → 3 → 2 → 1 → 4 → 5 → 4 → 1",
+    "1 → 4 → 5 → 4 → 1 → 2 → 3 → 2 → 1",
+    "1 → 2 → 1 → 2 → 3 → 4 → 5 → 4 → 1",
+    "1 → 2 → 3 → 2 → 1 → 5 → 4 → 5 → 1"
+   ],
+   "gab": "B",
+   "exp": "O que identifica o cômodo é o AUMENTO a cada minuto: 18, 12, 4, 12, 18, 9, 6, 9, 18 → 1, 2, 3, 2, 1, 4, 5, 4, 1 → B.\nA A pula a volta à cozinha (tem um minuto a menos). A C troca a ordem dos blocos (9 viria antes de 12).\nA D e a E erram a ordem no meio (12 e 18 trocados; 6 e 9 trocados).",
+   "fig": "variacoes_fig/2019_azul_179_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "As lâmpadas dos cômodos de uma casa acendem só com alguém dentro. Potências: cômodo 1 (sala), 25 W; cômodo 2 (quarto), 10 W; cômodo 3 (suíte), 14 W; cômodo 4 (banheiro da suíte), 3 W; cômodo 5 (cozinha), 8 W. Uma pessoa passou exatamente 1 minuto em cada cômodo visitado, e o consumo acumulado, em W·min, foi (minuto; energia): (0; 0), (1; 25), (2; 33), (3; 58), (4; 68), (5; 93), (6; 107), (7; 110), (8; 124).\nA sequência de cômodos percorrida foi",
+   "alts": [
+    "1 → 5 → 1 → 2 → 1 → 3 → 4 → 3",
+    "1 → 2 → 1 → 5 → 1 → 3 → 4 → 3",
+    "1 → 5 → 1 → 2 → 1 → 4 → 3 → 4",
+    "1 → 5 → 2 → 1 → 1 → 3 → 4 → 3",
+    "1 → 5 → 1 → 2 → 3 → 1 → 4 → 3"
+   ],
+   "gab": "A",
+   "exp": "Aumentos por minuto: 25, 8, 25, 10, 25, 14, 3, 14 → 1, 5, 1, 2, 1, 3, 4, 3 → A.\nA B troca cozinha e quarto (aumentos 10 e 8 em ordem errada). A C troca suíte e banheiro (3 antes de 14).\nA D e a E deslocam um dos retornos à sala (aparece 25 no minuto errado).",
+   "fig": "variacoes_fig/2019_azul_179_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: os valores informados são de energia ACUMULADA. O cômodo de cada minuto é identificado pelo aumento de um ponto para o outro, que deve ser igual à potência da lâmpada.\nPotências: cômodo 1 (sala), 20 W; cômodo 2 (quarto), 13 W; cômodo 3 (banheiro), 2 W; cômodo 4 (suíte), 15 W; cômodo 5 (banheiro da suíte), 5 W; cômodo 6 (cozinha), 10 W. Um morador ficou 1 minuto em cada cômodo visitado, e o consumo acumulado (minuto; W·min) foi: (0; 0), (1; 20), (2; 30), (3; 50), (4; 65), (5; 70), (6; 85), (7; 105), (8; 118).\nA sequência de deslocamento foi",
+   "alts": [
+    "1 → 6 → 1 → 2 → 5 → 2 → 1 → 4",
+    "1 → 6 → 1 → 4 → 5 → 4 → 1 → 4",
+    "1 → 4 → 5 → 4 → 1 → 6 → 1 → 2",
+    "1 → 6 → 1 → 4 → 5 → 4 → 1 → 2",
+    "1 → 2 → 1 → 4 → 5 → 4 → 1 → 6"
+   ],
+   "gab": "D",
+   "exp": "Aumentos: 20, 10, 20, 15, 5, 15, 20, 13 → 1, 6, 1, 4, 5, 4, 1, 2 → D.\nA B termina na suíte (15), mas o último aumento é 13 (quarto). A A troca a suíte (15) pelo quarto (13) no meio.\nA C e a E invertem a ordem dos blocos; quem lê o valor acumulado como potência se perde já no 2º minuto.",
+   "fig": "variacoes_fig/2019_azul_179_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Numa casa, cada lâmpada só fica acesa com alguém no cômodo. Potências: sala (1), 20 W; quarto (2), 13 W; banheiro (3), 2 W; suíte (4), 15 W; banheiro da suíte (5), 5 W; cozinha (6), 10 W. Um morador fez o percurso 1 → 4 → 5 → 4 → 1 → 6 → 1 → 4, ficando exatamente 1 minuto em cada parada.\nQual é o consumo acumulado de energia, em W·min, ao fim do percurso?",
+   "alts": [
+    "50 W·min",
+    "65 W·min",
+    "105 W·min",
+    "120 W·min",
+    "135 W·min"
+   ],
+   "gab": "D",
+   "exp": "Soma das potências, 1 minuto em cada parada: 20 + 15 + 5 + 15 + 20 + 10 + 20 + 15 = 120 W·min (D).\nA conta cada cômodo uma vez só (20 + 15 + 5 + 10). B soma todas as lâmpadas da casa.\nC esquece o último minuto; E conta um minuto a mais na suíte.",
+   "fig": "variacoes_fig/2019_azul_179_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Numa academia, um aluno usa aparelhos que gastam, por minuto: esteira (1), 10 kcal; bicicleta (2), 8 kcal; remo (3), 12 kcal; elíptico (4), 5 kcal. Ele ficou exatamente 1 minuto em cada aparelho que usou, e o relógio registrou o gasto acumulado, em kcal, ao fim de cada minuto (minuto; kcal): (0; 0), (1; 10), (2; 18), (3; 28), (4; 40), (5; 45), (6; 57), (7; 67), (8; 75).\nQual foi a sequência de aparelhos usados?",
+   "alts": [
+    "1 → 2 → 1 → 3 → 4 → 3 → 1 → 2",
+    "1 → 2 → 1 → 4 → 3 → 4 → 1 → 2",
+    "2 → 1 → 2 → 3 → 4 → 3 → 2 → 1",
+    "1 → 3 → 1 → 2 → 4 → 2 → 1 → 3",
+    "1 → 2 → 1 → 3 → 4 → 3 → 2 → 1"
+   ],
+   "gab": "A",
+   "exp": "Aumentos por minuto: 10, 8, 10, 12, 5, 12, 10, 8 → 1, 2, 1, 3, 4, 3, 1, 2 → A.\nA B troca remo e elíptico (5 antes de 12). A C começa pela bicicleta (o 1º aumento é 10, não 8).\nA D troca bicicleta e remo; a E troca a ordem dos dois últimos aparelhos.",
+   "fig": "variacoes_fig/2019_azul_179_4.svg"
+  }
+ ],
+ "2023_azul_157": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um professor mediu a massa e a altura de dez estudantes (massa e altura de cada um): 50 kg e 1,55 m; 58 kg e 1,70 m; 62 kg e 1,72 m; 70 kg e 1,60 m; 75 kg e 1,68 m; 80 kg e 1,75 m; 85 kg e 1,58 m; 90 kg e 1,62 m; 95 kg e 1,70 m; 100 kg e 1,60 m. A média das massas é 76,5 kg e a média das alturas é 1,65 m.\nQual é o percentual de estudantes com massa abaixo da média e altura acima da média?",
+   "alts": [
+    "3%",
+    "20%",
+    "30%",
+    "50%",
+    "70%"
+   ],
+   "gab": "C",
+   "exp": "Massa < 76,5 e altura > 1,65 ao mesmo tempo: (58; 1,70), (62; 1,72) e (75; 1,68) → 3 de 10 = 30% (C).\nD usa só uma das condições (5 estudantes). B conta massa ACIMA e altura acima.\nE conta quem cumpre uma OU outra condição (7); A dá o número de estudantes, não o percentual.",
+   "fig": "variacoes_fig/2023_azul_157_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em uma aula de estatística, foram anotadas a massa e a altura de dez alunos: 48 kg e 1,58 m; 52 kg e 1,66 m; 60 kg e 1,69 m; 64 kg e 1,74 m; 66 kg e 1,70 m; 72 kg e 1,55 m; 78 kg e 1,60 m; 84 kg e 1,65 m; 96 kg e 1,68 m; 110 kg e 1,65 m. As médias calculadas foram 73 kg para a massa e 1,65 m para a altura.\nQue percentual dos alunos tem massa abaixo da média e altura acima da média?",
+   "alts": [
+    "10%",
+    "40%",
+    "50%",
+    "60%",
+    "70%"
+   ],
+   "gab": "B",
+   "exp": "Massa < 73 e altura > 1,65: (52; 1,66), (60; 1,69), (64; 1,74) e (66; 1,70) → 4 de 10 = 40% (B).\nD conta só a massa abaixo da média (6). C conta só a altura acima da média (5).\nA conta massa acima e altura acima (96; 1,68); E conta quem cumpre pelo menos uma condição.",
+   "fig": "variacoes_fig/2023_azul_157_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: 'abaixo' e 'acima' da média são desigualdades estritas. Quem está EXATAMENTE na média não entra na conta, e as duas condições precisam valer juntas.\nDez estudantes tiveram massa e altura anotadas: 55 kg e 1,65 m; 60 kg e 1,65 m; 65 kg e 1,68 m; 68 kg e 1,70 m; 70 kg e 1,60 m; 80 kg e 1,72 m; 85 kg e 1,50 m; 90 kg e 1,62 m; 105 kg e 1,75 m; 122 kg e 1,63 m. As médias são 80 kg e 1,65 m.\nQual o percentual de estudantes com massa abaixo da média e altura acima da média?",
+   "alts": [
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "50%"
+   ],
+   "gab": "B",
+   "exp": "Massa < 80 e altura > 1,65: só (65; 1,68) e (68; 1,70) → 2 de 10 = 20% (B).\nD inclui os dois estudantes com altura igual a 1,65 m. E inclui também o de massa igual a 80 kg.\nA esquece um dos dois; C inclui o estudante de 80 kg e 1,72 m (massa igual à média não é 'abaixo').",
+   "fig": "variacoes_fig/2023_azul_157_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em uma pesquisa com os estudantes de uma turma, 30% deles tinham massa abaixo da média e altura acima da média da turma. Esse grupo é formado por 9 estudantes.\nQuantos estudantes há na turma?",
+   "alts": [
+    "3 estudantes",
+    "21 estudantes",
+    "27 estudantes",
+    "30 estudantes",
+    "39 estudantes"
+   ],
+   "gab": "D",
+   "exp": "30% do total = 9 → total = 9 ÷ 0,3 = 30 estudantes (D).\nC multiplica 9 × 3 (lê 30% como '3 vezes'). E soma 9 + 30.\nA divide 9 por 3; B é a quantidade que NÃO está no grupo (30 − 9)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma loja on-line analisou dez fones de ouvido, anotando o preço (em real) e a nota média dos clientes (de 0 a 5) de cada um: R$ 20,00 e nota 4,6; R$ 25,00 e nota 3,8; R$ 30,00 e nota 4,4; R$ 35,00 e nota 4,2; R$ 40,00 e nota 4,8; R$ 45,00 e nota 3,9; R$ 50,00 e nota 4,5; R$ 55,00 e nota 4,1; R$ 60,00 e nota 4,7; R$ 80,00 e nota 4,0. A média dos preços é R$ 44,00 e a média das notas é 4,3.\nQual o percentual de fones com preço abaixo da média e nota acima da média?",
+   "alts": [
+    "3%",
+    "20%",
+    "30%",
+    "50%",
+    "70%"
+   ],
+   "gab": "C",
+   "exp": "Preço < 44 e nota > 4,3: R$ 20 (4,6), R$ 30 (4,4) e R$ 40 (4,8) → 3 de 10 = 30% (C).\nD usa só uma condição (5 fones baratos). B conta preço ACIMA e nota acima (R$ 50 e R$ 60).\nE conta quem cumpre pelo menos uma condição (7); A dá a quantidade, não o percentual.",
+   "fig": "variacoes_fig/2023_azul_157_4.svg"
+  }
+ ],
+ "2023_azul_141": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escola fará o sorteio de um prêmio entre os estudantes do ensino médio. Cada estudante recebe cupons conforme o ano que cursa, e todos os cupons vão para uma única urna. 1º ano: 60 estudantes, com 1 cupom cada; 2º ano: 40 estudantes, com 2 cupons cada; 3º ano: 30 estudantes, com 3 cupons cada. Será sorteado um único cupom.\nQual a probabilidade de o vencedor ser um estudante do 3º ano?",
+   "alts": [
+    "3/13",
+    "1/3",
+    "9/23",
+    "9/14",
+    "3/23"
+   ],
+   "gab": "C",
+   "exp": "Cupons: 60 + 80 + 90 = 230; do 3º ano: 90. P = 90/230 = 9/23 → C.\nA A conta estudantes em vez de cupons (30/130). A B acha que cada ano tem chance igual.\nA D compara o 3º ano com os outros anos (90/140); a E usa 30 cupons (1 por estudante) sobre 230."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Num sorteio entre os alunos de uma escola, cada aluno coloca na urna uma quantidade de cupons que depende do ano: 1º ano: 30 estudantes, com 1 cupom cada; 2º ano: 25 estudantes, com 2 cupons cada; 3º ano: 20 estudantes, com 4 cupons cada. Um único cupom será sorteado.\nA probabilidade de o premiado ser do 3º ano é",
+   "alts": [
+    "4/15",
+    "1/4",
+    "1/3",
+    "5/16",
+    "1/2"
+   ],
+   "gab": "E",
+   "exp": "Total de cupons: 30 + 50 + 80 = 160; do 3º ano: 80. P = 80/160 = 1/2 → E.\nA A conta alunos (20/75). A B usa só '1 dos 4 cupons'. A C supõe chance igual para os três anos.\nA D é a probabilidade do 2º ano (50/160)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o que é sorteado é um CUPOM. A chance de cada ano depende do total de cupons dele, que é (número de estudantes) × (cupons por estudante).\nNum sorteio escolar: 1º ano: 45 estudantes, com 1 cupom cada; 2º ano: 30 estudantes, com 2 cupons cada; 3º ano: 25 estudantes, com 3 cupons cada. Sorteia-se um cupom.\nQual a probabilidade de o vencedor ser do 3º ano?",
+   "alts": [
+    "1/4",
+    "5/12",
+    "1/3",
+    "5/7",
+    "1/2"
+   ],
+   "gab": "B",
+   "exp": "Cupons: 45 + 60 + 75 = 180; do 3º ano: 75. P = 75/180 = 5/12 → B.\nA A conta estudantes (25/100). A E olha só os cupons por aluno (3 de 1 + 2 + 3) e ignora quantos alunos há.\nA C dá chance igual aos anos; a D compara o 3º ano com os outros (75/105)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Num sorteio escolar, os estudantes do 1º ano (40 alunos) recebem 1 cupom cada, os do 2º ano (30 alunos) recebem 2 cupons cada, e cada um dos 20 alunos do 3º ano recebe a mesma quantidade k de cupons. Todos os cupons vão para a mesma urna, e a probabilidade de o cupom sorteado ser de um aluno do 3º ano é 3/8.\nQuantos cupons recebeu cada aluno do 3º ano?",
+   "alts": [
+    "1 cupons",
+    "2 cupons",
+    "3 cupons",
+    "4 cupons",
+    "5 cupons"
+   ],
+   "gab": "C",
+   "exp": "Cupons do 1º e 2º anos: 40 + 60 = 100. Com k cupons: 20k/(100 + 20k) = 3/8 → 160k = 300 + 60k → k = 3 (C).\nConferindo os outros: k = 2 dá 40/140 = 2/7 (B); k = 4 dá 80/180 = 4/9 (D).\nA (1 cupom) dá 20/120 = 1/6; E dá 100/200 = 1/2."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um supermercado sorteia um prêmio entre clientes, conforme o valor gasto: 50 clientes da faixa bronze, com 1 cupom cada; 30 clientes da faixa prata, com 2 cupons cada; 10 clientes da faixa ouro, com 5 cupons cada. Todos os cupons vão para a mesma urna e um único é sorteado.\nQual a probabilidade de o ganhador ser da faixa ouro?",
+   "alts": [
+    "1/9",
+    "5/16",
+    "1/3",
+    "5/11",
+    "5/8"
+   ],
+   "gab": "B",
+   "exp": "Cupons: 50 + 60 + 50 = 160; da faixa ouro: 50. P = 50/160 = 5/16 → B.\nA A conta clientes (10/90). A C dá a mesma chance às três faixas.\nA D compara ouro com as outras faixas (50/110); a E ignora a quantidade de clientes (5 de 1 + 2 + 5)."
+  }
+ ],
+ "2023_azul_150": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um estudo indicou que, ao final da primeira hora após a ingestão de uma quantidade q de certa substância, a concentração C dessa substância no sangue corresponde a aproximadamente 80% da quantidade ingerida.\nNessas condições, a concentração C, ao final da primeira hora, é expressa por",
+   "alts": [
+    "C = 0,2q",
+    "C = 1 − 0,2q",
+    "C = q − 20",
+    "C = 0,8q",
+    "C = 1 − 0,8q"
+   ],
+   "gab": "D",
+   "exp": "80% de q = 0,8 · q → C = 0,8q → D.\nA A usa os 20% que faltam. A C subtrai 20 unidades em vez de 20%.\nA B e a E misturam '1 −' com porcentagem, sem sentido para a grandeza q."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Duas horas depois de tomar uma dose q de um analgésico, a quantidade C do remédio que ainda circula no corpo é de 35% da dose tomada.\nA expressão que relaciona C e q é",
+   "alts": [
+    "C = 0,65q",
+    "C = 35q",
+    "C = q − 35",
+    "C = 0,35q",
+    "C = 1 − 0,35q"
+   ],
+   "gab": "D",
+   "exp": "35% de q = 0,35q → D.\nA A usa a parte já eliminada (65%). A B esquece de dividir 35 por 100.\nA C subtrai 35 unidades; a E aplica '1 −' sem sentido."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o texto informa quanto foi ELIMINADO; a concentração é o que RESTA no sangue.\nAo final da primeira hora após a ingestão de uma quantidade q de álcool, o organismo de uma pessoa já eliminou 15% dessa quantidade, e a concentração C no sangue corresponde ao restante.\nA concentração C é expressa por",
+   "alts": [
+    "C = 0,15q",
+    "C = q − 15",
+    "C = 0,85q",
+    "C = 1 − 0,15q",
+    "C = q − 0,15"
+   ],
+   "gab": "C",
+   "exp": "Resta 100% − 15% = 85% → C = 0,85q → C.\nA A é a armadilha: usa o que foi eliminado. A B tira 15 unidades em vez de 15%.\nA E tira 0,15 unidade; a D mistura '1 −' com q."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Ao final da primeira hora após a ingestão de uma quantidade q de álcool, a concentração C no sangue corresponde a 90% de q. Um exame mediu C e o médico quer descobrir quanto foi ingerido.\nA quantidade ingerida q, em função de C, é",
+   "alts": [
+    "q = 0,9C",
+    "q = 1,1C",
+    "q = C/0,9",
+    "q = C − 0,9",
+    "q = 0,1C"
+   ],
+   "gab": "C",
+   "exp": "C = 0,9q → q = C ÷ 0,9 → C.\nA A multiplica por 0,9 (faz a conta de ida, não a de volta). A B soma 10% a C (1,1C ≠ C/0,9 ≈ 1,111C).\nA D subtrai 0,9; a E usa os 10% eliminados."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma loja dá 12% de desconto em todos os produtos pagos no Pix. Um produto tem preço de etiqueta p.\nO valor P pago no Pix, em função de p, é",
+   "alts": [
+    "P = 0,12p",
+    "P = p − 12",
+    "P = 1,12p",
+    "P = 1 − 0,12p",
+    "P = 0,88p"
+   ],
+   "gab": "E",
+   "exp": "Paga-se 100% − 12% = 88% de p → P = 0,88p → E.\nA A é só o desconto. A B tira 12 reais em vez de 12%.\nA C soma 12% (seria um acréscimo); a D mistura '1 −' com p."
+  }
+ ],
+ "2023_azul_143": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma empresa mantém uma creche para os filhos dos funcionários; as vagas são sorteadas e quem não é sorteado vai para uma lista de espera. No ano passado, a lista tinha 200 nomes e, neste ano, cresceu 50%. Espera-se que, no próximo ano, a lista tenha a mesma quantidade de nomes deste ano, a menos que novas salas sejam abertas. Cada nova sala atende 15 crianças. A meta é que a lista do próximo ano seja 20% menor que a deste ano.\nQual o número mínimo de novas salas?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "16",
+    "20"
+   ],
+   "gab": "C",
+   "exp": "Lista deste ano: 200 × 1,5 = 300. Reduzir 20%: 60 nomes → 60 ÷ 15 = 4 salas (C).\nB calcula 20% da lista do ano passado (40 ÷ 15 ≈ 2,7 → 3); A faz o mesmo e arredonda para baixo.\nD deixa a lista com 20% (240 ÷ 15); E tenta zerar a lista (300 ÷ 15)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A lista de espera da creche de uma fábrica tinha 500 nomes no ano passado e aumentou 20% neste ano. Sem novas salas, a lista do próximo ano terá o mesmo tamanho da deste ano. Cada sala nova atende 20 crianças, e a direção quer que a lista do próximo ano seja 30% menor que a deste ano.\nO número mínimo de salas a construir é",
+   "alts": [
+    "7",
+    "8",
+    "9",
+    "21",
+    "30"
+   ],
+   "gab": "C",
+   "exp": "Lista deste ano: 500 × 1,2 = 600. 30% de 600 = 180 → 180 ÷ 20 = 9 salas (C).\nB usa 30% da lista do ano passado (150 ÷ 20 = 7,5 → 8); A faz o mesmo e arredonda para baixo.\nD deixa só 30% na lista (420 ÷ 20); E tenta zerar a lista (600 ÷ 20)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção a duas armadilhas: os 25% de redução são sobre a lista DESTE ano (já com o aumento), e o número de salas tem de ser inteiro e suficiente, ou seja, arredonde para cima.\nA lista de espera de uma creche tinha 400 nomes no ano passado e cresceu 15% neste ano. Sem novas salas, ela ficará igual no próximo ano. Cada sala nova atende 10 crianças, e a meta é a lista do próximo ano ficar 25% menor que a deste ano.\nO número mínimo de salas novas é",
+   "alts": [
+    "10",
+    "11",
+    "12",
+    "35",
+    "46"
+   ],
+   "gab": "C",
+   "exp": "Lista deste ano: 400 × 1,15 = 460. 25% de 460 = 115 → 115 ÷ 10 = 11,5 → 12 salas (C).\nA usa a lista do ano passado (25% de 400 = 100). B arredonda 11,5 para baixo (sobram 5 nomes acima da meta).\nD deixa a lista com 25% (345 ÷ 10 → 35); E zera a lista (460 ÷ 10)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A lista de espera da creche de uma fábrica tinha 400 nomes no ano passado e cresceu 10% neste ano. Sem novas salas, a lista do próximo ano teria o mesmo tamanho da deste ano. A direção construiu 11 novas salas, cada uma para 10 crianças.\nEm relação à lista deste ano, a lista do próximo ano ficará menor em",
+   "alts": [
+    "11,0%",
+    "25,0%",
+    "27,5%",
+    "33,3%",
+    "75,0%"
+   ],
+   "gab": "B",
+   "exp": "Lista deste ano: 440. Novas vagas: 11 × 10 = 110. Redução: 110 ÷ 440 = 25% (B).\nC divide pela lista do ano passado (110 ÷ 400). E é o que SOBRA da lista (330 ÷ 440).\nA confunde o número de salas com a porcentagem; D divide pela lista nova (110 ÷ 330)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "A fila de espera de um hospital para cirurgias simples tinha 600 pacientes no ano passado e cresceu 10% neste ano. Sem reforço, a fila do próximo ano terá o mesmo tamanho da atual. Cada nova equipe contratada consegue atender 30 pacientes a mais por ano. A meta é a fila do próximo ano ficar 30% menor que a atual.\nQual o número mínimo de novas equipes?",
+   "alts": [
+    "6",
+    "7",
+    "9",
+    "16",
+    "22"
+   ],
+   "gab": "B",
+   "exp": "Fila atual: 600 × 1,1 = 660. 30% de 660 = 198 → 198 ÷ 30 = 6,6 → 7 equipes (B).\nA usa a fila do ano passado (180 ÷ 30). C soma também o crescimento de 60 (258 ÷ 30 → 9).\nD deixa a fila com só 30% (462 ÷ 30 → 16); E tenta zerar a fila (660 ÷ 30)."
+  }
+ ],
+ "2023_azul_171": [
+  {
+   "tipo": "numeros",
+   "ctx": "O calendário maia tinha duas contagens de anos: o ano Tzolkim, de 260 dias, e o ano Haab, de 365 dias. Uma família governou certa comunidade por 10 ciclos, sendo cada ciclo formado por 52 anos Haab.\nPor quantos anos Tzolkim essa família governou?",
+   "alts": [
+    "73",
+    "370",
+    "520",
+    "730",
+    "189.800"
+   ],
+   "gab": "D",
+   "exp": "10 × 52 = 520 anos Haab = 520 × 365 = 189.800 dias. 189.800 ÷ 260 = 730 anos Tzolkim (D).\nC para nos anos Haab. B inverte a razão (520 × 260 ÷ 365).\nA esquece os 10 ciclos (só 52 anos Haab); E para nos dias."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "O calendário maia tinha duas contagens de anos: o ano Tzolkim, de 260 dias, e o ano Haab, de 365 dias. Um governante maia ficou no poder por 5 ciclos de 52 anos Haab.\nEsse período corresponde a quantos anos Tzolkim?",
+   "alts": [
+    "73",
+    "185",
+    "260",
+    "365",
+    "94.900"
+   ],
+   "gab": "D",
+   "exp": "5 × 52 = 260 anos Haab = 260 × 365 = 94.900 dias; 94.900 ÷ 260 = 365 anos Tzolkim (D).\nC para nos anos Haab. B inverte a razão (260 × 260 ÷ 365 ≈ 185).\nA considera só um ciclo; E para na contagem de dias."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "O calendário maia tinha duas contagens de anos: o ano Tzolkim, de 260 dias, e o ano Haab, de 365 dias. Atenção: o ano Tzolkim é MAIS CURTO que o Haab; por isso, o mesmo período tem MAIS anos Tzolkim do que anos Haab.\nUma dinastia governou durante 15 ciclos de 52 anos Haab.\nQuantos anos Tzolkim durou esse governo?",
+   "alts": [
+    "52",
+    "556",
+    "780",
+    "1.095",
+    "284.700"
+   ],
+   "gab": "D",
+   "exp": "15 × 52 = 780 anos Haab; 780 × 365 ÷ 260 = 1.095 anos Tzolkim (D).\nB inverte a razão e dá MENOS anos (780 × 260 ÷ 365 ≈ 556), a armadilha. C para nos anos Haab.\nA é o tamanho de um ciclo; E para nos dias (780 × 365)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O calendário maia tinha duas contagens de anos: o ano Tzolkim, de 260 dias, e o ano Haab, de 365 dias. Um historiador sabe que certa família governou por 2.190 anos Tzolkim e que os maias agrupavam o tempo em ciclos de 52 anos Haab.\nQuantos ciclos durou esse governo?",
+   "alts": [
+    "15",
+    "30",
+    "42",
+    "59",
+    "1.560"
+   ],
+   "gab": "B",
+   "exp": "2.190 × 260 = 569.400 dias; ÷ 365 = 1.560 anos Haab; ÷ 52 = 30 ciclos (B).\nC divide os anos Tzolkim direto por 52 (≈ 42). D inverte a razão dos calendários (≈ 59).\nE para nos anos Haab; A divide por 104 (dois calendários)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma fábrica funcionou durante 12 temporadas, cada uma com 30 semanas de 6 dias de trabalho. Agora, um relatório precisa informar esse período em semanas de 5 dias de trabalho.\nQuantas semanas de 5 dias correspondem a esse período?",
+   "alts": [
+    "72",
+    "300",
+    "360",
+    "432",
+    "2.160"
+   ],
+   "gab": "D",
+   "exp": "12 × 30 = 360 semanas de 6 dias = 2.160 dias; 2.160 ÷ 5 = 432 semanas de 5 dias (D).\nC para nas semanas de 6 dias. B inverte a razão (360 × 5 ÷ 6).\nE para nos dias; A esquece as 30 semanas (12 × 6)."
+  }
+ ],
+ "2019_azul_146": [
+  {
+   "tipo": "numeros",
+   "ctx": "A prefeitura de uma cidade emite alertas com base na previsão do tempo:\n• alerta cinza: temperatura inferior a 10 °C e umidade relativa do ar inferior a 40%;\n• alerta laranja: temperatura entre 35 °C e 40 °C e umidade abaixo de 30%;\n• alerta vermelho: temperatura superior a 40 °C e umidade inferior a 25%.\nA previsão para os dias em que houve alerta foi: dia 3: 8 °C e 35% de umidade; dia 9: 37 °C e 32% de umidade; dia 14: 42 °C e 20% de umidade. Os alertas emitidos foram: dia 3, alerta cinza; dia 9, alerta laranja; dia 14, alerta vermelho.\nEm qual(is) dia(s) o alerta foi emitido corretamente?",
+   "alts": [
+    "3.",
+    "9.",
+    "3 e 9.",
+    "3 e 14.",
+    "3, 9 e 14."
+   ],
+   "gab": "D",
+   "exp": "Dia 3: 8 < 10 e 35 < 40 → cinza certo. Dia 9: 37 °C está na faixa, mas 32% não é abaixo de 30% → laranja errado. Dia 14: 42 > 40 e 20 < 25 → vermelho certo. Resposta: 3 e 14 → D.\nA E aceita o dia 9 olhando só a temperatura; a C troca o dia 14 pelo 9."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A prefeitura de uma cidade emite alertas com base na previsão do tempo:\n• alerta cinza: temperatura inferior a 10 °C e umidade relativa do ar inferior a 40%;\n• alerta laranja: temperatura entre 35 °C e 40 °C e umidade abaixo de 30%;\n• alerta vermelho: temperatura superior a 40 °C e umidade inferior a 25%.\nA previsão para os dias em que houve alerta foi: dia 2: 9 °C e 45% de umidade; dia 7: 38 °C e 25% de umidade; dia 11: 41 °C e 22% de umidade. Os alertas emitidos foram: dia 2, alerta cinza; dia 7, alerta laranja; dia 11, alerta vermelho.\nOs alertas emitidos corretamente foram os dos dias",
+   "alts": [
+    "7 e 11.",
+    "2 e 7.",
+    "11.",
+    "2, 7 e 11.",
+    "2 e 11."
+   ],
+   "gab": "A",
+   "exp": "Dia 2: 9 °C serve, mas 45% não é inferior a 40% → cinza errado. Dia 7: 38 °C e 25% → laranja certo. Dia 11: 41 °C e 22% → vermelho certo. Resposta: 7 e 11 → A.\nA D aceita o dia 2 olhando só a temperatura; a B e a E trocam um dos dias certos pelo dia 2."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "A prefeitura de uma cidade emite alertas com base na previsão do tempo:\n• alerta cinza: temperatura inferior a 10 °C e umidade relativa do ar inferior a 40%;\n• alerta laranja: temperatura entre 35 °C e 40 °C e umidade abaixo de 30%;\n• alerta vermelho: temperatura superior a 40 °C e umidade inferior a 25%.\nAtenção: cada alerta exige as DUAS condições ao mesmo tempo (temperatura E umidade).\nA previsão para os dias em que houve alerta foi: dia 1: 6 °C e 50% de umidade; dia 5: 36 °C e 28% de umidade; dia 10: 43 °C e 27% de umidade. Os alertas emitidos foram: dia 1, alerta cinza; dia 5, alerta laranja; dia 10, alerta vermelho.\nEm qual(is) dia(s) o alerta foi emitido corretamente?",
+   "alts": [
+    "1 e 5.",
+    "5 e 10.",
+    "1, 5 e 10.",
+    "10.",
+    "5."
+   ],
+   "gab": "E",
+   "exp": "Dia 1: 6 °C serve, mas 50% de umidade não → errado. Dia 5: 36 °C e 28% → laranja certo. Dia 10: 43 °C serve, mas 27% não é inferior a 25% → errado. Só o dia 5 → E.\nA C olha só a temperatura nos três dias; a A e a B aceitam um dos dias em que só uma condição vale."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A prefeitura de uma cidade emite alertas com base na previsão do tempo:\n• alerta cinza: temperatura inferior a 10 °C e umidade relativa do ar inferior a 40%;\n• alerta laranja: temperatura entre 35 °C e 40 °C e umidade abaixo de 30%;\n• alerta vermelho: temperatura superior a 40 °C e umidade inferior a 25%.\nNo dia 8 de certo mês, a prefeitura emitiu, corretamente, um alerta laranja.\nQual pode ter sido a previsão do tempo para esse dia?",
+   "alts": [
+    "37 °C e 32%",
+    "42 °C e 28%",
+    "8 °C e 28%",
+    "37 °C e 28%",
+    "33 °C e 20%"
+   ],
+   "gab": "D",
+   "exp": "Laranja exige temperatura de 35 °C a 40 °C E umidade abaixo de 30%: só 37 °C e 28% → D.\nA A tem a temperatura certa, mas umidade de 32%. A B (42 °C) seria caso de temperatura acima de 40 °C.\nA C tem a umidade certa, mas a temperatura de alerta cinza; a E tem temperatura abaixo de 35 °C."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma academia ao ar livre hasteia bandeiras conforme a previsão:\n• verde: índice UV abaixo de 3 e temperatura abaixo de 25 °C;\n• amarela: índice UV entre 6 e 8 e temperatura entre 28 °C e 32 °C;\n• vermelha: índice UV acima de 8 e temperatura acima de 32 °C.\nPrevisões: dia 2, UV 2 e 24 °C; dia 6, UV 7 e 34 °C; dia 9, UV 10 e 35 °C. Bandeiras hasteadas: dia 2, verde; dia 6, amarela; dia 9, vermelha.\nEm qual(is) dia(s) a bandeira foi hasteada corretamente?",
+   "alts": [
+    "2.",
+    "6.",
+    "2 e 6.",
+    "2, 6 e 9.",
+    "2 e 9."
+   ],
+   "gab": "E",
+   "exp": "Dia 2: UV 2 < 3 e 24 < 25 → verde certo. Dia 6: UV 7 serve, mas 34 °C passa de 32 °C → amarela errada. Dia 9: UV 10 > 8 e 35 > 32 → vermelha certa. Resposta: 2 e 9 → E.\nA D aceita o dia 6 olhando só o UV; a C troca o dia 9 pelo 6."
+  }
+ ],
+ "2023_azul_167": [
+  {
+   "tipo": "numeros",
+   "ctx": "A diretora de uma escola compra, a cada bimestre, folhas de papel em quantidade proporcional ao número de alunos. No bimestre passado, comprou 8.000 folhas para 1.600 alunos. Agora, a escola tem 1.540 alunos. As folhas são vendidas em pacotes de 100 unidades, a R$ 5,00 o pacote, e a diretora só pode gastar R$ 350,00.\nO desconto necessário no preço da compra, em porcentagem, pertence ao intervalo",
+   "alts": [
+    "(12,0 ; 13,0).",
+    "(9,0 ; 9,5).",
+    "(3,5 ; 4,0).",
+    "(34,5 ; 35,5).",
+    "(9,8 ; 10,2)."
+   ],
+   "gab": "B",
+   "exp": "5 folhas por aluno → 1.540 × 5 = 7.700 folhas = 77 pacotes = R$ 385,00. Desconto: 35 ÷ 385 ≈ 9,1% → B.\nA A usa as 8.000 folhas antigas (50 ÷ 400 = 12,5%). A E divide pelo valor disponível (35 ÷ 350 = 10%).\nA D trata os R$ 35,00 como porcentagem; a C é a queda no número de alunos (3,75%)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escola compra papel em quantidade proporcional ao número de alunos. No bimestre passado foram 4.500 folhas para 900 alunos; neste bimestre, há 960 alunos. O fornecedor vende pacotes de 100 folhas a R$ 4,50 cada, e a verba disponível é de R$ 200,00.\nO desconto necessário, em porcentagem, está no intervalo",
+   "alts": [
+    "(1,0 ; 1,5).",
+    "(6,5 ; 6,9).",
+    "(7,0 ; 7,5).",
+    "(7,8 ; 8,2).",
+    "(15,5 ; 16,5)."
+   ],
+   "gab": "C",
+   "exp": "960 × 5 = 4.800 folhas = 48 pacotes = R$ 216,00. Desconto: 16 ÷ 216 ≈ 7,4% → C.\nA D divide pela verba (16 ÷ 200 = 8%). A A usa as folhas antigas (R$ 202,50 → 1,2%).\nA E trata os R$ 16,00 como porcentagem; a B é o aumento no número de alunos (≈ 6,7%)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção a duas armadilhas: (1) o papel só é vendido em pacotes inteiros, então arredonde o número de pacotes para cima; (2) o desconto é calculado sobre o preço cheio da compra, não sobre a verba disponível.\nUma escola usou 3.000 folhas para 600 alunos no bimestre passado e agora tem 570 alunos (consumo proporcional). Pacotes de 100 folhas custam R$ 6,00, e a verba é de R$ 150,00.\nO desconto necessário, em porcentagem, pertence ao intervalo",
+   "alts": [
+    "(12,0 ; 12,5).",
+    "(13,5 ; 14,0).",
+    "(15,8 ; 16,2).",
+    "(16,5 ; 17,0).",
+    "(23,5 ; 24,5)."
+   ],
+   "gab": "B",
+   "exp": "570 × 5 = 2.850 folhas → 28,5 → 29 pacotes = R$ 174,00. Desconto: 24 ÷ 174 ≈ 13,8% → B.\nA A não arredonda os pacotes (R$ 171,00 → 12,3%). A C divide pela verba (24 ÷ 150 = 16%).\nA D usa as 3.000 folhas antigas (30 ÷ 180 ≈ 16,7%); a E trata R$ 24,00 como porcentagem."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma escola usou 6.000 folhas para 1.200 alunos no bimestre passado e agora tem 1.150 alunos; o consumo de papel é proporcional ao número de alunos. As folhas só são vendidas em pacotes de 100, a R$ 4,00 o pacote. O fornecedor deu 5% de desconto sobre o preço da compra, e com isso a diretora gastou exatamente toda a verba que tinha.\nQual era a verba da diretora?",
+   "alts": [
+    "R$ 218,50",
+    "R$ 220,40",
+    "R$ 227,00",
+    "R$ 228,00",
+    "R$ 243,60"
+   ],
+   "gab": "B",
+   "exp": "1.150 × 5 = 5.750 folhas → 58 pacotes = R$ 232,00. Com 5% de desconto: 232 × 0,95 = R$ 220,40 (B).\nA não arredonda os pacotes (230 × 0,95). D usa as 6.000 folhas antigas (240 × 0,95).\nE soma 5% em vez de descontar; C desconta R$ 5,00 em vez de 5%."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um restaurante compra ovos em quantidade proporcional ao número de clientes. No mês passado foram 3.000 ovos para 600 clientes; neste mês, a previsão é de 640 clientes. Os ovos são vendidos em bandejas de 30 unidades, a R$ 15,00 a bandeja, e o restaurante só pode gastar R$ 1.480,00.\nO desconto necessário no valor da compra, em porcentagem, pertence ao intervalo",
+   "alts": [
+    "(1,0 ; 1,5).",
+    "(7,3 ; 7,6).",
+    "(7,6 ; 8,0).",
+    "(8,3 ; 8,6).",
+    "(124,0 ; 126,0)."
+   ],
+   "gab": "C",
+   "exp": "640 × 5 = 3.200 ovos → 106,7 → 107 bandejas = R$ 1.605,00. Desconto: 125 ÷ 1.605 ≈ 7,8% → C.\nA B não arredonda as bandejas (R$ 1.600,00 → 7,5%). A D divide pela verba (125 ÷ 1.480 ≈ 8,4%).\nA A usa os 3.000 ovos do mês passado (≈ 1,3%); a E trata R$ 125,00 como porcentagem."
+  }
+ ],
+ "2023_azul_147": [
+  {
+   "tipo": "numeros",
+   "ctx": "A recomendação é consumir 1 grama de carboidrato para cada minuto de caminhada. Um casal fará 40 minutos de caminhada por dia, durante 25 dias seguidos, e vai obter esse carboidrato só de pão de fôrma integral. Cada pacote tem 20 fatias, e cada fatia tem 12 g de carboidrato.\nQual é o número mínimo de pacotes para o período?",
+   "alts": [
+    "1",
+    "4",
+    "5",
+    "8",
+    "9"
+   ],
+   "gab": "E",
+   "exp": "Por dia: 2 × 40 = 80 g; em 25 dias: 2.000 g. Pacote: 20 × 12 = 240 g. 2.000 ÷ 240 ≈ 8,3 → 9 pacotes (E).\nC esquece que são duas pessoas (1.000 ÷ 240 → 5); B faz o mesmo e arredonda para baixo.\nD arredonda 8,3 para baixo (faltaria pão); A calcula só um dia."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma família de 3 pessoas fará 20 minutos de caminhada por dia, durante 30 dias, consumindo antes 1 g de carboidrato por minuto de caminhada, apenas de pão integral. Cada pacote de pão tem 16 fatias de 15 g de carboidrato cada.\nO número mínimo de pacotes necessários é",
+   "alts": [
+    "2",
+    "3",
+    "5",
+    "7",
+    "8"
+   ],
+   "gab": "E",
+   "exp": "Por dia: 3 × 20 = 60 g; 30 dias: 1.800 g. Pacote: 16 × 15 = 240 g. 1.800 ÷ 240 = 7,5 → 8 pacotes (E).\nB calcula para uma pessoa só (600 ÷ 240 → 3); A faz o mesmo e arredonda para baixo.\nD arredonda 7,5 para baixo; C conta só duas pessoas (1.200 ÷ 240)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: são DUAS pessoas, e pacote não se compra pela metade. Para garantir o suprimento, arredonde o número de pacotes para cima.\nUm casal caminha 45 minutos por dia, durante 20 dias, e consome 1 g de carboidrato por minuto de caminhada, só de pão integral. Cada pacote tem 20 fatias, com 14 g de carboidrato cada.\nQuantos pacotes, no mínimo, o casal deve comprar?",
+   "alts": [
+    "3",
+    "4",
+    "6",
+    "7",
+    "129"
+   ],
+   "gab": "D",
+   "exp": "Total: 2 × 45 × 20 = 1.800 g. Pacote: 20 × 14 = 280 g. 1.800 ÷ 280 ≈ 6,4 → 7 pacotes (D).\nC arredonda para baixo (6 pacotes dão só 1.680 g). B conta uma pessoa só (900 ÷ 280 → 4); A faz isso e arredonda para baixo.\nE é o número de FATIAS (1.800 ÷ 14 ≈ 129), não de pacotes."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A recomendação é consumir 1 g de carboidrato para cada minuto de caminhada. Um casal comprou 6 pacotes de pão integral, cada um com 18 fatias de 15 g de carboidrato, e quer que eles durem exatamente 30 dias, com os dois caminhando o mesmo tempo por dia e obtendo o carboidrato só desse pão.\nQuantos minutos, no máximo, cada um pode caminhar por dia?",
+   "alts": [
+    "1,8 min",
+    "27 min",
+    "30 min",
+    "54 min",
+    "810 min"
+   ],
+   "gab": "B",
+   "exp": "Total: 6 × 18 × 15 = 1.620 g. Por dia: 1.620 ÷ 30 = 54 g; por pessoa: 54 ÷ 2 = 27 min (B).\nD esquece de dividir pelo casal. C supõe que cada pacote dá para um dia inteiro de 30 min.\nA conta fatias por pessoa por dia (108 ÷ 30 ÷ 2); E esquece os 30 dias (1.620 ÷ 2)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma pessoa tem 2 cachorros, e cada um come 300 g de ração por dia. Ela quer garantir ração para 30 dias, comprando sacos de 4 kg.\nO número mínimo de sacos que ela deve comprar é",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "18"
+   ],
+   "gab": "D",
+   "exp": "Por dia: 2 × 300 = 600 g; em 30 dias: 18.000 g = 18 kg. 18 ÷ 4 = 4,5 → 5 sacos (D).\nC arredonda para baixo (faltaria ração). B calcula para um cachorro só (9 ÷ 4 → 3); A faz isso e arredonda para baixo.\nE responde em quilograma, não em sacos."
+  }
+ ],
+ "2023_azul_173": [
+  {
+   "tipo": "numeros",
+   "ctx": "A taxa de sudorese de um atleta é calculada pela razão entre a quantidade de suor produzida, em mililitro (mL) por hora (h), e a massa do atleta, em quilograma (kg).\nA unidade de medida da taxa de sudorese é",
+   "alts": [
+    "(h·kg)/mL",
+    "(h·mL)/kg",
+    "h/(mL·kg)",
+    "mL/(h·kg)",
+    "(mL·kg)/h"
+   ],
+   "gab": "D",
+   "exp": "(mL/h) ÷ kg = mL/(h·kg): o kg vai para o denominador, junto com a hora → D.\nA A inverte a razão inteira. A B e a C trocam mL e h de lugar.\nA E multiplica pela massa em vez de dividir."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em uma fazenda, a produtividade da colheita é medida pela razão entre a massa colhida, em quilograma (kg) por hora (h), e o número de trabalhadores da equipe.\nA unidade de medida dessa produtividade é",
+   "alts": [
+    "(h·kg)/trabalhador",
+    "kg/(h·trabalhador)",
+    "(kg·trabalhador)/h",
+    "h/(kg·trabalhador)",
+    "(h·trabalhador)/kg"
+   ],
+   "gab": "B",
+   "exp": "(kg/h) ÷ trabalhador = kg/(h·trabalhador) → B.\nA C multiplica pelo número de trabalhadores em vez de dividir.\nA A coloca a hora no numerador; a D e a E invertem a razão."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: dividir uma razão por outra grandeza manda essa grandeza para o DENOMINADOR: (A/B) ÷ C = A/(B·C).\nPara comparar aparelhos de ar-condicionado, usa-se a razão entre o consumo de energia, em watt-hora (Wh) por dia, e a área do ambiente, em metro quadrado (m²).\nA unidade dessa razão é",
+   "alts": [
+    "(Wh·m²)/dia",
+    "(dia·Wh)/m²",
+    "dia/(Wh·m²)",
+    "(dia·m²)/Wh",
+    "Wh/(dia·m²)"
+   ],
+   "gab": "E",
+   "exp": "(Wh/dia) ÷ m² = Wh/(dia·m²) → E.\nA A é a armadilha: multiplica pela área em vez de dividir.\nA B põe o dia no numerador; a C e a D invertem a razão."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Entre maratonistas, a economia de corrida (EC) é a razão entre o consumo de oxigênio do atleta e a sua massa, em quilograma (kg). A unidade de EC é mL/(min·kg).\nQual é a unidade de medida do consumo de oxigênio?",
+   "alts": [
+    "mL/(min·kg²)",
+    "(mL·kg)/min",
+    "mL/min",
+    "min/mL",
+    "mL/(min·kg)"
+   ],
+   "gab": "C",
+   "exp": "Consumo = EC × massa = mL/(min·kg) × kg = mL/min → C.\nA A divide pela massa de novo (kg²). A B deixa o kg no numerador.\nA D inverte a resposta; a E apenas repete a unidade de EC."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Para comparar pacotes de viagem, uma agência usa a razão entre o gasto do grupo, em real (R$) por dia, e o número de pessoas do grupo.\nA unidade de medida dessa razão é",
+   "alts": [
+    "R$/(dia·pessoa)",
+    "(dia·R$)/pessoa",
+    "(R$·pessoa)/dia",
+    "dia/(R$·pessoa)",
+    "(dia·pessoa)/R$"
+   ],
+   "gab": "A",
+   "exp": "(R$/dia) ÷ pessoa = R$/(dia·pessoa) → A.\nA C multiplica pelo número de pessoas em vez de dividir.\nA B põe o dia no numerador; a D e a E invertem a razão."
+  }
+ ],
+ "2022_azul_175": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um jornal informou que um prêmio de loteria acumulou R$ 2,4 milhões. Um estudante escreveu corretamente esse valor, com todos os seus algarismos.\nO número escrito pelo estudante foi",
+   "alts": [
+    "240.000,00",
+    "2.400.000,00",
+    "24.000.000,00",
+    "2.400.000.000,00",
+    "24.000,00"
+   ],
+   "gab": "B",
+   "exp": "1 milhão = 1.000.000. 2,4 × 1.000.000 = 2.400.000,00 → B.\nA A e a E têm zeros a menos; a C tem um zero a mais.\nA D confunde milhão com bilhão."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma reportagem afirmou que uma empresa faturou R$ 3,07 bilhões em um ano. Escrito com todos os algarismos, esse valor é",
+   "alts": [
+    "307.000.000,00",
+    "3.700.000.000,00",
+    "30.700.000.000,00",
+    "3.070.000.000,00",
+    "3.007.000.000,00"
+   ],
+   "gab": "D",
+   "exp": "1 bilhão = 1.000.000.000. 3,07 × 1.000.000.000 = 3.070.000.000,00 → D.\nA B lê 3,07 como 3,7 (some o zero depois da vírgula); a E lê como 3,007.\nA A tem um zero a menos e a C, um a mais."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: as casas depois da vírgula já ocupam lugares do número. '4,25 bilhões' não é 425 seguido de nove zeros.\nUm filme arrecadou R$ 4,25 bilhões nas bilheterias. Com todos os algarismos, essa quantia é",
+   "alts": [
+    "4.250.000,00",
+    "4.250.000.000,00",
+    "425.000.000.000,00",
+    "42.500.000.000,00",
+    "425.000.000,00"
+   ],
+   "gab": "B",
+   "exp": "4,25 × 1.000.000.000 = 4.250.000.000,00 → B.\nA C é a armadilha: escreve 425 e acrescenta os nove zeros do bilhão (100 vezes mais).\nA A usa milhão; a D tem um zero a mais e a E, um a menos."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um portal de notícias publicou que um aplicativo recebeu um investimento de R$ 2.750.000.000,00. Para o título da matéria, o editor quer escrever esse valor de forma abreviada.\nA forma abreviada correta é",
+   "alts": [
+    "R$ 2,75 milhões",
+    "R$ 27,5 milhões",
+    "R$ 275 milhões",
+    "R$ 2,75 bilhões",
+    "R$ 27,5 bilhões"
+   ],
+   "gab": "D",
+   "exp": "2.750.000.000 tem 10 algarismos antes da vírgula: são 2,75 × 1.000.000.000 → R$ 2,75 bilhões → D.\nA A, a B e a C confundem a casa do bilhão com a do milhão.\nA E desloca a vírgula uma casa (27,5 bilhões = 27.500.000.000)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Estima-se que a população mundial tenha chegado a 8,1 bilhões de pessoas. Escrito com todos os algarismos, esse número é",
+   "alts": [
+    "810.000.000",
+    "8.100.000",
+    "8.100.000.000",
+    "81.000.000.000",
+    "8.010.000.000"
+   ],
+   "gab": "C",
+   "exp": "8,1 × 1.000.000.000 = 8.100.000.000 → C.\nA A tem um zero a menos e a D, um a mais.\nA B usa milhão em vez de bilhão; a E lê 8,1 como 8,01."
+  }
+ ],
+ "2019_azul_144": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um professor aplicou, nos cinco dias úteis de uma semana, um teste de quatro questões a cinco alunos. Os resultados formam uma matriz 5 × 5: as linhas 1 a 5 são os alunos Ana, Bruno, Carlos, Denis e Érica, e as colunas 1 a 5 são os dias, de segunda a sexta-feira. Cada elemento é o número de acertos daquele aluno naquele dia. Matriz, linha por linha: linha 1: 2 1 4 1 2; linha 2: 1 3 3 2 3; linha 3: 3 2 3 1 4; linha 4: 2 1 4 3 1; linha 5: 4 2 3 4 4.\nO teste com maior quantidade de acertos foi o aplicado na",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "C",
+   "exp": "Some cada COLUNA (um dia): segunda 12, terça 9, quarta 17, quinta 11, sexta 14 → quarta-feira (C).\nA E sai de quem soma as linhas: a linha 5 (Érica, 17 acertos) tem a maior soma, e o 5 é confundido com sexta.",
+   "fig": "variacoes_fig/2019_azul_144_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um professor aplicou, nos cinco dias úteis de uma semana, um teste de quatro questões a cinco alunos. Os resultados formam uma matriz 5 × 5: as linhas 1 a 5 são os alunos Ana, Bruno, Carlos, Denis e Érica, e as colunas 1 a 5 são os dias, de segunda a sexta-feira. Cada elemento é o número de acertos daquele aluno naquele dia. Matriz, linha por linha: linha 1: 3 2 1 2 4; linha 2: 2 3 2 1 3; linha 3: 4 4 4 3 2; linha 4: 1 2 2 2 4; linha 5: 2 1 3 1 4.\nEm qual dia o teste teve o maior número total de acertos?",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "E",
+   "exp": "Somas das colunas: segunda 12, terça 12, quarta 12, quinta 9, sexta 17 → sexta-feira (E).\nA C sai de quem soma as linhas: a linha 3 (Carlos, 17 acertos) é a maior, e o 3 vira 'quarta'.",
+   "fig": "variacoes_fig/2019_azul_144_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: cada LINHA é um aluno e cada COLUNA é um dia. Para saber o dia com mais acertos, some as colunas, não as linhas.\nUm professor aplicou, nos cinco dias úteis de uma semana, um teste de quatro questões a cinco alunos. Os resultados formam uma matriz 5 × 5: as linhas 1 a 5 são os alunos Ana, Bruno, Carlos, Denis e Érica, e as colunas 1 a 5 são os dias, de segunda a sexta-feira. Cada elemento é o número de acertos daquele aluno naquele dia. Matriz, linha por linha: linha 1: 4 4 3 4 2; linha 2: 1 2 1 3 2; linha 3: 2 1 2 4 1; linha 4: 1 2 3 4 1; linha 5: 2 1 1 3 2.\nO teste que teve a maior quantidade de acertos foi o de",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "D",
+   "exp": "Somas das colunas: segunda 10, terça 10, quarta 10, quinta 18, sexta 8 → quinta-feira (D).\nA A é a armadilha: a linha 1 (Ana, 17 acertos) tem a maior soma, e o 1 é lido como 'segunda'.",
+   "fig": "variacoes_fig/2019_azul_144_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um professor aplicou, nos cinco dias úteis de uma semana, um teste de quatro questões a cinco alunos. Os resultados formam uma matriz 5 × 5: as linhas 1 a 5 são os alunos Ana, Bruno, Carlos, Denis e Érica, e as colunas 1 a 5 são os dias, de segunda a sexta-feira. Cada elemento é o número de acertos daquele aluno naquele dia. Matriz, linha por linha: linha 1: 3 2 0 1 2; linha 2: 3 2 4 1 2; linha 3: 2 2 2 3 2; linha 4: 3 2 4 1 0; linha 5: 0 2 0 4 4.\nQual aluno teve a maior quantidade total de acertos na semana?",
+   "alts": [
+    "Ana.",
+    "Bruno.",
+    "Carlos.",
+    "Denis.",
+    "Érica."
+   ],
+   "gab": "B",
+   "exp": "Agora se somam as LINHAS: Ana 8, Bruno 12, Carlos 11, Denis 10, Érica 10 → Bruno (B).\nA A sai de quem soma as colunas: a coluna 1 (segunda, 11) é a maior, e o 1 vira 'Ana'.\nA C (Carlos, 11) é a segunda maior soma, de quem soma rápido demais.",
+   "fig": "variacoes_fig/2019_azul_144_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma loja registrou numa matriz 5 × 5 as vendas (em dezenas de unidades) de cinco vendedores em cinco meses: as linhas 1 a 5 são os vendedores e as colunas 1 a 5 são os meses de janeiro a maio. Matriz, linha por linha: linha 1: 5 8 6 7 4; linha 2: 6 9 5 6 7; linha 3: 4 8 7 5 6; linha 4: 7 9 6 4 5; linha 5: 4 7 5 6 12.\nEm qual mês a loja vendeu mais?",
+   "alts": [
+    "Janeiro.",
+    "Fevereiro.",
+    "Março.",
+    "Abril.",
+    "Maio."
+   ],
+   "gab": "B",
+   "exp": "Somas das colunas: janeiro 26, fevereiro 41, março 29, abril 28, maio 34 → fevereiro (B).\nQuem soma as linhas acha o melhor vendedor (linha 5, 34) e marca o mês de mesmo número (maio).",
+   "fig": "variacoes_fig/2019_azul_144_4.svg"
+  }
+ ],
+ "2019_azul_140": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma bactéria tem comprimento de 0,0000052 m.\nEm notação científica, esse comprimento, em metro, é",
+   "alts": [
+    "5,2 × 10⁻²",
+    "5,2 × 10⁻³",
+    "5,2 × 10⁻⁴",
+    "5,2 × 10⁻⁵",
+    "5,2 × 10⁻⁶"
+   ],
+   "gab": "E",
+   "exp": "Andar a vírgula 6 casas para a direita leva 0,0000052 a 5,2; então 5,2 × 10⁻⁶ → E.\nA D conta só os 5 zeros depois da vírgula e esquece a casa do 5.\nA A, a B e a C erram a contagem por duas casas ou mais."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A espessura de uma folha de papel fino é de 0,00036 m.\nEm notação científica, essa espessura, em metro, é",
+   "alts": [
+    "3,6 × 10⁻⁴",
+    "3,6 × 10⁻⁵",
+    "3,6 × 10⁻⁶",
+    "3,6 × 10⁻⁷",
+    "3,6 × 10⁻⁸"
+   ],
+   "gab": "A",
+   "exp": "0,00036 → 3,6 andando a vírgula 4 casas para a direita: 3,6 × 10⁻⁴ → A.\nA B anda uma casa a mais (conta também o 3 como zero).\nA C, a D e a E erram por duas casas ou mais."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o expoente é o número de casas que a vírgula anda até ficar logo DEPOIS do primeiro algarismo diferente de zero, e não só a quantidade de zeros depois da vírgula.\nUm grão de pólen mede 0,0000078 m.\nEm notação científica, essa medida, em metro, é",
+   "alts": [
+    "7,8 × 10⁻³",
+    "7,8 × 10⁻⁴",
+    "7,8 × 10⁻⁵",
+    "7,8 × 10⁻⁶",
+    "7,8 × 10⁻⁷"
+   ],
+   "gab": "D",
+   "exp": "A vírgula anda 6 casas: 0,0000078 = 7,8 × 10⁻⁶ → D.\nA C é a armadilha: conta só os 5 zeros depois da vírgula.\nA E anda uma casa a mais; a A e a B erram por duas casas ou mais."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um vírus tem diâmetro de 2,5 × 10⁻⁵ mm.\nEscrito na forma decimal, esse diâmetro, em milímetro, é",
+   "alts": [
+    "0,00025",
+    "0,000025",
+    "0,0000025",
+    "0,00000025",
+    "0,000000025"
+   ],
+   "gab": "B",
+   "exp": "10⁻⁵ manda a vírgula 5 casas para a esquerda: 2,5 → 0,000025 (4 zeros depois da vírgula, e o 2 na 5ª casa) → B.\nA C é a armadilha inversa: escreve 5 zeros depois da vírgula (aí seriam 6 casas).\nA A anda só 4 casas; a D e a E andam casas a mais."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma balança de laboratório registrou a massa de um grão de areia: 0,0042 g.\nEm notação científica, essa massa, em grama, é",
+   "alts": [
+    "4,2 × 10⁻³",
+    "4,2 × 10⁻⁴",
+    "4,2 × 10⁻⁵",
+    "4,2 × 10⁻⁶",
+    "4,2 × 10⁻⁷"
+   ],
+   "gab": "A",
+   "exp": "0,0042 → 4,2 andando a vírgula 3 casas: 4,2 × 10⁻³ → A.\nA B anda uma casa a mais.\nA C, a D e a E erram por duas casas ou mais."
+  }
+ ],
+ "2022_azul_179": [
+  {
+   "tipo": "numeros",
+   "ctx": "A esperança de vida ao nascer em um país foi de 70,40 anos em 2011, 70,70 anos em 2012 e 71,00 anos em 2013. Observe que o valor de 2012 é exatamente a média dos valores de 2011 e 2013. Suponha que o mesmo aconteça com 2013 em relação a 2012 e 2014.\nNesse caso, a esperança de vida em 2014, em anos, terá sido",
+   "alts": [
+    "70,85",
+    "71,00",
+    "71,15",
+    "71,30",
+    "71,60"
+   ],
+   "gab": "D",
+   "exp": "2013 é a média de 2012 e 2014: (70,70 + x) ÷ 2 = 71,00 → x = 142,00 − 70,70 = 71,30 (D).\nB repete o valor de 2013. A faz a média de 2012 e 2013.\nE usa 2011 no lugar de 2012 (142,00 − 70,40); C soma só meio passo (0,15).",
+   "fig": "variacoes_fig/2022_azul_179_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em uma cidade, a esperança de vida ao nascer foi de 68,52 anos em 2011, 68,90 anos em 2012 e 69,28 anos em 2013; o valor de 2012 é a média dos de 2011 e 2013. Suponha que o valor de 2013 também seja a média dos valores de 2012 e 2014.\nA esperança de vida em 2014 terá sido, em anos,",
+   "alts": [
+    "69,09",
+    "69,28",
+    "69,47",
+    "69,66",
+    "70,04"
+   ],
+   "gab": "D",
+   "exp": "(68,90 + x) ÷ 2 = 69,28 → x = 138,56 − 68,90 = 69,66 (D).\nB repete 2013. A é a média de 2012 e 2013.\nE usa o valor de 2011 (138,56 − 68,52); C soma só metade do passo anual (0,19).",
+   "fig": "variacoes_fig/2022_azul_179_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: quem é a média é o ano do MEIO (2013). O valor de 2014 fica do outro lado, à mesma distância de 2013 que o valor de 2012.\nA esperança de vida em um estado foi de 80,10 anos em 2012 e 80,45 anos em 2013. Suponha que o valor de 2013 seja exatamente a média dos valores de 2012 e 2014.\nO valor de 2014, em anos, é",
+   "alts": [
+    "80,28",
+    "80,45",
+    "80,63",
+    "80,80",
+    "81,15"
+   ],
+   "gab": "D",
+   "exp": "(80,10 + x) ÷ 2 = 80,45 → x = 160,90 − 80,10 = 80,80 (D). (Subiu 0,35 e sobe mais 0,35.)\nA é a armadilha: faz a média de 2012 e 2013, como se 2014 fosse a média. B repete 2013.\nC soma meio passo; E soma o dobro do passo (0,70).",
+   "fig": "variacoes_fig/2022_azul_179_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A esperança de vida ao nascer em um país foi de 74,23 anos em 2013 e de 74,51 anos em 2014. Sabe-se que o valor de 2013 é exatamente a média dos valores de 2012 e 2014.\nQual foi a esperança de vida em 2012, em anos?",
+   "alts": [
+    "73,67",
+    "73,95",
+    "74,09",
+    "74,37",
+    "74,79"
+   ],
+   "gab": "B",
+   "exp": "(x + 74,51) ÷ 2 = 74,23 → x = 148,46 − 74,51 = 73,95 (B).\nD faz a média de 2013 e 2014. E projeta para frente (2015) em vez de voltar.\nC volta só meio passo; A volta o dobro do passo.",
+   "fig": "variacoes_fig/2022_azul_179_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Num posto, o preço do litro da gasolina foi R$ 5,80 em fevereiro e R$ 6,10 em março. O dono percebeu que o preço de março foi exatamente a média dos preços de fevereiro e abril.\nQual foi o preço do litro em abril?",
+   "alts": [
+    "R$ 5,95",
+    "R$ 6,10",
+    "R$ 6,25",
+    "R$ 6,40",
+    "R$ 6,70"
+   ],
+   "gab": "D",
+   "exp": "(5,80 + x) ÷ 2 = 6,10 → x = 12,20 − 5,80 = R$ 6,40 (D).\nA faz a média de fevereiro e março. B repete o preço de março.\nC soma só metade da alta (0,15); E soma o dobro da alta (0,60).",
+   "fig": "variacoes_fig/2022_azul_179_4.svg"
+  }
+ ],
+ "2020_azul_139": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma indústria testou uma metodologia de trabalho diferente em cada um de cinco dias. A eficiência de cada metodologia é a razão entre o número de peças produzidas e o número de horas trabalhadas: quanto maior essa razão, mais eficiente. Os registros foram: dia 1: 600 peças e 5 horas trabalhadas; dia 2: 900 peças e 6 horas trabalhadas; dia 3: 1.500 peças e 12 horas trabalhadas; dia 4: 1.200 peças e 8 horas trabalhadas; dia 5: 1.000 peças e 5 horas trabalhadas.\nEm qual dia foi aplicada a metodologia mais eficiente?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "E",
+   "exp": "Peças por hora: 120, 150, 125, 150 e 200 → dia 5 (E).\nA C escolhe o dia de maior produção (1.500), sem dividir pelas horas.\nA B e a D empatam em 150, abaixo do dia 5.",
+   "fig": "variacoes_fig/2020_azul_139_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma indústria testou uma metodologia de trabalho diferente em cada um de cinco dias. A eficiência de cada metodologia é a razão entre o número de peças produzidas e o número de horas trabalhadas: quanto maior essa razão, mais eficiente. Os registros foram: dia 1: 900 peças e 6 horas trabalhadas; dia 2: 1.200 peças e 5 horas trabalhadas; dia 3: 1.600 peças e 8 horas trabalhadas; dia 4: 1.000 peças e 5 horas trabalhadas; dia 5: 1.500 peças e 9 horas trabalhadas.\nA metodologia mais eficiente foi a do dia",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "B",
+   "exp": "Peças por hora: 150, 240, 200, 200 e cerca de 167 → dia 2 (B).\nA C escolhe a maior produção (1.600) sem considerar as horas.\nA D tem a mesma razão que a C (200), ainda abaixo de 240.",
+   "fig": "variacoes_fig/2020_azul_139_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: produzir MAIS peças não significa ser mais eficiente. Eficiência aqui é peças POR HORA (peças ÷ horas).\nUma indústria testou uma metodologia de trabalho diferente em cada um de cinco dias. A eficiência de cada metodologia é a razão entre o número de peças produzidas e o número de horas trabalhadas: quanto maior essa razão, mais eficiente. Os registros foram: dia 1: 700 peças e 3 horas trabalhadas; dia 2: 1.500 peças e 8 horas trabalhadas; dia 3: 1.200 peças e 6 horas trabalhadas; dia 4: 1.800 peças e 10 horas trabalhadas; dia 5: 900 peças e 5 horas trabalhadas.\nEm qual dia a metodologia foi mais eficiente?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "A",
+   "exp": "Peças por hora: cerca de 233, 187,5, 200, 180 e 180 → dia 1 (A), mesmo com a menor produção.\nA D é a armadilha: maior produção (1.800), mas com 10 horas.\nA C (200) é a segunda melhor razão.",
+   "fig": "variacoes_fig/2020_azul_139_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma indústria testou uma metodologia de trabalho diferente em cada um de cinco dias. A eficiência de cada metodologia é a razão entre o número de peças produzidas e o número de horas trabalhadas: quanto maior essa razão, mais eficiente. Os registros foram: dia 1: 800 peças e 4 horas trabalhadas; dia 2: 1.000 peças e 8 horas trabalhadas; dia 3: 1.100 peças e 5 horas trabalhadas; dia 4: 1.800 peças e 9 horas trabalhadas; dia 5: 1.400 peças e 10 horas trabalhadas.\nEm qual dia foi aplicada a metodologia MENOS eficiente?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "B",
+   "exp": "Peças por hora: 200, 125, 220, 200 e 140 → a menor razão é a do dia 2 (B).\nA A escolhe o dia de menor produção (800), mas ele rende 200 peças por hora.\nA E (140) é a segunda pior; a C é a MAIS eficiente (220), a pergunta de sempre.",
+   "fig": "variacoes_fig/2020_azul_139_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um aplicativo de entregas compara o desempenho de um entregador pela razão entre o número de entregas feitas e as horas trabalhadas no dia. Na última semana, ele registrou: dia 1: 30 entregas e 5 horas; dia 2: 45 entregas e 9 horas; dia 3: 40 entregas e 8 horas; dia 4: 56 entregas e 7 horas; dia 5: 60 entregas e 12 horas.\nEm qual dia o entregador teve o melhor desempenho?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "D",
+   "exp": "Entregas por hora: 6, 5, 5, 8 e 5 → dia 4 (D).\nA E escolhe o dia com mais entregas (60), mas foram 12 horas (5 por hora).\nA A (6 por hora) é a segunda melhor razão.",
+   "fig": "variacoes_fig/2020_azul_139_4.svg"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="240" fill="#fff"/>
+<text x="110.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="end" fill="#000" font-style="italic">A =</text>
+<polyline points="150.0,20.0 140.0,20.0 140.0,220.0 150.0,220.0" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="410.0,20.0 420.0,20.0 420.0,220.0 410.0,220.0" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="176.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">3</text>
+<text x="228.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="280.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">0</text>
+<text x="332.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">1</text>
+<text x="384.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="176.0" y="87.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">3</text>
+<text x="228.0" y="87.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="280.0" y="87.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">4</text>
+<text x="332.0" y="87.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">1</text>
+<text x="384.0" y="87.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="176.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="228.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="280.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="332.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">3</text>
+<text x="384.0" y="127.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="176.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">3</text>
+<text x="228.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="280.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">4</text>
+<text x="332.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">1</text>
+<text x="384.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">0</text>
+<text x="176.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">0</text>
+<text x="228.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">2</text>
+<text x="280.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">0</text>
+<text x="332.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">4</text>
+<text x="384.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" fill="#000">4</text>
+</svg>

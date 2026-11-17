@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="560" fill="#fff"/>
+<text x="280.0" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#000" font-weight="bold">Peças produzidas</text>
+<line x1="40.0" y1="250.0" x2="530.0" y2="250.0" stroke="#000" stroke-width="1.8"/>
+<line x1="40.0" y1="40.0" x2="40.0" y2="250.0" stroke="#000" stroke-width="1.8"/>
+<rect x="67.0" y="170.9" width="44.0" height="79.1" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="89.0" y="162.9" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">800</text>
+<text x="89.0" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 1</text>
+<rect x="165.0" y="151.1" width="44.0" height="98.9" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="187.0" y="143.1" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">1 000</text>
+<text x="187.0" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 2</text>
+<rect x="263.0" y="141.2" width="44.0" height="108.8" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="285.0" y="133.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">1 100</text>
+<text x="285.0" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 3</text>
+<rect x="361.0" y="72.0" width="44.0" height="178.0" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="383.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">1 800</text>
+<text x="383.0" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 4</text>
+<rect x="459.0" y="111.6" width="44.0" height="138.4" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="481.0" y="103.6" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">1 400</text>
+<text x="481.0" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 5</text>
+<text x="280.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#000" font-weight="bold">Horas trabalhadas</text>
+<line x1="40.0" y1="490.0" x2="530.0" y2="490.0" stroke="#000" stroke-width="1.8"/>
+<line x1="40.0" y1="340.0" x2="40.0" y2="490.0" stroke="#000" stroke-width="1.8"/>
+<rect x="67.0" y="439.2" width="44.0" height="50.8" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="89.0" y="431.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">4</text>
+<text x="89.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 1</text>
+<rect x="165.0" y="388.3" width="44.0" height="101.7" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="187.0" y="380.3" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">8</text>
+<text x="187.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 2</text>
+<rect x="263.0" y="426.4" width="44.0" height="63.6" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="285.0" y="418.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">5</text>
+<text x="285.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 3</text>
+<rect x="361.0" y="375.6" width="44.0" height="114.4" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="383.0" y="367.6" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">9</text>
+<text x="383.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 4</text>
+<rect x="459.0" y="362.9" width="44.0" height="127.1" rx="0" fill="#aaa" stroke="#888" stroke-width="1"/>
+<text x="481.0" y="354.9" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">10</text>
+<text x="481.0" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Dia 5</text>
+</svg>

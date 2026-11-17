@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 286" width="560" height="286" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="286" fill="#fff"/>
+<text x="280.0" y="24.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Velocidade média</text>
+<rect x="61.6" y="36.0" width="436.8" height="34.0" rx="0" fill="#e6e6e6" stroke="#e6e6e6" stroke-width="0"/>
+<rect x="61.6" y="36.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Dia da semana</text>
+<rect x="198.8" y="36.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Ônibus (km/h)</text>
+<rect x="336.0" y="36.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Bicicleta (km/h)</text>
+<rect x="61.6" y="70.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Segunda-feira</text>
+<rect x="198.8" y="70.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">10</text>
+<rect x="336.0" y="70.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">14</text>
+<rect x="61.6" y="104.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Terça-feira</text>
+<rect x="198.8" y="104.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">16</text>
+<rect x="336.0" y="104.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">26</text>
+<rect x="61.6" y="138.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Quarta-feira</text>
+<rect x="198.8" y="138.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">12</text>
+<rect x="336.0" y="138.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">20</text>
+<rect x="61.6" y="172.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Quinta-feira</text>
+<rect x="198.8" y="172.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">20</text>
+<rect x="336.0" y="172.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">18</text>
+<rect x="61.6" y="206.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Sexta-feira</text>
+<rect x="198.8" y="206.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">8</text>
+<rect x="336.0" y="206.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">13</text>
+<rect x="61.6" y="240.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="130.2" y="262.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Sábado</text>
+<rect x="198.8" y="240.0" width="137.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="267.4" y="262.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">14</text>
+<rect x="336.0" y="240.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="417.2" y="262.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">20</text>
+</svg>

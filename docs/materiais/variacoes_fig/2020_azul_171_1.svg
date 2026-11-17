@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 206.66666666666666" width="560" height="207" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="206.66666666666666" fill="#fff"/>
+<rect x="30.0" y="20.0" width="500.0" height="166.7" rx="0" fill="#fff" stroke="#000" stroke-width="2.2"/>
+<polygon points="54.4,20.0 88.9,20.0 113.3,44.4 113.3,78.9 88.9,103.3 54.4,103.3 30.0,78.9 30.0,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="137.7,20.0 172.3,20.0 196.7,44.4 196.7,78.9 172.3,103.3 137.7,103.3 113.3,78.9 113.3,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="221.1,20.0 255.6,20.0 280.0,44.4 280.0,78.9 255.6,103.3 221.1,103.3 196.7,78.9 196.7,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="304.4,20.0 338.9,20.0 363.3,44.4 363.3,78.9 338.9,103.3 304.4,103.3 280.0,78.9 280.0,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="387.7,20.0 422.3,20.0 446.7,44.4 446.7,78.9 422.3,103.3 387.7,103.3 363.3,78.9 363.3,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="471.1,20.0 505.6,20.0 530.0,44.4 530.0,78.9 505.6,103.3 471.1,103.3 446.7,78.9 446.7,44.4" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="54.4,103.3 88.9,103.3 113.3,127.7 113.3,162.3 88.9,186.7 54.4,186.7 30.0,162.3 30.0,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="137.7,103.3 172.3,103.3 196.7,127.7 196.7,162.3 172.3,186.7 137.7,186.7 113.3,162.3 113.3,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="221.1,103.3 255.6,103.3 280.0,127.7 280.0,162.3 255.6,186.7 221.1,186.7 196.7,162.3 196.7,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="304.4,103.3 338.9,103.3 363.3,127.7 363.3,162.3 338.9,186.7 304.4,186.7 280.0,162.3 280.0,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="387.7,103.3 422.3,103.3 446.7,127.7 446.7,162.3 422.3,186.7 387.7,186.7 363.3,162.3 363.3,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="471.1,103.3 505.6,103.3 530.0,127.7 530.0,162.3 505.6,186.7 471.1,186.7 446.7,162.3 446.7,127.7" fill="#d5dbe3" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

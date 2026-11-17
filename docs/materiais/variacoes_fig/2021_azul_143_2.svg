@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<rect x="55.0" y="277.0" width="66.0" height="23.0" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="55.0" y="70.0" width="66.0" height="230.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="88.0" y="271.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">10%</text>
+<text x="88.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">I</text>
+<text x="88.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">200 bi L</text>
+<rect x="151.0" y="251.7" width="66.0" height="48.3" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="151.0" y="231.0" width="66.0" height="69.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="184.0" y="245.7" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">70%</text>
+<text x="184.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">II</text>
+<text x="184.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">60 bi L</text>
+<rect x="247.0" y="248.2" width="66.0" height="51.8" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="247.0" y="127.5" width="66.0" height="172.5" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="242.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">30%</text>
+<text x="280.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">III</text>
+<text x="280.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">150 bi L</text>
+<rect x="343.0" y="268.9" width="66.0" height="31.1" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="343.0" y="265.5" width="66.0" height="34.5" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="376.0" y="286.9" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">90%</text>
+<text x="376.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">IV</text>
+<text x="376.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">30 bi L</text>
+<rect x="439.0" y="254.0" width="66.0" height="46.0" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="439.0" y="208.0" width="66.0" height="92.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="472.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">50%</text>
+<text x="472.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">V</text>
+<text x="472.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">80 bi L</text>
+<text x="280.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#444" font-style="italic">Capacidade total e porcentagem ocupada</text>
+</svg>

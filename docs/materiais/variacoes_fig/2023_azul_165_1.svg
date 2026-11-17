@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370.0" width="560" height="370" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="370.0" fill="#fff"/>
+<polygon points="90.0,220.0 240.0,220.0 350.0,150.0 200.0,150.0" fill="#f4f4f4" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="240.0,220.0 240.0,120.0 350.0,50.0 350.0,150.0" fill="#dcdcdc" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="240.0,120.0 390.0,120.0 500.0,50.0 350.0,50.0" fill="#f4f4f4" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="390.0,120.0 390.0,320.0 500.0,250.0 500.0,50.0" fill="#dcdcdc" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="390.0,320.0 500.0,250.0 500.0,50.0 390.0,120.0" fill="#bbb" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="90.0,320.0 90.0,220.0 240.0,220.0 240.0,120.0 390.0,120.0 390.0,320.0" fill="#c8c8c8" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="90.0" y1="320.0" x2="121.2" y2="320.0" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="90.0" y1="220.0" x2="121.2" y2="220.0" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="114.0" y1="270.0" x2="114.0" y2="320.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="114.0,320.0 110.9,312.6 117.1,312.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="114.0" y1="270.0" x2="114.0" y2="220.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="114.0,220.0 117.1,227.4 110.9,227.4" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="120.0" y="274.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000" font-weight="bold">0,20 m</text>
+<line x1="90.0" y1="220.0" x2="90.0" y2="191.4" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="240.0" y1="220.0" x2="240.0" y2="191.4" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="165.0" y1="198.0" x2="90.0" y2="198.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="90.0,198.0 97.4,194.9 97.4,201.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="165.0" y1="198.0" x2="240.0" y2="198.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="240.0,198.0 232.6,201.1 232.6,194.9" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="165.0" y="188.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">0,30 m</text>
+<line x1="390.0" y1="320.0" x2="402.6" y2="339.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="500.0" y1="250.0" x2="512.6" y2="269.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="454.7" y1="300.2" x2="399.7" y2="335.2" stroke="#000" stroke-width="1.3"/>
+<polygon points="399.7,335.2 404.2,328.6 407.6,333.9" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="454.7" y1="300.2" x2="509.7" y2="265.2" stroke="#000" stroke-width="1.3"/>
+<polygon points="509.7,265.2 505.1,271.8 501.8,266.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="462.2" y="316.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">0,90 m</text>
+<text x="230.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-style="italic">parede lateral</text>
+<text x="280.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-style="italic">2 degraus iguais</text>
+</svg>

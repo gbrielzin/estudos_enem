@@ -1,0 +1,299 @@
+<title>Treino 09/10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: uma coluna de cartões de questão, barra fixa no topo com placar e atalhos de bloco */
+:root{
+  --bg:#eef2f4; --card:#ffffff; --ink:#18242b; --muted:#5b6b74; --line:#cdd8de;
+  --accent:#1f6f8b; --accent-soft:#d8ebf2;
+  --ok:#1d7a46; --ok-soft:#dcf1e4; --bad:#b3362c; --bad-soft:#f8e0dd;
+  --f-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;--bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;
+  --accent:#5fb3d1;--accent-soft:#1d3440;--ok:#5cc98a;--ok-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;}}
+:root[data-theme="dark"]{
+  color-scheme:dark;--bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;
+  --accent:#5fb3d1;--accent-soft:#1d3440;--ok:#5cc98a;--ok-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;}
+
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px;padding-block:0 64px}
+h1,h2,.qh{font-family:var(--f-display);letter-spacing:.02em;text-wrap:balance}
+h1{font-size:2.1rem;margin:20px 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-block:10px}
+.score{font-variant-numeric:tabular-nums;font-weight:700}
+.score span{color:var(--muted);font-weight:400}
+.nav{display:flex;flex-wrap:wrap;gap:6px}
+.nav a{font-size:.85rem;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--card)}
+.nav a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section{margin-top:28px}
+h2{font-size:1.5rem;margin:0 0 4px;color:var(--accent)}
+.why{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+.list{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.q.done-ok{border-color:var(--ok)}
+.qh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:1.25rem;margin-bottom:8px}
+.tag{font-family:var(--f-body);font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.img{background:#fff;border-radius:6px;padding:6px;overflow-x:auto}
+.img img{display:block;width:100%;max-width:100%;height:auto}
+.txt p{margin:0 0 10px}
+.alts{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:6px}
+.alts li{display:flex;gap:8px}
+.alts b{min-width:1.2em}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pick button{font:700 1.05rem var(--f-body);width:48px;height:44px;border-radius:8px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);cursor:pointer}
+.pick button:hover{border-color:var(--accent)}
+.pick button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.pick button.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.tm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.clock{font:700 1.05rem var(--f-body);font-variant-numeric:tabular-nums;min-width:3.2em}
+.clock.late{color:var(--bad)}
+.fb{min-height:1.5em;margin-top:8px;font-size:.95rem}
+.fb.ok{color:var(--ok);font-weight:700}
+.fb.bad{color:var(--bad)}
+.recall{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:14px}
+.ri label{display:block;font-weight:700;margin-bottom:4px}
+.ri input{width:100%;font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);box-sizing:border-box}
+.ri .ans{margin-top:6px;padding:8px 10px;border-radius:8px;background:var(--accent-soft);font-size:.95rem}
+.ri .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.small{font:.85rem var(--f-body);padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.small.on-ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.small.on-bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.start{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.start input{font:inherit;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{width:100%;box-sizing:border-box;min-height:220px;font:14px/1.45 ui-monospace,Consolas,monospace;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.hint{color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:no-preference){.q{transition:border-color .2s}}
+</style>
+
+<div class="wrap">
+  <h1>Treino de sexta, 09/10</h1>
+  <p class="sub">Muita questão e pouca teoria. Clica na letra: se errar, a página só avisa e não mostra a certa, aí você tenta de novo ou me chama no chat. No fim, copia o placar e cola no chat.</p>
+  <div class="start"><label for="inicio">Comecei às</label><input id="inicio" type="time"></div>
+
+  <div class="bar">
+    <div class="score" id="score">0 de 0 <span>de primeira</span></div>
+    <nav class="nav" id="nav"></nav>
+  </div>
+
+  <section id="s-recall">
+    <h2>Recall a frio</h2>
+    <p class="why">De cabeça, sem olhar. Escreve, abre a resposta e marca se acertou.</p>
+    <div class="recall" id="recall"></div>
+  </section>
+
+  <div id="blocos"></div>
+
+  <section id="s-placar">
+    <h2>Placar pro chat</h2>
+    <p class="why">Atualiza sozinho. Copia tudo e cola no chat: eu registro no app e escrevo a pauta de amanhã.</p>
+    <textarea id="out" readonly></textarea>
+    <div class="row" style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+      <button class="small" id="copy" type="button">Copiar placar</button>
+      <button class="small" id="reset" type="button">Zerar tudo</button>
+      <span class="hint" id="copymsg"></span>
+    </div>
+  </section>
+</div>
+
+<script>
+const RECALL=[
+ ["Hidróxido é ácido ou base? Por quê, pelo nome?","Base. Hidr + óxido = OH, e o OH pega H⁺ (vira água)."],
+ ["Ordene quem solta H⁺ mais fácil: N–H comum · COOH · C–H · fenol · N–H com SO₂ do lado","COOH > fenol > N–H com SO₂ > N–H comum > C–H"],
+ ["Ácido terminado em -ico vira sal terminado em quê?","-ato (sulfúrico → sulfato, acético → acetato)"],
+ ["Éter × cetona: onde fica o O em cada um?","Éter: O de ponte entre dois carbonos (C–O–C). Cetona: O de ligação dupla num carbono do meio (C=O com carbono dos dois lados)."],
+ ["Quanto dá 6!/(4!·2!)?","15  (6·5 ÷ 2)"],
+ ["3 itens opcionais (põe ou não põe cada um): quantas combinações?","8  (2·2·2)"],
+ ["\"Errar todos\" com chance de 1/2 em cada um: o que acontece a cada item novo?","A chance cai pela metade: 1/2, 1/4, 1/8, ..."]
+];
+
+const BLOCOS=[
+ {id:"mt",t:"1 · Matemática",why:"As duas que você errou no simulado do Marco 1, cada uma seguida de 2 variações pra fazer sozinho.",qs:[
+  {id:"2024_azul_165",n:"165",tag:"2024 azul · probabilidade",img:"img/q165.png",g:"B"},
+  {id:"v165a",n:"165 · variação 1",tag:"mesma ideia, números novos",g:"D",txt:[
+   "Numa avenida, um ônibus passa por dois semáforos seguidos que funcionam de forma independente. Hoje, cada um fica vermelho 20 segundos a cada ciclo de 60 segundos.",
+   "A prefeitura quer reduzir o tempo de vermelho, igual nos dois, até que a probabilidade de o ônibus pegar os dois vermelhos seja 1/25.",
+   "A redução no tempo de vermelho, em segundos, deve ser de"],
+   alts:["4","6","12","8","20"]},
+  {id:"v165b",n:"165 · variação 2",tag:"mesma ideia, números novos",g:"C",txt:[
+   "Dois semáforos independentes têm ciclo de 80 segundos. Cada um fica vermelho 30 segundos por ciclo.",
+   "O engenheiro quer que a probabilidade de um carro pegar os dois vermelhos passe a ser 1/16, reduzindo o tempo de vermelho igualmente nos dois.",
+   "A redução, em segundos, deve ser de"],
+   alts:["5","8","10","20","25"]},
+  {id:"2024_azul_169",n:"169",tag:"2024 azul · probabilidade",img:"img/q169.png",g:"E"},
+  {id:"v169a",n:"169 · variação 1",tag:"mesma ideia, números novos",g:"C",txt:[
+   "Uma mensagem foi codificada com uma Cifra de César num alfabeto de 23 letras. O deslocamento zero não conta como código. Alguém testa os deslocamentos ao acaso e não repete os que já falharam.",
+   "A probabilidade de descobrir o padrão apenas na segunda tentativa é dada por"],
+   alts:["1/22 + 1/21","1/22 × 1/21","21/22 × 1/21","21/22 × 1/22","22/23 × 1/22"]},
+  {id:"v169b",n:"169 · variação 2",tag:"mesma ideia, números novos",g:"D",txt:[
+   "Mesma Cifra de César da questão 169: alfabeto de 26 letras, tentativas ao acaso, sem repetir as que falharam.",
+   "A probabilidade de descobrir o padrão apenas na quarta tentativa é dada por"],
+   alts:["1/25 × 1/24 × 1/23 × 1/22","24/25 × 24/25 × 24/25 × 1/25","1/25 + 1/24 + 1/23 + 1/22","24/25 × 23/24 × 22/23 × 1/22","4/25"]}
+ ]},
+ {id:"bio",t:"2 · Biologia e ecologia (reestudo 2024)",why:"Tema 4 do plano do reteste de segunda. Quase tudo aqui é vocabulário: lê devagar e procura a palavra que decide.",qs:[
+  {id:"2024_azul_104",n:"104",tag:"2024 azul · saúde e ambiente",img:"img/q104.png",g:"D"},
+  {id:"2024_azul_109",n:"109",tag:"2024 azul · fisiologia",img:"img/q109.png",g:"B"},
+  {id:"2024_azul_111",n:"111",tag:"2024 azul · zoologia",img:"img/q111.png",g:"D"},
+  {id:"2024_azul_115",n:"115",tag:"2024 azul · citologia",img:"img/q115.png",g:"C"},
+  {id:"2024_azul_98",n:"98",tag:"2024 azul · evolução",img:"img/q98.png",g:"E"},
+  {id:"2024_azul_120",n:"120",tag:"2024 azul · vírus",img:"img/q120.png",g:"B"}
+ ]},
+ {id:"fis",t:"3 · Física (reestudo 2024)",why:"Tema 3: vetores, espelho e som. Desenha antes de fazer conta.",qs:[
+  {id:"2024_azul_119",n:"119",tag:"2024 azul · velocidade relativa",img:"img/q119.png",g:"B"},
+  {id:"2024_azul_100",n:"100",tag:"2024 azul · espelhos",img:"img/q100.png",g:"C"},
+  {id:"2024_azul_101",n:"101",tag:"2024 azul · leitura de gráfico",img:"img/q101.png",g:"A"}
+ ]},
+ {id:"rev",t:"4 · Revisão",why:"As duas que ficaram com ajuda nas sessões de 06 e 07/10.",qs:[
+  {id:"2017_azul_114",n:"2017 · 114",tag:"orgânica · biodiesel",img:"img/q2017_114.png",g:"B",txt:[
+   "O biodiesel é um biocombustível obtido a partir de fontes renováveis, que surgiu como alternativa ao uso do diesel de petróleo para motores de combustão interna. Ele pode ser obtido pela reação entre triglicerídeos, presentes em óleos vegetais e gorduras animais, entre outros, e álcoois de baixa massa molar, como o metanol ou etanol, na presença de um catalisador, de acordo com a equação química:"],
+   after:"A função química presente no produto que representa o biodiesel é",
+   alts:["Éter.","Éster.","Álcool.","Cetona.","Ácido carboxílico."]},
+  {id:"2019_azul_159",n:"2019 · 159",tag:"probabilidade · pelo menos um",g:"D",txt:[
+   "O dono de um restaurante situado às margens de uma rodovia percebeu que, ao colocar uma placa de propaganda de seu restaurante ao longo da rodovia, as vendas aumentaram. Pesquisou junto aos seus clientes e concluiu que a probabilidade de um motorista perceber uma placa de anúncio é 1/2.",
+   "Com isso, após autorização do órgão competente, decidiu instalar novas placas com anúncios de seu restaurante ao longo dessa rodovia, de maneira que a probabilidade de um motorista perceber pelo menos uma das placas instaladas fosse superior a 99/100.",
+   "A quantidade mínima de novas placas de propaganda a serem instaladas é"],
+   alts:["99","51","50","6","1"]}
+ ]},
+ {id:"sol",t:"5 · Soluções (reestudo 2024)",why:"Tema 5: concentração e massa. Escreve toda conversão de unidade.",qs:[
+  {id:"2024_azul_97",n:"97",tag:"2024 azul · concentração",img:"img/q97.png",g:"D"},
+  {id:"2024_azul_133",n:"133",tag:"2024 azul · densidade e energia",img:"img/q133.png",g:"C"},
+  {id:"2024_azul_135",n:"135",tag:"2024 azul · proporção",img:"img/q135.png",g:"D"}
+ ]},
+ {id:"ja",t:"6 · Já estudadas, falta refazer",why:"93 (orgânica) e 131/132 (eletro) foram estudadas no dia 08 mas ainda não foram refeitas sozinho.",qs:[
+  {id:"2024_azul_93",n:"93",tag:"2024 azul · orgânica · conceito",img:"img/q93.png",g:"E"},
+  {id:"2024_azul_131",n:"131",tag:"2024 azul · eletricidade · LED e resistor",img:"img/q131.png",g:"B"},
+  {id:"2024_azul_132",n:"132",tag:"2024 azul · eletricidade · circuito com lâmpadas",img:"img/q132.png",g:"B"}
+ ]},
+ {id:"termo",t:"7 · Termologia e ondas (reestudo 2024)",why:"Tema 6 do plano.",qs:[
+  {id:"2024_azul_103",n:"103",tag:"2024 azul · termologia · calor",img:"img/q103.png",g:"E"},
+  {id:"2024_azul_106",n:"106",tag:"2024 azul · ondas · raios X",img:"img/q106.png",g:"D"},
+  {id:"2024_azul_130",n:"130",tag:"2024 azul · termologia · ciclo de Otto",img:"img/q130.png",g:"C"}
+ ]},
+ {id:"quim",t:"8 · Química restante (reestudo 2024)",why:"Tema 7 do plano.",qs:[
+  {id:"2024_azul_92",n:"92",tag:"2024 azul · química · células a combustível",img:"img/q92.png",g:"C"},
+  {id:"2024_azul_102",n:"102",tag:"2024 azul · química · conservação de alimentos",img:"img/q102.png",g:"A"},
+  {id:"2024_azul_105",n:"105",tag:"2024 azul · química · microplástico",img:"img/q105.png",g:"D"},
+  {id:"2024_azul_107",n:"107",tag:"2024 azul · química · compostos nitrosos",img:"img/q107.png",g:"E"},
+  {id:"2024_azul_113",n:"113",tag:"2024 azul · bio/química · ciclos",img:"img/q113.png",g:"E"},
+  {id:"2024_azul_116",n:"116",tag:"2024 azul · química · separação de misturas",img:"img/q116.png",g:"A"},
+  {id:"2024_azul_118",n:"118",tag:"2024 azul · química · equilíbrio",img:"img/q118.png",g:"D"}
+ ]}
+];
+const L="ABCDE";
+const KEY="treino0910";
+let st={q:{},r:{},inicio:""};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)st=Object.assign(st,s)}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+const $=s=>document.querySelector(s);
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+
+// recall
+RECALL.forEach(([p,a],i)=>{
+  const d=el("div","ri");
+  d.innerHTML=`<label for="r${i}">${i+1}. ${p}</label><input id="r${i}" autocomplete="off">
+  <div class="row"><button class="small" type="button" data-show>Ver resposta</button></div>
+  <div class="ans" hidden>${a}</div>
+  <div class="row" hidden data-mark><button class="small" type="button" data-v="ok">Acertei</button><button class="small" type="button" data-v="meia">Meia</button><button class="small" type="button" data-v="nao">Errei / branco</button></div>`;
+  const inp=d.querySelector("input"),ans=d.querySelector(".ans"),mk=d.querySelector("[data-mark]");
+  const r=st.r[i]||{};inp.value=r.txt||"";
+  const paint=()=>mk.querySelectorAll("button").forEach(b=>{b.className="small"+(st.r[i]&&st.r[i].v===b.dataset.v?(b.dataset.v==="ok"?" on-ok":" on-bad"):"")});
+  if(r.open){ans.hidden=false;mk.hidden=false}
+  inp.addEventListener("input",()=>{st.r[i]=Object.assign(st.r[i]||{},{txt:inp.value});save();out()});
+  d.querySelector("[data-show]").addEventListener("click",()=>{ans.hidden=false;mk.hidden=false;st.r[i]=Object.assign(st.r[i]||{},{open:true,txt:inp.value});save()});
+  mk.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{st.r[i]=Object.assign(st.r[i]||{},{v:b.dataset.v});save();paint();out()}));
+  paint();$("#recall").appendChild(d);
+});
+
+// blocos
+const nav=$("#nav");
+nav.appendChild(Object.assign(el("a",null,"Recall"),{href:"#s-recall"}));
+BLOCOS.forEach(b=>{
+  const s=el("section");s.id="s-"+b.id;
+  s.appendChild(el("h2",null,b.t));s.appendChild(el("p","why",b.why));
+  const list=el("div","list");
+  b.qs.forEach(q=>{
+    const c=el("article","q");c.id="q-"+q.id;
+    c.appendChild(el("div","qh",`QUESTÃO ${q.n} <span class="tag">${q.tag}</span>`));
+    if(q.txt){const t=el("div","txt");q.txt.forEach(p=>t.appendChild(el("p",null,p)));c.appendChild(t)}
+    if(q.img){const w=el("div","img");const im=new Image();im.src=q.img;im.alt="Questão "+q.n;im.loading="lazy";w.appendChild(im);c.appendChild(w)}
+    if(q.after)c.appendChild(el("p",null,q.after));
+    if(q.alts){const ul=el("ul","alts");q.alts.forEach((a,i)=>ul.appendChild(el("li",null,`<b>${L[i]}</b><span>${a}</span>`)));c.appendChild(ul)}
+    const tm=el("div","tm",'<span class="clock">4:00</span><button class="small" type="button" data-go>Começar 4 min</button><button class="small" type="button" data-skip>Não sei, pula</button>');
+    c.appendChild(tm);wireTimer(q,c,tm);
+    const pk=el("div","pick"),fb=el("div","fb");
+    [...L].forEach(letter=>{
+      const bt=el("button",null,letter);bt.type="button";bt.setAttribute("aria-label","Marcar "+letter);
+      bt.addEventListener("click",()=>{
+        const r=st.q[q.id]||(st.q[q.id]={tent:[]});
+        if(r.ok)return;
+        r.tent.push(letter);
+        if(letter===q.g){r.ok=true;stopT(q.id)}
+        save();paintQ(q,c,pk,fb);out();
+      });
+      pk.appendChild(bt);
+    });
+    c.appendChild(pk);c.appendChild(fb);list.appendChild(c);paintQ(q,c,pk,fb);
+  });
+  s.appendChild(list);$("#blocos").appendChild(s);
+  nav.appendChild(Object.assign(el("a",null,b.t.split(" · ")[1].split(" (")[0]),{href:"#s-"+b.id}));
+});
+nav.appendChild(Object.assign(el("a",null,"Placar"),{href:"#s-placar"}));
+
+const T={};
+function stopT(id){const t=T[id];if(t&&t.iv){clearInterval(t.iv);t.iv=null;const r=st.q[id]||(st.q[id]={tent:[]});r.seg=(r.seg||0)+Math.round((Date.now()-t.t0)/1000);save();out()}}
+function wireTimer(q,c,tm){
+  const ck=tm.querySelector(".clock"),go=tm.querySelector("[data-go]"),sk=tm.querySelector("[data-skip]");
+  T[q.id]={};
+  go.addEventListener("click",()=>{
+    Object.keys(T).forEach(k=>k!==q.id&&stopT(k));
+    const t=T[q.id];if(t.iv)return;t.t0=Date.now();go.textContent="Rodando";
+    t.iv=setInterval(()=>{const used=((st.q[q.id]&&st.q[q.id].seg)||0)+Math.round((Date.now()-t.t0)/1000);const left=240-used;
+      const a=Math.abs(left);ck.textContent=(left<0?"+":"")+Math.floor(a/60)+":"+String(a%60).padStart(2,"0");
+      ck.classList.toggle("late",left<0);if(left===0)ck.title="Passou de 4 min: marca não sei e segue";},500);
+  });
+  sk.addEventListener("click",()=>{stopT(q.id);const r=st.q[q.id]||(st.q[q.id]={tent:[]});if(!r.ok)r.skip=true;save();out();
+    sk.textContent="Pulada";const nx=c.nextElementSibling||c.closest("section").nextElementSibling;if(nx)nx.scrollIntoView({behavior:"smooth",block:"start"});});
+  if(st.q[q.id]&&st.q[q.id].skip)sk.textContent="Pulada";
+}
+function paintQ(q,c,pk,fb){
+  const r=st.q[q.id];
+  pk.querySelectorAll("button").forEach(b=>{b.className="";if(!r)return;
+    if(r.tent.includes(b.textContent))b.className=b.textContent===q.g?"right":"wrong"});
+  c.classList.toggle("done-ok",!!(r&&r.ok));
+  if(!r){fb.className="fb";fb.textContent="";return}
+  if(r.ok){fb.className="fb ok";fb.textContent=r.tent.length===1?"Certa de primeira.":`Certa na ${r.tent.length}ª tentativa. Conta como erro no app; faz a variação sozinho depois.`}
+  else{fb.className="fb bad";fb.textContent="Não é essa. Tenta de novo ou me chama no chat com o que você pensou."}
+}
+
+function out(){
+  const all=BLOCOS.flatMap(b=>b.qs);
+  const feitas=all.filter(q=>st.q[q.id]);
+  const prim=feitas.filter(q=>st.q[q.id].ok&&st.q[q.id].tent.length===1).length;
+  $("#score").innerHTML=`${prim} de ${feitas.length} <span>de primeira · ${all.length} no total</span>`;
+  const rc=RECALL.map((_,i)=>st.r[i]&&st.r[i].v).filter(Boolean);
+  const pts=rc.reduce((s,v)=>s+(v==="ok"?1:v==="meia"?.5:0),0);
+  let t=`Treino 09/10 · início ${$("#inicio").value||"?"}\nRecall: ${pts}/${RECALL.length}`;
+  RECALL.forEach((_,i)=>{const r=st.r[i];if(r&&(r.txt||r.v))t+=`\n  ${i+1}. "${(r.txt||"").trim()}" → ${r.v||"sem marcar"}`});
+  t+=`\nQuestões: ${prim} de ${feitas.length} de primeira`;
+  BLOCOS.forEach(b=>b.qs.forEach(q=>{const r=st.q[q.id];if(!r)return;
+    t+=`\n  ${q.id}: ${r.tent.join(" → ")}${r.tent.length?"":"—"}${r.ok?(r.tent.length===1?" ✓":" (certa depois)"):(r.skip?" (pulou: não sei)":" (ainda aberta)")}${r.seg?` · ${Math.floor(r.seg/60)}min${String(r.seg%60).padStart(2,"0")}s`:""}`}));
+  $("#out").value=t;
+}
+$("#inicio").value=st.inicio||"";
+$("#inicio").addEventListener("input",e=>{st.inicio=e.target.value;save();out()});
+$("#copy").addEventListener("click",async()=>{
+  const ta=$("#out");ta.select();
+  try{await navigator.clipboard.writeText(ta.value);$("#copymsg").textContent="Copiado."}
+  catch(e){$("#copymsg").textContent="Texto selecionado: use Ctrl+C."}
+});
+let armed=false;
+$("#reset").addEventListener("click",e=>{
+  if(!armed){armed=true;e.target.textContent="Clica de novo pra zerar";setTimeout(()=>{armed=false;e.target.textContent="Zerar tudo"},3000);return}
+  st={q:{},r:{},inicio:""};save();location.reload();
+});
+out();
+</script>

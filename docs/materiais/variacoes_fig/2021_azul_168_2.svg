@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="320" fill="#fff"/>
+<rect x="245.0" y="20.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">1</text>
+<rect x="245.0" y="90.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">2</text>
+<rect x="245.0" y="160.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">3</text>
+<rect x="245.0" y="230.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="274.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">4</text>
+<rect x="175.0" y="90.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="210.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">5</text>
+<rect x="315.0" y="90.0" width="70.0" height="70.0" rx="0" fill="#f2f2f2" stroke="#000" stroke-width="2"/>
+<text x="350.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">6</text>
+</svg>

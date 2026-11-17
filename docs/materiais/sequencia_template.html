@@ -1,0 +1,201 @@
+<title>Sequência Intermediárias ENEM</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Archivo+Narrow:wght@600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma coluna; cada lista é um bloco com a sequência numerada agrupada por PDF */
+:root{
+  --bg:#eef1f6; --card:#ffffff; --fg:#17202e; --muted:#5b6678; --line:#d3d9e3;
+  --accent:#2747b8; --accent-soft:#e2e8fa; --ok:#1b7a43; --ok-bg:#e1f3e8; --bad:#b33a2e; --bad-bg:#fbe8e5; --warn:#8a5a00; --warn-bg:#fff1d6;
+  --f-display:"Archivo Narrow","Arial Narrow",sans-serif; --f-body:"Atkinson Hyperlegible",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#10141c; --card:#181e29; --fg:#e3e8f1; --muted:#97a2b5; --line:#2a3344;
+  --accent:#8aa4ff; --accent-soft:#1f2942; --ok:#6fd39a; --ok-bg:#16301f; --bad:#f2897c; --bad-bg:#3a1e1b; --warn:#f0c060; --warn-bg:#3a2e12; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10141c; --card:#181e29; --fg:#e3e8f1; --muted:#97a2b5; --line:#2a3344;
+  --accent:#8aa4ff; --accent-soft:#1f2942; --ok:#6fd39a; --ok-bg:#16301f; --bad:#f2897c; --bad-bg:#3a1e1b; --warn:#f0c060; --warn-bg:#3a2e12; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 var(--f-body)}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px;display:grid;gap:16px}
+h1{font:700 2rem/1.05 var(--f-display);margin:0;text-wrap:balance}
+h2{font:700 1.35rem/1.15 var(--f-display);margin:0;text-wrap:balance}
+p{margin:0}
+.muted{color:var(--muted)}
+.nums{font:500 .85rem var(--f-mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+.rule{background:var(--accent-soft);border-radius:10px;padding:14px 16px;display:grid;gap:6px}
+.lista{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px}
+.lista.locked{opacity:.55}
+.lista.pass{border-color:var(--ok)}
+.head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pill{font:500 .75rem var(--f-mono);padding:3px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.pill.ok{background:var(--ok-bg);color:var(--ok)} .pill.bad{background:var(--bad-bg);color:var(--bad)} .pill.warn{background:var(--warn-bg);color:var(--warn)}
+.bar{height:8px;background:var(--line);border-radius:99px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--accent)}
+.bar s{position:absolute;top:0;bottom:0;width:2px;background:var(--fg)}
+.pdf{font:700 1rem var(--f-display);color:var(--accent);padding-top:8px}
+.row{display:grid;grid-template-columns:2.2em 4.6em 1fr;gap:8px;align-items:center;border-top:1px solid var(--line);padding-block:7px}
+.row > *{min-width:0}
+.letters{display:flex;gap:6px;flex-wrap:wrap}
+button{font:700 .9rem var(--f-body);border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:8px 12px;cursor:pointer}
+button.l{width:34px;height:34px;padding:0;border-color:var(--line);color:var(--fg)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+label.fix{font-size:.85rem;display:flex;gap:6px;align-items:center}
+details ul{margin:6px 0 0;padding-left:20px;display:grid;gap:3px}
+button.fill{background:var(--accent);color:var(--card)}
+button.num{border:none;padding:4px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-align:left}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px}
+.txt{white-space:pre-line;overflow-wrap:anywhere;min-width:0}
+.q img{border:1px solid var(--line);border-radius:8px;background:#fff;justify-self:start}
+.alts{display:grid;gap:8px}
+.alt{display:flex;gap:10px;align-items:baseline;text-align:left;font-weight:400;color:var(--fg);border-color:var(--line);width:100%}
+.alt b{color:var(--accent);min-width:1.2em}
+.alt.right{background:var(--ok-bg);border-color:var(--ok)} .alt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.fb{border-radius:10px;padding:12px 14px;display:grid;gap:6px}
+.fb.ok{background:var(--ok-bg)} .fb.bad{background:var(--bad-bg)}
+.dotsrow{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:32px;height:32px;padding:0;border-radius:6px;font:500 .75rem var(--f-mono);border:1.5px solid var(--line);color:var(--muted)}
+.dot.cur{border-color:var(--accent);color:var(--accent)}
+.dot.r{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)} .dot.w{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)} .dot.f{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+pre.out{white-space:pre-wrap;font:500 .8rem var(--f-mono);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:200px;overflow:auto}
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+const D = /*__DADOS__*/null;
+const KEY = "sequencia_inter_v1";
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { S = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const st = k => S[k] || (S[k] = { resp:{}, fix:{} });
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function placar(L){
+  const s = st(L.chave); let ac=0, er=0, fixed=0;
+  L.qs.forEach(q => { const r = s.resp[q.id]; if (!r) return; if (r.ok) ac++; else { er++; if (s.fix[q.id]) fixed++; } });
+  return { ac, er, fixed, resp:ac+er, passou: ac >= L.meta && er === fixed, impossivel: ac + (L.qs.length-ac-er) < L.meta };
+}
+function aberta(i){
+  const L = D.listas[i]; if (L.area === "CN") return true;
+  for (let j = i-1; j >= 0; j--) if (D.listas[j].area === "MT") return placar(D.listas[j]).passou;
+  return true;
+}
+
+const seq = i => D.listas[i].qs.map(q => { const [prova, num] = q.ref.split(" nº "); return { q, prova, num:+num }; })
+  .sort((a,b) => a.prova.localeCompare(b.prova) || a.num - b.num);
+let view = null, tick = null, homeY = 0;
+const fmt = s => { s = Math.round(s||0); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+
+function renderQ(){
+  clearInterval(tick);
+  const { i, k } = view, L = D.listas[i], it = seq(i), { q, prova, num } = it[k], s = st(L.chave), r = s.resp[q.id], p = placar(L);
+  const marca = l => r ? (l===q.gab ? "right" : l===r.letra ? "wrong" : "") : "";
+  const alts = q.alts
+    ? `<div class="alts">${q.alts.map((a,j) => { const l = "ABCDE"[j];
+        return `<button class="alt ${marca(l)}" data-a="${l}" ${r?"disabled":""}><b>${l}</b><span>${esc(a)}</span></button>`; }).join("")}</div>`
+    : `<p class="muted">As alternativas estão na imagem. Marque a letra:</p><div class="letters">${"ABCDE".split("").map(l =>
+        `<button class="alt ${marca(l)}" style="width:auto" data-a="${l}" ${r?"disabled":""}><b>${l}</b></button>`).join("")}</div>`;
+  const fb = !r ? "" : r.ok
+    ? `<div class="fb ok"><b>Certo${r.t?` em ${fmt(r.t)}`:""}.</b> Fale o procedimento em 3 passos antes de ir pra próxima.</div>`
+    : `<div class="fb bad"><b>Errou: marcou ${r.letra}, gabarito ${q.gab}${r.t?` (${fmt(r.t)})`:""}.</b>
+        <p>Mande pro Claude: <b>"refazer ${esc(q.ref)}"</b></p>
+        <label class="fix"><input type="checkbox" id="fixq" ${s.fix[q.id]?"checked":""}> refeita com o Claude + variação certa</label></div>`;
+  const dots = it.map((x,j) => { const rr = s.resp[x.q.id]; const c = !rr ? "" : rr.ok ? "r" : s.fix[x.q.id] ? "f" : "w";
+    return `<button class="dot ${c} ${j===k?"cur":""}" data-k="${j}" aria-label="questão ${j+1}">${j+1}</button>`; }).join("");
+  document.getElementById("app").innerHTML = `
+    <div class="head"><button data-back>← Lista</button><span class="nums">${p.ac}/${L.meta} acertos</span></div>
+    <h2>${esc(L.titulo)}</h2>
+    <div class="dotsrow">${dots}</div>
+    <article class="q">
+      <div class="head"><span class="pill">${k+1} de ${it.length}</span><span class="nums">ENEM ${esc(prova)} · nº ${num}</span><span class="nums" id="tm">${r&&r.t?fmt(r.t):"0:00"}</span></div>
+      ${q.texto?`<div class="txt">${esc(q.texto)}</div>`:""}
+      ${q.img?`<img src="${esc(q.img)}" alt="Figura da questão ${num}">`:""}
+      ${alts}${fb}
+    </article>
+    <div class="head"><button data-prev ${k?"":"disabled"}>Anterior</button><button class="fill" data-next ${k<it.length-1?"":"disabled"}>Próxima</button></div>`;
+  window.scrollTo(0,0);
+  const app = document.getElementById("app");
+  app.querySelector("[data-back]").onclick = () => { clearInterval(tick); view = null; render(); window.scrollTo(0, homeY); };
+  app.querySelectorAll("[data-k]").forEach(b => b.onclick = () => { view.k = +b.dataset.k; renderQ(); });
+  const pv = app.querySelector("[data-prev]"); pv.onclick = () => { view.k--; renderQ(); };
+  const nx = app.querySelector("[data-next]"); nx.onclick = () => { view.k++; renderQ(); };
+  const fx = document.getElementById("fixq"); if (fx) fx.onchange = () => { s.fix[q.id] = fx.checked; save(); renderQ(); };
+  if (!r) {
+    const t0 = Date.now(), el = document.getElementById("tm");
+    tick = setInterval(() => el.textContent = fmt((Date.now()-t0)/1000), 1000);
+    app.querySelectorAll("[data-a]").forEach(b => b.onclick = () => {
+      s.resp[q.id] = { letra:b.dataset.a, ok:b.dataset.a===q.gab, t:(Date.now()-t0)/1000 }; save(); renderQ(); });
+  }
+}
+
+function render(){
+  if (view) return renderQ();
+  const y = window.scrollY;
+  let h = `<h1>Sequência Intermediárias</h1>
+  <div class="rule">
+    <p><b>Faça na ordem do número.</b> Abra o PDF indicado, resolva e marque a letra aqui.</p>
+    <p>Só libera a próxima lista de Matemática quando bater a meta <b>e</b> refizer cada erro com o Claude (marque "refeita").</p>
+    <p class="muted">Só questões reais intermediárias (b do INEP no 2º tercil). Natureza corre em paralelo.</p>
+  </div>`;
+  let n = 0;
+  D.listas.forEach((L,i) => {
+    const s = st(L.chave), p = placar(L), ok = aberta(i);
+    const status = p.passou ? `<span class="pill ok">passou</span>` : !ok ? `<span class="pill">trancada</span>`
+      : p.impossivel ? `<span class="pill bad">meta impossível: refaça os erros e reinicie</span>`
+      : p.er > p.fixed ? `<span class="pill warn">${p.er-p.fixed} pra refazer</span>` : `<span class="pill">agora</span>`;
+    const itens = L.qs.map(q => { const [prova, num] = q.ref.split(" nº "); return { q, prova, num:+num }; })
+      .sort((a,b) => a.prova.localeCompare(b.prova) || a.num - b.num);
+    n++;
+    h += `<section class="lista ${ok?"":"locked"} ${p.passou?"pass":""}">
+      <div class="head"><h2>${L.area==="MT"?`${n}. `:""}${esc(L.titulo)}</h2>${status}</div>
+      <p><b>${L.qs.length} questões · acertar ${L.meta}</b> <span class="nums">· ${p.ac} certas · ${p.er} erradas</span></p>
+      <div class="bar"><i style="width:${p.ac/L.qs.length*100}%"></i><s style="left:${L.meta/L.qs.length*100}%"></s></div>
+      <details><summary>Pegadinhas</summary><ul>${L.pegadinhas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>
+      <div><button class="fill" data-go="${i}" ${ok?"":"disabled"}>${p.resp ? (p.resp < L.qs.length ? "Continuar no site" : "Rever no site") : "Fazer no site (com imagem)"}</button></div>
+      <p class="muted" style="font-size:.85rem">Ou faça no PDF e marque a letra direto aqui embaixo. Toque no número pra abrir a questão.</p>`;
+    let ant = null;
+    itens.forEach(({q, prova, num}, k) => {
+      if (prova !== ant) { h += `<div class="pdf">PDF: ENEM ${esc(prova)}${L.area==="CN"&&+prova.slice(0,4)<=2016?" (1º dia)":""}</div>`; ant = prova; }
+      const r = s.resp[q.id];
+      let res;
+      if (!r) res = `<span class="letters">${"ABCDE".split("").map(l=>`<button class="l" data-r="${i}|${q.id}|${l}" ${ok?"":"disabled"} aria-label="nº ${num} letra ${l}">${l}</button>`).join("")}</span>`;
+      else if (r.ok) res = `<span class="pill ok">✓ ${r.letra}</span>`;
+      else res = `<span style="display:grid;gap:4px"><span class="pill bad" style="justify-self:start">✗ ${r.letra} · gabarito ${q.gab}</span>
+        <label class="fix"><input type="checkbox" id="fx-${q.id}" data-f="${i}|${q.id}" ${s.fix[q.id]?"checked":""}> refeita com o Claude + variação certa</label></span>`;
+      h += `<div class="row"><span class="nums">${k+1}.</span><button class="num" data-open="${i}|${k}" ${ok?"":"disabled"}>nº ${num}</button>${res}</div>`;
+    });
+    h += `<div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:6px">
+      <button data-c="${i}" ${p.resp?"":"disabled"}>Copiar resultados</button>
+      ${p.resp?`<button data-z="${i}">Reiniciar</button>`:""}</div>
+      <pre class="out" id="out${i}" hidden></pre></section>`;
+  });
+  document.getElementById("app").innerHTML = h;
+  bind(); window.scrollTo(0, y);
+}
+
+function bind(){
+  document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => {
+    const i = +b.dataset.go, s = st(D.listas[i].chave), it = seq(i);
+    let k = it.findIndex(x => !s.resp[x.q.id]); if (k < 0) k = 0;
+    homeY = window.scrollY; view = { i, k }; renderQ(); });
+  document.querySelectorAll("[data-open]").forEach(b => b.onclick = () => {
+    const [i, k] = b.dataset.open.split("|").map(Number); homeY = window.scrollY; view = { i, k }; renderQ(); });
+  document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
+    const [i, id, l] = b.dataset.r.split("|"), L = D.listas[+i], q = L.qs.find(x => x.id === id);
+    st(L.chave).resp[id] = { letra:l, ok: l === q.gab }; save(); render(); });
+  document.querySelectorAll("[data-f]").forEach(c => c.onchange = () => {
+    const [i, id] = c.dataset.f.split("|"); st(D.listas[+i].chave).fix[id] = c.checked; save(); render(); });
+  document.querySelectorAll("[data-z]").forEach(b => b.onclick = () => {
+    if (!b.dataset.armed) { b.dataset.armed = 1; b.textContent = "Toque de novo pra apagar"; return; }
+    delete S[D.listas[+b.dataset.z].chave]; save(); render(); });
+  document.querySelectorAll("[data-c]").forEach(b => b.onclick = () => {
+    const i = +b.dataset.c, L = D.listas[i], s = st(L.chave), p = placar(L);
+    const linhas = [`${L.titulo}: ${p.ac}/${L.qs.length} (meta ${L.meta}), ${p.er} erros, ${p.fixed} refeitos`];
+    L.qs.forEach(q => { const r = s.resp[q.id]; if (r) linhas.push(`${q.id} | ${r.letra} | gab ${q.gab} | ${r.ok?"acertou":"errou"}`); });
+    const txt = linhas.join("\n"), out = document.getElementById("out"+i); out.textContent = txt; out.hidden = false;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => b.textContent = "Copiado").catch(() => {
+      const rg = document.createRange(); rg.selectNodeContents(out); const se = getSelection(); se.removeAllRanges(); se.addRange(rg); b.textContent = "Texto selecionado"; });
+  });
+}
+render();
+</script>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fator de área: treino</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e2e0d8;--blue:#2457c5;--orange:#c4610f;--ok:#1f7a3a;--okbg:#e5f4e9;--bad:#b3261e;--badbg:#fbe7e5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}}
+:root[data-theme="dark"]{--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.lead{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.kit ol{margin:8px 0 0;padding-left:22px}
+.kit li{margin:4px 0}
+.b{color:var(--blue);font-weight:600}.o{color:var(--orange);font-weight:600}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;text-align:center}
+.ladder div{border:1px solid var(--line);border-radius:10px;padding:10px 6px}
+.ladder small{display:block;color:var(--mute)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.eyebrow{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lvl{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:1px 10px;color:var(--mute)}
+.alts{display:grid;gap:8px;margin:12px 0}
+.alts button{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.alts button:hover{border-color:var(--blue)}
+.alts button.ok{background:var(--okbg);border-color:var(--ok)}
+.alts button.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{min-height:1.2em;margin:4px 0}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+details{margin-top:6px}summary{cursor:pointer;color:var(--blue)}
+details ol{margin:6px 0 0;padding-left:22px}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;font-weight:600;z-index:1}
+</style>
+</head>
+<body>
+<main>
+<h1>Fator de área → tamanho (ENEM 2018, 151)</h1>
+<p class="lead">Tudo encolhe ou cresce junto: furos, π e desenho são distração. 8 questões, 4 min cada.</p>
+<section class="card kit">
+<b>O kit</b>
+<ol>
+<li>Tamanho (comprimento) × <span class="b">k</span> → área × <span class="o">k²</span> → volume × k³.</li>
+<li><b>Pergunta fala de área, resposta pede tamanho → tira a raiz do fator.</b> Área 1/16 → tamanho 1/4.</li>
+<li>Conferência: eleva o fator do tamanho ao quadrado e vê se volta no fator da área.</li>
+</ol>
+<p style="margin:12px 0 0">Armadilha nº 1: aplicar o fator da área direto no tamanho (192 ÷ 16 = 12).</p>
+</section>
+<div class="score" id="score">Placar: 0 / 8</div>
+<div id="qs"></div>
+</main>
+<script>
+const Q=[
+ {lvl:'fácil',q:'Uma palavra numa fonte de tamanho <b>120</b> vai ser reduzida para que a área pintada fique <b>1/9</b> da inicial. O novo tamanho é',
+  alts:['13,3','30','40','60','80'],right:2,traps:['Dividiu o tamanho por 9: esse é o fator da ÁREA. Tamanho usa a raiz: 1/3.','Dividiu por 4.',null,'Dividiu por 2.','Tirou só 1/3: 120 − 40.'],
+  conta:['Área × 1/9 → tamanho × √(1/9) = 1/3','120 × 1/3 = <b>40</b>','Conferência: (1/3)² = 1/9 ✓']},
+ {lvl:'fácil',q:'Um logotipo de tamanho <b>100</b> será reduzido para gastar <b>1/4</b> da tinta (a tinta é proporcional à área). O novo tamanho é',
+  alts:['25','50','75','200','400'],right:1,traps:['Dividiu por 4: fator da área aplicado no tamanho.',null,'Tirou 1/4 do tamanho.','Aumentou em vez de reduzir.','Multiplicou por 4.'],
+  conta:['Área × 1/4 → tamanho × 1/2','100 × 1/2 = <b>50</b>']},
+ {lvl:'médio',q:'Um cartaz tem tamanho <b>30</b>. Quer-se um cartaz com <b>área 4 vezes maior</b>, mesma proporção. O novo tamanho é',
+  alts:['15','60','90','120','480'],right:1,traps:['Diminuiu em vez de aumentar.',null,'Multiplicou por 3.','Multiplicou por 4: fator da área no tamanho.','Multiplicou por 16.'],
+  conta:['Área × 4 → tamanho × √4 = 2','30 × 2 = <b>60</b>']},
+ {lvl:'médio',q:'Uma foto de <b>10 cm × 15 cm</b> será ampliada para ter <b>área 9 vezes maior</b>, sem distorcer. As novas medidas são',
+  alts:['20 cm × 30 cm','30 cm × 45 cm','40 cm × 60 cm','90 cm × 135 cm','19 cm × 24 cm'],right:1,traps:['Multiplicou por 2: a área ficaria só 4 vezes maior.',null,'Multiplicou por 4: a área ficaria 16 vezes maior.','Multiplicou cada lado por 9: a área ficaria 81 vezes maior.','Somou 9 em cada lado. Ampliar é multiplicar.'],
+  conta:['Área × 9 → cada lado × 3','10 × 3 = 30 e 15 × 3 = 45 → <b>30 cm × 45 cm</b>','Conferência: 30 · 45 = 1 350 = 9 · 150 ✓']},
+ {lvl:'ao contrário',q:'O tamanho de uma fonte caiu de <b>60</b> para <b>20</b>. A área pintada passou a ser que fração da inicial?',
+  alts:['1/3','1/6','1/9','1/27','2/3'],right:2,traps:['Esse é o fator do tamanho. Área é ao quadrado.','Fez 1/3 ÷ 2. Área é (1/3)².',null,'Isso é ao cubo (volume).','Isso é quanto diminuiu, não a fração que sobrou.'],
+  conta:['Tamanho × 20/60 = 1/3','Área × (1/3)² = <b>1/9</b>']},
+ {lvl:'área × volume',q:'Uma estátua será refeita com <b>metade da altura</b>, mesma forma. A tinta pra pintar a superfície (área) passa a ser que fração da original?',
+  alts:['1/2','1/4','1/8','1/16','2'],right:1,traps:['Esse é o fator do tamanho.',null,'Esse seria o material (volume, ao cubo). A tinta cobre área.','Elevou a 4.','A estátua diminui, a tinta também.'],
+  conta:['Tamanho × 1/2','Área (tinta) × (1/2)² = <b>1/4</b>','(O material, que é volume, seria × 1/8)']},
+ {lvl:'com distração',q:'Uma placa de tamanho <b>150</b> é formada por quadrados com furos circulares de raio igual a <b>1/4 do lado</b>. Para que a área pintada seja <b>1/25</b> da inicial, reduz-se o tamanho da placa (tudo na mesma proporção). O novo tamanho é',
+  alts:['6','30','37,5','75','125'],right:1,traps:['Dividiu por 25: fator da área no tamanho.',null,'Usou o 1/4 do furo. O furo é distração: encolhe junto.','Dividiu por 2.','Tirou 1/6.'],
+  conta:['Furos encolhem junto → só vale o fator','Área × 1/25 → tamanho × 1/5','150 × 1/5 = <b>30</b>']},
+ {lvl:'difícil',q:'Um ícone de tamanho <b>64</b> deve ter a área reduzida a <b>1/64</b> da original. O novo tamanho é',
+  alts:['1','4','8','16','32'],right:2,traps:['Dividiu por 64: fator da área no tamanho.','Usou a raiz cúbica (volume). Área é raiz quadrada.',null,'Dividiu por 4.','Dividiu por 2.'],
+  conta:['Área × 1/64 → tamanho × √(1/64) = 1/8','64 × 1/8 = <b>8</b>','Conferência: (1/8)² = 1/64 ✓']}
+];
+let pts=0;const done=new Set(),box=document.getElementById('qs');
+Q.forEach((v,k)=>{
+ const el=document.createElement('section');el.className='card';
+ el.innerHTML=`<div class="row"><span class="eyebrow">Questão ${k+1}</span><span class="lvl">${v.lvl}</span></div><div>${v.q}</div><div class="alts"></div><div class="fb"></div><details><summary>Ver a conta</summary><ol>${v.conta.map(c=>`<li>${c}</li>`).join('')}</ol></details>`;
+ const alts=el.querySelector('.alts'),fb=el.querySelector('.fb');
+ v.alts.forEach((a,i)=>{const b=document.createElement('button');b.innerHTML=`<b>${'ABCDE'[i]})</b> ${a}`;
+  b.onclick=()=>{alts.querySelectorAll('button').forEach(x=>x.classList.remove('ok','bad'));
+   if(i===v.right){b.classList.add('ok');fb.className='fb ok';fb.textContent='Certo!';if(!done.has(k)){done.add(k);pts++;document.getElementById('score').textContent=`Placar: ${pts} / ${Q.length}`;}}
+   else{b.classList.add('bad');fb.className='fb bad';fb.textContent=v.traps[i];done.add(k);}};alts.appendChild(b);});
+ box.appendChild(el);});
+</script>
+</body>
+</html>

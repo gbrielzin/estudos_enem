@@ -1,0 +1,142 @@
+<title>Nitrosos no Estômago</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: prancha de anatomia, desenho à esquerda e etapas à direita; empilha no celular */
+:root{
+  --bg:#f3f6f5; --panel:#ffffff; --ink:#1b2a2e; --muted:#5a6b70; --line:#c9d5d3;
+  --path:#0f766e; --acid:#c0264f; --acid-soft:#fbe3ea;
+  --stomach:#f4b6c2; --liver:#b9876a; --pancreas:#f0d48a; --gut:#f2c9a6; --kidney:#c7c2df;
+  --ok:#0f766e; --no:#8a99a0;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Source Sans 3",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a1c; --panel:#1a2427; --ink:#e4ecea; --muted:#9db0b3; --line:#2f3e42;
+  --path:#3cc3b2; --acid:#ff6b8f; --acid-soft:#3a1d27;
+  --stomach:#9c5a68; --liver:#7d5a46; --pancreas:#8f7a3e; --gut:#8a6a52; --kidney:#5e5980;
+  --ok:#3cc3b2; --no:#6f8086; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121a1c; --panel:#1a2427; --ink:#e4ecea; --muted:#9db0b3; --line:#2f3e42;
+  --path:#3cc3b2; --acid:#ff6b8f; --acid-soft:#3a1d27;
+  --stomach:#9c5a68; --liver:#7d5a46; --pancreas:#8f7a3e; --gut:#8a6a52; --kidney:#5e5980;
+  --ok:#3cc3b2; --no:#6f8086; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:16px;padding-block:28px 48px;display:grid;gap:28px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:800}
+h2{font-size:1.25rem;font-weight:600}
+.eyebrow{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:65ch;margin:6px 0 0}
+.plate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:760px){.plate{grid-template-columns:1fr}}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px}
+svg text{font-family:var(--body);fill:var(--ink)}
+.steps{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:10px;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;font-size:1.1rem;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;background:var(--path);color:var(--panel)}
+.steps li.hot::before{background:var(--acid)}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:.92rem;background:var(--acid-soft);padding:2px 6px;border-radius:4px;display:inline-block;margin-top:4px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:8px}
+.alts{display:grid;gap:8px}
+.alt{display:grid;grid-template-columns:2.2rem 7rem minmax(0,1fr) 2rem;gap:10px;align-items:start;padding:8px 10px;border-radius:8px;border:1px solid var(--line)}
+.alt b{font-family:var(--display)}
+.alt .why{color:var(--muted)}
+.alt .mark{font-weight:700;color:var(--no);text-align:right}
+.alt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,transparent)}
+.alt.right .why{color:var(--ink)} .alt.right .mark{color:var(--ok)}
+@media (max-width:520px){.alt{grid-template-columns:2rem minmax(0,1fr) 1.5rem}.alt .organ{grid-column:2}.alt .why{grid-column:2}.alt .mark{grid-row:1;grid-column:3}}
+.recipe{display:grid;gap:6px;margin:0;padding-left:1.3rem}
+.small{font-size:.9rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.food{display:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">ENEM 2024 · Natureza · questão 107 (azul)</div>
+    <h1>Onde nascem os compostos nitrosos?</h1>
+    <p class="lead">Nitrito de sódio (conservante da carne) + ácido clorídrico → ácido nitroso. O ácido nitroso + aminas → compostos nitrosos, que causam mutação. <b>Em qual órgão esse processo começa?</b></p>
+  </header>
+
+  <section class="plate">
+    <div class="fig">
+      <svg viewBox="0 0 420 540" role="img" aria-label="Caminho da comida: boca, esôfago, estômago com ácido clorídrico, intestino. Fígado, pâncreas e rins ficam fora do encontro nitrito mais HCl.">
+        <!-- rins: fora do caminho da comida -->
+        <g opacity=".9">
+          <path d="M48 300 C30 300 26 340 40 360 C52 378 76 370 74 350 C66 344 66 326 74 318 C72 304 60 298 48 300 Z" fill="var(--kidney)" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <path d="M372 300 C390 300 394 340 380 360 C368 378 344 370 346 350 C354 344 354 326 346 318 C348 304 360 298 372 300 Z" fill="var(--kidney)" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="58" y="392" text-anchor="middle" font-size="13">A) rim</text>
+          <text x="362" y="392" text-anchor="middle" font-size="13">A) rim</text>
+          <text x="58" y="407" text-anchor="middle" font-size="11" style="fill:var(--muted)">filtra sangue</text>
+        </g>
+        <!-- fígado -->
+        <path d="M40 170 C70 140 175 140 205 168 C210 196 182 214 150 222 C108 232 58 226 40 206 Z" fill="var(--liver)" stroke="var(--ink)" stroke-width="1.2"/>
+        <text x="110" y="190" text-anchor="middle" font-size="14" font-weight="600">B) fígado</text>
+        <text x="110" y="206" text-anchor="middle" font-size="11">trata o que já foi absorvido</text>
+        <!-- boca e esôfago -->
+        <ellipse cx="230" cy="40" rx="34" ry="16" fill="var(--stomach)" stroke="var(--ink)" stroke-width="1.2"/>
+        <text x="276" y="45" font-size="14">boca</text>
+        <path d="M230 56 L230 168" stroke="var(--stomach)" stroke-width="16" stroke-linecap="round"/>
+        <path d="M230 56 L230 168" stroke="var(--ink)" stroke-width="1" stroke-dasharray="2 4" fill="none"/>
+        <text x="246" y="115" font-size="13" style="fill:var(--muted)">esôfago</text>
+        <!-- estômago -->
+        <path d="M222 165 C210 195 175 205 178 252 C182 305 258 322 302 288 C322 272 316 246 298 245 C277 244 268 258 252 254 C236 250 240 200 240 165 Z" fill="var(--stomach)" stroke="var(--acid)" stroke-width="3"/>
+        <text x="228" y="278" text-anchor="middle" font-size="15" font-weight="700">E) estômago</text>
+        <!-- callout HCl -->
+        <line x1="300" y1="250" x2="340" y2="205" stroke="var(--acid)" stroke-width="1.5"/>
+        <rect x="300" y="160" width="112" height="46" rx="6" fill="var(--acid-soft)" stroke="var(--acid)"/>
+        <text x="356" y="180" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--acid)">HCl aqui</text>
+        <text x="356" y="197" text-anchor="middle" font-size="12">pH ≈ 2</text>
+        <!-- pâncreas -->
+        <path d="M206 334 C246 322 304 326 336 316 C348 326 326 342 294 344 C252 348 220 350 206 342 Z" fill="var(--pancreas)" stroke="var(--ink)" stroke-width="1.2"/>
+        <text x="270" y="364" text-anchor="middle" font-size="13" font-weight="600">D) pâncreas</text>
+        <text x="270" y="378" text-anchor="middle" font-size="11">solta bicarbonato (básico)</text>
+        <!-- intestinos -->
+        <path d="M118 500 L118 410 Q118 398 130 398 L300 398 Q312 398 312 410 L312 500" fill="none" stroke="var(--gut)" stroke-width="18" stroke-linecap="round"/>
+        <path d="M150 420 C180 420 180 440 210 440 C240 440 240 420 270 420 C290 420 290 450 270 455 C240 460 230 470 200 470 C170 470 160 480 150 488 C160 495 260 495 280 488" fill="none" stroke="var(--gut)" stroke-width="12" stroke-linecap="round"/>
+        <text x="215" y="525" text-anchor="middle" font-size="14" font-weight="600">C) intestino</text>
+        <text x="215" y="539" text-anchor="middle" font-size="11">o ácido já foi neutralizado</text>
+        <!-- caminho da comida -->
+        <path id="trilha" d="M230 40 L230 168 C228 205 196 228 205 262 C215 296 272 300 298 282 C318 300 318 312 300 330 L300 398 L210 440 L200 470" fill="none" stroke="var(--path)" stroke-width="2" stroke-dasharray="6 5"/>
+        <g class="food">
+          <circle r="6" fill="var(--path)"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#trilha"/></animateMotion></circle>
+          <circle r="6" fill="var(--path)"><animateMotion dur="6s" begin="2s" repeatCount="indefinite"><mpath href="#trilha"/></animateMotion></circle>
+          <circle r="6" fill="var(--path)"><animateMotion dur="6s" begin="4s" repeatCount="indefinite"><mpath href="#trilha"/></animateMotion></circle>
+        </g>
+        <text x="20" y="40" font-size="12" style="fill:var(--path)">● carne com nitrito</text>
+        <text x="20" y="56" font-size="12" style="fill:var(--muted)">tracejado = fora do caminho</text>
+      </svg>
+    </div>
+
+    <div style="display:grid;gap:18px;min-width:0">
+      <h2>O processo, em ordem</h2>
+      <ol class="steps">
+        <li><div><b>Você come a carne</b> com nitrito de sódio (salsicha, presunto). O nitrito entra pela boca.<br><span class="small">Ingrediente 1 vem na comida.</span></div></li>
+        <li class="hot"><div><b>A comida chega ao estômago</b>, onde o suco gástrico tem ácido clorídrico.<br><span class="small">Ingrediente 2 está aqui, e só aqui.</span></div></li>
+        <li class="hot"><div><b>Os dois se encontram:</b><br><span class="eq">nitrito + HCl → ácido nitroso</span></div></li>
+        <li class="hot"><div><b>O ácido nitroso pega as aminas</b> (vêm da proteína da própria carne):<br><span class="eq">ácido nitroso + amina → composto nitroso ⚠</span><br><span class="small">Mutagênico: causa mutação e pode levar a câncer.</span></div></li>
+      </ol>
+      <p class="small" style="margin:0">A pergunta diz <b>"iniciado"</b>: é onde os dois ingredientes se encontram <b>pela primeira vez</b>. A comida passa pelo estômago antes do intestino.</p>
+    </div>
+  </section>
+
+  <section class="q">
+    <h2>Eliminando pela função de cada órgão</h2>
+    <div class="alts">
+      <div class="alt"><b>A</b><span class="organ">Rim</span><span class="why">Filtra o sangue e faz urina. A comida nem passa por ele.</span><span class="mark">✗</span></div>
+      <div class="alt"><b>B</b><span class="organ">Fígado</span><span class="why">Trata o que já foi absorvido pelo sangue. Não tem HCl.</span><span class="mark">✗</span></div>
+      <div class="alt"><b>C</b><span class="organ">Intestino</span><span class="why">A comida chega, mas o ácido já foi neutralizado.</span><span class="mark">✗</span></div>
+      <div class="alt"><b>D</b><span class="organ">Pâncreas</span><span class="why">Solta suco básico (bicarbonato) que neutraliza o ácido. É o oposto do que a reação precisa.</span><span class="mark">✗</span></div>
+      <div class="alt right"><b>E</b><span class="organ">Estômago</span><span class="why">Tem o HCl do suco gástrico e a comida com nitrito passa por ele.</span><span class="mark">✓</span></div>
+    </div>
+  </section>
+
+  <section class="q">
+    <h2>Receita para qualquer "em que órgão / onde acontece"</h2>
+    <ol class="recipe">
+      <li><b>Liste os ingredientes</b> que o texto diz que a reação precisa.</li>
+      <li><b>De onde vem cada um?</b> Da comida, do sangue ou do próprio órgão?</li>
+      <li><b>Onde eles se encontram primeiro?</b></li>
+      <li><b>Elimine pela função:</b> órgão por onde a substância nem passa, ou que tem o ambiente oposto, sai.</li>
+    </ol>
+    <p class="small" style="margin:0">O que precisa saber de fora: o caminho da comida (boca → esôfago → estômago → intestino) e o que cada órgão solta. O resto o enunciado dá.</p>
+  </section>
+</div>

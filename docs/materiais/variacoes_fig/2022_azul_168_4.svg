@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360.0" width="560" height="360" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="360.0" fill="#fff"/>
+<line x1="100.0" y1="330.0" x2="100.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="160.0" y1="330.0" x2="160.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="220.0" y1="330.0" x2="220.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="280.0" y1="330.0" x2="280.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="340.0" y1="330.0" x2="340.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="400.0" y1="330.0" x2="400.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="330.0" x2="400.0" y2="330.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="270.0" x2="400.0" y2="270.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="210.0" x2="400.0" y2="210.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="150.0" x2="400.0" y2="150.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="90.0" x2="400.0" y2="90.0" stroke="#999" stroke-width="1.2"/>
+<line x1="100.0" y1="30.0" x2="400.0" y2="30.0" stroke="#999" stroke-width="1.2"/>
+<polyline points="160.0,150.0 220.0,150.0 220.0,210.0 220.0,270.0 280.0,270.0 340.0,270.0 340.0,210.0 340.0,150.0 340.0,90.0 280.0,90.0" fill="none" stroke="#1f3a5f" stroke-width="5" stroke-linejoin="round"/>
+<line x1="340.0" y1="90.0" x2="280.0" y2="90.0" stroke="#1f3a5f" stroke-width="5"/>
+<polygon points="280.0,90.0 294.7,83.8 294.7,96.2" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="160.0" cy="150.0" r="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="148.0" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="end" fill="#000" font-weight="bold">carga</text>
+<circle cx="280.0" cy="90.0" r="8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="292.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" fill="#000" font-weight="bold">entrega</text>
+<line x1="515.0" y1="95.0" x2="515.0" y2="45.0" stroke="#000" stroke-width="2"/>
+<polygon points="515.0,45.0 518.5,53.3 511.5,53.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="515.0" y="38.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">N</text>
+<line x1="497.0" y1="70.0" x2="533.0" y2="70.0" stroke="#000" stroke-width="1.2"/>
+<text x="539.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#000">L</text>
+<text x="491.0" y="75.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#000">O</text>
+<text x="515.0" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000">S</text>
+</svg>

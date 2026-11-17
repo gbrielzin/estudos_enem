@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370.00000000000006" width="560" height="370" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="370.00000000000006" fill="#fff"/>
+<polygon points="90.0,253.3 190.0,253.3 300.0,183.3 200.0,183.3" fill="#f4f4f4" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,253.3 190.0,186.7 300.0,116.7 300.0,183.3" fill="#dcdcdc" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="190.0,186.7 290.0,186.7 400.0,116.7 300.0,116.7" fill="#f4f4f4" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="290.0,186.7 290.0,120.0 400.0,50.0 400.0,116.7" fill="#dcdcdc" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="290.0,120.0 390.0,120.0 500.0,50.0 400.0,50.0" fill="#f4f4f4" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="390.0,120.0 390.0,320.0 500.0,250.0 500.0,50.0" fill="#dcdcdc" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="390.0,320.0 500.0,250.0 500.0,50.0 390.0,120.0" fill="#bbb" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="90.0,320.0 90.0,253.3 190.0,253.3 190.0,186.7 290.0,186.7 290.0,120.0 390.0,120.0 390.0,320.0" fill="#c8c8c8" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="90.0" y1="320.0" x2="121.2" y2="320.0" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="90.0" y1="253.3" x2="121.2" y2="253.3" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="114.0" y1="286.7" x2="114.0" y2="320.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="114.0,320.0 110.9,312.6 117.1,312.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="114.0" y1="286.7" x2="114.0" y2="253.3" stroke="#000" stroke-width="1.3"/>
+<polygon points="114.0,253.3 117.1,260.7 110.9,260.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="120.0" y="291.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000" font-weight="bold">0,20 m</text>
+<line x1="90.0" y1="253.3" x2="90.0" y2="224.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="190.0" y1="253.3" x2="190.0" y2="224.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="140.0" y1="231.3" x2="90.0" y2="231.3" stroke="#000" stroke-width="1.3"/>
+<polygon points="90.0,231.3 97.4,228.2 97.4,234.4" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="140.0" y1="231.3" x2="190.0" y2="231.3" stroke="#000" stroke-width="1.3"/>
+<polygon points="190.0,231.3 182.6,234.4 182.6,228.2" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="140.0" y="222.2" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">0,30 m</text>
+<line x1="390.0" y1="320.0" x2="402.6" y2="339.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="500.0" y1="250.0" x2="512.6" y2="269.7" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="454.7" y1="300.2" x2="399.7" y2="335.2" stroke="#000" stroke-width="1.3"/>
+<polygon points="399.7,335.2 404.2,328.6 407.6,333.9" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="454.7" y1="300.2" x2="509.7" y2="265.2" stroke="#000" stroke-width="1.3"/>
+<polygon points="509.7,265.2 505.1,271.8 501.8,266.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="462.2" y="316.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">1,0 m</text>
+<text x="230.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-style="italic">parede lateral</text>
+<text x="280.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-style="italic">3 degraus iguais</text>
+</svg>

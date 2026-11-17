@@ -1,0 +1,189 @@
+<title>Regras de Linguagens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Archivo:wght@500;700&display=swap">
+<style>
+/* Layout: leitura em coluna; 3 raízes (blocos coloridos) e as 10 regras penduradas nelas, cada uma com exemplo, armadilha e conexão */
+:root{
+  --bg:#f6f4ef; --paper:#fffdf8; --fg:#23211c; --muted:#6b665b; --line:#e2ddd1;
+  --r1:#2f5d8a; --r1-soft:#e6eef6; --r2:#8a3f2f; --r2-soft:#f6e9e5; --r3:#4f6b2c; --r3-soft:#ecf1e3;
+  --f-body:"Literata",Georgia,serif; --f-ui:"Archivo",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17160f; --paper:#1f1d16; --fg:#ece8dc; --muted:#a8a293; --line:#353226;
+  --r1:#8db8e3; --r1-soft:#1c2a38; --r2:#e59a87; --r2-soft:#38221c; --r3:#a9c97d; --r3-soft:#25301a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#17160f; --paper:#1f1d16; --fg:#ece8dc; --muted:#a8a293; --line:#353226;
+  --r1:#8db8e3; --r1-soft:#1c2a38; --r2:#e59a87; --r2-soft:#38221c; --r3:#a9c97d; --r3-soft:#25301a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--f-body)}
+.wrap{max-width:680px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 56px;display:grid;gap:22px}
+h1{font:700 2rem/1.15 var(--f-body);margin:0;text-wrap:balance}
+h2{font:700 1.35rem/1.25 var(--f-body);margin:0;text-wrap:balance}
+h3{font:600 1.1rem/1.3 var(--f-body);margin:0}
+p{margin:0}
+.lead{color:var(--muted)}
+.label{font:700 .72rem var(--f-ui);letter-spacing:.09em;text-transform:uppercase}
+.map{display:grid;gap:10px}
+.map a{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px 14px;border-radius:10px;text-decoration:none;color:var(--fg)}
+.map a span:last-child{grid-column:2}
+.k1{background:var(--r1-soft)} .k2{background:var(--r2-soft)} .k3{background:var(--r3-soft)}
+.k1 .label{color:var(--r1)} .k2 .label{color:var(--r2)} .k3 .label{color:var(--r3)}
+.root{display:grid;gap:14px;padding-top:6px;border-top:3px solid var(--c)}
+.root>.label{color:var(--c)}
+.rule{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.rule h3 b{color:var(--c);font-family:var(--f-ui);margin-right:6px}
+.row{display:grid;gap:2px}
+.row .label{color:var(--muted)}
+.ex{background:var(--soft);border-radius:8px;padding:10px 12px}
+.why{font-style:italic}
+details{border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;font:700 .95rem var(--f-ui);color:var(--c)}
+.test{display:grid;gap:8px;margin-top:8px}
+.alt{font-family:var(--f-ui);font-size:.95rem}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+:focus-visible{outline:3px solid var(--r1);outline-offset:2px}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <span class="label" style="color:var(--muted)">LC · ENEM 1º dia</span>
+    <h1>As 10 regras de Linguagens, por dentro</h1>
+    <p class="lead">Decorar 10 regras soltas não funciona. Elas saem de <b>3 raízes</b>: como o INEP monta a questão. Entendeu a raiz, a regra vem sozinha.</p>
+  </header>
+
+  <nav class="map" aria-label="As 3 raízes">
+    <a href="#raiz1" class="k1"><span class="label">Raiz 1</span><span><b>A resposta tem que ser provada pelo texto.</b></span><span>Regras 1, 2, 3, 4, 9 e 10</span></a>
+    <a href="#raiz2" class="k2"><span class="label">Raiz 2</span><span><b>O ENEM tem valores fixos.</b></span><span>Regras 5, 6 e 8</span></a>
+    <a href="#raiz3" class="k3"><span class="label">Raiz 3</span><span><b>Todo texto existe pra fazer alguma coisa.</b></span><span>Regra 7 (e a parte de imagem da 9)</span></a>
+  </nav>
+
+  <div class="box">
+    <span class="label" style="color:var(--muted)">Por que isso é assim</span>
+    <p>O INEP não pode ter questão com duas respostas, senão leva recurso. Então ele faz <b>uma certa que dá pra apontar no texto</b> e <b>quatro erradas que parecem certas</b>. As erradas quase sempre são feitas de 4 jeitos: <b>exagera</b> o texto, <b>inverte</b> o texto, <b>fala de outra coisa</b> que aparece no texto, ou <b>traz opinião de fora</b> (o que você acha, não o que o texto diz). Todas as regras abaixo são jeitos de pegar uma dessas 4.</p>
+  </div>
+
+  <!-- RAIZ 1 -->
+  <section class="root" id="raiz1" style="--c:var(--r1);--soft:var(--r1-soft)">
+    <span class="label">Raiz 1 · a resposta tem que ser provada</span>
+    <h2>Você não está opinando. Está achando a prova.</h2>
+    <p>Em LC, a pergunta nunca é "o que você acha". É "o que o texto mostra". Por isso as 6 regras daqui são todas sobre <b>onde procurar</b> e <b>o que eliminar</b>.</p>
+
+    <article class="rule">
+      <h3><b>1</b>Comece pelo comando, não pelo texto</h3>
+      <div class="row"><span class="label">O que é</span><p><b>Comando</b> é a pergunta, a frase logo antes das alternativas ("O objetivo desse texto é…"). Leia ela antes do texto grande.</p></div>
+      <div class="row"><span class="label">Por quê</span><p class="why">O texto do ENEM tem muita coisa que não cai. Sabendo a pergunta, você lê procurando uma coisa só, e lê mais rápido.</p></div>
+      <div class="ex"><span class="label">Exemplo seu (2018, Q19)</span><p>Você travou em "novos paradigmas" na introdução. Paradigma = modelo, jeito de pensar. Mas a pergunta nem era sobre isso: era sobre a tirinha. Se tivesse ido no comando primeiro, teria pulado a palavra.</p></div>
+      <div class="row"><span class="label">Conexão</span><p>É a mesma coisa que você faz em MT: ler o que pede ("em km", "o maior valor") antes de calcular. Na 157 você fez isso e acertou.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>2</b>Complete a frase do comando com a alternativa</h3>
+      <div class="row"><span class="label">O que é</span><p>Leia comando + alternativa como <b>uma frase só</b>, em voz alta na cabeça. Depois pergunte: "o texto diz isso?"</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>Comando: "As duas iniciativas (livro e camisetas com palavras do Amazonas)…"<br>+ "…<b>recomendam produtos</b>" → o texto não está vendendo nada. Sai.<br>+ "…<b>valorizam um repertório linguístico</b>" → sim, registram e mostram o jeito de falar de lá. Fica.</p></div>
+      <div class="row"><span class="label">Por quê</span><p class="why">Muita alternativa errada é uma frase verdadeira sozinha, mas que não responde ESSA pergunta. Juntando com o comando, a falha aparece.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>3</b>Sem prova no texto, sai (cuidado com palavra extrema)</h3>
+      <div class="row"><span class="label">O que é</span><p>Pra cada alternativa: "consigo apontar o trecho que prova isso?" Não conseguiu, elimina. Palavras <b>sempre, nunca, apenas, impede, exclusivamente, totalmente</b> costumam ser o <b>exagero</b> (o 1º jeito de fazer alternativa errada).</p></div>
+      <div class="ex"><span class="label">Exemplo seu (2018, Q22)</span><p>Na fachada com várias línguas, você foi numa alternativa negativa que o texto não sustentava. A regra que saiu dali: palavra negativa ou extrema sem prova no texto, sai.</p></div>
+      <div class="row"><span class="label">Conexão</span><p>Vale igual em CH. E na redação é o contrário: lá <b>você</b> tem que dar a prova (o fato concreto do D1/D2). O ENEM cobra a mesma habilidade dos dois lados.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>4</b>Dois textos ou duas cenas → a resposta é o que se repete</h3>
+      <div class="row"><span class="label">O que é</span><p>Quando a questão traz 2 coisas (2 textos, 2 quadrinhos, texto + imagem), a pergunta quase sempre é sobre o que elas têm <b>em comum</b>. Ache a palavra ou ideia que aparece nas duas.</p></div>
+      <div class="ex"><span class="label">Exemplo seu (2018, Q19)</span><p>Duas cenas: uma vendendo meme, outra vendendo opinião. O que se repete? <b>Vender</b>. A resposta falava disso.</p></div>
+      <div class="row"><span class="label">A armadilha</span><p>Alternativa que fala só de uma das cenas. Ela é verdade, mas pela metade (o 3º jeito: <b>fala de outra coisa</b> que aparece no texto).</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>9</b>Causa é o que o texto aponta como causa</h3>
+      <div class="row"><span class="label">O que é</span><p>Quando o comando pede <b>causa</b>, <b>motivo</b>, <b>consequência</b>, procure no texto as palavras de ligação: <i>porque, por causa de, provocado por, levou a</i>. Coisa que só aparece no texto não vira causa.</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>Atletas com ansiedade. O texto aponta: crise <b>provocada</b> pelos grandes eventos e pelo peso da imprensa, ritmo avassalador. Causa = pressão.<br>"Representação heroica dos atletas" também aparece no texto, mas como coisa que a mídia faz, não como o que adoece. É o 3º jeito de errar: <b>fala de outra coisa que aparece</b>.</p></div>
+      <div class="row"><span class="label">Conexão</span><p>É o mesmo raciocínio do cianeto em CN: o O₂ estava lá no sangue, mas não era ele que matava. Estar presente ≠ ser a causa.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>10</b>Língua estrangeira: palavra-chave, não tradução</h3>
+      <div class="row"><span class="label">O que é</span><p>Você não precisa entender o texto todo em inglês/espanhol. Ache no texto a palavra que responde o comando e entenda <b>ela</b>.</p></div>
+      <div class="ex"><span class="label">Exemplos do Assaad (2024)</span><p><b>"Instead of"</b> = em vez de → a música pede <b>mudança de comportamento</b>.<br><b>"Pass on"</b> numa carta de editora = <b>recusar</b> (passar a vez). Muita gente leu como "aprovar". É <b>falso amigo</b>: parece português e significa outra coisa.</p></div>
+      <div class="row"><span class="label">E o óbvio?</span><p>Às vezes a certa é a mais simples ("o podcast divulga conhecimento"). Não fuja dela só por ser fácil. Olhe se a outra que te atrai tem um detalhe que o texto não diz ("é uma evolução do <b>rádio</b>": o texto diz justamente que <b>não</b> é rádio). Esse é o 2º jeito de errar: <b>inverter</b>.</p></div>
+    </article>
+  </section>
+
+  <!-- RAIZ 2 -->
+  <section class="root" id="raiz2" style="--c:var(--r2);--soft:var(--r2-soft)">
+    <span class="label">Raiz 2 · o ENEM tem valores fixos</span>
+    <h2>O ENEM sempre fica do lado da diversidade.</h2>
+    <p>O ENEM é uma prova do Estado, guiada pela Constituição e pelos direitos humanos (o mesmo motivo de a redação zerar se ferir direitos humanos). Então, em tema de <b>língua, cultura, povo, identidade</b>, a alternativa certa <b>nunca</b> vai dizer que uma cultura é melhor, que um jeito de falar é errado, ou que apagar uma tradição é normal.</p>
+
+    <article class="rule">
+      <h3><b>5</b>Língua = identidade e patrimônio</h3>
+      <div class="row"><span class="label">Termos</span><p><b>Identidade</b> = o que faz um grupo ser ele mesmo. <b>Patrimônio</b> = herança cultural que se passa pra frente. <b>Pertencimento</b> = sentir que faz parte de um grupo.</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>Língua da Tabatinga (de origem africana, usada por escravizados como código). Antes era vista como "língua de engraxate". Por que se preservou? Porque quem fala passou a se ver como descendente africano e quis passar pros filhos. Resposta: <b>sentimento de identidade linguística</b>. As erradas: "ganhou prestígio social", "virou dicionário", "manteve a função de código secreto".</p></div>
+      <div class="row"><span class="label">Conexão</span><p>CH cobra o mesmo com outro nome (cultura quilombola, indígena). Na redação, isso é a C5: proposta que respeita direitos humanos.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>6</b>Variedade linguística: não existe certo e errado</h3>
+      <div class="row"><span class="label">O que é</span><p><b>Variedade linguística</b> = os jeitos diferentes de falar a mesma língua. Pro ENEM, todos são legítimos e fazem parte do português; o que muda é o <b>contexto</b> em que cada um combina. Falar "nós vai" no bar não é erro, é adequação. Na redação, a norma padrão é a adequada.</p></div>
+      <div class="row"><span class="label">Os 5 tipos (decore pelo motivo)</span><p><b>Regional</b>: por causa do lugar (gaúcho, caboco). <b>Social</b> (sociocultural): por causa da classe, escolaridade. <b>Geracional</b>: por causa da idade (gíria de jovem). <b>Ocupacional</b>: por causa da profissão (médico, advogado). <b>Situacional</b>: por causa da situação (entrevista × conversa com amigo).</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>Bechara, gramático de 95 anos, responde até pergunta pessoal num tom técnico. Por quê? Por causa da <b>profissão</b> → <b>ocupacional</b>. Não é por ser velho (geracional) nem por ser de Pernambuco (regional).</p></div>
+      <div class="row"><span class="label">A armadilha</span><p>"As variedades <b>impedem</b> o entendimento", "<b>exigem</b> dicionário", "são <b>restritas</b> ao coloquial". Todas pintam a variedade como problema. Sai.</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>8</b>Adaptação não é dominação</h3>
+      <div class="row"><span class="label">Termos</span><p><b>Hegemonia</b> = domínio de um sobre os outros. <b>Dominação cultural</b> = uma cultura apaga a outra.</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>O cavaquinho veio de Portugal. No Brasil ficou maior e com som diferente; no Havaí virou ukulele. Resposta: esses instrumentos <b>adaptam suas características a cada cultura</b>, ganhando nova identidade. Errada: "comprovam a hegemonia portuguesa" (se fosse domínio, o cavaquinho seria igual em todo lugar).</p></div>
+      <div class="row"><span class="label">Conexão</span><p>Em CH aparece como <b>sincretismo</b> e <b>hibridismo cultural</b> (misturar e criar algo novo). Mesmo valor: a mistura é rica, não é derrota.</p></div>
+    </article>
+  </section>
+
+  <!-- RAIZ 3 -->
+  <section class="root" id="raiz3" style="--c:var(--r3);--soft:var(--r3-soft)">
+    <span class="label">Raiz 3 · todo texto existe pra fazer alguma coisa</span>
+    <h2>Pergunte: pra que esse texto foi feito?</h2>
+    <p>Muito comando de LC é "o objetivo do texto é…" ou "a função predominante é…". A resposta vem de <b>que tipo de texto é</b> (gênero). Cada gênero nasceu pra uma tarefa.</p>
+
+    <article class="rule">
+      <h3><b>7</b>O gênero diz o objetivo</h3>
+      <div class="row"><span class="label">Tabela rápida</span><p><b>Biografia</b> → contar a trajetória de alguém. <b>Notícia/reportagem</b> → informar um fato. <b>Propaganda/campanha</b> → convencer a fazer algo. <b>Artigo de opinião</b> → defender uma ideia. <b>Receita/manual</b> → ensinar a fazer. <b>Poema/música</b> → expressar e provocar sentido.</p></div>
+      <div class="row"><span class="label">Funções da linguagem (o nome técnico)</span><p><b>Referencial</b>: foco no assunto, informar. <b>Apelativa (conativa)</b>: foco em quem lê, convencer ("faça", "compre"). <b>Emotiva</b>: foco em quem fala, sentimento ("eu"). <b>Poética</b>: foco no jeito de escrever (rima, jogo de palavras). <b>Metalinguística</b>: a língua falando dela mesma (dicionário, poema sobre fazer poema). <b>Fática</b>: testar o canal ("alô?", "tá me ouvindo?").</p></div>
+      <div class="ex"><span class="label">Exemplo do Assaad (2024)</span><p>Mini-biografias de atletas paralímpicas → objetivo: <b>destacar a trajetória profissional</b>. "Comparar o desempenho" está errado: isso seria uma análise, não biografia.</p></div>
+      <div class="row"><span class="label">Cuidado (o próprio Assaad caiu)</span><p>Num texto de função referencial sobre pobreza menstrual, ele não marcou só pela regra e foi ler o texto. Moral: a regra elimina 2 ou 3; a decisão final é sempre no texto (raiz 1).</p></div>
+    </article>
+
+    <article class="rule">
+      <h3><b>9b</b>Imagem + texto: um acrescenta ao outro</h3>
+      <div class="row"><span class="label">O que é</span><p>Quando o comando fala de <b>inter-relação de linguagens</b> (desenho, foto, cor + palavra), a certa diz que uma linguagem <b>amplia</b>, <b>potencializa</b> ou <b>complementa</b> a outra.</p></div>
+      <div class="ex"><span class="label">Exemplo seu (2018, Q25)</span><p>O desenho acrescentava dramaticidade ao episódio. A armadilha era "reproduz de forma <b>fidedigna</b>" (fidedigno = fiel, cópia). Se fosse só cópia, não precisava de duas linguagens.</p></div>
+      <div class="row"><span class="label">Conexão</span><p>É a raiz 3 de novo: se o autor usou duas linguagens, foi <b>pra fazer alguma coisa</b> que uma só não fazia.</p></div>
+    </article>
+  </section>
+
+  <section class="box">
+    <span class="label" style="color:var(--muted)">Na hora da prova, em 4 passos</span>
+    <ol style="margin:0;padding-left:20px;display:grid;gap:6px">
+      <li><b>Comando primeiro</b> (regra 1). Que tipo de pergunta é: objetivo/função (raiz 3), causa (regra 9), comum entre dois (regra 4)?</li>
+      <li><b>Tema de língua/cultura?</b> Já elimine o que for contra a diversidade (raiz 2).</li>
+      <li>Pra cada alternativa que sobrou: <b>completa a frase do comando</b> (regra 2) e <b>aponta o trecho</b> (regra 3).</li>
+      <li>Ficou entre 2? Procure o detalhe que <b>exagera, inverte ou fala de outra coisa</b>.</li>
+    </ol>
+  </section>
+
+  <section class="box">
+    <span class="label" style="color:var(--muted)">Teste de 1 minuto: qual dos 4 jeitos de errar?</span>
+    <p>Texto: "O funk carioca, nascido nas periferias, hoje é estudado em universidades e influencia artistas de vários países."</p>
+    <div class="test">
+      <p class="alt">a) O funk deixou de ser música da periferia.</p>
+      <p class="alt">b) O funk é o único gênero brasileiro reconhecido no exterior.</p>
+      <p class="alt">c) O funk ganhou reconhecimento além do lugar onde surgiu.</p>
+      <p class="alt">d) O funk deveria ser ensinado nas escolas.</p>
+    </div>
+    <details style="--c:var(--r1)"><summary>Ver resposta</summary>
+      <p><b>c</b> é a certa (prova: "estudado em universidades", "vários países"). <b>a</b> inverte (o texto não diz que deixou de ser). <b>b</b> exagera ("único"). <b>d</b> traz opinião de fora (o texto não fala em escola). E pela raiz 2: a certa valoriza a cultura da periferia.</p>
+    </details>
+  </section>
+</div>
