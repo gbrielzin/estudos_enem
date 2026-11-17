@@ -4,12 +4,13 @@ Questões reais do core/enem.db, nível fácil + intermediária pelo tercil do b
 (calculado por área). Exclui 2024 e 2025 azul (reservados pros simulados dos Marcos).
 Uso: PYTHONUTF8=1 python docs/materiais/gerar_portoes.py
 """
-import html, json, os, re, shutil, sqlite3, statistics
+import html, json, os, re, sqlite3, statistics
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DB = os.path.join(RAIZ, "core", "enem.db")
 SAIDA = os.path.join(RAIZ, "docs", "materiais", "portoes_mt_cn.html")
-IMG_DIR = os.path.join(RAIZ, "docs", "materiais", "portoes_img")
+# Imagens: a página aponta direto pra core/enunciados/ (antes copiava pra portoes_img/, duplicando 27 PNGs)
+IMG_REL = "../../core/enunciados/"
 GATE = 0.8
 
 LISTAS = [
@@ -111,7 +112,6 @@ def main():
     c = sqlite3.connect(DB)
     t_mt = tercis(c, "matematica")
     t_cn = tercis(c, "ciencias_natureza")
-    os.makedirs(IMG_DIR, exist_ok=True)
     dados = []
     for chave, area_rot, titulo, materias, area_cn, pegadinhas in LISTAS:
         if materias:
@@ -151,8 +151,7 @@ def main():
             img_rel = None
             if img:
                 nome = os.path.basename(img)
-                shutil.copy2(img, os.path.join(IMG_DIR, nome))
-                img_rel = "portoes_img/" + nome
+                img_rel = IMG_REL + nome
             qs.append({
                 "id": qid, "ref": f"{ano} {cad} nº {num}", "materia": mat,
                 "nivel": "fácil" if b <= t1 else "intermediária", "b": round(b, 2),

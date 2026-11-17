@@ -40,8 +40,8 @@ function Passo([string]$id, [string]$texto) {
 
 function Versionado([string]$caminho) {
     # true se o arquivo está no índice do git (commitado ou staged)
-    $null = git ls-files --error-unmatch -- $caminho 2>$null
-    return ($LASTEXITCODE -eq 0)
+    # (sem --error-unmatch: no PowerShell 5.1 o stderr do git vira erro fatal com ErrorActionPreference=Stop)
+    return [bool](git ls-files -- $caminho)
 }
 
 function Apagar([string]$caminho) {
