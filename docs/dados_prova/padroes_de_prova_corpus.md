@@ -1,6 +1,6 @@
 # Padrões de prova com o corpus de 2009 a 2025
 
-Estende `docs/padroes_de_prova.md` (7 provas de Matemática e Ciências da Natureza, 2019 a 2025, salvas em `core/enem.db`) usando `core/corpus_analise.db` (tabela `questoes_corpus`: 2.865 questões, 2009 a 2025). Complementa `docs/pesquisa_estrategia_de_prova.md` (o que a ciência diz sobre estudar) e não repete o que aquele documento já diz. Toda contagem abaixo saiu de consultas rodadas nesta análise (somente leitura, sem alterar nenhum banco); nada foi estimado de cabeça. O que é indício fica marcado como indício.
+Estende `docs/dados_prova/padroes_de_prova.md` (7 provas de Matemática e Ciências da Natureza, 2019 a 2025, salvas em `core/enem.db`) usando `core/corpus_analise.db` (tabela `questoes_corpus`: 2.865 questões, 2009 a 2025). Complementa `docs/pesquisa_estrategia_de_prova.md` (o que a ciência diz sobre estudar) e não repete o que aquele documento já diz. Toda contagem abaixo saiu de consultas rodadas nesta análise (somente leitura, sem alterar nenhum banco); nada foi estimado de cabeça. O que é indício fica marcado como indício.
 
 **Leia primeiro:** os números de Natureza e Matemática dependem de um dicionário de palavras-chave que eu escrevi (seção 2.1). Ele concorda com os rótulos do `enem.db` em ~56% (tema exato, Natureza), ~82% (só a disciplina Física/Química/Biologia) e ~46% (tema exato, Matemática). Trate as tabelas como mapa grosso, não como classificação oficial.
 
@@ -306,7 +306,7 @@ Matriz por ano:
 - **Funções e sequências** têm concordância baixa com os rótulos (recall 26%): parte das questões de função aparece como razão/financeira no dicionário. Não use 3,5/ano como valor firme; pode ser o dobro.
 - **Por tema** (dicionário mais fino, com as ressalvas de 2.2): geometria espacial (6,6/ano, 17 anos), geometria plana (6,0), estatística (4,1), razão/proporção/escala (3,7), funções (3,2), probabilidade (2,6) e porcentagem/financeira (7,9, superatribuída) aparecem nos 17 anos. Análise combinatória aparece em 12 dos 17 (zero de 2010 a 2013 nas contagens, mas esses anos têm 5 a 10 questões indefinidas), com 0,5 questão/ano em 09-14 e 2,2 a 2,5 depois (z = +1,5): sinal fraco de crescimento. Trigonometria, progressões, geometria analítica e raciocínio lógico têm 0,2 a 0,9/ano no dicionário, valor provavelmente subcontado.
 
-### 2.5 Comparação com `docs/padroes_de_prova.md` (7 anos)
+### 2.5 Comparação com `docs/dados_prova/padroes_de_prova.md` (7 anos)
 
 | Item do documento anterior | Com 17 anos |
 |---|---|

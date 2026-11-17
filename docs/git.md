@@ -346,7 +346,7 @@ Separar documentação e arquivos antigos.
 Alterações:
 
 DEPLOY.md → docs/DEPLOY.md
-REVISAO_PROJETO.md → docs/REVISAO_PROJETO.md
+REVISAO_PROJETO.md → docs/historico/REVISAO_PROJETO.md
 app.py → legacy/app.py
 
 Depois:

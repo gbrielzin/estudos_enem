@@ -2,8 +2,8 @@
 App Store e salva em CSV, pra montar persona a partir do que o aluno reclama.
 
 Uso:
-    py docs/pesquisa_mercado/coletar_avaliacoes.py <nome> <id_play> <id_apple>
-    py docs/pesquisa_mercado/coletar_avaliacoes.py revisapp com.klawapps.revisapp 1447918829
+    py docs/negocio/pesquisa_mercado/coletar_avaliacoes.py <nome> <id_play> <id_apple>
+    py docs/negocio/pesquisa_mercado/coletar_avaliacoes.py revisapp com.klawapps.revisapp 1447918829
 
 Passe "-" no id da loja que o app não tiver. Requer `pip install google-play-scraper`.
 O nome de quem avaliou não é salvo: pra persona só interessa o texto.

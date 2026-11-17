@@ -1,6 +1,6 @@
 # Quantos acertos equivalem a cada nota (por área)
 
-Gerado por `core/acertos_por_nota.py` (rodar de dentro de `core/`). Fonte: parâmetros TRI dos itens do INEP (`core/inep_itens/`, ver `docs/inep_parametros_itens.md`), anos 2020 a 2025.
+Gerado por `core/acertos_por_nota.py` (rodar de dentro de `core/`). Fonte: parâmetros TRI dos itens do INEP (`core/inep_itens/`, ver `docs/dados_prova/inep_parametros_itens.md`), anos 2020 a 2025.
 
 ## Método e limites
 

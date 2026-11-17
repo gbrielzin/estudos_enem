@@ -1,6 +1,6 @@
 # Padrões de startups aplicáveis ao ENEM GI (28/10/2026)
 
-De onde saiu: as ~20 histórias estudadas em 27-28/10 (heyclicky/buildspace, Bolt, Skype/Wise/Estônia, Stripe, Pagar.me/Brex, Scale AI, Wellhub, Guild, Enter, Speak, Mercor, Lovable, Cursor, Duolingo, xOrbita/TKS, Letrus) e as ~17,5 mil avaliações de 1-2 estrelas de 79 apps (docs/pesquisa_mercado/personas.md).
+De onde saiu: as ~20 histórias estudadas em 27-28/10 (heyclicky/buildspace, Bolt, Skype/Wise/Estônia, Stripe, Pagar.me/Brex, Scale AI, Wellhub, Guild, Enter, Speak, Mercor, Lovable, Cursor, Duolingo, xOrbita/TKS, Letrus) e as ~17,5 mil avaliações de 1-2 estrelas de 79 apps (docs/negocio/pesquisa_mercado/personas.md).
 Ordem: do mais útil **agora** pro menos útil. Cada linha diz quem fez e como aplicar.
 
 ## S: aplicar já (vários já estão em andamento)

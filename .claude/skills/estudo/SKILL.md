@@ -16,7 +16,7 @@ Antes de tudo, siga o passo 0 de `docs/modelo_por_tarefa.md` com a linha de estu
 1. Pergunte a hora de início se ele não disser; anote.
 2. Leia a **pauta de amanhã** no fim de `docs/sessao_estudo_chat.md` e a última linha de `docs/registro_estudo.csv`.
 3. Veja as revisões vencidas do app (`estado_revisao` em `core/enem.db`, `proxima_revisao <= hoje`), priorizando as que vieram das sessões guiadas.
-4. Proponha o plano do dia em blocos, com horário. Prioridade pelos pesos do curso-alvo (ver memória `objetivo_faculdade_noturno_estagio`): **Matemática primeiro**, Natureza mantendo o mínimo, redação semanal. **Conteúdo novo é o eixo do dia** (pedido dele em 01/10). As revisões vencidas entram intercaladas e curtas, não como bloco de abertura. Escolha o conteúdo novo por incidência no corpus (`docs/padroes_de_prova_corpus.md`) entre os que nunca foram vistos.
+4. Proponha o plano do dia em blocos, com horário. Prioridade pelos pesos do curso-alvo (ver memória `objetivo_faculdade_noturno_estagio`): **Matemática primeiro**, Natureza mantendo o mínimo, redação semanal. **Conteúdo novo é o eixo do dia** (pedido dele em 01/10). As revisões vencidas entram intercaladas e curtas, não como bloco de abertura. Escolha o conteúdo novo por incidência no corpus (`docs/dados_prova/padroes_de_prova_corpus.md`) entre os que nunca foram vistos.
 5. Abra com **recall de 1-2 min** (sem consultar): quadrados, apelidos de fórmula, nomes que escaparam na sessão anterior.
 
 ## 2. Método dentro do bloco

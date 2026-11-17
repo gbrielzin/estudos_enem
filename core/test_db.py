@@ -3,7 +3,7 @@ test_db.py — testes automatizados pro núcleo de db.py.
 
 Não existia nenhum teste automatizado no projeto antes deste arquivo (só o
 smoke test manual no bloco __main__ de db.py, que imprime pra inspeção
-visual e não faz assert nenhum) -- ver a seção 13 de SYSTEM_DEEP_DIVE.md.
+visual e não faz assert nenhum) -- ver a seção 13 de docs/historico/SYSTEM_DEEP_DIVE.md.
 Cobre as funções mais críticas e mais baratas de testar: a normalização de
 texto e a canonicalização de matéria (o pipeline de taxonomia inteiro), o
 Leitner simplificado, e os dois fluxos com estado que mais importam
@@ -213,7 +213,7 @@ class TestRegistrarTentativaEEstadoRevisao(_TestComBancoTemporario):
 
 
 class TestSobrescreverRecalculaTentativas(_TestComBancoTemporario):
-    """Cobre o comportamento descrito na seção 3 de SYSTEM_DEEP_DIVE.md:
+    """Cobre o comportamento descrito na seção 3 de docs/historico/SYSTEM_DEEP_DIVE.md:
     inserir_questao(sobrescrever=True) mudando o gabarito precisa
     recalcular o resultado de tentativas já registradas, não deixar
     acertou/errou desatualizado escondido."""

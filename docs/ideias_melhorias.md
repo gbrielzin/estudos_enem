@@ -201,7 +201,7 @@ dos apps, só pelas descrições das lojas/notícias.
 
 ## 8. Ideias de 2026-10-05
 
-- **Cadernos visuais por conteúdo:** as páginas que nascem nas sessões de estudo (ex.: `docs/materiais/caderno_organica.html`, química orgânica do zero com moléculas em zigue-zague desenhadas por código, etapas progressivas e exercícios) ficam guardadas em `docs/materiais/` pra servir a outros alunos. Depois: linkar no app pelo tópico da questão errada ("não sabe a base? abre o caderno"). Cuidado: revisar o conteúdo antes de publicar pra outros (feito durante a aula, pode ter atalho didático).
+- **Cadernos visuais por conteúdo:** as páginas que nascem nas sessões de estudo (ex.: `docs/materiais/cadernos/caderno_organica.html`, química orgânica do zero com moléculas em zigue-zague desenhadas por código, etapas progressivas e exercícios) ficam guardadas em `docs/materiais/` pra servir a outros alunos. Depois: linkar no app pelo tópico da questão errada ("não sabe a base? abre o caderno"). Cuidado: revisar o conteúdo antes de publicar pra outros (feito durante a aula, pode ter atalho didático).
 
 ## 9. Ideias de 2026-10-06
 

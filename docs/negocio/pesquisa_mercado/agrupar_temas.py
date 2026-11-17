@@ -1,5 +1,5 @@
-"""Agrupa as avaliações de docs/pesquisa_mercado/avaliacoes/ por tema (palavra-chave) e mostra as mais curtidas de cada um.
-Contagem aproximada: uma avaliação pode cair em mais de um tema. Rodar com: py -X utf8 docs/pesquisa_mercado/agrupar_temas.py"""
+"""Agrupa as avaliações de docs/negocio/pesquisa_mercado/avaliacoes/ por tema (palavra-chave) e mostra as mais curtidas de cada um.
+Contagem aproximada: uma avaliação pode cair em mais de um tema. Rodar com: py -X utf8 docs/negocio/pesquisa_mercado/agrupar_temas.py"""
 import csv, glob, re, unicodedata, os
 from collections import Counter, defaultdict
 def norm(s): return unicodedata.normalize("NFKD", s).encode("ascii","ignore").decode().lower()

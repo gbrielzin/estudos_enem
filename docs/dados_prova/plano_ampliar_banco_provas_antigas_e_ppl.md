@@ -9,7 +9,7 @@ Status: **plano, nada foi escrito no `enem.db`**. Data: 2026-09-21.
 | `core/enem.db` (banco de estudo) | Natureza e Matemática, **2019 a 2025**, sem PPL |
 | `core/corpus_analise.db` (análises) | 1 prova regular por ano, **2009 a 2025**, sem PPL |
 
-Natureza no corpus, 2009 a 2018: **45 questões por ano, todas com gabarito** (contagem por `indice`, ver `docs/padroes_de_prova_corpus.md` §0.1 para o layout de cada ano). Entre 16 e 25 por ano têm `tem_imagem = 1`.
+Natureza no corpus, 2009 a 2018: **45 questões por ano, todas com gabarito** (contagem por `indice`, ver `docs/dados_prova/padroes_de_prova_corpus.md` §0.1 para o layout de cada ano). Entre 16 e 25 por ano têm `tem_imagem = 1`.
 
 As análises de padrão de prova usaram o corpus, não o banco de estudo. Por isso "estar nas análises" não significa "estar no banco".
 

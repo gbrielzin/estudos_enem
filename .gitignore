@@ -59,7 +59,7 @@ docs/redacao_pesquisa/03_dados/banco_1000/
 .playwright-mcp/
 
 # Avaliações de 1-2 estrelas das lojas (texto de terceiros, só análise local)
-docs/pesquisa_mercado/avaliacoes/
+docs/negocio/pesquisa_mercado/avaliacoes/
 
 # --- Auditoria de organização 2026-11-12 (ver docs/auditoria_organizacao_2026-11-12.md) ---
 # Caches de ferramenta (regeneráveis)

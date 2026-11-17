@@ -205,7 +205,7 @@ def trilha(grande_area: str, materia: str, fonte: str | None = None, fase: int |
 def trilha_fixa() -> list[dict]:
     """Trilha fixa entrelaçada entre matérias de Ciências da Natureza,
     na ordem de ROI definida em
-    docs/arquitetura_questoes/arquitetura-trilha.docx (ver
+    docs/questoes/arquitetura/arquitetura-trilha.docx (ver
     db.TRILHA_FIXA_NOS) -- diferente de /trilha, que só monta a
     sequência de UMA matéria por vez. Nos bancos com a configuração
     'trilha_ativa' = 'semana' (os dos amigos), devolve a trilha da semana

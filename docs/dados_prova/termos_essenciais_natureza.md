@@ -2,7 +2,7 @@
 
 Gerado em 2026-09-22 a partir de `core/corpus_analise.db` (2865 questões 2009-2025, filtro `disciplina='ciencias-natureza'` = 706 questões). Script: contagem de documento (questão) por palavra, considerando contexto + enunciado + alternativas, com lista de palavras-função removida (artigos, preposições, conectivos e boilerplate de prova como "disponível em", "acesso em", "assinale").
 
-**PPL não está incluído.** Os PDFs de PPL 2015-2020+ estão em `core/inep_ppl/` mas ainda não foram extraídos pra texto/banco (ver `docs/plano_ampliar_banco_provas_antigas_e_ppl.md`) — é trabalho de pipeline separado, não entra nesta contagem.
+**PPL não está incluído.** Os PDFs de PPL 2015-2020+ estão em `core/inep_ppl/` mas ainda não foram extraídos pra texto/banco (ver `docs/dados_prova/plano_ampliar_banco_provas_antigas_e_ppl.md`) — é trabalho de pipeline separado, não entra nesta contagem.
 
 ## O que a hipótese de "90% das questões" não confirma
 

@@ -1,6 +1,6 @@
 # Importação das provas regulares 2010 a 2018 (Natureza, caderno azul)
 
-Executado em 2026-09-21 com `core/importar_corpus_antigo.py` (Fase 1 de `docs/plano_ampliar_banco_provas_antigas_e_ppl.md`).
+Executado em 2026-09-21 com `core/importar_corpus_antigo.py` (Fase 1 de `docs/dados_prova/plano_ampliar_banco_provas_antigas_e_ppl.md`).
 
 ## O que entrou no `enem.db`
 
