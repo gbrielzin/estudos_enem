@@ -488,9 +488,14 @@ class TestPainelAdmin(_TestComDuasPessoas):
             self.assertEqual(self.client.get("/health", headers={"Authorization": f"Bearer {self.CHAVE_ADMIN}"}).status_code, 401)
 
     def test_painel_nao_grava_nada(self):
-        antes = {p.name: p.read_bytes() for p in self.pasta.iterdir()}
+        # Só os .db contam: em modo WAL (db._conectar), até uma conexão
+        # somente leitura cria os arquivos auxiliares -shm/-wal, que não
+        # guardam dado da pessoa. O que não pode mudar é o banco.
+        def bancos():
+            return {p.name: p.read_bytes() for p in self.pasta.glob("*.db")}
+        antes = bancos()
         self.assertEqual(self._uso(self.CHAVE_ADMIN).status_code, 200)
-        self.assertEqual({p.name: p.read_bytes() for p in self.pasta.iterdir()}, antes)
+        self.assertEqual(bancos(), antes)
 
     def test_pagina_abre_sem_chave_e_sem_dado(self):
         with patch.dict(os.environ, {**self.env, "API_ADMIN_TOKEN": self.CHAVE_ADMIN}):

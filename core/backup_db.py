@@ -17,7 +17,6 @@ Uso: python backup_db.py
 """
 from datetime import datetime
 from pathlib import Path
-import shutil
 
 import db
 
@@ -34,7 +33,10 @@ def fazer_backup() -> Path:
     PASTA_BACKUPS.mkdir(exist_ok=True)
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     destino = PASTA_BACKUPS / f"enem_{timestamp}.db"
-    shutil.copy2(db.DB_PATH, destino)
+    # db.copiar_banco, não shutil: em modo WAL gravações recentes podem
+    # estar só no enem.db-wal. Para restaurar um backup, apague antes o
+    # enem.db-wal/-shm que estiverem ao lado do enem.db.
+    db.copiar_banco(db.DB_PATH, destino)
     return destino
 
 
