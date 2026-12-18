@@ -10,10 +10,10 @@ A personal ENEM study system (Portuguese-language codebase/comments) for one use
 
 ## Commands
 
-There is no build step. There IS an automated test suite across two files (116 tests total as of 2026-09-23, across `test_db.py`, `test_api.py` and `test_moldes.py`) — see below — and a CI workflow (`.github/workflows/testes.yml`) that runs it on every push/PR together with `ruff check . --select F,E9` (real errors only, not style) and, for `mobile/`, `tsc --noEmit` + `npm test`. Keep `ruff check core --select F,E9` clean locally before suggesting a commit. Besides that, this is the FastAPI backend (`api.py`, consumed by `mobile/`) + maintenance scripts. The old Streamlit app (`cartao_resposta.py`, `ui_theme.py`, `enem_theme.py`, `theme.css`, `triagem.py`) was removed on 2026-11-17 (see `adr/0007`); it lives in git history.
+There is no build step. There IS an automated test suite (250 tests in 11 `test_*.py` files as of 2026-12-18) — see below — and a CI workflow (`.github/workflows/testes.yml`) that runs it on every push/PR together with `ruff check . --select F,E9` (real errors only, not style) and, for `mobile/`, `tsc --noEmit` + `npm test`. Keep `ruff check core --select F,E9` clean locally before suggesting a commit. Besides that, this is the FastAPI backend (`api.py`, consumed by `mobile/`) + maintenance scripts. The old Streamlit app (`cartao_resposta.py`, `ui_theme.py`, `enem_theme.py`, `theme.css`, `triagem.py`) was removed on 2026-11-17 (see `adr/0007`); it lives in git history.
 
 - Run the API: `uvicorn api:app --reload` (from inside `core/`); the app is `mobile/` (`npx expo start --web`)
-- Run the automated test suite: `python -m unittest discover -p "test_*.py"` (from inside `core/`) — never touches `enem.db`; each test that needs a database points `db.DB_PATH` at a fresh file inside `tempfile.mkdtemp()` and restores it in `tearDown`, even on failure. `test_db.py` (80 tests) covers the business-logic core: taxonomy normalization, Leitner, `registrar_tentativa`/`estado_revisao`, `sobrescrever` recalculation, `trilha_banco_pratica`, and the banco-de-prática integration. `test_api.py` (28 tests, `fastapi.testclient.TestClient` against the real `api.app`) covers only what belongs to the HTTP layer itself — routing, request validation, and `ValueError` → `HTTPException(400)` translation — deliberately not re-testing business logic already covered by `test_db.py`.
+- Run the automated test suite: `py -3 -m unittest discover -p "test_*.py"` (`python` on Linux/CI) (from inside `core/`) — never touches `enem.db`; each test that needs a database points `db.DB_PATH` at a fresh file inside `tempfile.mkdtemp()` and restores it in `tearDown`, even on failure. `test_db.py` covers the business-logic core: taxonomy normalization, Leitner, `registrar_tentativa`/`estado_revisao`, `sobrescrever` recalculation, `trilha_banco_pratica`, and the banco-de-prática integration. `test_api.py` ( `fastapi.testclient.TestClient` against the real `api.app`) covers only what belongs to the HTTP layer itself — routing, request validation, and `ValueError` → `HTTPException(400)` translation — deliberately not re-testing business logic already covered by `test_db.py`.
 - Load/update `enem.db` from source-of-truth CSVs: `python reconstruir_base.py` — backs up `enem.db` first (via `backup_db.py`) then updates in place; idempotent, safe to rerun (see the note under Architecture below)
 - Smoke-test `db.py` in isolation: `python db.py` — this writes to `enem_teste.db`, never to `enem.db` (see the `__main__` block); safe to run anytime
 - Extract an official gabarito from an INEP PDF: `python extrair_gabarito_pdf.py <arquivo.pdf> <ano> [caderno] [--ciencias]` — requires the `pdftotext` CLI (poppler-utils) on PATH; writes `gabaritos_reais/gabarito_<ano>_<caderno>_OFICIAL.csv` (Matemática, itens 136-180) or `..._CIENCIAS_OFICIAL.csv` (`--ciencias`, itens 91-135) — same PDF covers both areas, run it twice (with/without `--ciencias`) when both are missing for a caderno. `caderno` defaults to `azul` — always pass it explicitly for any other booklet color, e.g. `amarelo`/`cinza`/`rosa`, or this silently targets the azul filename; refuses to overwrite an existing file unless `--sobrescrever` is passed
@@ -62,7 +62,7 @@ There is intentionally **no FOREIGN KEY** from `questoes` to `topicos_validos`: 
 
 ### Manual triage survives full rebuilds
 
-Manual subject assignment for `nao_classificado` questions (the old Streamlit `triagem.py`, removed 2026-11-17) was persisted to `gabaritos_reais/correcoes_manuais.csv`; that file is still replayed. Because `reconstruir_base.py` deletes and rebuilds `enem.db` purely from the official gabarito CSVs (which know nothing about manual corrections), `reconstruir_base.py` explicitly replays that file after loading the official gabaritos. If you add another mutation path that changes a question's `materia` outside of `inserir_questao(sobrescrever=True)`, it needs the same "persist somewhere `reconstruir_base.py` will replay" treatment or it will silently be lost on the next rebuild.
+Manual subject assignment for `nao_classificado` questions (the old Streamlit `triagem.py`, removed 2026-11-17) was persisted to `gabaritos_reais/correcoes_manuais.csv`; that file is still replayed. Because `reconstruir_base.py` reloads `enem.db` (in place, after a backup) from the official gabarito CSVs (which know nothing about manual corrections), `reconstruir_base.py` explicitly replays that file after loading the official gabaritos. If you add another mutation path that changes a question's `materia` outside of `inserir_questao(sobrescrever=True)`, it needs the same "persist somewhere `reconstruir_base.py` will replay" treatment or it will silently be lost on the next rebuild.
 
 ### `sobrescrever` semantics and answer-key corrections
 
@@ -105,51 +105,15 @@ A real INEP exam prints the same items in 4+ colors (azul/amarelo/rosa/cinza, an
 
 `db.simulados_completos_disponiveis()` (backs "Simulado completo" and the Calendário checklist) enumerates every `(ano, caderno)` pair that has BOTH areas loaded — a year can produce more than one entry (2024 has both azul-complete and amarelo-complete). An earlier version stored only one caderno per `(ano, area)` in a plain dict, so a second color for the same area silently overwrote the first the moment it was loaded — fixed by keying on sets of cadernos per area and emitting one combo per same-caderno match, falling back to a cross-caderno combo (2023's azul-math/cinza-ciências case) only when each area has exactly one candidate caderno. Any UI that lists these combos must label by caderno too (`f"{ano} — {caderno}"`), not just by `ano` — a bare-year key collides the same way the old data layer did.
 
-## Current development focus: Frontend
+## SQLite em modo WAL (desde 2026-12-18, PR #64)
 
-The current priority is frontend/UI development.
+`db.inicializar_banco()` liga `PRAGMA journal_mode = WAL` (se o banco estiver travado por outro processo, segue no modo atual e tenta na próxima subida). Em WAL, gravação recente pode estar só no `enem.db-wal`: **nunca copie um banco com `shutil`**, use `db.copiar_banco(origem, destino)` (API de backup do SQLite; a cópia sai em journal DELETE). `backup_db.py` e `criar_banco_usuario.py` já usam. Para restaurar um backup, apague antes o `-wal`/`-shm` ao lado do `enem.db`.
 
-When the task is explicitly about the frontend:
+## Git (regra única do repositório, 18/12/2026)
 
-- Visual changes are allowed and expected.
-- You may modify React/HTML/CSS/UI components as necessary.
-- Preserve backend behavior and database contracts unless explicitly asked otherwise.
-- Do not redesign backend architecture just to implement a visual change.
-- Do not modify data models, database schemas, grading logic, study algorithms, or APIs unless the requested UI change genuinely requires it.
-- Prefer small, isolated UI changes when possible.
-- When an asset is explicitly specified by the user, use that exact asset rather than creating or selecting another one.
-- Follow the provided Claude Design reference as the source of truth for visual hierarchy, layout, spacing, typography, colors and component appearance.
-- Do not substitute a visual requirement with a technically convenient alternative.
-
-### Scope discipline
-
-For a UI-only request:
-1. Identify the relevant frontend component.
-2. Make the requested visual change.
-3. Preserve existing functionality.
-4. Do not refactor unrelated code.
-5. Do not modify backend/database logic unless necessary.
-
-## Git: Claude pode commitar e dar push
-
-Desde 2026-09-24 (pedido do Gabriel, que quer os commits aparecendo no perfil
-do GitHub) a antiga regra "nunca rodar git" não vale mais. Claude pode rodar
-`git add`, `git commit` e `git push` no branch de trabalho atual.
-
-- Commits em Conventional Commits (`feat`, `fix`, `docs`, `refactor`,
-  `chore`, `test`...), mensagem curta em português descrevendo o "quê".
-- Mudanças sem relação entre si viram commits separados.
-- Nunca commitar os arquivos pessoais de estudo (`docs/registro_estudo.csv`,
-  `docs/sessao_estudo_chat.md`, `docs/plano_50_dias*.md` etc. — já estão no
-  `.gitignore`) nem `enem.db`/`corpus_analise.db`.
-- Antes do commit: `ruff check core --select F,E9` limpo e a suíte de testes
-  passando.
-
-### Branches e master
-
-O trabalho acontece em branches de feature (`feat-*`), que chegam no `master`
-por PR no GitHub. O gráfico de contribuições só conta commit que chegou no
-`master`, então abrir e dar merge no PR é o passo que faz aparecer no perfil.
-Merge/PR pra `master`, push direto em `master` e qualquer operação destrutiva
-(`reset --hard`, `push --force`, apagar branch) continuam pedindo confirmação
-explícita do Gabriel antes.
+- Claude pode rodar `git add`, `git commit` e `git push` num branch de trabalho (`feat-*`, `fix-*`, `docs-*`, `chore-*`, `perf-*`), nunca direto no `master`.
+- Commits em Conventional Commits, português, curtos, **sem nenhuma marca do Claude** (sem `Co-Authored-By`, sem "Generated with").
+- Push e abrir PR: confirmar com o Gabriel antes. Merge no `master` só com CI verde e o "pode mergear" dele, para aquele PR. O fluxo completo está na skill `/pr`.
+- Adicionar por caminho, nunca `git add -A`. Nunca commitar `.env`, `*.db` nem os arquivos pessoais listados no `.gitignore`.
+- Antes do commit: `py -3 -m ruff check . --select F,E9` limpo e a suíte de testes passando (no Windows desta máquina `python` não roda; use `py -3`).
+- Operação destrutiva (`reset --hard`, `push --force`, apagar branch fora do merge) pede confirmação explícita.

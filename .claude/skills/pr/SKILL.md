@@ -39,7 +39,7 @@ Rode a skill `code-review` sobre a branch. Achado real → corrija, rode as chec
 
 ## 4. Commit e PR
 
-- Commit em Conventional Commits, português, curto (`feat(redacao): ...`), com as linhas de atribuição da sessão. Mudança que deixa algo mais rápido ou menor usa `perf(...)`.
+- Commit em Conventional Commits, português, curto (`feat(redacao): ...`), sem nenhuma marca do Claude (sem Co-Authored-By nem "Generated with"; regra F3). Mudança que deixa algo mais rápido ou menor usa `perf(...)`.
 - Mudou tempo, tamanho ou contagem? Meça **antes e depois com o mesmo comando** (rode no master e na branch) e preencha a seção "Número" do PR. Não mediu → escreva "não medido"; nunca estime.
 - `git push -u origin <branch>`.
 - `gh pr create --base master` com este corpo:
