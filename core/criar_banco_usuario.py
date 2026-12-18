@@ -16,7 +16,6 @@ Uso (de dentro de core/):
 """
 import argparse
 import re
-import shutil
 import sqlite3
 from contextlib import closing
 from pathlib import Path
@@ -39,7 +38,7 @@ def criar_banco(nome: str, pasta: Path, origem: Path | None = None, sobrescrever
         raise SystemExit(f"{destino} já existe -- não sobrescrevo o histórico de ninguém (use --sobrescrever).")
     pasta.mkdir(parents=True, exist_ok=True)
     temporario = destino.with_suffix(".tmp")
-    shutil.copy2(origem, temporario)
+    db.copiar_banco(origem, temporario)  # não shutil: o enem.db pode estar em WAL
     with closing(sqlite3.connect(temporario)) as conn, conn:
         tabelas = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
         for tabela in TABELAS_PESSOAIS:

@@ -1140,5 +1140,53 @@ class TestConstanciaNaOfensiva(_TestComBancoTemporario):
         self.assertEqual(db.calcular_ofensiva()["dias_ativos_total"], 1)
 
 
+class TestCopiarBancoEmWal(unittest.TestCase):
+    """Em WAL, a gravação recente fica no -wal enquanto há conexão aberta;
+    copiar só o .db a perderia. copiar_banco usa a API de backup."""
+
+    def setUp(self):
+        self.pasta = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.pasta, ignore_errors=True)
+
+    def test_copia_leva_gravacao_que_ainda_esta_no_wal_e_sai_sem_wal(self):
+        import sqlite3
+        origem = self.pasta / "origem.db"
+        conn = sqlite3.connect(origem)
+        try:
+            conn.execute("PRAGMA journal_mode = WAL")
+            conn.execute("CREATE TABLE t (x INTEGER)")
+            conn.execute("INSERT INTO t VALUES (42)")
+            conn.commit()  # conexão segue aberta: nada de checkpoint ainda
+            self.assertTrue((self.pasta / "origem.db-wal").exists())
+
+            destino = self.pasta / "copia.db"
+            db.copiar_banco(origem, destino)
+        finally:
+            conn.close()
+
+        copia = sqlite3.connect(destino)
+        try:
+            self.assertEqual(copia.execute("SELECT x FROM t").fetchall(), [(42,)])
+            self.assertEqual(copia.execute("PRAGMA journal_mode").fetchone()[0], "delete")
+        finally:
+            copia.close()
+
+    def test_inicializar_banco_liga_wal(self):
+        import sqlite3
+        original = db.DB_PATH
+        db.DB_PATH = self.pasta / "novo.db"
+        try:
+            db.inicializar_banco()
+            conn = sqlite3.connect(db.DB_PATH)
+            try:
+                self.assertEqual(conn.execute("PRAGMA journal_mode").fetchone()[0], "wal")
+            finally:
+                conn.close()
+        finally:
+            db.DB_PATH = original
+
+
 if __name__ == "__main__":
     unittest.main()
