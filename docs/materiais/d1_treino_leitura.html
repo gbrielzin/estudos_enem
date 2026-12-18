@@ -1,0 +1,197 @@
+<title>D1 em 9 temas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans+Condensed:wght@500;700&display=swap">
+<style>
+/* Layout: folha de redação corrigida. Coluna de leitura; o texto fixo em tinta normal, as lacunas preenchidas marcadas como "caneta" */
+:root{
+  --bg:#f4f5f7; --sheet:#ffffff; --fg:#1f2430; --muted:#5f6675; --line:#dfe3ea;
+  --pen:#1d4fa8; --pen-soft:#e7eefb; --red:#b3261e; --red-soft:#fbeae8; --ok:#1f7a45; --ok-soft:#e5f4ea; --warn:#8a5a00; --warn-soft:#fbf1dc;
+  --f-text:"Source Serif 4",Georgia,serif; --f-ui:"IBM Plex Sans Condensed",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151b; --sheet:#1a1e26; --fg:#e6e9ef; --muted:#9aa2b1; --line:#2c323e;
+  --pen:#8fb4ff; --pen-soft:#1d2a44; --red:#ff8f86; --red-soft:#3a1d1b; --ok:#7fd6a0; --ok-soft:#183324; --warn:#f2c46b; --warn-soft:#352a14; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151b; --sheet:#1a1e26; --fg:#e6e9ef; --muted:#9aa2b1; --line:#2c323e;
+  --pen:#8fb4ff; --pen-soft:#1d2a44; --red:#ff8f86; --red-soft:#3a1d1b; --ok:#7fd6a0; --ok-soft:#183324; --warn:#f2c46b; --warn-soft:#352a14; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--f-text)}
+.wrap{max-width:700px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 56px;display:grid;gap:22px}
+h1{font:700 1.9rem/1.15 var(--f-text);margin:0;text-wrap:balance}
+h2{font:700 1.3rem/1.25 var(--f-text);margin:0;text-wrap:balance}
+h3{font:600 1.08rem/1.3 var(--f-text);margin:0}
+p{margin:0}
+.label{font:700 .74rem var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted)}
+.box{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.decore{background:var(--warn-soft);border-left:4px solid var(--warn);border-radius:8px;padding:12px 14px;display:grid;gap:6px}
+.decore .label{color:var(--warn)}
+.fix{font-family:var(--f-text)}
+.pen{color:var(--pen);background:var(--pen-soft);border-radius:4px;padding:0 3px;font-weight:600}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 .78rem var(--f-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.tag{display:inline-block;font:700 .72rem var(--f-ui);letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:2px 9px;margin-right:4px}
+.t-n{background:var(--pen-soft);color:var(--pen)} .t-f{background:var(--warn-soft);color:var(--warn)} .t-p{background:var(--ok-soft);color:var(--ok)} .t-l{background:var(--red-soft);color:var(--red)} .t-e{background:var(--line);color:var(--fg)}
+.ex{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.ex .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.why{font-size:.95rem;color:var(--muted)}
+.vs{display:grid;gap:8px}
+.weak{background:var(--red-soft);border-radius:8px;padding:10px 12px}
+.strong{background:var(--ok-soft);border-radius:8px;padding:10px 12px}
+.weak .label{color:var(--red)} .strong .label{color:var(--ok)}
+.notas{font:500 .9rem var(--f-ui)}
+ul,ol{margin:0;padding-left:20px;display:grid;gap:4px}
+details{border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;font:700 .95rem var(--f-ui);color:var(--pen)}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <span class="label">Redação · D1 (Estado) · leitura</span>
+    <h1>O mesmo D1 em 9 temas</h1>
+    <p class="lead">Texto fixo em preto. O que muda por tema está <span class="pen">em azul</span>. Leia devagar e repare: só 5 coisas mudam, sempre nos mesmos lugares.</p>
+  </header>
+
+  <section class="box">
+    <span class="label">O seu diagnóstico de hoje (29/10)</span>
+    <h2>Onde você está perdendo ponto</h2>
+    <div class="tbl"><table>
+      <tr><th>Erro</th><th>Vezes</th><th>Custa</th></tr>
+      <tr><td>Frase 3 saiu "Prova disso <b>é quando</b>…" / "Prova disso, são…"</td><td>3 de 3</td><td>C1 + C3</td></tr>
+      <tr><td>Faltou a vírgula em "Dimenstein<b>,</b> em sua obra"</td><td>2 de 2</td><td>C1 (reincidência)</td></tr>
+      <tr><td>Travou no tema sem grupo no título (dados, queimadas)</td><td>2 de 2</td><td>C3</td></tr>
+      <tr><td>Direito errado ou travado (indígenas, queimadas)</td><td>2</td><td>C2/C3</td></tr>
+      <tr><td>Perda vaga ou em lista ("traumatizada", 5 consequências)</td><td>2</td><td>C3</td></tr>
+      <tr><td>Termo inadequado ("deficientes", "nordestinos", "favelado")</td><td>3</td><td>C1/C5</td></tr>
+      <tr><td>Cena de pessoa comum no D1 (pais batendo)</td><td>1</td><td>C3</td></tr>
+    </table></div>
+    <p><b>Leitura:</b> a parte decorada quase já está. Os pontos estão escapando em <b>2 detalhes fixos</b> (frase 3 e a vírgula) e na <b>escolha das peças</b> em tema abstrato. As duas caixas amarelas abaixo resolvem a primeira parte. Os 9 exemplos resolvem a segunda.</p>
+  </section>
+
+  <div class="decore">
+    <span class="label">Decore 1 · a frase 3 (você errou 3 de 3)</span>
+    <p class="fix"><b>Prova disso é que</b> <span class="pen">o/a [grupo]</span> <b>tenta</b> <span class="pen">[ação]</span><b>, mas</b> <span class="pen">[obstáculo]</span>.</p>
+    <p class="why">4 pedaços fixos: "Prova disso é que" · "tenta" · vírgula · "mas". Grupo no singular. Nunca "é quando", nunca vírgula depois de "disso".</p>
+  </div>
+
+  <div class="decore">
+    <span class="label">Decore 2 · a vírgula do Dimenstein (2 de 2)</span>
+    <p class="fix">…a tese do jornalista Gilberto Dimenstein<b>,</b> em sua obra "O Cidadão de Papel", na qual…</p>
+    <p class="why">Fale em voz alta com a pausa: "Dimenstein <i>(pausa)</i> em sua obra". A pausa é a vírgula.</p>
+  </div>
+
+  <section class="box">
+    <span class="label">O texto inteiro, com os 5 buracos</span>
+    <p class="fix">Em primeira análise, é imperativo correlacionar <span class="pen">① [núcleo]</span> à omissão do Poder Público. De fato, essa postura estatal reflete a tese do jornalista Gilberto Dimenstein, em sua obra "O Cidadão de Papel", na qual o autor argumenta que os direitos previstos em lei frequentemente não se aplicam à realidade prática. Prova disso é que <span class="pen">② [grupo]</span> tenta <span class="pen">③ [ação]</span>, mas <span class="pen">③ [obstáculo]</span>. Dessa forma, o direito <span class="pen">④ [à/ao direito]</span>, garantido pela Constituição, não chega a uma parcela significativa da população. Tal omissão é grave, pois <span class="pen">② [grupo]</span> <span class="pen">⑤ [perda]</span>.</p>
+    <div class="tbl"><table>
+      <tr><th>Buraco</th><th>Pergunta que preenche</th></tr>
+      <tr><td>① núcleo</td><td>Copie o título. Se o título é de meta ou neutro (combate, valorização, proteção, caminhos), use "a problemática que envolve" + o título (do seu caderno, 26/10).</td></tr>
+      <tr><td>② grupo</td><td>Quem sofre? (singular, nome da tabela)</td></tr>
+      <tr><td>③ cena</td><td>Siga a pessoa até o direito: onde quebra? (1 das 5 falhas)</td></tr>
+      <tr><td>④ direito</td><td>O que o problema estraga na pessoa? (tabela título → direito)</td></tr>
+      <tr><td>⑤ perda</td><td>O que <b>essa pessoa</b> perde no fim do dia? 1 ou 2 coisas.</td></tr>
+    </table></div>
+    <p class="why">As 5 falhas: <span class="tag t-n">não existe</span><span class="tag t-f">fila</span><span class="tag t-p">sem profissional</span><span class="tag t-l">lei sem fiscalização</span><span class="tag t-e">escola não ensina</span></p>
+  </section>
+
+  <h2>9 temas prontos</h2>
+  <p class="lead">Cobrem as 5 falhas e 7 direitos. Os 3 primeiros têm nota explicada; nos outros, repare só nas peças em azul.</p>
+
+  <article class="ex">
+    <div class="meta"><span class="label">1 · Mobilidade urbana de pessoas com deficiência</span><span class="tag t-n">não existe</span></div>
+    <p class="fix">Em primeira análise, é imperativo correlacionar <span class="pen">os desafios para garantir a mobilidade urbana de pessoas com deficiência</span> à omissão do Poder Público. De fato, essa postura estatal reflete a tese do jornalista Gilberto Dimenstein, em sua obra "O Cidadão de Papel", na qual o autor argumenta que os direitos previstos em lei frequentemente não se aplicam à realidade prática. Prova disso é que <span class="pen">o cadeirante</span> tenta <span class="pen">ir ao trabalho</span>, mas <span class="pen">o ônibus não tem plataforma elevatória</span>. Dessa forma, o direito <span class="pen">ao transporte</span>, garantido pela Constituição, não chega a uma parcela significativa da população. Tal omissão é grave, pois <span class="pen">a pessoa com deficiência deixa de trabalhar e de ir a consultas médicas</span>.</p>
+    <div class="vs">
+      <div class="weak"><span class="label">Sua 1ª versão · C1 120 · C3 120</span><p>"Prova disso é quando pessoas cadeirantes tentam acessar um local, mas não consegue." → estrutura fora do padrão, concordância (pessoas… consegue) e "um local" não mostra nada.</p></div>
+      <div class="strong"><span class="label">Esta versão · C1 200 · C2 200 · C3 180 · C4 200</span><p><b>C3 180</b> porque a cena tem objeto que se vê (plataforma elevatória) e a perda é concreta (trabalho, consulta). Não chega a 200 porque o argumento é previsível; para 900+ isso basta.</p></div>
+    </div>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">2 · Proteção de dados pessoais</span><span class="tag t-l">lei sem fiscalização</span><span class="label">tema abstrato</span></div>
+    <p class="fix">Em primeira análise, é imperativo correlacionar <span class="pen">a vulnerabilidade dos dados pessoais no país</span> à omissão do Poder Público. De fato, […Dimenstein…]. Prova disso é que <span class="pen">o idoso</span> tenta <span class="pen">usar o aplicativo do banco</span>, mas <span class="pen">recebe ligações de golpistas que já sabem seus dados</span>. Dessa forma, o direito <span class="pen">à informação</span>, garantido pela Constituição, não chega a uma parcela significativa da população. Tal omissão é grave, pois <span class="pen">o idoso fica exposto a golpes, perde dinheiro e deixa de confiar nos serviços digitais</span>.</p>
+    <div class="vs">
+      <div class="weak"><span class="label">Sua 1ª versão · C1 120 · C3 120</span><p>"…os idosos tentam não atender números de desconhecidos e não conseguem." → a cena não mostra o Estado falhando (os dados vazaram porque ninguém fiscaliza). Juízo com "a população de idade", gerúndio "ocorrendo", "confiança com".</p></div>
+      <div class="strong"><span class="label">Esta versão · C1 200 · C3 180</span><p>Tema abstrato = <b>a cena é o problema acontecendo com a pessoa</b> (o golpe). O "já sabem seus dados" é o que liga a cena ao tema. Sua frase 3 de agora pouco saiu exatamente assim: ✓.</p></div>
+    </div>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">3 · Acesso à saúde mental</span><span class="tag t-f">fila</span></div>
+    <p class="fix">…correlacionar <span class="pen">os desafios do acesso à saúde mental no Brasil</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">o adolescente com ansiedade</span> tenta <span class="pen">atendimento psicológico no SUS</span>, mas <span class="pen">espera meses por uma consulta</span>. Dessa forma, o direito <span class="pen">à saúde</span>, garantido pela Constituição, não chega a uma parcela significativa da população. Tal omissão é grave, pois <span class="pen">o adolescente agrava o quadro e abandona os estudos</span>.</p>
+    <div class="vs">
+      <div class="weak"><span class="label">Sua versão falada · C3 140</span><p>Perda em lista: "futuros profissionais, taxa de suicídio, problemas familiares, educação, formação cidadã". Lista grande = nenhuma desenvolvida; "taxa" sem número fica no ar.</p></div>
+      <div class="strong"><span class="label">Esta versão · C3 180</span><p>A perda é de <b>uma pessoa</b> e tem sequência lógica (piora → larga a escola).</p></div>
+    </div>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">4 · Evasão escolar</span><span class="tag t-n">não existe</span></div>
+    <p class="fix">…correlacionar <span class="pen">os desafios para o combate à evasão escolar</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">o estudante de escola pública</span> tenta <span class="pen">ir à aula</span>, mas <span class="pen">a escola mais próxima fica longe e não há transporte escolar</span>. Dessa forma, o direito <span class="pen">à educação</span>, […]. Tal omissão é grave, pois <span class="pen">o estudante abandona os estudos e perde oportunidades de emprego</span>.</p>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">5 · Valorização das línguas indígenas</span><span class="tag t-p">sem profissional</span><span class="label">título de meta</span></div>
+    <p class="fix">…correlacionar <span class="pen">a problemática que envolve a valorização das línguas indígenas</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">a criança indígena</span> tenta <span class="pen">estudar na escola da aldeia</span>, mas <span class="pen">não há professor que fale a língua do seu povo</span>. Dessa forma, o direito <span class="pen">à educação</span>, […]. Tal omissão é grave, pois <span class="pen">a criança indígena deixa de aprender a própria língua</span>.</p>
+    <p class="why">Título de meta ("valorização") → "a problemática que envolve". Direito: à educação (ou à cultura). O seu banco usa educação.</p>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">6 · Insegurança alimentar</span><span class="tag t-f">fila</span></div>
+    <p class="fix">…correlacionar <span class="pen">a insegurança alimentar no Brasil</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">a família de baixa renda</span> tenta <span class="pen">se cadastrar em um programa de assistência social</span>, mas <span class="pen">espera meses pela aprovação</span>. Dessa forma, o direito <span class="pen">à alimentação</span>, […]. Tal omissão é grave, pois <span class="pen">a família de baixa renda passa a fazer menos refeições por dia</span>.</p>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">7 · Violência contra crianças</span><span class="tag t-p">sem profissional</span></div>
+    <p class="fix">…correlacionar <span class="pen">a violência contra crianças no Brasil</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">a criança vítima de agressão</span> tenta <span class="pen">pedir ajuda ao Conselho Tutelar</span>, mas <span class="pen">não há profissionais suficientes para acompanhar o caso</span>. Dessa forma, o direito <span class="pen">à segurança</span>, […]. Tal omissão é grave, pois <span class="pen">a criança continua exposta à violência e deixa de frequentar a escola</span>.</p>
+    <p class="why">Os pais batendo é cena do <b>D2</b> (pessoa comum falha). No D1 quem falha é o <b>governo</b> (Conselho Tutelar sem gente).</p>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">8 · Combate às queimadas</span><span class="tag t-l">lei sem fiscalização</span><span class="label">sem grupo no título</span></div>
+    <p class="fix">…correlacionar <span class="pen">a problemática que envolve o combate às queimadas</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">o morador do interior</span> tenta <span class="pen">manter a rotina na própria cidade</span>, mas <span class="pen">respira fumaça todos os dias, porque a lei que proíbe as queimadas não é fiscalizada</span>. Dessa forma, o direito <span class="pen">à saúde</span>, […]. Tal omissão é grave, pois <span class="pen">o morador do interior desenvolve problemas respiratórios</span>.</p>
+    <p class="why">Direito = o que o problema estraga: fumaça → saúde (não trabalho). Grupo: "o morador do interior", não uma região inteira.</p>
+  </article>
+
+  <article class="ex">
+    <div class="meta"><span class="label">9 · Consumo consciente</span><span class="tag t-e">escola não ensina</span><span class="label">tema abstrato</span></div>
+    <p class="fix">…correlacionar <span class="pen">a problemática que envolve o consumo consciente</span> à omissão do Poder Público. […] Prova disso é que <span class="pen">o jovem</span> tenta <span class="pen">controlar os próprios gastos</span>, mas <span class="pen">nunca aprendeu na escola a planejar o orçamento</span>. Dessa forma, o direito <span class="pen">à informação</span>, […]. Tal omissão é grave, pois <span class="pen">o jovem se endivida com compras por impulso</span>.</p>
+  </article>
+
+  <section class="box">
+    <span class="label">Sinônimos e termos · decore os da esquerda, nunca use os da direita</span>
+    <div class="tbl"><table>
+      <tr><th>Grupo</th><th>Use</th><th>Não use</th></tr>
+      <tr><td>pessoa com deficiência</td><td>a pessoa com deficiência, o cidadão com deficiência, o cadeirante (se for o caso)</td><td>deficiente, portador de deficiência</td></tr>
+      <tr><td>idoso</td><td>o idoso, a pessoa idosa, a população da terceira idade</td><td>velho, "população de idade"</td></tr>
+      <tr><td>periferia</td><td>o jovem da periferia, o morador das regiões periféricas, o jovem de comunidade</td><td>favelado</td></tr>
+      <tr><td>indígenas</td><td>o indígena, os povos originários, a criança indígena</td><td>índio, tribo</td></tr>
+      <tr><td>situação de rua</td><td>a pessoa em situação de rua</td><td>mendigo, morador de rua</td></tr>
+      <tr><td>criança</td><td>a criança, o menor de idade (só se precisar)</td><td>"o menor" sozinho</td></tr>
+      <tr><td>população negra</td><td>a população negra, o cidadão negro</td><td>"de cor", moreno</td></tr>
+      <tr><td>região</td><td>o morador do interior, o habitante da zona rural</td><td>"os nordestinos" (generaliza)</td></tr>
+    </table></div>
+    <p class="why">Por quê: o ENEM valoriza o grupo (a mesma raiz 2 de Linguagens). Termo pejorativo pesa na C1 (vocabulário) e pode encostar na C5.</p>
+  </section>
+
+  <section class="box">
+    <span class="label">Padrões pra levar</span>
+    <ol>
+      <li><b>Tema abstrato</b> (dados, internet, consumo, meio ambiente): a cena é o problema acontecendo com uma pessoa (golpe, fumaça, dívida).</li>
+      <li><b>Sem grupo no título</b>: pergunte "quem sofre no dia a dia?" e escolha o mais vulnerável (idoso, morador do interior, jovem).</li>
+      <li><b>Direito</b> = o que o problema estraga na pessoa. Na dúvida: educação, saúde ou informação cobrem quase tudo.</li>
+      <li><b>Perda</b> = 1 ou 2 coisas da mesma pessoa, sem número.</li>
+      <li><b>D1 = governo falha, D2 = pessoa comum falha.</b></li>
+    </ol>
+  </section>
+
+  <section class="box">
+    <span class="label">Recall de amanhã (30/10, de manhã)</span>
+    <p>Sem abrir esta página: escreva o D1 inteiro em <b>"Desafios para o acesso de jovens da periferia ao ensino superior"</b>. Critério de aprovação: 5/5 frases fixas, no máximo 1 erro de C1, cena concreta.</p>
+    <details><summary>Ver as peças (só depois de escrever)</summary>
+      <p>① os desafios para o acesso de jovens da periferia ao ensino superior · ② o jovem da periferia · ③ tenta se preparar para o vestibular, mas não há cursinho gratuito no bairro · ④ à educação · ⑤ não entra na faculdade e fica preso a empregos de baixa renda.</p>
+    </details>
+  </section>
+</div>

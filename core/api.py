@@ -7,8 +7,7 @@ test_db.py. Este módulo só traduz chamada HTTP em chamada de função Python
 e devolve o resultado como JSON. Mesma regra de camadas do resto de core/:
 importa de db.py, nunca o contrário (ver CLAUDE.md).
 
-Cresce endpoint por endpoint junto com cada fase do app de celular (ver
-plano em C:\\Users\\WIN\\.claude\\plans\\validated-leaping-umbrella.md) --
+Cresce endpoint por endpoint junto com cada fase do app de celular --
 não expõe todo o db.py de uma vez, só o que a fase atual do app usa.
 
 Rodar (de dentro de core/, ou da raiz do projeto -- ver o --app-dir abaixo):
@@ -168,7 +167,7 @@ def health() -> dict:
 
 # ============================================================
 # FASE 1 — Banco de Questões / trilha (ver render_banco_pratica em
-# core/cartao_resposta.py, a versão Streamlit já validada desta mesma
+# core/cartao_resposta.py, a versão Streamlit (removida em 17/11/2026) desta mesma
 # tela -- estes endpoints só expõem as MESMAS funções de db.py que
 # aquela tela já usa, nenhuma regra nova).
 # ============================================================
@@ -188,7 +187,7 @@ def materias_com_banco_pratica(grande_area: str) -> list[str]:
     """Matérias da área ordenadas da com MAIS questão de banco de
     prática pra com menos -- mesma função que a versão Streamlit usa
     pra escolher um padrão sensato (`_padrao_materia_banco_pratica` em
-    cartao_resposta.py) em vez de cair na 1a matéria em ordem
+    antigo cartao_resposta.py) em vez de cair na 1a matéria em ordem
     alfabética da taxonomia inteira (a maioria sem nenhuma questão
     ainda). O app mobile usa isto pra entrar direto na trilha (pedido
     explícito do usuário, mesma mudança que a versão Streamlit já
@@ -205,7 +204,7 @@ def trilha(grande_area: str, materia: str, fonte: str | None = None, fase: int |
 def trilha_fixa() -> list[dict]:
     """Trilha fixa entrelaçada entre matérias de Ciências da Natureza,
     na ordem de ROI definida em
-    docs/arquitetura_questoes/arquitetura-trilha.docx (ver
+    docs/questoes/arquitetura/arquitetura-trilha.docx (ver
     db.TRILHA_FIXA_NOS) -- diferente de /trilha, que só monta a
     sequência de UMA matéria por vez. Nos bancos com a configuração
     'trilha_ativa' = 'semana' (os dos amigos), devolve a trilha da semana
@@ -299,8 +298,7 @@ def missoes_do_dia() -> list[dict]:
 
 
 # ============================================================
-# FASE 2 — Explore e Perfil (ver plano de implementação das 8 telas do
-# design_handoff em C:\Users\WIN\.claude\plans\validated-leaping-umbrella.md).
+# FASE 2 — Explore e Perfil (plano das 8 telas do design_handoff).
 # Mesma regra das fases anteriores: só expõe função que já existe em
 # db.py, exceto explorar_materias (nova, mas pura leitura agregada,
 # sem regra de negócio nova).

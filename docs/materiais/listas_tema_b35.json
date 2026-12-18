@@ -1,0 +1,858 @@
+{
+ "gerado": "2026-10-15",
+ "criterio": "MT, b <= 3.5 (TRI INEP), tema por palavra-chave do enunciado",
+ "fontes": [
+  {
+   "nome": "ENEM 2018",
+   "prova_inep": 459,
+   "pdf": "2018_PV_impresso_D2_CD7.pdf",
+   "caderno": "azul (caderno 7)"
+  },
+  {
+   "nome": "PPL 2018",
+   "prova_inep": 501,
+   "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+   "caderno": "azul (caderno 19)"
+  },
+  {
+   "nome": "PPL 2019",
+   "prova_inep": 557,
+   "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+   "caderno": "azul (caderno 7)"
+  }
+ ],
+ "temas": [
+  {
+   "tema": "projecao",
+   "titulo": "Projeção ortogonal / vistas",
+   "total_disponivel": 5,
+   "questoes": [
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 159,
+     "b": 0.12,
+     "nivel": 510,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "pulada (bloco próprio)"
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 177,
+     "b": 0.43,
+     "nivel": 540,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 141,
+     "b": 1.84,
+     "nivel": 680,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 168,
+     "b": 2.2,
+     "nivel": 720,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 151,
+     "b": 2.28,
+     "nivel": 730,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "combinatoria",
+   "titulo": "Combinatória",
+   "total_disponivel": 0,
+   "questoes": []
+  },
+  {
+   "tema": "probabilidade",
+   "titulo": "Probabilidade",
+   "total_disponivel": 8,
+   "questoes": [
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 154,
+     "b": 0.65,
+     "nivel": 560,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 167,
+     "b": 1.88,
+     "nivel": 690,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 176,
+     "b": 2.03,
+     "nivel": 700,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 161,
+     "b": 2.46,
+     "nivel": 750,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 167,
+     "b": 2.64,
+     "nivel": 760,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 149,
+     "b": 3.4,
+     "nivel": 840,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 154,
+     "b": 3.44,
+     "nivel": 840,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 150,
+     "b": 3.48,
+     "nivel": 850,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "estatistica",
+   "titulo": "Estatística",
+   "total_disponivel": 13,
+   "questoes": [
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 179,
+     "b": 0.52,
+     "nivel": 550,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 169,
+     "b": 0.7,
+     "nivel": 570,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 179,
+     "b": 0.77,
+     "nivel": 580,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 152,
+     "b": 1.21,
+     "nivel": 620,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 153,
+     "b": 1.32,
+     "nivel": 630,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 146,
+     "b": 1.36,
+     "nivel": 640,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 178,
+     "b": 1.49,
+     "nivel": 650,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 160,
+     "b": 1.55,
+     "nivel": 650,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 145,
+     "b": 1.8,
+     "nivel": 680,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 148,
+     "b": 1.84,
+     "nivel": 680,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 150,
+     "b": 1.93,
+     "nivel": 690,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 180,
+     "b": 1.94,
+     "nivel": 690,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "escala",
+   "titulo": "Escala, área e volume (fator)",
+   "total_disponivel": 5,
+   "questoes": [
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 141,
+     "b": 1.25,
+     "nivel": 630,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 166,
+     "b": 1.41,
+     "nivel": 640,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 157,
+     "b": 1.98,
+     "nivel": 700,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 163,
+     "b": 2.71,
+     "nivel": 770,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 169,
+     "b": 3.02,
+     "nivel": 800,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "espacial",
+   "titulo": "Geometria espacial",
+   "total_disponivel": 11,
+   "questoes": [
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 162,
+     "b": 1.25,
+     "nivel": 630,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 138,
+     "b": 1.64,
+     "nivel": 660,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 164,
+     "b": 1.68,
+     "nivel": 670,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 140,
+     "b": 1.88,
+     "nivel": 690,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "pendente (errou)"
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 157,
+     "b": 2.0,
+     "nivel": 700,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 170,
+     "b": 2.0,
+     "nivel": 700,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 155,
+     "b": 2.15,
+     "nivel": 720,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 137,
+     "b": 2.34,
+     "nivel": 730,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 139,
+     "b": 2.47,
+     "nivel": 750,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 157,
+     "b": 2.58,
+     "nivel": 760,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 154,
+     "b": 3.05,
+     "nivel": 810,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "circulo",
+   "titulo": "Círculo e circunferência",
+   "total_disponivel": 15,
+   "questoes": [
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 144,
+     "b": 1.16,
+     "nivel": 620,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 168,
+     "b": 1.27,
+     "nivel": 630,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 171,
+     "b": 1.5,
+     "nivel": 650,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "acertou hoje"
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 142,
+     "b": 1.51,
+     "nivel": 650,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 143,
+     "b": 1.89,
+     "nivel": 690,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 151,
+     "b": 2.03,
+     "nivel": 700,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 170,
+     "b": 2.09,
+     "nivel": 710,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "pendente (branco)"
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 160,
+     "b": 2.36,
+     "nivel": 740,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 159,
+     "b": 2.62,
+     "nivel": 760,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 153,
+     "b": 2.89,
+     "nivel": 790,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "corrigida com página"
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 139,
+     "b": 3.31,
+     "nivel": 830,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "pendente (branco)"
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 151,
+     "b": 3.32,
+     "nivel": 830,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "corrigida com página"
+    }
+   ]
+  },
+  {
+   "tema": "plana",
+   "titulo": "Geometria plana",
+   "total_disponivel": 13,
+   "questoes": [
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 175,
+     "b": 1.17,
+     "nivel": 620,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 155,
+     "b": 1.65,
+     "nivel": 660,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 153,
+     "b": 1.81,
+     "nivel": 680,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 179,
+     "b": 1.89,
+     "nivel": 690,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": "acertou hoje"
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 158,
+     "b": 1.99,
+     "nivel": 700,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 160,
+     "b": 2.06,
+     "nivel": 710,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 176,
+     "b": 2.07,
+     "nivel": 710,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 168,
+     "b": 2.08,
+     "nivel": 710,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 171,
+     "b": 2.08,
+     "nivel": 710,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 142,
+     "b": 2.33,
+     "nivel": 730,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 158,
+     "b": 2.9,
+     "nivel": 790,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 152,
+     "b": 2.94,
+     "nivel": 790,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    }
+   ]
+  },
+  {
+   "tema": "razao",
+   "titulo": "Razão, proporção e unidade",
+   "total_disponivel": 14,
+   "questoes": [
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 173,
+     "b": 0.23,
+     "nivel": 520,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 170,
+     "b": 0.61,
+     "nivel": 560,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 144,
+     "b": 0.7,
+     "nivel": 570,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 173,
+     "b": 1.09,
+     "nivel": 610,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 143,
+     "b": 1.27,
+     "nivel": 630,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 136,
+     "b": 1.4,
+     "nivel": 640,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 140,
+     "b": 1.7,
+     "nivel": 670,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2019",
+     "ano": 2019,
+     "caderno": "azul (caderno 7)",
+     "num": 142,
+     "b": 1.72,
+     "nivel": 670,
+     "pdf": "2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 137,
+     "b": 1.81,
+     "nivel": 680,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 139,
+     "b": 1.82,
+     "nivel": 680,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "ENEM 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 7)",
+     "num": 143,
+     "b": 1.87,
+     "nivel": 690,
+     "pdf": "2018_PV_impresso_D2_CD7.pdf",
+     "status": ""
+    },
+    {
+     "fonte": "PPL 2018",
+     "ano": 2018,
+     "caderno": "azul (caderno 19)",
+     "num": 178,
+     "b": 1.99,
+     "nivel": 700,
+     "pdf": "2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+     "status": ""
+    }
+   ]
+  }
+ ]
+}

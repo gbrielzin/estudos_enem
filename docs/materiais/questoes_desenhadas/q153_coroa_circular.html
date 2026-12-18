@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praça circular: treino</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e2e0d8;--blue:#2457c5;--orange:#c4610f;--fill:#e8eefc;--ok:#1f7a3a;--okbg:#e5f4e9;--bad:#b3261e;--badbg:#fbe7e5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--fill:#22304f;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}}
+:root[data-theme="dark"]{--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--fill:#22304f;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}h2{font-size:1.2rem;margin:28px 0 8px}
+.lead{color:var(--mute);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.eyebrow{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lvl{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:1px 10px;color:var(--mute)}
+svg{display:block;margin:10px auto;max-width:260px;width:100%;height:auto}
+svg text{font:600 15px system-ui,sans-serif;fill:var(--ink)}
+.c-out{fill:var(--fill);stroke:var(--ink);stroke-width:2}
+.c-in{fill:var(--card);stroke:var(--ink);stroke-width:2}
+.chord{stroke:var(--orange);stroke-width:3;stroke-dasharray:7 5}
+.rad{stroke:var(--blue);stroke-width:2.5}
+.alts{display:grid;gap:8px;margin:12px 0}
+.alts button{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.alts button:hover{border-color:var(--blue)}
+.alts button.ok{background:var(--okbg);border-color:var(--ok)}
+.alts button.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{min-height:1.2em;margin:4px 0}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+details{margin-top:6px}summary{cursor:pointer;color:var(--blue)}
+details ol{margin:6px 0 0;padding-left:22px}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;font-weight:600;z-index:1}
+.exp ol li{margin:8px 0}
+.b{color:var(--blue);font-weight:600}.o{color:var(--orange);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>Praça circular (ENEM 2018, 153)</h1>
+<p class="lead">Escada de 12 questões (6 da escada + 6 de treino extra), das peças até a questão inteira. A explicação está no fim: abra só depois de tentar. Cronometre as que travar.</p>
+<div class="score" id="score">Placar: 0 / 12</div>
+<div id="qs"></div>
+
+<h2>Explicação (abra depois de tentar)</h2>
+<details class="card exp"><summary>Ver a explicação da 153</summary>
+<svg viewBox="0 0 260 260" aria-label="Círculos concêntricos com a corda AB tangente ao círculo de dentro">
+ <circle class="c-out" cx="130" cy="130" r="110"/><circle class="c-in" cx="130" cy="130" r="55"/>
+ <line class="chord" x1="35" y1="185" x2="225" y2="185"/>
+ <line class="rad" x1="130" y1="130" x2="130" y2="185"/>
+ <line class="rad" x1="130" y1="130" x2="225" y2="185"/>
+ <text x="22" y="190">A</text><text x="230" y="190">B</text>
+ <text x="136" y="165">r</text><text x="180" y="150">R</text><text x="170" y="205">8</text>
+</svg>
+<ol>
+<li><b>Gatilho:</b> dois círculos com o mesmo centro e uma pergunta pela área "entre eles". Essa faixa se chama <b>coroa circular</b> (a rosquinha).</li>
+<li><b>Regra:</b> área da rosquinha = área grande − área pequena = <span class="b">π·R² − π·r² = π·(R² − r²)</span>.</li>
+<li><b>O problema:</b> a questão não dá R nem r. Dá só a trena AB = 16 m, que <b>encosta</b> (tangente) no chafariz. O 16 não passa pelo centro: não é diâmetro.</li>
+<li><b>O truque:</b> do centro, desce o raio pequeno <b>r</b> até o ponto onde a trena encosta. Ele cai em ângulo reto e corta a trena no meio: <span class="o">8 e 8</span>. Agora liga o centro até B: isso é o raio grande <b>R</b>.</li>
+<li>Formou um triângulo retângulo com catetos <b>r</b> e <b>8</b> e hipotenusa <b>R</b>. Pitágoras: R² = r² + 8², logo <b>R² − r² = 64</b>.</li>
+<li>Não precisa achar R nem r! A área é π·(R² − r²) = <b>64π</b> → alternativa D.</li>
+<li><b>Armadilhas:</b> 8π (usou 8 sem elevar ao quadrado), 4π (achou que 16 era a área), 192π (usou 3 no lugar de π e ainda deixou o π), 48π (conta perdida).</li>
+<li><b>Apelido:</b> <i>"trena tangente: metade ao quadrado, vezes π."</i></li>
+</ol>
+</details>
+</main>
+<script>
+// figura: R e r em px (escala visual), corda tangente opcional, rótulos
+function fig(o){
+  const R=110,r=o.r||55,cx=130,cy=130;
+  let s=`<svg viewBox="0 0 260 260" aria-hidden="true"><circle class="c-out" cx="${cx}" cy="${cy}" r="${R}"/>`;
+  if(o.inner!==false) s+=`<circle class="c-in" cx="${cx}" cy="${cy}" r="${r}"/>`;
+  if(o.chord){const h=Math.sqrt(R*R-r*r);s+=`<line class="chord" x1="${cx-h}" y1="${cy+r}" x2="${cx+h}" y2="${cy+r}"/><text x="${cx-h-14}" y="${cy+r+5}">A</text><text x="${cx+h+4}" y="${cy+r+5}">B</text><text x="${cx-14}" y="${cy+r+22}">${o.chord}</text>`;}
+  if(o.radOut) s+=`<line class="rad" x1="${cx}" y1="${cy}" x2="${cx+R}" y2="${cy}"/><text x="${cx+40}" y="${cy-8}">${o.radOut}</text>`;
+  if(o.radIn) s+=`<line class="rad" x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy-r}"/><text x="${cx+6}" y="${cy-r/2}">${o.radIn}</text>`;
+  if(o.label) s+=`<text x="${cx-30}" y="${cy+5}">${o.label}</text>`;
+  return s+'</svg>';
+}
+const Q=[
+ {lvl:'peça 1',fig:{inner:false,radOut:'5 m'},q:'Um canteiro circular tem raio de <b>5 m</b>. A área do canteiro, em m², é',
+  alts:['5π','10π','25π','50π','100π'],right:2,
+  traps:['Usou só o raio. A área é π vezes o raio AO QUADRADO.','Isso é o perímetro (2·π·r), não a área.',null,'Multiplicou por 2 em vez de elevar ao quadrado.','Elevou o diâmetro (10) ao quadrado. A fórmula usa o raio.'],
+  conta:['Área do círculo = π · r²','π · 5² = <b>25π</b>']},
+ {lvl:'peça 2',fig:{radOut:'R = 10',radIn:'r = 6',r:66},q:'Uma praça circular tem raio <b>10 m</b> e, no centro, um lago circular de raio <b>6 m</b>, com o mesmo centro. A área da praça <b>sem o lago</b> (a rosquinha), em m², é',
+  alts:['4π','16π','64π','100π','136π'],right:2,
+  traps:['Fez 10 − 6 = 4. A rosquinha é ÁREA grande menos ÁREA pequena.','Fez (10 − 6)². Tem que elevar cada raio ANTES de subtrair: 100 − 36.',null,'Essa é a praça inteira, com o lago junto.','Somou as áreas. A rosquinha é a grande MENOS a pequena.'],
+  conta:['Área grande: π · 10² = 100π','Área pequena: π · 6² = 36π','Rosquinha: 100π − 36π = <b>64π</b>']},
+ {lvl:'peça 3',fig:{chord:'?',radOut:'R = 5',radIn:'r = 3',r:66},q:'Dois círculos com o mesmo centro têm raios <b>5 m</b> e <b>3 m</b>. Uma trena é esticada de um ponto A a um ponto B da borda grande, <b>encostando</b> (tangente) no círculo pequeno. O comprimento de AB, em m, é',
+  alts:['2','4','6','8','16'],right:3,
+  traps:['Fez 5 − 3. Use o triângulo: raio pequeno, metade da trena e raio grande.','Esse é só o MEIO da trena. AB é o dobro.','Somou 3 + 3. Use Pitágoras com 5 na hipotenusa.',null,'Dobrou duas vezes. Metade = 4, inteira = 8.'],
+  conta:['Por quê: esse triângulo é a PONTE entre a trena e os raios (na 153 ele entrega R² − r² pronto)','O raio pequeno desce até onde a trena encosta e corta ela no meio, em ângulo reto','Triângulo: catetos 3 e (metade), hipotenusa 5','metade² = 5² − 3² = 25 − 9 = 16 → metade = 4','AB = 2 · 4 = <b>8 m</b>']},
+ {lvl:'igual à 153',fig:{chord:'12 m'},q:'Mesma situação da 153: praça e chafariz com o mesmo centro, sem os raios. A trena tangente ao chafariz, de borda a borda da praça, mede <b>12 m</b>. A área do passeio (a rosquinha), em m², é',
+  alts:['6π','12π','36π','72π','144π'],right:2,
+  traps:['Usou a metade sem elevar ao quadrado.','Usou a trena inteira sem elevar.',null,'Fez 2 · 36. Não tem esse 2: é π · (metade)².','Elevou a trena INTEIRA. É a metade que entra no triângulo.'],
+  conta:['Metade da trena = 6','Triângulo: R² = r² + 6² → R² − r² = 36','Rosquinha = π · (R² − r²) = <b>36π</b>']},
+ {lvl:'com π = 3',fig:{chord:'20 m'},q:'A trena tangente ao chafariz mede <b>20 m</b>. Usando <b>π = 3</b>, a área do passeio, em m², é',
+  alts:['30','100','300','400','1 200'],right:2,
+  traps:['Fez 3 · 10. Faltou elevar a metade ao quadrado.','Achou 10² = 100 e esqueceu de multiplicar por π = 3.',null,'Elevou a trena inteira (20²) e esqueceu o π.','Elevou a trena inteira: 20² · 3. É a metade que entra.'],
+  conta:['Metade = 10','R² − r² = 10² = 100','Área = 3 · 100 = <b>300 m²</b>']},
+ {lvl:'ao contrário',fig:{chord:'?'},q:'A área do passeio é <b>49π m²</b>. Quanto mede a trena tangente ao chafariz, de borda a borda?',
+  alts:['7','14','24,5','49','98'],right:1,
+  traps:['Esse é só o meio da trena. AB é o dobro.',null,'Dividiu 49 por 2. Primeiro tire a raiz: √49 = 7.','Achou R² − r² = 49 e parou. Falta a raiz e o dobro.','Fez 2 · 49 sem tirar a raiz.'],
+  conta:['49π = π · (metade)² → metade² = 49','metade = 7','AB = 2 · 7 = <b>14 m</b>']}
+ ,{lvl:'mais treino',fig:{chord:'10 mm',r:70},q:'Uma arruela é um disco de metal com um furo redondo no centro (mesmo centro). Um segmento encostado (tangente) no furo, de borda a borda da arruela, mede <b>10 mm</b>. A área de metal da arruela, em mm², é',
+  alts:['5π','10π','25π','50π','100π'],right:2,
+  traps:['Usou a metade sem elevar ao quadrado.','Usou o segmento inteiro sem elevar.',null,'Multiplicou por 2. É só π · (metade)².','Elevou o segmento inteiro. É a metade que entra.'],
+  conta:['Metade = 5','R² − r² = 5² = 25','Área = <b>25π mm²</b>']}
+ ,{lvl:'mais treino',fig:{chord:'40 m',r:80},q:'Uma pista de corrida fica entre dois círculos com o mesmo centro. Uma linha reta que encosta na borda de dentro, de um lado ao outro da borda de fora, mede <b>40 m</b>. Usando <b>π = 3</b>, a área da pista, em m², é',
+  alts:['120','400','1 200','2 400','4 800'],right:2,
+  traps:['Fez 3 · 40, sem a metade e sem elevar.','Achou 20² = 400 e esqueceu o π = 3.',null,'Multiplicou por 2 no fim.','Elevou a linha inteira: 40² · 3.'],
+  conta:['Metade = 20','R² − r² = 20² = 400','Área = 3 · 400 = <b>1 200 m²</b>']}
+ ,{lvl:'com custo',fig:{chord:'14 m'},q:'O passeio de uma praça circular será revestido. A trena tangente ao chafariz, de borda a borda, mede <b>14 m</b>. O revestimento custa <b>R$ 10,00 por m²</b>. Usando <b>π = 3</b>, o custo, em real, é',
+  alts:['420','490','1 470','2 940','5 880'],right:2,
+  traps:['Fez 3 · 14 · 10, sem a metade e sem elevar.','Achou 49 m² e esqueceu o π.',null,'Multiplicou por 2 no fim.','Elevou a trena inteira: 14² · 3 · 10.'],
+  conta:['Metade = 7 → R² − r² = 49','Área = 3 · 49 = 147 m²','Custo = 147 · 10 = <b>R$ 1 470</b>']}
+ ,{lvl:'achar o raio',fig:{chord:'16 m',radIn:'r = 6',r:66},q:'Agora o chafariz tem raio conhecido: <b>6 m</b>. A trena tangente ao chafariz, de borda a borda da praça, mede <b>16 m</b>. O raio da praça, em m, é',
+  alts:['8','10','14','16','22'],right:1,
+  traps:['Essa é a metade da trena, não o raio.',null,'Somou 6 + 8. Os lados se juntam por Pitágoras, não por soma.','Esse é o comprimento da trena.','Somou 6 + 16.'],
+  conta:['Triângulo: catetos 6 e 8 (metade), hipotenusa R','R² = 6² + 8² = 36 + 64 = 100','R = <b>10 m</b>']}
+ ,{lvl:'comparar',fig:{chord:'?'},q:'Na praça 1, a trena tangente ao chafariz mede <b>10 m</b>. Na praça 2, mede <b>20 m</b>. A área do passeio da praça 2 é quantas vezes a da praça 1?',
+  alts:['2','4','8','10','100'],right:1,
+  traps:['A trena dobrou, mas a área usa a metade AO QUADRADO: tapete.',null,'Isso seria ao cubo (caixa). Área é ao quadrado.','Não depende de 10: compare 10² com 5².','Comparou 10² com 1. Compare (metade 2)² com (metade 1)²: 100π com 25π.'],
+  conta:['Praça 1: metade 5 → 25π','Praça 2: metade 10 → 100π','100π ÷ 25π = <b>4 vezes</b> (dobrou o comprimento → área × 2² = 4)']}
+ ,{lvl:'ao contrário',fig:{chord:'?'},q:'Usando <b>π = 3</b>, a área de um passeio entre dois círculos concêntricos é <b>243 m²</b>. A trena tangente ao círculo de dentro, de borda a borda, mede',
+  alts:['9','18','27','81','162'],right:1,
+  traps:['Essa é só a metade. A trena é o dobro.',null,'Fez 243 ÷ 9. Primeiro tire o π: 243 ÷ 3 = 81.','Parou em metade² = 81. Falta a raiz e o dobro.','Fez 2 · 81 sem tirar a raiz.'],
+  conta:['243 = 3 · metade² → metade² = 81','metade = 9','Trena = 2 · 9 = <b>18 m</b>']}
+];
+let pts=0;const done=new Set(),box=document.getElementById('qs');
+Q.forEach((v,k)=>{
+ const el=document.createElement('section');el.className='card';
+ el.innerHTML=`<div class="row"><span class="eyebrow">Questão ${k+1}</span><span class="lvl">${v.lvl}</span></div>${fig(v.fig)}
+ <div>${v.q}</div><div class="alts"></div><div class="fb"></div>
+ <details><summary>Ver a conta</summary><ol>${v.conta.map(c=>`<li>${c}</li>`).join('')}</ol></details>`;
+ const alts=el.querySelector('.alts'),fb=el.querySelector('.fb');
+ v.alts.forEach((a,i)=>{
+  const b=document.createElement('button');b.innerHTML=`<b>${'ABCDE'[i]})</b> ${a}`;
+  b.onclick=()=>{
+   alts.querySelectorAll('button').forEach(x=>x.classList.remove('ok','bad'));
+   if(i===v.right){b.classList.add('ok');fb.className='fb ok';fb.textContent='Certo!';if(!done.has(k)){done.add(k);pts++;document.getElementById('score').textContent=`Placar: ${pts} / ${Q.length}`;}}
+   else{b.classList.add('bad');fb.className='fb bad';fb.textContent=v.traps[i];done.add(k);}
+  };alts.appendChild(b);
+ });
+ box.appendChild(el);
+});
+</script>
+</body>
+</html>

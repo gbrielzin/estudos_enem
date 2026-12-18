@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 184" width="560" height="184" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="184" fill="#fff"/>
+<text x="280.0" y="24.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Preço de cada medicamento</text>
+<rect x="22.5" y="36.0" width="515.0" height="34.0" rx="0" fill="#e6e6e6" stroke="#e6e6e6" stroke-width="0"/>
+<rect x="22.5" y="36.0" width="140.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="92.5" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold"></text>
+<rect x="162.5" y="36.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="225.0" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">X</text>
+<rect x="287.5" y="36.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="350.0" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Y</text>
+<rect x="412.5" y="36.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="475.0" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Z</text>
+<rect x="22.5" y="70.0" width="140.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="92.5" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Farmácia 1</text>
+<rect x="162.5" y="70.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="225.0" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 30,00</text>
+<rect x="287.5" y="70.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="350.0" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 50,00</text>
+<rect x="412.5" y="70.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="475.0" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 40,00</text>
+<rect x="22.5" y="104.0" width="140.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="92.5" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Farmácia 2</text>
+<rect x="162.5" y="104.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="225.0" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 40,00</text>
+<rect x="287.5" y="104.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="350.0" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 45,00</text>
+<rect x="412.5" y="104.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="475.0" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 35,00</text>
+<rect x="22.5" y="138.0" width="140.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="92.5" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">Farmácia 3</text>
+<rect x="162.5" y="138.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="225.0" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 35,00</text>
+<rect x="287.5" y="138.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="350.0" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 55,00</text>
+<rect x="412.5" y="138.0" width="125.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="475.0" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">R$ 30,00</text>
+</svg>

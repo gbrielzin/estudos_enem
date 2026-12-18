@@ -1,0 +1,471 @@
+{
+ "2019_azul_168": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma empresa tem um gerente, que recebe R$ 1 500,00 por semana. Os demais funcionários são diaristas: cada um trabalha 3 dias por semana e recebe R$ 70,00 por dia trabalhado.\nSendo X a quantidade total de funcionários da empresa, a quantia Y, em reais, gasta por semana com pagamentos é",
+   "alts": [
+    "Y = 70X + 1430",
+    "Y = 70X + 1500",
+    "Y = 210X + 1290",
+    "Y = 210X + 1500",
+    "Y = 210X + 1710"
+   ],
+   "gab": "C",
+   "exp": "Cada diarista recebe 3 × 70 = 210 por semana. Diaristas = X − 1 (o gerente está em X). Y = 1 500 + 210(X − 1) = 210X + 1 290. 210X + 1 500 esquece de tirar o gerente de X; 70X + … usa a diária em vez do valor semanal."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Numa padaria, o gerente recebe R$ 900,00 por semana e os demais funcionários são diaristas que trabalham 4 dias por semana, recebendo R$ 50,00 por dia.\nSendo X o número total de funcionários da padaria, o gasto semanal Y, em reais, com pagamentos é",
+   "alts": [
+    "Y = 200X + 700",
+    "Y = 50X + 850",
+    "Y = 200X + 900",
+    "Y = 50X + 900",
+    "Y = 200X + 1100"
+   ],
+   "gab": "A",
+   "exp": "Diarista: 4 × 50 = 200 por semana. Y = 900 + 200(X − 1) = 200X + 700. 200X + 900 não desconta o gerente; 200X + 1 100 soma 200 em vez de subtrair; 50X + … usa a diária."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma empresa paga R$ 2 000,00 por semana ao seu gerente. Todos os outros funcionários são diaristas que trabalham 2 dias por semana, a R$ 90,00 por dia. Atenção: X representa o total de funcionários, INCLUINDO o gerente.\nA expressão do gasto semanal Y, em reais, em função de X é",
+   "alts": [
+    "Y = 90X + 2000",
+    "Y = 180X + 1820",
+    "Y = 180X + 2000",
+    "Y = 180X + 2180",
+    "Y = 90X + 1910"
+   ],
+   "gab": "B",
+   "exp": "Diaristas são X − 1, cada um ganhando 2 × 90 = 180. Y = 2 000 + 180(X − 1) = 180X + 1 820. 180X + 2 000 trata X como só os diaristas (armadilha); 180X + 2 180 soma em vez de subtrair; 90X usa a diária."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma empresa tem um gerente, que recebe R$ 1 000,00 por semana, e diaristas, que trabalham 2 dias por semana a R$ 80,00 por dia. Numa certa semana, a empresa gastou R$ 3 240,00 com todos os pagamentos.\nQuantos funcionários, no total, essa empresa tem?",
+   "alts": [
+    "14",
+    "15",
+    "16",
+    "20",
+    "28"
+   ],
+   "gab": "B",
+   "exp": "Diaristas: (3 240 − 1 000) / 160 = 14. Total com o gerente: 14 + 1 = 15. 14 esquece o gerente; 28 divide por 80 (diária em vez de semanal); 20 divide 3 240 por 160 sem tirar o salário do gerente (≈ 20)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Num plano de celular familiar, a linha do titular custa R$ 120,00 por mês e cada linha adicional (dependente) custa R$ 35,00 por mês.\nSendo X o número total de linhas do plano, incluindo a do titular, o valor mensal Y, em reais, é",
+   "alts": [
+    "Y = 35X + 85",
+    "Y = 35X + 120",
+    "Y = 35X + 155",
+    "Y = 120X + 35",
+    "Y = 155X"
+   ],
+   "gab": "A",
+   "exp": "Linhas adicionais: X − 1. Y = 120 + 35(X − 1) = 35X + 85. 35X + 120 conta o titular duas vezes (não tirou 1 de X); 35X + 155 soma em vez de subtrair; 120X + 35 troca fixo e variável."
+  }
+ ],
+ "2021_azul_161": [
+  {
+   "tipo": "numeros",
+   "ctx": "Com o ingresso a R$ 30,00, um teatro atrai 300 pessoas por sessão. A cada R$ 1,00 de desconto no ingresso, o público aumenta em 30 pessoas. Os donos só aceitam preços com valores inteiros.\nPara obter a maior arrecadação possível, o preço do ingresso deve ser",
+   "alts": [
+    "R$ 10,00.",
+    "R$ 15,00.",
+    "R$ 20,00.",
+    "R$ 25,00.",
+    "R$ 30,00."
+   ],
+   "gab": "C",
+   "exp": "Com desconto d: A(d) = (30 − d)(300 + 30d). Raízes em d = 30 e d = −10; vértice no meio: d = 10. Preço = 30 − 10 = R$ 20,00 (arrecadação 20 × 600 = 12 000). R$ 10,00 é responder o desconto em vez do preço; R$ 30,00 é não dar desconto."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma casa de shows cobra R$ 40,00 e atrai 100 pessoas. A cada R$ 1,00 de desconto no ingresso, vêm mais 10 pessoas. Só são usados valores inteiros de desconto.\nA maior arrecadação possível, em real, é",
+   "alts": [
+    "4 000",
+    "5 000",
+    "6 000",
+    "6 250",
+    "8 000"
+   ],
+   "gab": "D",
+   "exp": "A(d) = (40 − d)(100 + 10d). Raízes d = 40 e d = −10 → vértice d = 15: (25)(250) = 6 250. 4 000 é sem desconto; 6 000 é testar d = 10 ou d = 20 em vez do vértice; 8 000 = 40 × 200 mistura preço cheio com público aumentado."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Com o ingresso a R$ 25,00, um teatro atrai 150 pessoas. A cada R$ 1,00 de desconto, o público aumenta em 30 pessoas. O administrador vai fazer um gráfico da arrecadação em função do desconto. Atenção: os donos só aceitam descontos de valor inteiro (R$ 0, R$ 1, R$ 2, ...), e a arrecadação é preço × público, não só o público.\nO gráfico correto é formado por",
+   "alts": [
+    "Uma reta crescente, pois cada real de desconto traz mais 30 pessoas.",
+    "Pontos isolados sobre uma reta crescente.",
+    "Uma curva contínua em forma de parábola com concavidade para baixo, com ponto mais alto no desconto de R$ 10,00.",
+    "Pontos isolados sobre uma parábola com concavidade para cima, com ponto mais baixo no desconto de R$ 10,00.",
+    "Pontos isolados sobre uma parábola com concavidade para baixo, com ponto mais alto no desconto de R$ 10,00."
+   ],
+   "gab": "E",
+   "exp": "A(d) = (25 − d)(150 + 30d): produto de dois fatores do 1º grau → parábola com d² negativo (concavidade para baixo); vértice entre as raízes 25 e −5: d = 10. Como d só é inteiro, são pontos soltos, não linha contínua. As retas olham só o público; a curva contínua ignora os valores inteiros."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Com o ingresso a R$ 20,00, um teatro atrai 200 pessoas. A cada R$ 1,00 de desconto, o público aumenta em um certo número fixo de pessoas. O gráfico da arrecadação em função do desconto é uma parábola cujo ponto mais alto está exatamente no desconto de R$ 5,00.\nQuantas pessoas a mais vêm a cada R$ 1,00 de desconto?",
+   "alts": [
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "gab": "B",
+   "exp": "A(d) = (20 − d)(200 + kd). Raízes: d = 20 e d = −200/k. O vértice é a média: (20 − 200/k)/2 = 5 → 200/k = 10 → k = 20. Com k = 40 o vértice cairia em 7,5; com k = 10, em 0 (sem desconto)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma padaria vende o pacote de pão de queijo a R$ 8,00 e vende 60 pacotes por dia. A cada R$ 1,00 de desconto no pacote, vende 20 pacotes a mais por dia. O dono só trabalha com preços inteiros.\nA maior receita diária que ele consegue com esses pacotes, em real, é",
+   "alts": [
+    "480",
+    "560",
+    "600",
+    "605",
+    "660"
+   ],
+   "gab": "C",
+   "exp": "R(d) = (8 − d)(60 + 20d). Vértice entre as raízes 8 e −3: d = 2,5, que não é inteiro. Testa d = 2 → 6 × 100 = 600 e d = 3 → 5 × 120 = 600. 605 é o valor no vértice d = 2,5 (proibido); 480 é sem desconto; 560 é d = 1."
+  }
+ ],
+ "2023_azul_162": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma construtora cobra o concreto bombeado em duas partes: uma taxa fixa de bombeamento de R$ 400,00 e R$ 300,00 por metro cúbico de concreto.\nA expressão do preço y, em real, em função do volume x, em metro cúbico, é",
+   "alts": [
+    "y = 300x + 400",
+    "y = 400x + 300",
+    "y = 300x",
+    "y = 400x",
+    "y = 700x"
+   ],
+   "gab": "A",
+   "exp": "Parte variável multiplica o x (300 por m³) e a fixa fica sozinha (400): y = 300x + 400. 400x + 300 troca fixo com variável; 700x soma tudo e multiplica por x; 300x esquece a taxa."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Para concretar uma laje, uma empresa cobra uma taxa fixa de bombeamento de R$ 600,00 mais R$ 200,00 por metro cúbico de concreto.\nO preço y, em real, para x metros cúbicos é dado por",
+   "alts": [
+    "y = 200x",
+    "y = 600x",
+    "y = 800x",
+    "y = 600x + 200",
+    "y = 200x + 600"
+   ],
+   "gab": "E",
+   "exp": "y = 200x + 600 (variável vezes x + fixo). 600x + 200 troca as partes; 800x junta tudo no x; 200x esquece a taxa fixa."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma construtora cobra uma taxa de bombeamento de R$ 350,00, paga uma única vez, qualquer que seja o volume. Além disso, cobra R$ 140,00 a cada MEIO metro cúbico de concreto.\nO preço y, em real, em função do volume x, em metro cúbico, é",
+   "alts": [
+    "y = 140x + 350",
+    "y = 280x + 350",
+    "y = 350x + 140",
+    "y = 350x + 280",
+    "y = 630x"
+   ],
+   "gab": "B",
+   "exp": "Meio m³ custa 140 → 1 m³ custa 280. y = 280x + 350. 140x + 350 cai na armadilha da unidade (meio m³); 350x + 280 troca fixo com variável; 630x junta tudo no x."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma construtora cobra R$ 500,00 de taxa fixa de bombeamento mais R$ 250,00 por metro cúbico de concreto. Uma pessoa pagou, no total, R$ 2 750,00.\nQuantos metros cúbicos de concreto ela comprou?",
+   "alts": [
+    "4,5",
+    "5,5",
+    "9",
+    "11",
+    "13"
+   ],
+   "gab": "C",
+   "exp": "2 750 = 250x + 500 → 250x = 2 250 → x = 9. 11 divide 2 750 por 250 sem tirar a taxa; 13 soma a taxa em vez de subtrair; 4,5 e 5,5 dividem por 500 (trocou fixo com variável)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Numa cidade, a corrida de táxi custa R$ 5,50 de bandeirada (valor fixo cobrado ao entrar no carro) mais R$ 2,50 por quilômetro rodado.\nO preço y, em real, de uma corrida de x quilômetros é",
+   "alts": [
+    "y = 2,5x",
+    "y = 8x",
+    "y = 5,5x + 2,5",
+    "y = 5,5x",
+    "y = 2,5x + 5,5"
+   ],
+   "gab": "E",
+   "exp": "Bandeirada é fixa, o km multiplica x: y = 2,5x + 5,5. 5,5x + 2,5 troca as partes; 8x junta tudo no x; 2,5x esquece a bandeirada."
+  }
+ ],
+ "2023_azul_159": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um agricultor vai usar larvas para proteger a lavoura. A população de larvas se multiplica por 10 a cada 2 dias, e a reprodução pode ser interrompida com um produto X. Ele começa com 1 000 larvas e tem 4 litros do produto, cuja aplicação recomendada é de exatamente 1 litro para cada 250 000 larvas. Todo o produto será aplicado de uma só vez.\nQuantos dias depois do início ele deve aplicar o produto?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "gab": "D",
+   "exp": "4 L × 250 000 = 1 000 000 larvas. 1 000 × 10ⁿ = 10⁶ → n = 3 multiplicações. Cada uma leva 2 dias: 3 × 2 = 6 dias. 3 é o número de multiplicações (não converteu em dias); 4 confunde com os litros; 12 usa 4 períodos."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma população de insetos começa com 50 indivíduos e dobra a cada 5 dias. Um produto deve ser aplicado quando houver exatamente 1 litro para cada 800 insetos, e o produtor tem 2 litros, que serão usados de uma só vez.\nQuantos dias após o início o produto deve ser aplicado?",
+   "alts": [
+    "5",
+    "25",
+    "30",
+    "32",
+    "160"
+   ],
+   "gab": "B",
+   "exp": "2 × 800 = 1 600 insetos. 1 600 / 50 = 32 = 2⁵ → 5 dobras × 5 dias = 25 dias. 5 é o número de dobras; 32 é a razão 1 600/50; 30 conta uma dobra a mais; 160 multiplica 32 por 5."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma população de larvas começa com 100 indivíduos e se multiplica por 10 a cada 4 dias. O produtor tem 2 litros de um produto que deve ser aplicado na proporção de 1 litro para cada 500 000 larvas, todo de uma vez. Atenção: a pergunta é em DIAS, não em número de multiplicações.\nQuantos dias após o início ele deve aplicar o produto?",
+   "alts": [
+    "4",
+    "8",
+    "12",
+    "16",
+    "20"
+   ],
+   "gab": "D",
+   "exp": "2 × 500 000 = 10⁶ larvas. 100 × 10ⁿ = 10⁶ → n = 4 multiplicações. Em dias: 4 × 4 = 16. 4 é responder o número de multiplicações (armadilha); 12 usa uma multiplicação a menos; 20 conta uma a mais."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma população de larvas começa com 100 indivíduos e se multiplica por 10 a cada 3 dias. Um produto que interrompe a reprodução deve ser aplicado na proporção de 1 litro para cada 200 000 larvas. O agricultor aplicou o produto, de uma só vez, exatamente 9 dias após o início.\nQuantos litros do produto ele usou?",
+   "alts": [
+    "0,05",
+    "0,5",
+    "3",
+    "4,5",
+    "5"
+   ],
+   "gab": "B",
+   "exp": "9 dias = 3 períodos de 3 dias: 100 × 10³ = 100 000 larvas. Litros: 100 000 / 200 000 = 0,5. 5 usa 4 períodos (10⁶ larvas) em vez de 3; 3 é o número de períodos; 0,05 erra uma casa (usou 10⁴ larvas)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um vídeo postado numa rede social começa com 20 visualizações, e o número de visualizações triplica a cada 2 horas. O perfil ganha um selo de destaque quando o vídeo atinge exatamente 1 620 visualizações.\nQuantas horas após a postagem o vídeo ganha o selo?",
+   "alts": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "gab": "C",
+   "exp": "1 620 / 20 = 81 = 3⁴ → 4 triplicações. Cada uma leva 2 horas: 4 × 2 = 8 h. 4 é o número de triplicações (não converteu em horas); 6 e 10 contam uma a menos ou a mais; 12 usa 6 períodos."
+  }
+ ],
+ "2019_azul_154": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escala classifica terremotos pela magnitude local Ms:\n• Pequeno: 0 ≤ Ms ≤ 3,9;\n• Ligeiro: 4,0 ≤ Ms ≤ 4,9;\n• Moderado: 5,0 ≤ Ms ≤ 5,9;\n• Grande: 6,0 ≤ Ms ≤ 9,9;\n• Extremo: Ms ≥ 10,0.\nA magnitude é dada por Ms = 3,30 + log(A · f), em que A é a amplitude máxima da onda, em micrômetro, e f é a frequência, em hertz.\nUm terremoto teve amplitude máxima de 4 000 000 μm e frequência de 2 Hz. Use 0,3 como aproximação para log 2.\nEsse terremoto é descrito como",
+   "alts": [
+    "Pequeno.",
+    "Ligeiro.",
+    "Moderado.",
+    "Grande.",
+    "Extremo."
+   ],
+   "gab": "E",
+   "exp": "A · f = 8 000 000 = 2³ × 10⁶ → log = 3 × 0,3 + 6 = 6,9. Ms = 3,30 + 6,9 = 10,2 → Extremo. Esquecer o 3,30 dá 6,9 (Grande); usar log 8 = 0,8 (erro de conta) também cai em Grande."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escala classifica terremotos pela magnitude local Ms:\n• Pequeno: 0 ≤ Ms ≤ 3,9;\n• Ligeiro: 4,0 ≤ Ms ≤ 4,9;\n• Moderado: 5,0 ≤ Ms ≤ 5,9;\n• Grande: 6,0 ≤ Ms ≤ 9,9;\n• Extremo: Ms ≥ 10,0.\nA magnitude é dada por Ms = 3,30 + log(A · f), em que A é a amplitude máxima da onda, em micrômetro, e f é a frequência, em hertz.\nUm tremor teve amplitude máxima de 100 μm e frequência de 0,2 Hz. Use 0,3 como aproximação para log 2.\nEsse tremor é descrito como",
+   "alts": [
+    "Pequeno.",
+    "Ligeiro.",
+    "Moderado.",
+    "Grande.",
+    "Extremo."
+   ],
+   "gab": "B",
+   "exp": "A · f = 20 → log 20 = log 2 + 1 = 1,3. Ms = 3,30 + 1,3 = 4,6 → Ligeiro. Usar log 100 = 2 sem multiplicar por f dá 5,3 (Moderado); esquecer o 3,30 dá 1,3 (Pequeno)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma escala classifica terremotos pela magnitude local Ms:\n• Pequeno: 0 ≤ Ms ≤ 3,9;\n• Ligeiro: 4,0 ≤ Ms ≤ 4,9;\n• Moderado: 5,0 ≤ Ms ≤ 5,9;\n• Grande: 6,0 ≤ Ms ≤ 9,9;\n• Extremo: Ms ≥ 10,0.\nA magnitude é dada por Ms = 3,30 + log(A · f), em que A é a amplitude máxima da onda, em micrômetro, e f é a frequência, em hertz.\nUm terremoto teve amplitude máxima de 2 000 μm e frequência de 0,05 Hz. Atenção: o logaritmo é do PRODUTO A · f; não é log A vezes f nem log A mais f. Use 0,3 como aproximação para log 2.\nEsse terremoto é descrito como",
+   "alts": [
+    "Pequeno.",
+    "Ligeiro.",
+    "Moderado.",
+    "Grande.",
+    "Extremo."
+   ],
+   "gab": "C",
+   "exp": "A · f = 2 000 × 0,05 = 100 → log 100 = 2. Ms = 3,30 + 2 = 5,3 → Moderado. Fazer (log 2 000) × 0,05 = 3,3 × 0,05 dá Ms ≈ 3,5 (Pequeno); fazer log 2 000 + 0,05 dá Ms ≈ 6,7 (Grande)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A magnitude local de um terremoto é dada por Ms = 3,30 + log(A · f), em que A é a amplitude máxima da onda, em micrômetro, e f é a frequência, em hertz. Um terremoto de magnitude 5,9 teve frequência de 0,2 Hz. Use 0,3 como aproximação para log 2.\nA amplitude máxima dessa onda, em micrômetro, foi",
+   "alts": [
+    "13",
+    "80",
+    "400",
+    "2 000",
+    "20 000"
+   ],
+   "gab": "D",
+   "exp": "log(A · f) = 5,9 − 3,30 = 2,6 = 2 + 2 × 0,3 = log(4 × 100) → A · f = 400 → A = 400 / 0,2 = 2 000. 400 esquece de dividir por f; 80 multiplica por 0,2 em vez de dividir; 13 = 2,6 / 0,2 (não desfez o log)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um aplicativo mede o nível sonoro N, em decibel, pela fórmula N = 10 · log(I / 10⁻¹²), em que I é a intensidade do som, em W/m², e classifica o ambiente assim:\n• Silencioso: N < 40;\n• Moderado: 40 ≤ N < 70;\n• Alto: 70 ≤ N < 85;\n• Muito alto: 85 ≤ N < 100;\n• Perigoso: N ≥ 100.\nNum show, a intensidade medida foi I = 4 · 10⁻³ W/m². Use 0,3 como aproximação para log 2.\nO ambiente foi classificado como",
+   "alts": [
+    "Silencioso.",
+    "Moderado.",
+    "Alto.",
+    "Muito alto.",
+    "Perigoso."
+   ],
+   "gab": "D",
+   "exp": "I / 10⁻¹² = 4 · 10⁹ → log = 2 × 0,3 + 9 = 9,6 → N = 10 × 9,6 = 96 → Muito alto. Esquecer o fator 10 da fórmula dá 9,6 (Silencioso); errar o sinal do expoente (10⁻³ ÷ 10⁻¹² = 10⁻¹⁵) leva a valor negativo."
+  }
+ ],
+ "2019_azul_137": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma planta dá flor azul em solo ácido (pH < 7) e rosa em solo alcalino (pH > 7). Numa região, a flor azul mais valorizada é a produzida em solo com pH maior que 5. Sabe-se que pH = −log₁₀ x, em que x é a concentração de íon hidrogênio.\nPara produzir a flor azul mais valorizada, x deve assumir",
+   "alts": [
+    "Qualquer valor acima de 10⁻⁵.",
+    "Valores maiores que 10⁻⁷ e menores que 10⁻⁵.",
+    "Valores maiores que 5 e menores que 7.",
+    "Valores maiores que 10⁵ e menores que 10⁷.",
+    "Qualquer valor positivo inferior a 10⁻⁷."
+   ],
+   "gab": "B",
+   "exp": "Azul valorizada: 5 < pH < 7 → 5 < −log x < 7 → −7 < log x < −5 → 10⁻⁷ < x < 10⁻⁵. \"Entre 5 e 7\" usa o pH no lugar de x; 10⁵ a 10⁷ esquece o sinal de menos; \"acima de 10⁻⁵\" inverte o sentido da desigualdade."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma cultura cresce melhor em solo com pH maior que 4 e menor que 6. Sabe-se que pH = −log₁₀ x, em que x é a concentração de íon hidrogênio no solo.\nPara essa cultura, x deve assumir",
+   "alts": [
+    "Valores maiores que 4 e menores que 6.",
+    "Qualquer valor acima de 10⁻⁴.",
+    "Valores maiores que 10⁴ e menores que 10⁶.",
+    "Qualquer valor positivo inferior a 10⁻⁶.",
+    "Valores maiores que 10⁻⁶ e menores que 10⁻⁴."
+   ],
+   "gab": "E",
+   "exp": "4 < −log x < 6 → −6 < log x < −4 → 10⁻⁶ < x < 10⁻⁴. \"Entre 4 e 6\" confunde pH com x; 10⁴ a 10⁶ esquece o sinal; \"inferior a 10⁻⁶\" pega só um lado e invertido."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma planta dá flor rosa em solo alcalino (pH > 7). Um produtor quer a flor rosa intensa, obtida apenas em solo com pH maior que 8. Sabe-se que pH = −log₁₀ x, em que x é a concentração de íon hidrogênio. Atenção ao sinal de menos: quanto MAIOR o pH, MENOR é x.\nPara obter a flor rosa intensa, x deve assumir",
+   "alts": [
+    "Qualquer valor acima de 10⁻⁸.",
+    "Valores maiores que 8.",
+    "Qualquer valor acima de 10⁸.",
+    "Valores maiores que 10⁻⁸ e menores que 10⁻⁷.",
+    "Qualquer valor positivo inferior a 10⁻⁸."
+   ],
+   "gab": "E",
+   "exp": "pH > 8 → −log x > 8 → log x < −8 → x < 10⁻⁸ (e x > 0). \"Acima de 10⁻⁸\" é a armadilha de não inverter a desigualdade; \"maiores que 8\" confunde pH com x; 10⁻⁸ a 10⁻⁷ é a faixa de pH entre 7 e 8."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma planta dá flor rosa em solo com pH > 7 e azul em solo com pH < 7. Sabe-se que pH = −log₁₀ x, em que x é a concentração de íon hidrogênio. A análise de um solo deu x = 2 · 10⁻⁸. Use 0,3 como aproximação para log 2.\nO pH desse solo é",
+   "alts": [
+    "6,3",
+    "7,3",
+    "7,7",
+    "8,3",
+    "16"
+   ],
+   "gab": "C",
+   "exp": "log x = log 2 + log 10⁻⁸ = 0,3 − 8 = −7,7 → pH = 7,7 (flor rosa). 8,3 soma o log 2 com o sinal errado; 16 multiplica 2 por 8; 6,3 e 7,3 erram o expoente."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Peixes de um aquário amazônico precisam de água com pH maior que 6 e menor que 7. O pH é dado por pH = −log₁₀ x, em que x é a concentração de íon hidrogênio na água, em mol/L.\nPara manter os peixes saudáveis, a concentração x deve ser",
+   "alts": [
+    "Maior que 10⁻⁷ e menor que 10⁻⁶.",
+    "Maior que 6 e menor que 7.",
+    "Maior que 10⁶ e menor que 10⁷.",
+    "Qualquer valor positivo menor que 10⁻⁷.",
+    "Qualquer valor maior que 10⁻⁶."
+   ],
+   "gab": "A",
+   "exp": "6 < −log x < 7 → −7 < log x < −6 → 10⁻⁷ < x < 10⁻⁶. \"Entre 6 e 7\" confunde pH com x; 10⁶ a 10⁷ esquece o sinal de menos; \"menor que 10⁻⁷\" é água alcalina (pH > 7)."
+  }
+ ],
+ "2020_azul_150": [
+  {
+   "tipo": "numeros",
+   "ctx": "Enquanto um ser está vivo, sua quantidade de carbono 14 não se altera; depois que morre, ela cai pela metade a cada 5 730 anos (meia-vida). A quantidade no instante t, em anos, é Q(t) = Q₀ · 2^(−t/5 730), em que Q₀ é a quantidade no ser vivo.\nArqueólogos mediram cinco fósseis (valores na mesma unidade):\n• fóssil 1: Q₀ = 300, Q(t) = 75;\n• fóssil 2: Q₀ = 200, Q(t) = 25;\n• fóssil 3: Q₀ = 32, Q(t) = 16;\n• fóssil 4: Q₀ = 1024, Q(t) = 64;\n• fóssil 5: Q₀ = 640, Q(t) = 20;\nO fóssil mais antigo é o",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "E",
+   "exp": "Compare Q(t)/Q₀: 1 → 1/4; 2 → 1/8; 3 → 1/2; 4 → 1/16; 5 → 1/32. Menor fração = mais meias-vidas = mais antigo: fóssil 5 (5 meias-vidas). O fóssil 3 tem a menor quantidade absoluta (16), mas só perdeu metade; o 4 tem a maior diferença Q₀ − Q, mas a fração é 1/16."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Enquanto um ser está vivo, sua quantidade de carbono 14 não se altera; depois que morre, ela cai pela metade a cada 5 730 anos (meia-vida). A quantidade no instante t, em anos, é Q(t) = Q₀ · 2^(−t/5 730), em que Q₀ é a quantidade no ser vivo.\nUm fóssil tinha, quando vivo, 80 unidades de carbono 14 e hoje tem 10 unidades.\nHá quantos anos esse ser morreu?",
+   "alts": [
+    "5 730",
+    "11 460",
+    "17 190",
+    "22 920",
+    "45 840"
+   ],
+   "gab": "C",
+   "exp": "80 → 40 → 20 → 10: 3 meias-vidas. 3 × 5 730 = 17 190 anos. 45 840 = 8 × 5 730 usa a razão 80/10 = 8 em vez do expoente; 22 920 conta 4 metades; 11 460 conta 2."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Enquanto um ser está vivo, sua quantidade de carbono 14 não se altera; depois que morre, ela cai pela metade a cada 5 730 anos (meia-vida). A quantidade no instante t, em anos, é Q(t) = Q₀ · 2^(−t/5 730), em que Q₀ é a quantidade no ser vivo.\nForam medidos cinco fósseis:\n• fóssil 1: Q₀ = 4096, Q(t) = 512;\n• fóssil 2: Q₀ = 2048, Q(t) = 128;\n• fóssil 3: Q₀ = 40, Q(t) = 10;\n• fóssil 4: Q₀ = 96, Q(t) = 48;\n• fóssil 5: Q₀ = 720, Q(t) = 180;\nAtenção: o mais antigo não é necessariamente o que tem menos carbono 14 hoje, nem o que perdeu mais unidades; é o que passou por mais meias-vidas.\nO fóssil mais antigo é o",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "B",
+   "exp": "Frações Q/Q₀: 1 → 1/8; 2 → 1/16; 3 → 1/4; 4 → 1/2; 5 → 1/4. A menor fração é 1/16 (4 meias-vidas): fóssil 2. O fóssil 3 tem a menor quantidade (10) e o fóssil 1 perdeu mais unidades (3 584), as duas armadilhas."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Enquanto um ser está vivo, sua quantidade de carbono 14 não se altera; depois que morre, ela cai pela metade a cada 5 730 anos (meia-vida). A quantidade no instante t, em anos, é Q(t) = Q₀ · 2^(−t/5 730), em que Q₀ é a quantidade no ser vivo.\nUm fóssil morreu há 11 460 anos e hoje tem 75 unidades de carbono 14.\nQuantas unidades de carbono 14 esse ser tinha quando estava vivo?",
+   "alts": [
+    "37,5",
+    "150",
+    "300",
+    "600",
+    "1 200"
+   ],
+   "gab": "C",
+   "exp": "11 460 / 5 730 = 2 meias-vidas: Q₀ dividido por 4 dá 75 → Q₀ = 300. 37,5 divide em vez de multiplicar; 150 desfaz só uma meia-vida; 600 desfaz três."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "A quantidade de um remédio no sangue cai pela metade a cada 4 horas. Cinco pacientes tomaram doses diferentes, e o enfermeiro mediu quanto ainda havia no sangue de cada um (em mg):\n• paciente A: dose 400, agora 100;\n• paciente B: dose 600, agora 75;\n• paciente C: dose 200, agora 100;\n• paciente D: dose 320, agora 10;\n• paciente E: dose 800, agora 50.\nO paciente que tomou o remédio há mais tempo é o",
+   "alts": [
+    "A.",
+    "B.",
+    "C.",
+    "D.",
+    "E."
+   ],
+   "gab": "D",
+   "exp": "Fração restante: A 1/4; B 1/8; C 1/2; D 1/32; E 1/16. Menor fração = mais meias-vidas: D (5 × 4 h = 20 h). E tem a maior queda em mg (750), mas só 4 meias-vidas; olhar a quantidade atual também aponta D aqui, mas a regra certa é a fração."
+  }
+ ]
+}

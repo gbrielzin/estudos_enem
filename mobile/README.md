@@ -1,6 +1,6 @@
-# ENEM GI — app mobile/web
+# JunctionED — app mobile/web
 
-App Expo (React Native + Expo Router, TypeScript) do ENEM GI. Um único código roda no celular (Expo Go) e no navegador. O app não guarda regra de negócio: tudo o que diz o que estudar, quando revisar e se a resposta está certa vem da API FastAPI em `core/api.py`, que é uma camada fina sobre `core/db.py`. Contexto da decisão em [`adr/0007`](../adr/0007-api-rest-mais-cliente-expo.md).
+App Expo (React Native + Expo Router, TypeScript) do JunctionED. Um único código roda no celular (Expo Go) e no navegador. O app não guarda regra de negócio: tudo o que diz o que estudar, quando revisar e se a resposta está certa vem da API FastAPI em `core/api.py`, que é uma camada fina sobre `core/db.py`. Contexto da decisão em [`adr/0007`](../adr/0007-api-rest-mais-cliente-expo.md).
 
 ## Telas (`src/app/`)
 
@@ -10,7 +10,7 @@ App Expo (React Native + Expo Router, TypeScript) do ENEM GI. Um único código 
 | `explore.tsx` | Navegar e buscar todas as matérias da taxonomia (`GET /explorar`). No topo, o card **Treino com moldes** abre `components/tela-moldes.tsx`: variações de questões oficiais com números novos, kit de fórmulas e passo a passo (`GET /moldes`, ver `core/moldes.py`) |
 | `simulado.tsx` | Montar um simulado ("Escolher a prova") e emitir o bilhete (`components/tela-bilhete.tsx`) |
 | `missoes.tsx` | Missões do dia |
-| `liga.tsx` / `perfil.tsx` | Nível, XP, dias até a prova, resumo geral. A liga é decorativa: o sistema ainda é de um usuário só |
+| `liga.tsx` / `perfil.tsx` | Nível, XP, dias até a prova, resumo geral. A liga é decorativa: cada pessoa tem o próprio banco (adr/0010), sem ranking entre elas |
 | `_layout.tsx` | Tema escuro fixo, fontes e navegação por abas (`components/tab-bar.tsx`) |
 
 Toda chamada HTTP passa por `src/lib/api.ts`. As cores e a identidade visual vêm de `src/constants/brand.ts`, seguindo o handoff em `docs/design_handoff_enem_gamificado/`.
@@ -53,7 +53,7 @@ cd mobile
 npm test
 ```
 
-Jest com `jest-expo`. Hoje só `src/lib/` tem teste (`alternativas.test.ts`, `api.test.ts`, 10 testes). Componentes e telas ainda não têm.
+Jest com `jest-expo`. 29 testes (18/12/2026), em `src/lib/` e em `src/components/card-pesquisa.test.ts`. As telas ainda não têm.
 
 ## Notas
 

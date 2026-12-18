@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="420" fill="#fff"/>
+<text x="280.0" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" fill="#000" font-weight="bold">Massa corporal e altura de estudantes</text>
+<line x1="70.0" y1="340.0" x2="75.0" y2="340.0" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,45</text>
+<line x1="75.0" y1="302.9" x2="515.0" y2="302.9" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="302.9" x2="75.0" y2="302.9" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="307.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,50</text>
+<line x1="75.0" y1="265.7" x2="515.0" y2="265.7" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="265.7" x2="75.0" y2="265.7" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="270.7" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,55</text>
+<line x1="75.0" y1="228.6" x2="515.0" y2="228.6" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="228.6" x2="75.0" y2="228.6" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="233.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,60</text>
+<line x1="75.0" y1="191.4" x2="515.0" y2="191.4" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="191.4" x2="75.0" y2="191.4" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="196.4" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,65</text>
+<line x1="75.0" y1="154.3" x2="515.0" y2="154.3" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="154.3" x2="75.0" y2="154.3" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="159.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,70</text>
+<line x1="75.0" y1="117.1" x2="515.0" y2="117.1" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="117.1" x2="75.0" y2="117.1" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="122.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,75</text>
+<line x1="75.0" y1="80.0" x2="515.0" y2="80.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="80.0" x2="75.0" y2="80.0" stroke="#000" stroke-width="1.5"/>
+<text x="66.0" y="85.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1,80</text>
+<line x1="75.0" y1="340.0" x2="75.0" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="75.0" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">0</text>
+<line x1="137.9" y1="80.0" x2="137.9" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="137.9" y1="340.0" x2="137.9" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="137.9" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">20</text>
+<line x1="200.7" y1="80.0" x2="200.7" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="200.7" y1="340.0" x2="200.7" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="200.7" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">40</text>
+<line x1="263.6" y1="80.0" x2="263.6" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="263.6" y1="340.0" x2="263.6" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="263.6" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">60</text>
+<line x1="326.4" y1="80.0" x2="326.4" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="326.4" y1="340.0" x2="326.4" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="326.4" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">80</text>
+<line x1="389.3" y1="80.0" x2="389.3" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="389.3" y1="340.0" x2="389.3" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="389.3" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">100</text>
+<line x1="452.1" y1="80.0" x2="452.1" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="452.1" y1="340.0" x2="452.1" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="452.1" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">120</text>
+<line x1="515.0" y1="80.0" x2="515.0" y2="340.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="515.0" y1="340.0" x2="515.0" y2="345.0" stroke="#000" stroke-width="1.5"/>
+<text x="515.0" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">140</text>
+<line x1="75.0" y1="340.0" x2="515.0" y2="340.0" stroke="#000" stroke-width="1.8"/>
+<line x1="75.0" y1="340.0" x2="75.0" y2="80.0" stroke="#000" stroke-width="1.8"/>
+<text x="295.0" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Massa corporal (kg)</text>
+<text x="67.0" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Altura (m)</text>
+<polygon points="232.1,258.7 238.1,265.7 232.1,272.7 226.1,265.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="257.3,147.3 263.3,154.3 257.3,161.3 251.3,154.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="269.9,132.4 275.9,139.4 269.9,146.4 263.9,139.4" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="295.0,221.6 301.0,228.6 295.0,235.6 289.0,228.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="310.7,162.1 316.7,169.1 310.7,176.1 304.7,169.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="326.4,110.1 332.4,117.1 326.4,124.1 320.4,117.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="342.1,236.4 348.1,243.4 342.1,250.4 336.1,243.4" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="357.9,206.7 363.9,213.7 357.9,220.7 351.9,213.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="373.6,147.3 379.6,154.3 373.6,161.3 367.6,154.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="389.3,221.6 395.3,228.6 389.3,235.6 383.3,228.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+</svg>

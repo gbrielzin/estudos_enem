@@ -1,4 +1,6 @@
-# ENEM_APP
+# JunctionED
+
+> Antes chamado ENEM_APP / ENEM GI. JunctionED junta o app de estudo, o site Reta Final e as análises de dados do INEP.
 
 Sistema de estudo pro ENEM orientado a dado: decide o que estudar agora
 a partir de recorrência histórica de incidência × taxa de erro pessoal,
@@ -39,8 +41,6 @@ alternativa descartada registrados, não só o resultado final.
   Jest (mobile)
 - **Documentação de decisão técnica:** Architecture Decision Records
   (`adr/`)
-- **Ferramenta pessoal legada (ainda em uso, sem mais investimento
-  visual):** Streamlit
 
 ## Arquitetura
 
@@ -67,10 +67,13 @@ em aberto) — decisão documentada de usar heurística em vez de ML, dado o
 volume de dado de um único usuário (ver
 [`adr/0003`](adr/0003-heuristica-em-vez-de-ml.md)).
 
-A API tem uma trava simples por chave compartilhada (`API_AUTH_TOKEN`,
-opcional), não autenticação de usuário de verdade — não existe tabela de
-usuário no schema hoje (ver [`adr/0009`](adr/0009-trava-simples-antes-de-autenticacao-real.md)
-e "Limitações conhecidas" abaixo).
+A API exige um código de acesso. Com `API_USUARIOS` configurado, cada
+pessoa tem o próprio código e o próprio banco SQLite (um arquivo por
+pessoa, ver [`adr/0010`](adr/0010-um-banco-por-pessoa.md)), com painel
+de uso em `/admin`. Sem isso, vale a chave compartilhada `API_AUTH_TOKEN`
+(ver [`adr/0009`](adr/0009-trava-simples-antes-de-autenticacao-real.md)).
+Sem nenhum dos dois, a API responde 503 (só `API_PERMITIR_SEM_TOKEN=1`
+libera, para desenvolvimento local).
 
 ## Pipeline de dados
 
@@ -82,7 +85,7 @@ PDF oficial do INEP / API pública enem.dev
    ↓  extração  (extrair_gabarito_pdf.py, PyMuPDF + pdftotext)
 CSV de gabarito versionado (core/gabaritos_reais/*.csv, 17 arquivos)
    ↓  carga idempotente  (reconstruir_base.py)
-core/enem.db (SQLite, 9 tabelas relacionais)
+core/enem.db (SQLite, 12 tabelas relacionais)
    ↓  enriquecimento  (extrair_enunciados_pdf.py / extrair_figuras_pdf.py / importar_enem_dev.py)
 enunciado, imagem, validação cruzada de gabarito
    ↓
@@ -100,17 +103,18 @@ em vez de rejeitada, alimentando uma fila de triagem manual.
 
 ## Principais resultados
 
-- **1504 questões** no banco (1157 de provas oficiais 2010-2025 + 347 de
+Medido em 18/12/2026:
+
+- **1.514 questões** no banco (1.157 de provas oficiais 2010-2025 + 357 de
   banco de prática próprio)
-- **800 tentativas** de usuário processadas pelo sistema
-- **18 endpoints REST** (`core/api.py`)
-- **9 tabelas** relacionais (SQLite)
-- **126 testes automatizados** — 80 na regra de negócio + 28 na camada
-  HTTP + 8 no gerador de moldes (`core/test_db.py`/`test_api.py`/
-  `test_moldes.py`) + 10 no app mobile (Jest), rodando
-  em CI (GitHub Actions, `.github/workflows/testes.yml`) junto com lint
+- **1.093 tentativas** de resposta processadas pelo sistema
+- **25 endpoints REST** (`core/api.py`) e **12 tabelas** relacionais (SQLite)
+- **279 testes automatizados**: 250 no backend (11 arquivos `core/test_*.py`)
+  + 29 no app (Jest), rodando em CI (GitHub Actions) junto com lint
   (`ruff`) e checagem de tipo (`tsc`) a cada push/PR
-- **9 ADRs** documentando as principais decisões de arquitetura (`adr/`)
+- **p90 de gravação com 20 usuários simultâneos: 1.350 → 217 ms (−84%)**
+  com o modo WAL do SQLite (PR #64)
+- **10 ADRs** documentando as principais decisões de arquitetura (`adr/`)
 
 ## Como executar
 
@@ -131,19 +135,13 @@ npx expo start --web   # ou --android / --ios
 Rodar os testes automatizados (backend):
 ```
 cd core
-python -m unittest discover -p "test_*.py"
+python -m unittest discover -p "test_*.py"   # no Windows: py -3 -m ...
 ```
 
 Rodar os testes automatizados (mobile):
 ```
 cd mobile
 npm test
-```
-
-Ferramenta pessoal (Streamlit, legado — ver [`core/CLAUDE.md`](core/CLAUDE.md)):
-```
-cd core
-streamlit run cartao_resposta.py
 ```
 
 **Banco de dados:** `core/enem.db` não é versionado no repositório
@@ -153,24 +151,24 @@ oficiais já versionados em `core/gabaritos_reais/`:
 cd core
 python reconstruir_base.py
 ```
-Nenhuma variável de ambiente é obrigatória — `API_AUTH_TOKEN` (ver
-`.env.example`) é opcional, liga a trava simples da API.
+Variáveis de ambiente (ver `.env.example`): `API_USUARIOS` (um código e
+um banco por pessoa) ou `API_AUTH_TOKEN` (chave única). Sem nenhuma, a API
+responde 503; para desenvolvimento local use `API_PERMITIR_SEM_TOKEN=1`.
 
 **Rodar de qualquer lugar (celular, sem notebook ligado):** ver
-[`docs/DEPLOY.md`](docs/DEPLOY.md).
+[`docs/DEPLOY.md`](docs/DEPLOY.md). O deploy no Railway está **fora do ar
+desde 04/11/2026**.
 
 ## Limitações conhecidas
 
-Este é um projeto pessoal migrando pra multiusuário, não um serviço em
-produção ainda — e isso molda decisões deliberadas, não descuidos:
+Este é um projeto pessoal com poucos usuários (beta com 4 pessoas), não
+um serviço em produção — e isso molda decisões deliberadas, não descuidos:
 
-- A trava da API (`API_AUTH_TOKEN`) não é autenticação de usuário de
-  verdade — não há como diferenciar quem está chamando, só se tem ou
-  não tem o segredo (ver `adr/0009`).
-- CORS continua aberto (`allow_origins=["*"]`) — adequado hoje porque o
-  único cliente é o próprio celular do usuário, na mesma wifi doméstica.
-- O banco (SQLite) suporta um único escritor por vez — adequado para 1
-  usuário, sem escrita concorrente real.
+- O acesso é por código por pessoa (`API_USUARIOS`), não login com senha
+  e sessão (ver `adr/0009` e `adr/0010`).
+- CORS só libera as origens de `API_CORS_ORIGENS`.
+- SQLite ainda tem um único escritor por vez; o modo WAL deixa a leitura
+  não esperar a escrita, o que basta para dezenas de usuários.
 
 Cada decisão técnica relevante — e por que a alternativa foi descartada —
 está documentada em [`adr/README.md`](adr/README.md): SQLite em vez de
@@ -178,7 +176,7 @@ Postgres, heurística em vez de ML, log imutável de tentativas separado
 de estado mutável de revisão, IA hospedada em vez de modelo local, e a
 migração de monolito Streamlit para API + app mobile.
 
-O histórico de mudanças, PR por PR, está em [`CHANGELOG.md`](CHANGELOG.md).
+O histórico de mudanças, PR por PR, está nos PRs do GitHub.
 
 ## Próximos passos
 
@@ -188,8 +186,6 @@ O histórico de mudanças, PR por PR, está em [`CHANGELOG.md`](CHANGELOG.md).
   por vez); bloqueada por conteúdo, não por algoritmo — precisa de mais
   questões de banco de prática além de Ecologia/Óptica
 - Correção de redação por IA hospedada (`adr/0006`)
-- Modelo de usuário de verdade (tabela + login/sessão), pré-requisito
-  pra multiusuário real e pra login/sessão substituir a trava simples
-  atual
-- Ampliar cobertura de teste no app mobile (hoje só `lib/` tem teste —
-  componentes e telas ainda não)
+- Login com senha e sessão no lugar do código de acesso por pessoa
+- Ampliar cobertura de teste nas telas do app (hoje `lib/` e um componente)
+- Colocar o deploy no ar de novo

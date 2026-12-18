@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Capa da série · modelo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Modelo único de capa 1080x1920 (TikTok). Troca só pela URL:
+    capa.html?serie=DEV REFAZ O ENEM&dia=1&ep=1&titulo=Por que eu refaço o ENEM
+  O grid do perfil mostra o recorte 3:4 central (y 240 a 1680). Tudo importante fica dentro dele.
+  Tokens de docs/estilo.md: bg, texto, textoSuave, verde (lima) como única cor de destaque.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0C10;
+    --card: #171B24;
+    --borda: #2C3342;
+    --texto: #F2F4F7;
+    --suave: #7C8494;
+    --lima: #6EE12B;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: var(--bg); }
+  .capa {
+    width: 1080px; height: 1920px; position: relative; overflow: hidden;
+    background: var(--bg); color: var(--texto);
+    font-family: "Nunito", Arial, sans-serif;
+  }
+  .fundo { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .fundo svg { position: absolute; right: -140px; top: 420px; width: 900px; height: 1100px; opacity: .55; }
+  .veu { position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(10,12,16,.92) 0%, rgba(10,12,16,.55) 55%, rgba(10,12,16,.25) 100%),
+                linear-gradient(0deg, rgba(10,12,16,.9) 0%, rgba(10,12,16,0) 40%); }
+  .segura { z-index: 2; }
+  /* zona segura do grid (3:4 central) */
+  .segura {
+    position: absolute; left: 0; right: 0; top: 240px; height: 1440px;
+    padding: 96px 80px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .selo {
+    display: inline-block; font-family: "Baloo 2", Arial Black, sans-serif; font-weight: 800;
+    font-size: 44px; color: var(--lima); border: 4px solid var(--lima); border-radius: 22px;
+    padding: 6px 28px; letter-spacing: 1px;
+  }
+  .serie {
+    font-family: "Baloo 2", Arial Black, sans-serif; font-weight: 600; font-size: 52px;
+    letter-spacing: 6px; color: var(--suave);
+  }
+  .dia {
+    font-family: "Baloo 2", Arial Black, sans-serif; font-weight: 800; line-height: .82;
+    font-size: 400px; color: var(--lima); letter-spacing: -8px;
+  }
+  .dia small { display: block; font-size: 96px; letter-spacing: 10px; color: var(--texto); margin-bottom: 20px; }
+  .ep {
+    display: inline-block; font-family: "Baloo 2", Arial Black, sans-serif; font-weight: 800;
+    font-size: 60px; background: var(--card); border: 3px solid var(--borda); border-radius: 22px;
+    padding: 10px 36px; margin-bottom: 36px;
+  }
+  .titulo {
+    font-family: "Baloo 2", Arial Black, sans-serif; font-weight: 800; font-size: 104px;
+    line-height: 1.02; color: var(--texto); text-wrap: balance;
+  }
+  .rodape { position: absolute; left: 80px; bottom: 120px; font-size: 40px; color: var(--suave); }
+</style>
+</head>
+<body>
+<div class="capa">
+<div class="fundo" id="fundo">
+  <svg id="wojak" viewBox="0 0 600 760" fill="none" stroke="#F2F4F7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 40 C170 40 90 150 100 300 C104 380 130 430 160 470 C175 520 200 560 260 570 L260 740 L420 740 L420 560 C480 540 505 470 505 400 C560 395 550 350 515 330 C510 150 430 40 300 40 Z" fill="#171B24"/>
+    <path d="M150 330 Q200 300 250 330"/><path d="M360 330 Q410 300 455 330"/>
+    <circle cx="205" cy="345" r="9" fill="#F2F4F7"/><circle cx="410" cy="345" r="9" fill="#F2F4F7"/>
+    <path d="M300 360 Q330 420 300 450"/>
+    <path d="M230 505 Q300 470 380 505"/>
+    <path d="M118 275 Q140 215 200 190" stroke-width="5"/>
+  </svg>
+</div>
+<div class="veu"></div>
+  <div class="segura">
+    <div>
+      <div class="selo">&gt;_ brazilian.dev</div>
+    </div>
+    <div>
+      <div class="serie" id="serie">DEV REFAZ O ENEM</div>
+      <div class="dia"><small>DIA</small><span id="dia">01</span></div>
+    </div>
+    <div>
+      <div class="ep" id="ep">EP 01</div>
+      <div class="titulo" id="titulo">Título do episódio</div>
+    </div>
+  </div>
+</div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const dois = (n) => String(n).padStart(2, "0");
+  if (q.get("serie")) document.getElementById("serie").textContent = q.get("serie").toUpperCase();
+  if (q.get("dia")) document.getElementById("dia").textContent = dois(q.get("dia"));
+  if (q.get("ep")) document.getElementById("ep").textContent = "EP " + dois(q.get("ep"));
+  if (q.get("titulo")) document.getElementById("titulo").textContent = q.get("titulo");
+  const f = q.get("fundo");
+  if (f === "nenhum") { document.getElementById("wojak").remove(); }
+  else if (f && f !== "wojak") {
+    document.getElementById("wojak").remove();
+    document.getElementById("fundo").style.backgroundImage = 'url("' + f + '")';
+  }
+</script>
+</body>
+</html>

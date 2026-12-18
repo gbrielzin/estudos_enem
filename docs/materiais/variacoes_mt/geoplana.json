@@ -1,0 +1,695 @@
+{
+ "2021_azul_171": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja vai encomendar cartões imantados. O custo de fabricação é de R$ 0,01 por centímetro quadrado, e os modelos disponíveis têm como face útil:\n• um triângulo equilátero de lado 10 cm;\n• um quadrado de lado 8 cm;\n• um retângulo de lados 9 cm e 7 cm;\n• um hexágono regular de lado 5 cm;\n• um círculo de diâmetro 8 cm.\nO dono quer pagar no máximo R$ 0,70 por cartão e, dentro desse limite, escolherá o modelo de maior área. Use 3 como aproximação para π e 1,7 para √3.\nO modelo escolhido é o",
+   "alts": [
+    "Triângulo.",
+    "Quadrado.",
+    "Retângulo.",
+    "Hexágono.",
+    "Círculo."
+   ],
+   "gab": "B",
+   "exp": "Limite: 0,70 / 0,01 = 70 cm². Áreas: triângulo 1,7/4 × 100 = 42,5; quadrado 64; retângulo 63; hexágono 6 × 1,7/4 × 25 = 63,75; círculo 3 × 4² = 48. Maior até 70: quadrado. Usar o diâmetro como raio dá 192 para o círculo."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja vai encomendar cartões imantados. O custo de fabricação é de R$ 0,01 por centímetro quadrado, e os modelos disponíveis têm como face útil:\n• um triângulo equilátero de lado 14 cm;\n• um quadrado de lado 9 cm;\n• um retângulo de lados 12 cm e 9 cm;\n• um hexágono regular de lado 6 cm;\n• um círculo de diâmetro 12 cm.\nO dono quer pagar no máximo R$ 1,00 por cartão e, dentro desse limite, escolherá o modelo de maior área. Use 3 como aproximação para π e 1,7 para √3.\nO modelo escolhido é o",
+   "alts": [
+    "Triângulo.",
+    "Quadrado.",
+    "Retângulo.",
+    "Hexágono.",
+    "Círculo."
+   ],
+   "gab": "D",
+   "exp": "Limite: 100 cm². Áreas: triângulo 1,7/4 × 196 = 83,3; quadrado 81; retângulo 108 (passa); hexágono 6 × 1,7/4 × 36 = 91,8; círculo 3 × 6² = 108 (passa). Maior até 100: hexágono. Quem esquece o limite escolhe retângulo ou círculo."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma loja vai encomendar cartões imantados. O custo de fabricação é de R$ 0,01 por centímetro quadrado, e os modelos disponíveis têm como face útil:\n• um triângulo equilátero de lado 12 cm;\n• um quadrado de lado 8 cm;\n• um retângulo de lados 10 cm e 7 cm;\n• um hexágono regular de lado 6 cm;\n• um círculo de diâmetro 10 cm.\nO dono quer pagar no máximo R$ 0,80 por cartão e, dentro desse limite, escolherá o modelo de maior área. Use 3 como aproximação para π e 1,7 para √3.\nAtenção: o círculo foi informado pelo DIÂMETRO; na fórmula da área (π · r²) entra o RAIO, que é a metade.\nO modelo escolhido é o",
+   "alts": [
+    "Triângulo.",
+    "Quadrado.",
+    "Retângulo.",
+    "Hexágono.",
+    "Círculo."
+   ],
+   "gab": "E",
+   "exp": "Limite: 80 cm². Triângulo 61,2; quadrado 64; retângulo 70; hexágono 91,8 (passa); círculo: r = 5 → 3 × 25 = 75. Maior até 80: círculo. Quem usa 10 como raio acha 300, descarta o círculo e escolhe o retângulo (armadilha)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um cartão imantado custa R$ 0,01 por centímetro quadrado de face útil. Um cliente pagou exatamente R$ 0,75 por um cartão circular. Use 3 como aproximação para π.\nQual é o diâmetro desse cartão, em centímetro?",
+   "alts": [
+    "5",
+    "7,5",
+    "10",
+    "12,5",
+    "25"
+   ],
+   "gab": "C",
+   "exp": "Área: 0,75 / 0,01 = 75 cm². 3 · r² = 75 → r² = 25 → r = 5 → diâmetro 10. 5 é o raio (esqueceu de dobrar); 25 é r²; 12,5 = 75/6 trata a área como 3 · 2r."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma pessoa quer comprar um tapete e pode gastar no máximo R$ 300,00. Todos os tapetes da loja custam R$ 50,00 por metro quadrado, e ela quer o maior tapete possível dentro do orçamento. Os modelos são:\n• círculo de diâmetro 2,8 m;\n• quadrado de lado 2,5 m;\n• retângulo de 3 m por 1,8 m;\n• hexágono regular de lado 1,5 m;\n• triângulo equilátero de lado 3,6 m.\nUse 3 como aproximação para π e 1,7 para √3.\nEla deve escolher o tapete em forma de",
+   "alts": [
+    "Círculo.",
+    "Quadrado.",
+    "Retângulo.",
+    "Hexágono.",
+    "Triângulo."
+   ],
+   "gab": "A",
+   "exp": "Limite: 300 / 50 = 6 m². Áreas: círculo 3 × 1,4² = 5,88; quadrado 6,25 (passa); retângulo 5,4; hexágono 6 × 1,7/4 × 2,25 ≈ 5,74; triângulo 1,7/4 × 12,96 ≈ 5,51. Maior até 6: círculo. Usar 2,8 como raio dá 23,52 e descarta o círculo."
+  }
+ ],
+ "2019_azul_142": [
+  {
+   "tipo": "numeros",
+   "ctx": "Em um condomínio, uma área pavimentada em forma de círculo, com diâmetro de 4 m, é cercada por grama. A administração quer ampliá-la, mantendo o formato circular e aumentando o diâmetro em 6 m, sem mexer na parte já pavimentada. Há material em estoque para pavimentar mais 70 m². Use 3 como aproximação para π.\nA conclusão correta sobre o material em estoque é que ele",
+   "alts": [
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 27 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 63 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 75 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 108 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 252 m²."
+   ],
+   "gab": "B",
+   "exp": "Raio antigo 2, raio novo (4 + 6)/2 = 5. Anel: 3 × (5² − 2²) = 3 × 21 = 63 ≤ 70 → suficiente. 75 é a área do círculo novo inteiro (não tirou a parte pronta); 27 usa o aumento de 6 m como diâmetro de um círculo; 252 usa diâmetros como raios."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em um condomínio, uma área pavimentada em forma de círculo, com diâmetro de 8 m, é cercada por grama. A administração quer ampliá-la, mantendo o formato circular e aumentando o diâmetro em 12 m, sem mexer na parte já pavimentada. Há material em estoque para pavimentar mais 250 m². Use 3 como aproximação para π.\nA conclusão correta sobre o material em estoque é que ele",
+   "alts": [
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 48 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 108 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 252 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 300 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 1008 m²."
+   ],
+   "gab": "C",
+   "exp": "Raio antigo 4, novo (8 + 12)/2 = 10. Anel: 3 × (100 − 16) = 252 > 250 → não é suficiente. 300 é o círculo novo inteiro; 108 = 3 × 6² usa só o aumento; 48 é a área antiga; 1 008 usa diâmetros como raios."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma praça tem um canteiro circular pavimentado de 10 m de diâmetro. A prefeitura vai aumentar o DIÂMETRO em 10 m, mantendo o formato circular e a parte já pavimentada. Atenção: aumentar o diâmetro em 10 m aumenta o raio em apenas 5 m. Há material para pavimentar mais 200 m². Use 3 como aproximação para π.\nA conclusão correta sobre o material é que ele",
+   "alts": [
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 75 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 150 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 192 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 225 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 600 m²."
+   ],
+   "gab": "D",
+   "exp": "Raio antigo 5, novo 10. Anel: 3 × (100 − 25) = 225 > 200 → não é suficiente. 600 soma 10 ao raio (armadilha: r = 15 → 3 × (225 − 25)); 75 = 3 × 5² é só um círculo do tamanho do aumento do raio; 150 divide por 2 sem motivo."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma área pavimentada circular tem 6 m de diâmetro. Ela será ampliada, mantendo o formato circular e a parte já pronta, e a nova faixa a pavimentar (entre o círculo antigo e o novo) terá exatamente 120 m². Use 3 como aproximação para π.\nEm quantos metros o diâmetro será aumentado?",
+   "alts": [
+    "1",
+    "4",
+    "7",
+    "8",
+    "14"
+   ],
+   "gab": "D",
+   "exp": "3 × (R² − 3²) = 120 → R² − 9 = 40 → R² = 49 → R = 7. Novo diâmetro 14; aumento 14 − 6 = 8 m. 4 é o aumento do raio; 7 é o raio novo; 14 é o diâmetro novo."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma piscina circular tem 4 m de diâmetro. Em volta dela será construído um deck de madeira com 1 m de largura em toda a volta, formando uma coroa circular. Use 3 como aproximação para π.\nQual será a área do deck, em metro quadrado?",
+   "alts": [
+    "3",
+    "12",
+    "15",
+    "18",
+    "27"
+   ],
+   "gab": "C",
+   "exp": "Raio da piscina 2; raio externo 2 + 1 = 3. Deck: 3 × (3² − 2²) = 15. 27 é o círculo externo inteiro (não tirou a piscina); 12 = área da piscina (3 × 4); 3 = 3 × 1² usa só a largura; 18 multiplica o contorno externo (3 × 6) pela largura."
+  }
+ ],
+ "2023_azul_155": [
+  {
+   "tipo": "numeros",
+   "ctx": "Na planta de um clube, a piscina é um quadrado cuja área real é 144 m². Em volta dela será construída uma calçada de largura constante igual a 3 m, formando um quadrado maior.\nQual é a área, em metro quadrado, ocupada pela calçada?",
+   "alts": [
+    "81",
+    "144",
+    "180",
+    "216",
+    "324"
+   ],
+   "gab": "C",
+   "exp": "Lado da piscina: √144 = 12. Lado externo: 12 + 3 + 3 = 18. Calçada: 18² − 12² = 324 − 144 = 180. 144 = 4 × 12 × 3 esquece os 4 cantos; 324 é o quadrado externo inteiro; 81 soma a largura de um lado só (15² − 144); 216 conta os cantos duas vezes.",
+   "fig": "variacoes_fig/2023_azul_155_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma piscina quadrada tem área de 100 m². Em volta dela será feita uma calçada com 2 m de largura em todos os lados.\nA área da calçada, em metro quadrado, é",
+   "alts": [
+    "16",
+    "44",
+    "80",
+    "96",
+    "112"
+   ],
+   "gab": "D",
+   "exp": "Lado 10; lado externo 10 + 2 × 2 = 14. Calçada: 196 − 100 = 96. 80 = 4 × 10 × 2 esquece os cantos (4 × 4 = 16); 44 soma a largura uma vez só (12² − 100); 112 conta os cantos em dobro.",
+   "fig": "variacoes_fig/2023_azul_155_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma piscina quadrada tem área de 225 m². Em volta dela será construída uma calçada de 2,5 m de largura. Atenção: o valor dado é a ÁREA da piscina, não o lado; e a calçada aumenta o lado do quadrado dos DOIS lados (esquerda e direita, frente e fundo).\nA área da calçada, em metro quadrado, é",
+   "alts": [
+    "81,25",
+    "150",
+    "175",
+    "200",
+    "400"
+   ],
+   "gab": "C",
+   "exp": "Lado: √225 = 15. Externo: 15 + 2 × 2,5 = 20. Calçada: 400 − 225 = 175. 81,25 soma a largura de um lado só (17,5² − 225); 150 = 4 × 15 × 2,5 esquece os cantos; 200 conta os cantos em dobro; 400 é o quadrado externo inteiro.",
+   "fig": "variacoes_fig/2023_azul_155_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma piscina quadrada tem área de 400 m². Em volta dela foi construída uma calçada de largura constante, e a área ocupada só pela calçada é de 500 m².\nQual é a largura da calçada, em metro?",
+   "alts": [
+    "2,5",
+    "5",
+    "6,25",
+    "10",
+    "12,5"
+   ],
+   "gab": "B",
+   "exp": "Área total: 400 + 500 = 900 → lado externo 30. Lado da piscina 20. 30 = 20 + 2x → x = 5. 10 esquece que a largura entra dos dois lados; 6,25 = 500/80 e 12,5 = 500/40 tratam a calçada como faixas retas sem cantos."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um quadro quadrado tem 40 cm de lado. Ele vai receber uma moldura de 5 cm de largura em toda a volta, formando um quadrado maior.\nQual é a área da moldura, em centímetro quadrado?",
+   "alts": [
+    "425",
+    "800",
+    "900",
+    "1 000",
+    "2 500"
+   ],
+   "gab": "C",
+   "exp": "Lado externo: 40 + 2 × 5 = 50. Moldura: 50² − 40² = 2 500 − 1 600 = 900. 800 = 4 × 40 × 5 esquece os cantos; 1 000 = 4 × 50 × 5 conta os cantos em dobro; 425 soma 5 de um lado só; 2 500 é o quadrado inteiro.",
+   "fig": "variacoes_fig/2023_azul_155_4.svg"
+  }
+ ],
+ "2019_azul_177": [
+  {
+   "tipo": "numeros",
+   "ctx": "A altura h, em centímetro, da parte superior de um pistão dentro da câmara de combustão de um motor varia com o tempo t, em segundo, segundo a função h(t) = 4 + 4 · sen(βt/2 − π/2), para t ≥ 0, em que β é um número inteiro positivo. No instante t = 0, h = 0.\nPara o motor ter boa potência, a altura do pistão deve atingir o valor de 4 cm por três vezes em menos de 4 segundos após o início. Use 3 como aproximação para π.\nO menor valor inteiro de β que garante isso é",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "8"
+   ],
+   "gab": "C",
+   "exp": "h(t) = 4 − 4 cos(βt/2). h = 4 → cos = 0 → βt/2 = π/2, 3π/2, 5π/2. A 3ª vez: t = 5π/β = 15/β < 4 → β > 3,75 → β = 4. 3 iguala ou passa do tempo (15/3 = 5 s); 5 resolveria, mas não é o menor; 2 só daria duas passagens."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A altura h, em centímetro, da parte superior de um pistão dentro da câmara de combustão de um motor varia com o tempo t, em segundo, segundo a função h(t) = 4 + 4 · sen(βt/2 − π/2), para t ≥ 0, em que β é um número inteiro positivo. No instante t = 0, h = 0.\nUm engenheiro quer que o pistão atinja a altura máxima, 8 cm, duas vezes em menos de 3 segundos após o início. Use 3 como aproximação para π.\nO menor valor inteiro de β que garante isso é",
+   "alts": [
+    "2",
+    "4",
+    "6",
+    "7",
+    "12"
+   ],
+   "gab": "D",
+   "exp": "h = 8 → cos(βt/2) = −1 → βt/2 = π, 3π, ... A 2ª vez: t = 6π/β = 18/β < 3 → β > 6 → β = 7. 6 dá exatamente 3 s (não é \"menos de\"); 2 usa a 1ª vez (6/β < 3); 12 é mais que o mínimo."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "A altura h, em centímetro, da parte superior de um pistão dentro da câmara de combustão de um motor varia com o tempo t, em segundo, segundo a função h(t) = 4 + 4 · sen(βt/2 − π/2), para t ≥ 0, em que β é um número inteiro positivo. No instante t = 0, h = 0.\nO pistão deve atingir 6 cm por três vezes em menos de 2 segundos. Atenção: o pistão passa por 6 cm uma vez subindo e outra descendo em cada ciclo, e \"menos de 2 s\" exclui o instante exato de 2 s. Use 3 como aproximação para π.\nO menor valor inteiro de β é",
+   "alts": [
+    "5",
+    "8",
+    "9",
+    "15",
+    "16"
+   ],
+   "gab": "C",
+   "exp": "h = 6 → cos(βt/2) = −1/2 → βt/2 = 2π/3, 4π/3, 8π/3. A 3ª vez: t = 16π/(3β) = 16/β < 2 → β > 8 → 9. 8 dá exatamente 2 s (ignorou o \"menos de\"); 15 conta só as passagens subindo; 5 conta só duas passagens."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A altura h, em centímetro, da parte superior de um pistão dentro da câmara de combustão de um motor varia com o tempo t, em segundo, segundo a função h(t) = 4 + 4 · sen(βt/2 − π/2), para t ≥ 0, em que β é um número inteiro positivo. No instante t = 0, h = 0.\nNum motor construído com β = 8, em que instante, em segundo, o pistão atinge a altura de 6 cm pela terceira vez? Use 3 como aproximação para π.",
+   "alts": [
+    "0,5",
+    "1",
+    "1,5",
+    "2",
+    "3,5"
+   ],
+   "gab": "D",
+   "exp": "h = 6 → cos(8t/2) = cos(4t) = −1/2 → 4t = 2π/3, 4π/3, 8π/3. Terceira vez: t = 8π/12 = 2π/3 = 2 s. 0,5 é a 1ª vez; 1 é a 2ª; 3,5 conta só as passagens subindo (14π/12)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "A altura h, em metro, de uma cabine de roda-gigante em relação ao chão é dada por h(t) = 10 + 8 · sen(βt − π/2), em que t é o tempo em minuto (t ≥ 0) e β é um número inteiro positivo ligado à velocidade de giro. O parque quer que, em menos de 8 minutos de passeio, a cabine passe três vezes pela altura de 14 m. Use 3 como aproximação para π.\nO menor valor inteiro de β que atende ao parque é",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "gab": "B",
+   "exp": "h = 10 − 8 cos(βt). h = 14 → cos(βt) = −1/2 → βt = 2π/3, 4π/3, 8π/3. Terceira vez: t = 8π/(3β) = 8/β < 8 → β > 1 → 2. Com β = 1 dá exatamente 8 min (não é \"menos de\"); 4 e 8 funcionam, mas não são o menor."
+  }
+ ],
+ "2023_azul_165": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escada maciça de concreto tem 4 degraus iguais e está encostada numa parede ao fundo. Cada piso é um retângulo de 0,30 m (profundidade) por 1,2 m (largura), e cada espelho (parte vertical do degrau) é um retângulo de 0,15 m (altura) por 1,2 m. As duas paredes laterais da escada têm a forma de \"escadinha\", com lados vizinhos perpendiculares. Pisos, espelhos e as duas paredes laterais serão revestidos com cerâmica.\nA área a ser revestida, em metro quadrado, é",
+   "alts": [
+    "2,16",
+    "2,61",
+    "3,06",
+    "3,60",
+    "4,05"
+   ],
+   "gab": "C",
+   "exp": "Pisos: 4 × 0,30 × 1,2 = 1,44. Espelhos: 4 × 0,15 × 1,2 = 0,72. Cada lateral: 0,30 × 0,15 × (1 + 2 + 3 + 4) = 0,45; duas: 0,90. Total 3,06. 2,16 esquece as laterais; 2,61 conta só uma; 3,60 trata cada lateral como retângulo cheio (1,2 × 0,6).",
+   "fig": "variacoes_fig/2023_azul_165_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escada maciça de concreto tem 2 degraus iguais e está encostada numa parede ao fundo. Cada piso é um retângulo de 0,30 m (profundidade) por 0,90 m (largura), e cada espelho (parte vertical do degrau) é um retângulo de 0,20 m (altura) por 0,90 m. As duas paredes laterais da escada têm a forma de \"escadinha\", com lados vizinhos perpendiculares. Pisos, espelhos e as duas paredes laterais serão revestidos com cerâmica.\nA área a ser revestida, em metro quadrado, é",
+   "alts": [
+    "0,90",
+    "1,26",
+    "1,38",
+    "1,62",
+    "1,80"
+   ],
+   "gab": "B",
+   "exp": "Pisos: 2 × 0,30 × 0,90 = 0,54. Espelhos: 2 × 0,20 × 0,90 = 0,36. Cada lateral: 0,30 × 0,20 × (1 + 2) = 0,18; duas: 0,36. Total 1,26. 0,90 esquece as laterais; 1,38 trata cada lateral como retângulo 0,6 × 0,4.",
+   "fig": "variacoes_fig/2023_azul_165_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma escada maciça de concreto tem 3 degraus iguais e está encostada numa parede ao fundo. Cada piso é um retângulo de 0,30 m (profundidade) por 1,0 m (largura), e cada espelho (parte vertical do degrau) é um retângulo de 0,20 m (altura) por 1,0 m. As duas paredes laterais da escada têm a forma de \"escadinha\", com lados vizinhos perpendiculares. Pisos, espelhos e as duas paredes laterais serão revestidos com cerâmica.\nAtenção: cada parede lateral não é um triângulo nem um retângulo; é a soma de retângulos de alturas 1, 2 e 3 espelhos. E são DUAS laterais.\nA área a ser revestida, em metro quadrado, é",
+   "alts": [
+    "1,50",
+    "1,86",
+    "2,04",
+    "2,22",
+    "2,58"
+   ],
+   "gab": "D",
+   "exp": "Pisos 3 × 0,30 = 0,90; espelhos 3 × 0,20 = 0,60. Lateral: 0,30 × 0,20 × (1 + 2 + 3) = 0,36; duas: 0,72. Total 2,22. 2,04 usa triângulo (0,5 × 0,9 × 0,6); 2,58 usa retângulo cheio; 1,86 conta uma lateral; 1,50 nenhuma.",
+   "fig": "variacoes_fig/2023_azul_165_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma escada maciça de concreto, encostada numa parede ao fundo, tem degraus iguais: cada piso mede 0,25 m de profundidade por 1,0 m de largura, e cada espelho mede 0,20 m de altura por 1,0 m de largura. As duas paredes laterais têm forma de \"escadinha\". Revestir pisos, espelhos e as duas laterais exigiu exatamente 2,80 m² de cerâmica.\nQuantos degraus tem essa escada?",
+   "alts": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "gab": "B",
+   "exp": "Com n degraus: pisos + espelhos = 0,45n; laterais = 2 × 0,05 × (1 + 2 + … + n) = 0,05n(n + 1). n = 3 → 1,35 + 0,60 = 1,95; n = 4 → 1,80 + 1,00 = 2,80. 3 dá 1,95; 5 dá 3,75; 6 vem de contar só pisos e espelhos (0,45 × 6 = 2,70, o mais perto de 2,80)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma arquibancada de madeira maciça tem 5 degraus iguais e está encostada num muro. Cada piso (onde se senta) mede 0,40 m de profundidade por 2,0 m de comprimento, e cada espelho (parte vertical) mede 0,30 m de altura por 2,0 m. As duas laterais têm forma de \"escadinha\". Pisos, espelhos e as duas laterais serão pintados.\nQual é a área a ser pintada, em metro quadrado?",
+   "alts": [
+    "7,0",
+    "8,8",
+    "10,0",
+    "10,6",
+    "13,0"
+   ],
+   "gab": "D",
+   "exp": "Pisos: 5 × 0,4 × 2 = 4,0; espelhos: 5 × 0,3 × 2 = 3,0. Cada lateral: 0,4 × 0,3 × (1 + 2 + 3 + 4 + 5) = 1,8; duas: 3,6. Total 10,6. 7,0 esquece as laterais; 8,8 conta uma; 10,0 usa triângulo; 13,0 usa retângulo cheio (2,0 × 1,5).",
+   "fig": "variacoes_fig/2023_azul_165_4.svg"
+  }
+ ],
+ "2023_azul_145": [
+  {
+   "tipo": "numeros",
+   "ctx": "Numa tela de jogo de futebol, A e B são os pés da trave. O jogador Q1 está com a bola e vai passá-la ao companheiro que enxerga a trave sob o mesmo ângulo que ele, ou seja, com ângulo AQnB igual ao ângulo AQ1B. Sabe-se que, considerando a circunferência λ que passa por A, B e Q1:\n• Q4 está sobre λ, do mesmo lado da reta AB que Q1;\n• Q2 e Q6 estão no interior de λ;\n• Q3 e Q5 estão no exterior de λ.\nQual jogador receberá a bola?",
+   "alts": [
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6"
+   ],
+   "gab": "C",
+   "exp": "Ângulos inscritos que \"olham\" a mesma corda AB, do mesmo lado, são iguais: todo ponto do arco de λ vê AB sob o mesmo ângulo de Q1. Por isso, Q4. Pontos dentro de λ veem AB sob ângulo maior (Q2, Q6) e pontos fora, sob ângulo menor (Q3, Q5).",
+   "fig": "variacoes_fig/2023_azul_145_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A e B são os pés de uma trave, e o jogador Q1 enxerga a trave sob um ângulo AQ1B de 40°. Seja λ a circunferência que passa por A, B e Q1. Um companheiro Q2 está no interior de λ, do mesmo lado da reta AB que Q1, e fora do segmento AB.\nUma medida possível para o ângulo AQ2B é",
+   "alts": [
+    "20°",
+    "30°",
+    "35°",
+    "40°",
+    "55°"
+   ],
+   "gab": "E",
+   "exp": "No arco de λ o ângulo seria 40°. Um ponto dentro do círculo fica \"mais perto\" da corda e vê AB sob ângulo maior que 40°; fora, menor. Só 55° é maior que 40°. 40° seria um ponto sobre λ; 20°, 30° e 35° seriam pontos fora de λ."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "A e B são os pés da trave, e o jogador Q1 tem a bola. Ele vai passar ao companheiro cujo ângulo AQnB seja igual ao ângulo AQ1B. Sobre os companheiros, sabe-se:\n• Q2 está à mesma distância do ponto médio de AB que Q1;\n• Q3 está na mesma reta paralela a AB que passa por Q1;\n• Q4 está à mesma distância do pé A que Q1;\n• Q6 está na mesma reta que liga Q1 ao ponto médio de AB, porém mais longe;\n• Q5 está na circunferência que passa por A, B e Q1, do mesmo lado de AB que Q1.\nAtenção: \"estar à mesma distância\" não garante o mesmo ângulo.\nQual jogador receberá a bola?",
+   "alts": [
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6"
+   ],
+   "gab": "D",
+   "exp": "Pelo teorema do ângulo inscrito, só os pontos do arco da circunferência por A, B e Q1 (mesmo lado) enxergam AB sob o mesmo ângulo: Q5. Mesma distância do ponto médio (Q2), mesma paralela (Q3) e mesma distância de A (Q4) mudam o ângulo; Q6, mais longe na mesma reta, vê a trave sob ângulo menor.",
+   "fig": "variacoes_fig/2023_azul_145_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A e B são os pés de uma trave e estão sobre uma circunferência de centro O, que também passa pelo jogador Q1. O jogador Q1 enxerga a trave sob um ângulo AQ1B de 35°, e O e Q1 estão do mesmo lado da reta AB.\nQual é a medida do ângulo central AOB?",
+   "alts": [
+    "17,5°",
+    "35°",
+    "55°",
+    "70°",
+    "145°"
+   ],
+   "gab": "D",
+   "exp": "O ângulo central vale o dobro do inscrito que olha o mesmo arco: 2 × 35° = 70°. 17,5° divide em vez de multiplicar; 35° acha que são iguais; 145° = 180° − 35° confunde com suplementar.",
+   "fig": "variacoes_fig/2023_azul_145_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um fotógrafo, no ponto F1, enxerga a fachada de um prédio, de extremos A e B, sob um ângulo de 50°, que é exatamente a abertura da lente da câmera. Ele quer mudar de lugar e continuar enxergando a fachada sob o mesmo ângulo de 50°, ficando do mesmo lado da fachada.\nPara isso, ele pode se posicionar",
+   "alts": [
+    "Em qualquer ponto do arco da circunferência que passa por A, B e F1, do mesmo lado da fachada que F1.",
+    "Em qualquer ponto da reta paralela à fachada que passa por F1.",
+    "Em qualquer ponto que esteja à mesma distância do centro da fachada que F1.",
+    "Em qualquer ponto da mediatriz do segmento AB.",
+    "Em qualquer ponto da circunferência de centro F1."
+   ],
+   "gab": "A",
+   "exp": "Todos os pontos de um mesmo arco por A e B enxergam AB sob o mesmo ângulo inscrito (50°). Na paralela, na mesma distância do centro ou na mediatriz, o ângulo muda conforme ele se aproxima ou se afasta da corda; a circunferência de centro F1 não tem relação com A e B."
+  }
+ ],
+ "2021_azul_178": [
+  {
+   "tipo": "numeros",
+   "ctx": "O hectare é uma unidade de área que equivale a 10 000 m². Um fazendeiro vai lotear 5 hectares de sua fazenda: 1,4 hectare será usado para ruas e calçadas, e o restante será dividido em terrenos de 400 m² cada. Os 30 primeiros terrenos vendidos custarão R$ 25 000,00 cada, e os demais, R$ 40 000,00 cada.\nO valor total, em real, obtido com a venda de todos os terrenos será",
+   "alts": [
+    "2 250 000",
+    "3 150 000",
+    "3 600 000",
+    "4 550 000",
+    "5 000 000"
+   ],
+   "gab": "B",
+   "exp": "Área dos terrenos: 50 000 − 14 000 = 36 000 m² → 36 000 / 400 = 90 terrenos. 30 × 25 000 + 60 × 40 000 = 750 000 + 2 400 000 = 3 150 000. 3 600 000 vende todos a 40 000; 4 550 000 não desconta as ruas (125 terrenos); 2 250 000 vende todos no preço promocional."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "O hectare é uma unidade de área que equivale a 10 000 m². Um fazendeiro vai lotear 2 hectares de sua fazenda: 0,5 hectare será usado para ruas e calçadas, e o restante será dividido em terrenos de 250 m² cada. Os 10 primeiros terrenos vendidos custarão R$ 15 000,00 cada, e os demais, R$ 20 000,00 cada.\nO valor total, em real, obtido com a venda de todos os terrenos será",
+   "alts": [
+    "900 000",
+    "950 000",
+    "1 150 000",
+    "1 200 000",
+    "1 550 000"
+   ],
+   "gab": "C",
+   "exp": "20 000 − 5 000 = 15 000 m² → 15 000 / 250 = 60 terrenos. 10 × 15 000 + 50 × 20 000 = 1 150 000. 1 200 000 ignora a promoção; 1 550 000 não desconta as ruas (80 terrenos); 900 000 vende todos no preço promocional; 950 000 troca os preços."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um fazendeiro vai lotear 4 hectares. Lembre: 1 hectare = 10 000 m² (não 1 000 m²). Do total, 1,2 hectare vira ruas e calçadas, e SÓ o restante será dividido em terrenos de 400 m². Os 20 primeiros terrenos vendidos custarão R$ 18 000,00 cada, e os demais, R$ 25 000,00 cada.\nO valor total, em real, obtido com a venda de todos os terrenos será",
+   "alts": [
+    "126 000",
+    "1 610 000",
+    "1 750 000",
+    "2 360 000",
+    "2 500 000"
+   ],
+   "gab": "B",
+   "exp": "40 000 − 12 000 = 28 000 m² → 70 terrenos. 20 × 18 000 + 50 × 25 000 = 360 000 + 1 250 000 = 1 610 000. 126 000 usa 1 ha = 1 000 m² (7 terrenos); 2 360 000 não tira as ruas (100 terrenos); 1 750 000 ignora a promoção; 2 500 000 erra as duas coisas."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um fazendeiro loteou 3 hectares (1 hectare = 10 000 m²): 0,9 hectare virou ruas e calçadas, e o restante foi dividido em terrenos de mesma área. Os 20 primeiros terrenos foram vendidos a R$ 20 000,00 cada, e os demais a R$ 30 000,00 cada, totalizando R$ 1 900 000,00.\nQual é a área de cada terreno, em metro quadrado?",
+   "alts": [
+    "210",
+    "250",
+    "300",
+    "350",
+    "600"
+   ],
+   "gab": "C",
+   "exp": "Seja n o número de terrenos: 20 × 20 000 + (n − 20) × 30 000 = 1 900 000 → 30 000n = 2 100 000 → n = 70. Área útil: 30 000 − 9 000 = 21 000 → 21 000 / 70 = 300 m². 210 divide por 100; 600 divide por 35 (metade dos terrenos); 350 divide por 60."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma horta ocupa 0,5 hectare (1 hectare = 10 000 m²). Desse total, 0,1 hectare é usado para caminhos, e o restante é dividido em canteiros de 20 m². Cada canteiro produz 40 pés de alface. As 2 000 primeiras alfaces são vendidas a R$ 1,50 cada, e as demais, a R$ 2,00 cada.\nQuanto, em real, a horta arrecada com a venda de toda a produção?",
+   "alts": [
+    "12 000",
+    "15 000",
+    "16 000",
+    "19 000",
+    "20 000"
+   ],
+   "gab": "B",
+   "exp": "Área dos canteiros: 5 000 − 1 000 = 4 000 m² → 200 canteiros → 8 000 alfaces. 2 000 × 1,50 + 6 000 × 2,00 = 3 000 + 12 000 = 15 000. 16 000 ignora a promoção; 19 000 não tira os caminhos (10 000 alfaces); 20 000 erra os dois; 12 000 conta só as alfaces a R$ 2,00."
+  }
+ ],
+ "2020_azul_174": [
+  {
+   "tipo": "numeros",
+   "ctx": "Para estimar o público de uma manifestação, divide-se a área ocupada em trechos retangulares e usa-se a densidade: 4 pessoas/m² se estiverem andando numa mesma direção; 5 pessoas/m² se estiverem se movimentando sem deixar o local; 6 pessoas/m² se estiverem paradas. Do total, descontam-se 1 000 pessoas para cada carro de som.\nA via principal tem 20 m de largura e foi dividida em três trechos:\n• MN: 150 m de comprimento, com pessoas andando numa mesma direção;\n• NO: 250 m de comprimento, com pessoas paradas;\n• OP: 100 m de comprimento, com pessoas se movimentando sem deixar o local;\nHá ainda um trecho numa via afluente, QR, com 20 m de largura e 80 m de comprimento, com pessoas andando numa mesma direção. Foram fotografados 3 carros de som.\nO número estimado de pessoas é",
+   "alts": [
+    "54 600",
+    "55 000",
+    "55 400",
+    "58 400",
+    "61 400"
+   ],
+   "gab": "C",
+   "exp": "MN: 20 × 150 × 4 = 12 000; NO: 20 × 250 × 6 = 30 000; OP: 20 × 100 × 5 = 10 000; QR: 20 × 80 × 4 = 6 400. Soma 58 400 − 3 000 = 55 400. 58 400 não desconta os carros; 61 400 soma em vez de subtrair; 54 600 troca as densidades de parado e andando; 55 000 usa 5 pessoas/m² em tudo.",
+   "fig": "variacoes_fig/2020_azul_174_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Para estimar o público de uma manifestação, divide-se a área ocupada em trechos retangulares e usa-se a densidade: 4 pessoas/m² se estiverem andando numa mesma direção; 5 pessoas/m² se estiverem se movimentando sem deixar o local; 6 pessoas/m² se estiverem paradas. Do total, descontam-se 1 000 pessoas para cada carro de som.\nA via principal tem 25 m de largura e foi dividida em três trechos:\n• MN: 200 m de comprimento, com pessoas se movimentando sem deixar o local;\n• NO: 200 m de comprimento, com pessoas paradas;\n• OP: 100 m de comprimento, com pessoas andando numa mesma direção;\nHá ainda um trecho numa via afluente, QR, com 25 m de largura e 60 m de comprimento, com pessoas paradas. Foram fotografados 2 carros de som.\nO número estimado de pessoas é",
+   "alts": [
+    "63 000",
+    "72 000",
+    "74 000",
+    "76 000",
+    "81 000"
+   ],
+   "gab": "B",
+   "exp": "MN: 25 × 200 × 5 = 25 000; NO: 25 × 200 × 6 = 30 000; OP: 25 × 100 × 4 = 10 000; QR: 25 × 60 × 6 = 9 000. Soma 74 000 − 2 000 = 72 000. 74 000 não desconta; 76 000 soma os carros; 63 000 esquece a via afluente.",
+   "fig": "variacoes_fig/2020_azul_174_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Para estimar o público de uma manifestação, divide-se a área ocupada em trechos retangulares e usa-se a densidade: 4 pessoas/m² se estiverem andando numa mesma direção; 5 pessoas/m² se estiverem se movimentando sem deixar o local; 6 pessoas/m² se estiverem paradas. Do total, descontam-se 1 000 pessoas para cada carro de som.\nA via principal tem 30 m de largura e foi dividida em três trechos:\n• MN: 100 m de comprimento, com pessoas andando numa mesma direção;\n• NO: 200 m de comprimento, com pessoas paradas;\n• OP: 200 m de comprimento, com pessoas se movimentando sem deixar o local;\nHá ainda um trecho numa via afluente, QR, com 30 m de largura e 50 m de comprimento, com pessoas andando numa mesma direção. Foram fotografados 3 carros de som.\nAtenção: o trecho QR, na via afluente, também entra na conta, e os carros de som DIMINUEM a estimativa.\nO número estimado de pessoas é",
+   "alts": [
+    "75 000",
+    "78 000",
+    "81 000",
+    "84 000",
+    "87 000"
+   ],
+   "gab": "C",
+   "exp": "MN: 3 000 m² × 4 = 12 000; NO: 6 000 × 6 = 36 000; OP: 6 000 × 5 = 30 000; QR: 1 500 × 4 = 6 000. Soma 84 000 − 3 000 = 81 000. 75 000 esquece QR; 84 000 não desconta os carros; 87 000 soma os carros; 78 000 esquece QR e não desconta.",
+   "fig": "variacoes_fig/2020_azul_174_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Para estimar o público de uma manifestação, divide-se a área ocupada em trechos retangulares e usa-se a densidade: 4 pessoas/m² se estiverem andando numa mesma direção; 5 pessoas/m² se estiverem se movimentando sem deixar o local; 6 pessoas/m² se estiverem paradas. Do total, descontam-se 1 000 pessoas para cada carro de som.\nA via principal tem 20 m de largura e foi dividida em três trechos:\n• MN: 150 m de comprimento, com pessoas andando numa mesma direção;\n• NO: 250 m de comprimento, com pessoas paradas;\n• OP: 100 m de comprimento, com pessoas se movimentando sem deixar o local;\nHá ainda um trecho numa via afluente, QR, com 20 m de largura e 80 m de comprimento, com pessoas andando numa mesma direção.\nA estimativa final divulgada foi de 54 400 pessoas.\nQuantos carros de som foram fotografados?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "D",
+   "exp": "Sem desconto: 12 000 + 30 000 + 10 000 + 6 400 = 58 400. Diferença: 58 400 − 54 400 = 4 000 → 4 carros. 3 e 5 erram uma das áreas; quem esquece QR acha 52 000 e não chega a um número válido.",
+   "fig": "variacoes_fig/2020_azul_174_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Para estimar o público de um show, a organização dividiu o espaço em três áreas retangulares, cada uma com uma densidade:\n• pista: 60 m por 50 m, com 4 pessoas/m²;\n• área VIP: 20 m por 30 m, com 2 pessoas/m²;\n• grade em frente ao palco: 20 m por 10 m, com 6 pessoas/m².\nNo meio do público há 3 torres de som, e para cada torre descontam-se 200 pessoas.\nO público estimado é",
+   "alts": [
+    "12 600",
+    "13 800",
+    "14 400",
+    "15 000",
+    "16 800"
+   ],
+   "gab": "B",
+   "exp": "Pista: 3 000 × 4 = 12 000; VIP: 600 × 2 = 1 200; grade: 200 × 6 = 1 200. Soma 14 400 − 600 = 13 800. 14 400 não desconta as torres; 15 000 soma em vez de subtrair; 12 600 esquece a grade (ou a VIP)."
+  }
+ ],
+ "2020_azul_162": [
+  {
+   "tipo": "numeros",
+   "ctx": "A lei de uma cidade exige, para construir casas em lotes: afastamento mínimo de 5 m da rua; afastamento mínimo de 1,5 m das divisas com outros lotes; e área construída entre 40% e 50% da área do lote. Um construtor tem 5 lotes retangulares de 12 m de frente por 25 m de fundo, todos com só a frente voltada para a rua. Os afastamentos das casas (retangulares) propostas são:\n• Casa 1: frente 5 m; lateral esquerda 1,5 m; lateral direita 1,5 m; fundos 2 m;\n• Casa 2: frente 5 m; lateral esquerda 2 m; lateral direita 2 m; fundos 6 m;\n• Casa 3: frente 4 m; lateral esquerda 1,5 m; lateral direita 1,5 m; fundos 6 m;\n• Casa 4: frente 5 m; lateral esquerda 1,5 m; lateral direita 2,5 m; fundos 4 m;\n• Casa 5: frente 5 m; lateral esquerda 1 m; lateral direita 2 m; fundos 4 m;\nA prefeitura aprovará apenas a planta da casa",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "D",
+   "exp": "Lote: 300 m² → área entre 120 e 150. Casa 1: 9 × 18 = 162 (passa de 50%). Casa 2: 8 × 14 = 112 (menos de 40%). Casa 3: frente de 4 m (< 5). Casa 4: 8 × 16 = 128 e afastamentos ok → aprovada. Casa 5: lateral de 1 m (< 1,5), mesmo com área 144.",
+   "fig": "variacoes_fig/2020_azul_162_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma lei municipal exige: afastamento mínimo de 4 m da rua; mínimo de 1 m das divisas com outros lotes; área construída entre 40% e 50% da área do lote. Os lotes têm 10 m de frente por 20 m de fundo, e só a frente dá para a rua. As casas propostas têm os afastamentos:\n• Casa 1: frente 4 m; lateral esquerda 1 m; lateral direita 1 m; fundos 1 m;\n• Casa 2: frente 4 m; lateral esquerda 2 m; lateral direita 2 m; fundos 2 m;\n• Casa 3: frente 3 m; lateral esquerda 1 m; lateral direita 2 m; fundos 2 m;\n• Casa 4: frente 5 m; lateral esquerda 2 m; lateral direita 3 m; fundos 3 m;\n• Casa 5: frente 4 m; lateral esquerda 0,5 m; lateral direita 1,5 m; fundos 2 m;\nA prefeitura aprovará apenas a planta da casa",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "B",
+   "exp": "Lote 200 m² → área entre 80 e 100. Casa 1: 8 × 15 = 120 (60%). Casa 2: 6 × 14 = 84 (42%) e afastamentos ok → aprovada. Casa 3: frente 3 m (< 4). Casa 4: 5 × 12 = 60 (30%). Casa 5: lateral de 0,5 m (< 1).",
+   "fig": "variacoes_fig/2020_azul_162_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma lei municipal exige: afastamento mínimo de 4 m de QUALQUER lado que dê para uma rua; mínimo de 1 m das divisas com outros lotes; área construída entre 40% e 50% da área do lote. Os lotes têm 10 m de frente por 20 m de fundo. Atenção: os lotes de esquina têm dois lados voltados para a rua, e os dois precisam de 4 m. As casas propostas têm os afastamentos:\n• Casa 1: frente 4 m; lateral esquerda 1 m (essa lateral também dá para uma rua); lateral direita 2 m; fundos 3 m;\n• Casa 2: frente 4 m; lateral esquerda 1 m; lateral direita 1 m; fundos 1 m;\n• Casa 3: frente 4 m; lateral esquerda 1 m; lateral direita 1 m; fundos 5 m;\n• Casa 4: frente 4 m; lateral esquerda 4 m (essa lateral também dá para uma rua); lateral direita 1 m; fundos 1 m;\n• Casa 5: frente 2 m; lateral esquerda 2 m; lateral direita 2 m; fundos 4 m;\nA prefeitura aprovará apenas a planta da casa",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "C",
+   "exp": "Área entre 80 e 100 m². Casa 1: 7 × 13 = 91, mas é de esquina e a lateral da rua tem só 1 m (armadilha). Casa 2: 8 × 15 = 120. Casa 3: 8 × 11 = 88 e afastamentos ok → aprovada. Casa 4: 5 × 15 = 75. Casa 5: frente de 2 m.",
+   "fig": "variacoes_fig/2020_azul_162_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma lei municipal exige: afastamento mínimo de 4 m da rua; mínimo de 1 m das divisas; área construída entre 40% e 50% da área do lote. Num lote de 10 m de frente por 20 m de fundo, uma casa retangular terá 4 m de afastamento da rua e 1 m de cada lateral. Falta definir o afastamento dos fundos.\nQual destes afastamentos dos fundos, em metro, faz a planta ser aprovada?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "gab": "D",
+   "exp": "Largura da casa: 10 − 2 = 8. Profundidade: 20 − 4 − x. Área entre 80 e 100: 80 ≤ 8(16 − x) ≤ 100 → 10 ≤ 16 − x ≤ 12,5 → 3,5 ≤ x ≤ 6. Só 5 serve. Com 1, 2 ou 3 a casa passa de 50%; com 7 fica abaixo de 40% (72 m²)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma gráfica imprime cartazes em folhas de 20 cm por 30 cm (largura × altura). As regras são: margem superior de, no mínimo, 3 cm; demais margens de, no mínimo, 2 cm; e a área impressa (retangular) deve ficar entre 50% e 60% da área da folha. Cinco leiautes foram propostos (margens superior, inferior, esquerda e direita, em cm):\n• Leiaute 1: 3, 2, 2 e 2;\n• Leiaute 2: 2, 3, 3 e 3;\n• Leiaute 3: 4, 4, 4 e 4;\n• Leiaute 4: 3, 3, 1 e 3;\n• Leiaute 5: 3, 4, 3 e 3;\nA gráfica aprovará apenas o leiaute",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "E",
+   "exp": "Folha: 600 cm² → área impressa entre 300 e 360. L1: 16 × 25 = 400 (66,7%). L2: margem superior de 2 cm (< 3). L3: 12 × 22 = 264 (44%). L4: margem esquerda de 1 cm. L5: 14 × 23 = 322 (53,7%) e margens ok → aprovado.",
+   "fig": "variacoes_fig/2020_azul_162_4.svg"
+  }
+ ],
+ "2020_azul_171": [
+  {
+   "tipo": "numeros",
+   "ctx": "Azulejos em forma de octógono regular, todos iguais, cobrem um painel retangular: eles ficam em 3 fileiras de 5 octógonos, encostados lado com lado, e os octógonos das bordas encostam nos lados do painel. Sobram espaços vazios: um entre cada grupo de quatro octógonos vizinhos, um em cada canto do painel e um ao longo das bordas entre dois octógonos vizinhos.\nOs espaços internos são preenchidos com azulejos quadrados, e os da borda e dos cantos, com triângulos retângulos isósceles.\nQuantos azulejos de cada tipo são necessários?",
+   "alts": [
+    "8 quadrados e 12 triângulos.",
+    "8 quadrados e 20 triângulos.",
+    "15 quadrados e 16 triângulos.",
+    "10 quadrados e 14 triângulos.",
+    "8 quadrados e 16 triângulos."
+   ],
+   "gab": "E",
+   "exp": "Quadrados (entre 4 octógonos): (3 − 1) × (5 − 1) = 8. Triângulos: em cima e embaixo, 4 + 4; nas laterais, 2 + 2; nos 4 cantos, 4 → 16. 12 esquece os cantos; 20 conta 5 por borda (número de octógonos, não de vãos); 15 quadrados usa 3 × 5.",
+   "fig": "variacoes_fig/2020_azul_171_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Azulejos em forma de octógono regular, todos iguais, cobrem um painel retangular: eles ficam em 2 fileiras de 6 octógonos, encostados lado com lado, e os octógonos das bordas encostam nos lados do painel. Sobram espaços vazios: um entre cada grupo de quatro octógonos vizinhos, um em cada canto do painel e um ao longo das bordas entre dois octógonos vizinhos.\nQuantos espaços vazios, no total, precisam ser preenchidos com azulejos de outros formatos?",
+   "alts": [
+    "15",
+    "17",
+    "19",
+    "21",
+    "24"
+   ],
+   "gab": "D",
+   "exp": "Internos: (2 − 1) × (6 − 1) = 5. Borda: 5 em cima + 5 embaixo + 1 de cada lateral = 12; cantos: 4. Total: 5 + 12 + 4 = 21. 17 esquece os 4 cantos; 24 usa 6 por borda; 15 conta só bordas e cantos sem as laterais.",
+   "fig": "variacoes_fig/2020_azul_171_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Azulejos em forma de octógono regular, todos iguais, cobrem um painel retangular: eles ficam em 2 fileiras de 4 octógonos, encostados lado com lado, e os octógonos das bordas encostam nos lados do painel. Sobram espaços vazios: um entre cada grupo de quatro octógonos vizinhos, um em cada canto do painel e um ao longo das bordas entre dois octógonos vizinhos.\nA loja vende azulejos em forma de triângulo retângulo isósceles, triângulo equilátero e quadrado. Atenção: o espaço entre quatro octógonos parece um losango \"deitado\", mas o que define a forma são os ângulos; e cada ângulo interno do octógono regular mede 135°.\nOs formatos necessários para preencher os espaços são",
+   "alts": [
+    "Triângulo retângulo isósceles e quadrado.",
+    "Triângulo equilátero e quadrado.",
+    "Somente quadrado.",
+    "Triângulo retângulo isósceles e triângulo equilátero.",
+    "Somente triângulo retângulo isósceles."
+   ],
+   "gab": "A",
+   "exp": "Entre 4 octógonos: cada vértice do vão tem 360° − 2 × 135° = 90°, e os 4 lados são lados de octógonos (iguais) → quadrado (girado). Na borda: 180° − 135° = 45° de cada lado e 90° no meio → triângulo retângulo isósceles; nos cantos também. Não há ângulo de 60°, então o equilátero nunca serve.",
+   "fig": "variacoes_fig/2020_azul_171_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um painel é coberto por azulejos em forma de polígono regular, todos iguais. Em cada ponto onde dois desses azulejos se tocam por um vértice, junto de um espaço vazio, sobra um ângulo de 90° para esse espaço, e o espaço é preenchido por um azulejo quadrado.\nQuantos lados tem cada azulejo poligonal?",
+   "alts": [
+    "5",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "gab": "C",
+   "exp": "Ângulo interno x: 2x + 90° = 360° → x = 135°. Polígono regular com 135°: 180(n − 2)/n = 135 → n = 8 (octógono). O hexágono (120°) deixaria 120°; o dodecágono (150°), 60°."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O piso de um banheiro é revestido com ladrilhos em forma de octógono regular, todos iguais, arrumados em 4 fileiras de 6 ladrilhos, encostados lado com lado. Entre cada grupo de quatro octógonos vizinhos sobra um pequeno espaço quadrado, que é preenchido com um \"taco\" quadrado preto; os espaços junto às paredes são preenchidos com triângulos.\nQuantos tacos quadrados pretos serão usados?",
+   "alts": [
+    "12",
+    "15",
+    "18",
+    "20",
+    "24"
+   ],
+   "gab": "B",
+   "exp": "Os quadrados ficam nos encontros internos: (4 − 1) × (6 − 1) = 3 × 5 = 15. 24 = 4 × 6 conta um por octógono; 20 é o número de triângulos da borda e dos cantos; 18 e 12 erram um dos fatores.",
+   "fig": "variacoes_fig/2020_azul_171_4.svg"
+  }
+ ]
+}

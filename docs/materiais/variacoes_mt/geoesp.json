@@ -1,0 +1,890 @@
+{
+ "2019_azul_164": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um mestre de obras vai fazer uma laje de concreto com espessura de 10 cm. A laje tem a forma de um retângulo de 10 m por 6 m unido a outro retângulo de 4 m por 5 m, sem sobreposição. A usina fornece o concreto em caminhões de capacidades máximas 2 m³, 5 m³ e 10 m³.\nQual a menor quantidade de caminhões, todos de um mesmo tipo e cheios até a capacidade máxima, que ele deve pedir?",
+   "alts": [
+    "Quatro caminhões com capacidade máxima de 2 m³.",
+    "Dois caminhões com capacidade máxima de 5 m³.",
+    "Um caminhão com capacidade máxima de 10 m³.",
+    "Oito caminhões com capacidade máxima de 10 m³.",
+    "Dezesseis caminhões com capacidade máxima de 5 m³."
+   ],
+   "gab": "A",
+   "exp": "Área = 10·6 + 4·5 = 80 m². Volume = 80 · 0,10 = 8 m³ → 8/2 = 4 caminhões de 2 m³ cheios (8 não é múltiplo de 5 nem de 10).\nOito de 10 m³ usa 10 cm como 1 m (80 m³); dezesseis de 5 m³ também; um de 10 m³ ou dois de 5 m³ sobram concreto (não ficam cheios na medida).",
+   "fig": "variacoes_fig/2019_azul_164_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma laje com espessura de 5 cm tem a forma de três retângulos lado a lado, todos apoiados na mesma linha de base: o primeiro mede 6 m de largura por 7 m de profundidade, o segundo 3 m por 5 m e o terceiro 3 m por 3 m.\nO volume de concreto necessário, em metro cúbico, é",
+   "alts": [
+    "0,33",
+    "3,3",
+    "4,2",
+    "33",
+    "330"
+   ],
+   "gab": "B",
+   "exp": "Área = 6·7 + 3·5 + 3·3 = 42 + 15 + 9 = 66 m². Volume = 66 · 0,05 = 3,3 m³.\n4,2 usa o retângulo inteiro 12 × 7 (sem descontar os degraus); 330 usa 5 cm como 5 m; 33 usa 0,5 m; 0,33 usa 0,005 m.",
+   "fig": "variacoes_fig/2019_azul_164_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a espessura está em centímetro, e as outras medidas em metro.\nUma laje retangular de 15 m por 5 m terá espessura de 8 cm. O concreto vem em caminhões de 2 m³, que devem chegar cheios.\nQuantos caminhões de 2 m³ são necessários?",
+   "alts": [
+    "3",
+    "6",
+    "30",
+    "38",
+    "300"
+   ],
+   "gab": "A",
+   "exp": "Volume = 15 · 5 · 0,08 = 6 m³ → 6/2 = 3 caminhões.\n300 usa 8 cm como 8 m (600 m³), a pegadinha; 30 usa 0,8 m; 6 é o volume, não o número de caminhões; 38 divide a área (75) por 2.",
+   "fig": "variacoes_fig/2019_azul_164_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma laje de área 125 m² foi feita com exatamente um caminhão de concreto de 10 m³, usado por completo.\nA espessura dessa laje, em centímetro, é",
+   "alts": [
+    "0,08",
+    "0,8",
+    "1,25",
+    "8",
+    "12,5"
+   ],
+   "gab": "D",
+   "exp": "Espessura = volume/área = 10/125 = 0,08 m = 8 cm.\n0,08 esquece de passar de metro para centímetro; 12,5 inverte a divisão (125/10); 0,8 e 1,25 erram a conversão."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O piso de um parquinho tem a forma de um retângulo de 6 m por 5 m unido a outro de 4 m por 3 m, formando um L. Ele será coberto com uma camada de areia de 5 cm de altura.\nO volume de areia necessário, em litro, é",
+   "alts": [
+    "2,1",
+    "21",
+    "210",
+    "2 100",
+    "2 500"
+   ],
+   "gab": "D",
+   "exp": "Área = 6·5 + 4·3 = 42 m². Volume = 42 · 0,05 = 2,1 m³ = 2 100 L (1 m³ = 1 000 L).\n2,1 para em m³; 2 500 usa o retângulo envolvente 10 × 5; 21 e 210 erram a conversão de cm ou de m³ para L.",
+   "fig": "variacoes_fig/2019_azul_164_4.svg"
+  }
+ ],
+ "2022_azul_180": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um globo terrestre tem raio de 6 cm. Uma formiga anda sobre ele do Polo Norte até a Linha do Equador, seguindo um meridiano. Considere a projeção ortogonal dessa trajetória sobre um plano paralelo ao que contém a Linha do Equador. Use π = 3.\nO comprimento dessa projeção, em centímetro, é",
+   "alts": [
+    "6",
+    "9",
+    "12",
+    "18",
+    "36"
+   ],
+   "gab": "A",
+   "exp": "Visto de cima, o polo fica no centro e o ponto do equador fica na borda: o arco de meridiano vira um segmento do centro à borda = raio = 6 cm.\n9 é o comprimento do arco (2·3·6/4), que a projeção não preserva; 12 é o diâmetro; 18 é meia circunferência; 36 é a circunferência inteira.",
+   "fig": "variacoes_fig/2022_azul_180_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em um globo de raio 10 cm, uma trajetória vai do Polo Norte até a Linha do Equador por um meridiano e, em seguida, percorre um quarto da Linha do Equador. Considere a projeção ortogonal dessa trajetória sobre um plano paralelo ao do Equador. Use π = 3.\nO comprimento total da projeção, em centímetro, é",
+   "alts": [
+    "15",
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "gab": "C",
+   "exp": "Meridiano projetado = segmento do centro à borda = 10. Arco do equador fica do mesmo tamanho (já é paralelo ao plano): 2·3·10/4 = 15. Total = 25.\n30 trata o meridiano também como arco de 15; 15 esquece o meridiano; 20 trata o arco do equador como segmento.",
+   "fig": "variacoes_fig/2022_azul_180_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: na projeção ortogonal sobre um plano paralelo ao Equador, pontos do mesmo meridiano em alturas diferentes podem cair sobre o mesmo lugar.\nUma trajetória vai do Polo Norte ao Polo Sul seguindo um único meridiano (passando por um só ponto do Equador). A projeção ortogonal dessa trajetória sobre um plano paralelo ao Equador é",
+   "alts": [
+    "um ponto.",
+    "uma circunferência.",
+    "um segmento de reta de comprimento igual ao diâmetro.",
+    "uma semicircunferência.",
+    "um segmento de reta de comprimento igual ao raio."
+   ],
+   "gab": "E",
+   "exp": "Os dois polos projetam no centro; o ponto do Equador projeta na borda. A ida (N→Equador) e a volta (Equador→S) caem no MESMO raio → segmento = raio.\nDiâmetro é a pegadinha (acha que o caminho N→S \"atravessa\" o globo); semicircunferência é a forma vista de lado; ponto seria a projeção do eixo."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A projeção ortogonal de uma trajetória sobre um plano paralelo ao do Equador é um segmento de reta que passa pelo centro do globo projetado e liga dois pontos opostos da circunferência do Equador.\nEssa trajetória pode ter sido",
+   "alts": [
+    "metade da Linha do Equador.",
+    "um arco de meridiano do Polo Norte até o Equador.",
+    "um quarto da Linha do Equador.",
+    "um arco de meridiano do Polo Norte ao Polo Sul, de um só lado do globo.",
+    "um arco de meridiano que vai de um ponto do Equador ao ponto oposto, passando pelo Polo Norte."
+   ],
+   "gab": "E",
+   "exp": "Cada meia-volta de meridiano (Equador→Polo) projeta um raio; dois raios opostos formam um diâmetro → arco de um ponto do Equador ao oposto passando pelo polo.\nPolo→Equador dá só um raio; Polo Norte→Polo Sul de um lado também dá um raio; partes do Equador projetam arcos, não segmentos."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um portal de metal tem a forma de uma semicircunferência de raio 2 m, colocada na vertical com as duas pontas apoiadas no chão plano. Ao meio-dia, com o sol a pino, ele projeta sua sombra ortogonalmente sobre o chão. Use π = 3.\nO comprimento da sombra, em metro, é",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "gab": "C",
+   "exp": "Com o sol a pino, cada ponto do arco cai bem abaixo dele: a sombra é o segmento entre as duas pontas = diâmetro = 4 m.\n6 é o comprimento do arco (3·2), que a projeção não preserva; 2 é o raio; 12 é a circunferência inteira; 3 é um quarto de circunferência.",
+   "fig": "variacoes_fig/2022_azul_180_4.svg"
+  }
+ ],
+ "2021_azul_168": [
+  {
+   "tipo": "numeros",
+   "ctx": "Em um octaedro regular, duas faces são opostas quando não têm nem aresta nem vértice em comum. Cada face do octaedro tem exatamente uma face oposta.\nQuantos pares de faces opostas tem um octaedro regular?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "gab": "C",
+   "exp": "O octaedro tem 8 faces; cada uma tem exatamente 1 oposta → 8/2 = 4 pares.\n8 conta cada face (cada par duas vezes); 3 é o número de pares de um cubo; 6 é o número de vértices."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em um octaedro regular, cada face é um triângulo. Considere uma face F. Algumas faces dividem uma aresta com F, outras dividem só um vértice com F e outras não têm nada em comum com F.\nQuantas faces não têm nem aresta nem vértice em comum com F?",
+   "alts": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "7"
+   ],
+   "gab": "B",
+   "exp": "Das 7 outras faces: 3 dividem uma aresta com F, 3 dividem só um vértice e sobra 1, a oposta.\n3 é o número de vizinhas por aresta (ou só por vértice); 4 conta as que não dividem aresta (3 + 1); 7 são todas as outras."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: duas faces vizinhas na planificação nunca ficam opostas no sólido montado.\nUma planificação de cubo tem quatro quadrados em coluna, numerados de cima para baixo 1, 2, 3 e 4; o quadrado 5 está colado à esquerda do 2 e o 6, à direita do 2.\nAo montar o cubo, a face oposta à face 1 é a",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "gab": "B",
+   "exp": "Numa fileira reta de quadrados, as faces opostas ficam pulando uma: 1 é oposta a 3 (e 2 a 4); 5 e 6, colados no mesmo quadrado em lados contrários, são opostos entre si.\n2 é vizinha (pegadinha); 4 é a ponta da fileira, mas é vizinha de 1 ao fechar; 5 e 6 encostam em 1.",
+   "fig": "variacoes_fig/2021_azul_168_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um poliedro convexo tem todas as faces triangulares, 6 vértices e 12 arestas.\nQuantas faces tem esse poliedro?",
+   "alts": [
+    "4",
+    "6",
+    "8",
+    "12",
+    "20"
+   ],
+   "gab": "C",
+   "exp": "Euler: V − A + F = 2 → 6 − 12 + F = 2 → F = 8 (é o octaedro). Confere: 8 faces · 3 arestas/2 = 12.\n4 é o tetraedro; 20 é o icosaedro; 6 e 12 repetem dados do enunciado."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma caixa cúbica de presente foi desmontada. Na planificação, quatro quadrados ficam em linha horizontal, da esquerda para a direita: A, B, C e D. O quadrado E está colado acima de B, e o F, abaixo de B.\nAo montar a caixa, a face oposta a E é a",
+   "alts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "gab": "E",
+   "exp": "E e F estão colados ao mesmo quadrado (B), em lados contrários → viram tampa e fundo, opostos.\nB é vizinha de E (está colada); A e C encostam em B e também tocam E; D é oposta a B, não a E.",
+   "fig": "variacoes_fig/2021_azul_168_4.svg"
+  }
+ ],
+ "pratica_00353": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um produto para tratar água de piscina deve ser usado na proporção de 2 mL para cada 1 000 L de água. Uma piscina de base retangular de 4 m por 6 m tem profundidade constante de 1,5 m, e o nível da água é mantido 30 cm abaixo da borda.\nA quantidade de produto, em mililitro, a ser adicionada é",
+   "alts": [
+    "14,4",
+    "57,6",
+    "72",
+    "86,4",
+    "576"
+   ],
+   "gab": "B",
+   "exp": "Altura da água = 1,5 − 0,3 = 1,2 m. Volume = 4·6·1,2 = 28,8 m³ = 28 800 L → 28,8 · 2 = 57,6 mL.\n72 usa a piscina cheia (1,5 m); 86,4 soma os 30 cm (1,8 m); 14,4 usa só os 30 cm; 576 erra a conversão por 10."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Para tratar a água de uma piscina, usam-se 3 mL de um produto a cada 1 000 L. A piscina tem base retangular de 2,5 m por 8 m, profundidade constante de 1,4 m, e a água fica 40 cm abaixo da borda.\nA quantidade de produto, em mililitro, é",
+   "alts": [
+    "6",
+    "24",
+    "60",
+    "84",
+    "108"
+   ],
+   "gab": "C",
+   "exp": "Altura da água = 1,4 − 0,4 = 1 m. Volume = 2,5·8·1 = 20 m³ = 20 000 L → 20 · 3 = 60 mL.\n84 usa 1,4 m (piscina cheia); 108 soma 1,4 + 0,4; 24 usa só os 40 cm; 6 divide por 10 a mais."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a profundidade da piscina não é a altura da água, e 1 m³ = 1 000 L.\nUm produto deve ser usado na proporção de 1 mL para cada 1 000 L. A piscina mede 5 m por 10 m, tem 2 m de profundidade, e a lâmina d'água fica 50 cm abaixo da borda.\nA quantidade de produto, em mililitro, é",
+   "alts": [
+    "75",
+    "100",
+    "125",
+    "750",
+    "75 000"
+   ],
+   "gab": "A",
+   "exp": "Altura da água = 2 − 0,5 = 1,5 m. Volume = 5·10·1,5 = 75 m³ = 75 000 L → 75 mL.\n100 usa a profundidade (2 m), a pegadinha; 125 soma 2 + 0,5; 75 000 esquece de dividir por 1 000 L; 750 erra a conversão."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma piscina de base retangular de 4 m por 5 m tem profundidade constante de 1,6 m. Para tratar toda a água, foram usados 36 mL de um produto indicado na proporção de 1,5 mL para cada 1 000 L.\nA que distância da borda, em centímetro, está a lâmina d'água?",
+   "alts": [
+    "0,4",
+    "4",
+    "12",
+    "40",
+    "120"
+   ],
+   "gab": "D",
+   "exp": "Volume = 36/1,5 = 24 mil litros = 24 m³. Altura da água = 24/(4·5) = 1,2 m. Distância à borda = 1,6 − 1,2 = 0,4 m = 40 cm.\n120 é a altura da água (não a distância à borda); 0,4 esquece de passar para cm; 4 e 12 erram a conversão."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um aquário tem a forma de paralelepípedo com 50 cm de comprimento, 30 cm de largura e 40 cm de altura. A água fica 4 cm abaixo da borda. O condicionador de água deve ser usado na proporção de 1 gota para cada 2 litros.\nQuantas gotas devem ser colocadas?",
+   "alts": [
+    "3",
+    "24",
+    "27",
+    "30",
+    "54"
+   ],
+   "gab": "C",
+   "exp": "Altura da água = 36 cm. Volume = 50·30·36 = 54 000 cm³ = 54 L → 54/2 = 27 gotas.\n30 usa o aquário cheio (40 cm); 54 esquece de dividir por 2; 24 tira os 4 cm duas vezes (32 cm); 3 erra a conversão."
+  }
+ ],
+ "2019_azul_136": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escultura é formada pelas letras P, I, N e E, cada uma recortada em uma chapa de 5 cm de espessura e 60 cm de altura, todas em pé (perpendiculares ao solo) e alinhadas. As larguras das letras são: P, 40 cm; I, 10 cm; N, 40 cm; E, 35 cm. Ao meio-dia, com o sol a pino, cada letra projeta no solo uma sombra retangular.\nA área total das sombras, em centímetro quadrado, é",
+   "alts": [
+    "20",
+    "125",
+    "625",
+    "800",
+    "7 500"
+   ],
+   "gab": "C",
+   "exp": "Visto de cima, cada letra é um retângulo de (largura) × (espessura 5 cm). Área = (40 + 10 + 40 + 35)·5 = 125·5 = 625 cm².\n7 500 usa a altura (vista de frente, não de cima); 800 trata todas as letras com 40 cm; 125 é só a soma das larguras; 20 é 4·5.",
+   "fig": "variacoes_fig/2019_azul_136_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A palavra SOL foi montada com letras de metal em pé, perpendiculares ao solo, alinhadas e com 15 cm de espaço entre letras vizinhas. As larguras são: S, 30 cm; O, 35 cm; L, 25 cm. Com o sol a pino, a sombra no chão vai do início da primeira letra ao fim da última.\nO comprimento dessa faixa de sombra, em centímetro, é",
+   "alts": [
+    "90",
+    "105",
+    "120",
+    "135",
+    "150"
+   ],
+   "gab": "C",
+   "exp": "3 letras têm 2 espaços entre si: 30 + 35 + 25 + 2·15 = 120 cm.\n90 esquece os espaços; 105 conta 1 espaço; 135 conta 3 (um por letra); 150 conta 4 (inclui as pontas).",
+   "fig": "variacoes_fig/2019_azul_136_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: com o sol a pino, a sombra mostra o objeto VISTO DE CIMA, e não visto de frente.\nAs letras P, I, N e E de uma escultura são chapas de mesma espessura, em pé (perpendiculares ao solo), alinhadas e igualmente espaçadas. Ao meio-dia, com o sol a pino, a sombra projetada no solo é formada por",
+   "alts": [
+    "as letras P, I, N e E, como vistas de frente.",
+    "as letras P, I, N e E espelhadas.",
+    "quatro retângulos finos, alinhados e igualmente espaçados.",
+    "um único retângulo contínuo.",
+    "quatro quadrados iguais."
+   ],
+   "gab": "C",
+   "exp": "De cima, cada chapa em pé aparece só pela sua \"borda\": um retângulo com comprimento = largura da letra e largura = espessura. Como há espaço entre as letras, são 4 retângulos separados.\nAs letras (normais ou espelhadas) seriam a sombra com o sol atrás delas, a pegadinha; um retângulo contínuo ignora os espaços; quadrados exigiriam largura = espessura."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma placa retangular está em pé, perpendicular ao solo. Ao meio-dia, com o sol a pino, sua sombra é um retângulo de 80 cm por 2 cm. A altura da placa é 50 cm.\nO volume da placa, em centímetro cúbico, é",
+   "alts": [
+    "100",
+    "160",
+    "4 000",
+    "8 000",
+    "16 000"
+   ],
+   "gab": "D",
+   "exp": "A sombra dá largura (80) e espessura (2) da placa; com a altura 50: V = 80·2·50 = 8 000 cm³.\n160 é só a área da sombra; 4 000 é a área da face (80·50); 100 é 2·50; 16 000 dobra a conta."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Cinco livros estão em pé, encostados um no outro, numa prateleira. Cada capa mede 20 cm (profundidade na prateleira) por 28 cm (altura), e as espessuras são 2, 3, 2, 4 e 1 cm. Uma lâmpada fica exatamente acima deles, iluminando de cima para baixo.\nA área da sombra dos livros na prateleira, em centímetro quadrado, é",
+   "alts": [
+    "12",
+    "240",
+    "336",
+    "560",
+    "2 800"
+   ],
+   "gab": "B",
+   "exp": "De cima, os livros formam um retângulo de 20 cm × (2 + 3 + 2 + 4 + 1) = 20 × 12 = 240 cm².\n336 usa a altura (28) no lugar da profundidade; 560 é a área de uma capa; 2 800 soma as 5 capas; 12 é só a espessura total.",
+   "fig": "variacoes_fig/2019_azul_136_4.svg"
+  }
+ ],
+ "2020_azul_168": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um recipiente em forma de paralelepípedo reto-retângulo tem base de 5 cm por 4 cm e altura de 12 cm. Ele tem água até 6 cm de altura e um objeto flutuando. Para retirar o objeto, a água precisa chegar a 10 cm. Para isso, serão colocadas bolinhas de 8 cm³ cada, que ficam totalmente submersas.\nO número mínimo de bolinhas é",
+   "alts": [
+    "5",
+    "10",
+    "15",
+    "25",
+    "30"
+   ],
+   "gab": "B",
+   "exp": "A água precisa subir 10 − 6 = 4 cm → volume = 5·4·4 = 80 cm³ → 80/8 = 10 bolinhas.\n25 usa a altura final toda (10 cm); 30 usa a altura do recipiente (12 cm); 15 usa os 6 cm já com água; 5 esquece uma dimensão da base."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um tanque em forma de paralelepípedo reto-retângulo tem base de 6 cm por 5 cm. A água está a 10 cm de altura e precisa chegar a 14 cm. Para isso, serão colocadas esferas de 5 cm³ cada, que ficam totalmente submersas.\nO número mínimo de esferas é",
+   "alts": [
+    "6",
+    "20",
+    "24",
+    "60",
+    "84"
+   ],
+   "gab": "C",
+   "exp": "Subida = 4 cm → 6·5·4 = 120 cm³ → 120/5 = 24.\n84 usa a altura final (14 cm); 60 usa a altura atual (10 cm); 6 é só a área da base dividida por 5; 20 usa base 5 × 5."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: se a divisão não der exata, é preciso arredondar para CIMA, senão a água não chega à altura pedida.\nUm recipiente com base retangular de 5 cm por 4 cm tem água até 7 cm. A água precisa chegar a pelo menos 12 cm. Serão colocadas bolinhas de 6 cm³ cada, totalmente submersas.\nO número mínimo de bolinhas é",
+   "alts": [
+    "16",
+    "17",
+    "23",
+    "40",
+    "100"
+   ],
+   "gab": "B",
+   "exp": "Subida = 5 cm → 5·4·5 = 100 cm³ → 100/6 ≈ 16,7 → 17 bolinhas.\n16 arredonda para baixo (a água fica abaixo de 12 cm), a pegadinha; 40 usa a altura final 12; 23 usa a altura atual 7; 100 é o volume, não o número de bolinhas."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um recipiente em forma de paralelepípedo reto-retângulo tem base de 4 cm por 3 cm e água até 8 cm de altura. São colocadas nele 10 bolinhas de 6 cm³ cada, que ficam totalmente submersas, sem a água transbordar.\nA nova altura da água, em centímetro, é",
+   "alts": [
+    "5",
+    "13",
+    "15",
+    "18",
+    "23"
+   ],
+   "gab": "B",
+   "exp": "Volume das bolinhas = 60 cm³ → subida = 60/(4·3) = 5 cm → altura = 8 + 5 = 13 cm.\n5 é só a subida (esquece os 8 cm iniciais); 18 soma 1 cm por bolinha; 15 e 23 dividem o volume errado pela base."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um corvo encontrou uma jarra em forma de prisma de base quadrada com 6 cm de lado. A água está a 10 cm de altura, mas ele só alcança se a água chegar a 16 cm. Ele joga pedrinhas de 4 cm³ cada, que afundam totalmente.\nQual o número mínimo de pedrinhas?",
+   "alts": [
+    "9",
+    "12",
+    "24",
+    "36",
+    "54"
+   ],
+   "gab": "E",
+   "exp": "Subida = 6 cm → 6·6·6 = 216 cm³ → 216/4 = 54 pedrinhas.\n9 esquece a altura (36/4); 36 é só a área da base; 24 e 12 usam a subida pela metade ou base 6 × 2."
+  }
+ ],
+ "2020_azul_172": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma iluminação de Natal em forma de cone será feita com 25 mangueiras de luz iguais, esticadas em linha reta de um ponto a 6 m de altura de um poste até pontos de uma circunferência no chão, centrada na base do poste, dividida em 25 arcos iguais. Serão usados exatamente 250 m de mangueira.\nO raio da circunferência, em metro, deve ser",
+   "alts": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "11,66"
+   ],
+   "gab": "C",
+   "exp": "Cada mangueira = 250/25 = 10 m (geratriz). Pitágoras: r² + 6² = 10² → r² = 64 → r = 8 m.\n10 é a própria mangueira (geratriz ≠ raio); 11,66 soma os quadrados (√(36 + 100)); 6 é a altura.",
+   "fig": "variacoes_fig/2020_azul_172_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma árvore de Natal de luzes terá 16 mangueiras iguais, esticadas do ponto a 5 m de altura de um poste até uma circunferência no chão centrada no poste. Serão usados exatamente 208 m de mangueira no total.\nO raio da circunferência, em metro, é",
+   "alts": [
+    "8",
+    "12",
+    "13",
+    "13,93",
+    "18"
+   ],
+   "gab": "B",
+   "exp": "Mangueira = 208/16 = 13 m. r² = 13² − 5² = 169 − 25 = 144 → r = 12 m.\n13 é a geratriz; 13,93 soma em vez de subtrair (√194); 18 é 13 + 5; 8 é 13 − 5.",
+   "fig": "variacoes_fig/2020_azul_172_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a mangueira é a hipotenusa do triângulo retângulo formado com o poste e o raio; o raio é um cateto.\nUm cone de luzes terá 30 mangueiras iguais, do ponto a 4 m de altura do poste até uma circunferência no chão, totalizando exatamente 150 m.\nO raio da circunferência, em metro, é",
+   "alts": [
+    "3",
+    "4",
+    "5",
+    "6,4",
+    "9"
+   ],
+   "gab": "A",
+   "exp": "Mangueira = 150/30 = 5 m. r² = 5² − 4² = 9 → r = 3 m.\n6,4 trata a mangueira como cateto (√(16 + 25)), a pegadinha; 9 esquece a raiz; 5 é a mangueira; 4 é a altura.",
+   "fig": "variacoes_fig/2020_azul_172_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um síndico quer montar um cone de luzes com 20 mangueiras iguais, esticadas de um ponto a 8 m de altura de um poste até uma circunferência de raio 6 m no chão, centrada no poste.\nQuantos metros de mangueira, no total, serão necessários?",
+   "alts": [
+    "120",
+    "140",
+    "160",
+    "200",
+    "280"
+   ],
+   "gab": "D",
+   "exp": "Cada mangueira: √(6² + 8²) = √100 = 10 m. Total = 20 · 10 = 200 m.\n280 usa 6 + 8 = 14 por mangueira; 160 usa só a altura; 120 usa só o raio; 140 é (6 + 8) · 10.",
+   "fig": "variacoes_fig/2020_azul_172_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma barraca é presa por 8 cordas iguais, esticadas do topo de um mastro a 1,5 m de altura até estacas no chão, dispostas em uma circunferência centrada no mastro. As 8 cordas somam exatamente 20 m.\nA distância, em metro, entre duas estacas diametralmente opostas é",
+   "alts": [
+    "2",
+    "2,5",
+    "2,92",
+    "4",
+    "5"
+   ],
+   "gab": "D",
+   "exp": "Corda = 20/8 = 2,5 m. Raio = √(2,5² − 1,5²) = √4 = 2 m. Estacas opostas: diâmetro = 4 m.\n2 é o raio (a pergunta pede o diâmetro); 2,5 é a corda; 2,92 soma os quadrados; 5 é duas cordas.",
+   "fig": "variacoes_fig/2020_azul_172_4.svg"
+  }
+ ],
+ "2021_azul_166": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um contêiner em forma de paralelepípedo terá as quatro paredes pintadas por dentro e por fora, e o piso interno também pintado. O projeto mudou: o comprimento e a largura foram TRIPLICADOS, e a altura foi mantida.\nEm relação ao projeto original, a área a pintar nas paredes e a área do piso ficam multiplicadas, respectivamente, por",
+   "alts": [
+    "3 e 3.",
+    "27 e 9.",
+    "9 e 3.",
+    "9 e 9.",
+    "3 e 9."
+   ],
+   "gab": "E",
+   "exp": "Paredes: 2·h·(c + l) → 2·h·(3c + 3l) = 3 vezes (a altura não mudou). Piso: c·l → 3c·3l = 9 vezes.\n9 e 9 trata as paredes como área que escala ao quadrado; 27 é fator de volume; 3 e 3 esquece que o piso tem as duas medidas triplicadas."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "No projeto original de um contêiner, seriam gastos 40 L de tinta nas paredes (por dentro e por fora) e 10 L no piso. O comprimento e a largura foram dobrados, e a altura foi mantida.\nO total de tinta, em litro, para o novo projeto é",
+   "alts": [
+    "90",
+    "100",
+    "120",
+    "160",
+    "360"
+   ],
+   "gab": "C",
+   "exp": "Paredes dobram (altura igual): 80 L. Piso quadruplica: 40 L. Total = 120 L.\n100 dobra tudo; 160 quadruplica tudo; 90 só dobra as paredes; 360 usa 8 vezes nas paredes."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a área das paredes depende da altura, que NÃO mudou; só comprimento e largura dobraram.\nUm contêiner de 5 m por 3 m e 2,5 m de altura precisaria de 10 L de tinta acrílica para as paredes (dentro e fora). O comprimento e a largura foram dobrados (10 m por 6 m), com a mesma altura.\nQuantos litros de tinta acrílica serão necessários para as paredes?",
+   "alts": [
+    "10",
+    "15",
+    "20",
+    "40",
+    "80"
+   ],
+   "gab": "C",
+   "exp": "Paredes: 2·2,5·(5 + 3) = 40 m² por lado → 2·2,5·(10 + 6) = 80 m². Dobra → 20 L.\n40 L é tratar como área que quadruplica (a pegadinha, vale para o piso); 80 L é fator de volume (8); 15 L não segue nenhuma proporção correta."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um contêiner tem 6 m de comprimento e 2 m de largura. Após uma mudança no projeto, com a altura mantida, a tinta para as paredes passou a ser 3 vezes a original e a tinta para o piso, 9 vezes a original.\nO que aconteceu com o comprimento e a largura?",
+   "alts": [
+    "Ambos foram multiplicados por 9.",
+    "Ambos foram multiplicados por 4,5.",
+    "O comprimento foi multiplicado por 9, e a largura foi mantida.",
+    "O comprimento foi multiplicado por 3, e a largura foi mantida.",
+    "Ambos foram multiplicados por 3."
+   ],
+   "gab": "E",
+   "exp": "Piso ×9 = k·k → k = 3 nos dois. Confere as paredes: 2h(18 + 6) = 3·2h(6 + 2).\nComprimento ×9 com largura mantida também dá piso ×9, mas as paredes ficariam 2h(54 + 2) = 7 vezes; ×9 nos dois daria piso ×81; ×3 só no comprimento daria piso ×3."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma caixa sem tampa, de 20 cm por 10 cm de base e 8 cm de altura, será forrada com papel nas quatro laterais (só por fora) e no fundo (só por dentro). Uma nova caixa terá comprimento e largura dobrados (40 cm por 20 cm) e a mesma altura.\nA área de papel, em centímetro quadrado, para a nova caixa é",
+   "alts": [
+    "1 280",
+    "1 360",
+    "1 760",
+    "2 720",
+    "5 440"
+   ],
+   "gab": "C",
+   "exp": "Laterais: 2·8·(40 + 20) = 960. Fundo: 40·20 = 800. Total = 1 760 cm².\n1 360 dobra tudo (original 680); 2 720 quadruplica tudo; 5 440 usa fator 8; 1 280 não dobra as laterais (480 + 800)."
+  }
+ ],
+ "2022_azul_169": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja vende cinco modelos de caixa-d'água cilíndrica. O modelo I tem profundidade P e área da base Ab. Os demais são:\n• II: o triplo da profundidade e um terço da área da base do modelo I;\n• III: o triplo da profundidade e metade do raio da base do modelo I;\n• IV: metade da profundidade e o triplo do raio da base do modelo I;\n• V: um terço da profundidade e o dobro da área da base do modelo I.\nO modelo de maior capacidade é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "D",
+   "exp": "V = área da base × profundidade; raio ×k → área ×k². Fatores: II 3·1/3 = 1; III 3·1/4 = 0,75; IV (1/2)·9 = 4,5; V (1/3)·2 ≈ 0,67 → IV.\nQuem multiplica o raio como se fosse área acha IV = 1,5 e erra."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Cinco modelos de caixa-d'água cilíndrica têm dimensões dadas em relação ao modelo I (profundidade P, raio da base r):\n• II: o dobro da profundidade e o dobro da área da base;\n• III: metade da profundidade e o triplo do raio;\n• IV: o quádruplo da profundidade e a mesma base;\n• V: a mesma profundidade e o dobro do raio.\nO modelo de maior capacidade é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "C",
+   "exp": "Fatores: II 2·2 = 4; III (1/2)·3² = 4,5; IV 4; V 2² = 4 → III.\nII, IV e V empatam em 4; tratar o raio triplicado como área triplicada daria III = 1,5."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: multiplicar o RAIO por k multiplica a ÁREA da base por k².\nModelos de caixa-d'água cilíndrica em relação ao modelo I:\n• II: metade da profundidade e o triplo do raio;\n• III: o dobro da profundidade e o dobro da área da base;\n• IV: o triplo da profundidade e a mesma base;\n• V: o quádruplo da profundidade e metade do raio.\nO modelo de maior capacidade é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "B",
+   "exp": "Fatores: II (1/2)·9 = 4,5; III 2·2 = 4; IV 3; V 4·(1/4) = 1 → II.\nQuem trata raio como área faz II = 1,5 e V = 2 e escolhe III, a pegadinha."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma caixa-d'água cilíndrica terá um quarto da profundidade de outra, mas deve ter a mesma capacidade.\nO raio da base da nova caixa deve ser o da original multiplicado por",
+   "alts": [
+    "0,25",
+    "0,5",
+    "1",
+    "2",
+    "4"
+   ],
+   "gab": "D",
+   "exp": "Profundidade ×1/4 → a área da base precisa ×4 → raio ×√4 = 2.\n4 multiplica o raio como se fosse a área; 0,25 copia o fator da profundidade; 0,5 inverte."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Cinco panelas cilíndricas (P, Q, R, S e T) foram feitas a partir de uma panela padrão de raio r e altura h:\n• P: o triplo do raio e um quarto da altura;\n• Q: o dobro do raio e metade da altura;\n• R: o mesmo raio e o dobro da altura;\n• S: metade do raio e o quádruplo da altura;\n• T: 1,5 vez o raio e 0,8 vez a altura.\nA panela de maior capacidade é a",
+   "alts": [
+    "P.",
+    "Q.",
+    "R.",
+    "S.",
+    "T."
+   ],
+   "gab": "A",
+   "exp": "Fator = (raio)² × altura: P 9·1/4 = 2,25; Q 4·1/2 = 2; R 2; S 1/4·4 = 1; T 2,25·0,8 = 1,8 → P.\nSem elevar o raio ao quadrado, P daria 0,75 e pareceria a pior; Q e R empatam em 2."
+  }
+ ],
+ "2020_azul_151": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um tronco reto de pirâmide é obtido cortando uma pirâmide regular por um plano paralelo à base e retirando a parte de cima. Considere o tronco de uma pirâmide regular de base pentagonal.\nAs figuras planas que formam a superfície desse tronco são",
+   "alts": [
+    "1 pentágono e 5 triângulos isósceles.",
+    "2 pentágonos e 5 retângulos.",
+    "2 pentágonos e 5 triângulos.",
+    "1 pentágono e 5 trapézios isósceles.",
+    "2 pentágonos e 5 trapézios isósceles."
+   ],
+   "gab": "E",
+   "exp": "O corte cria uma segunda base (pentágono menor) e cada triângulo lateral perde a ponta, virando trapézio isósceles → 2 pentágonos + 5 trapézios (7 faces).\nPentágono + triângulos é a pirâmide inteira; retângulos seriam de prisma; 1 pentágono esquece a base de cima."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um templo tem a forma de um tronco reto de pirâmide de base quadrada (duas bases quadradas paralelas, de tamanhos diferentes, e faces laterais trapezoidais).\nQuantas arestas tem esse tronco?",
+   "alts": [
+    "6",
+    "8",
+    "10",
+    "12",
+    "16"
+   ],
+   "gab": "D",
+   "exp": "4 arestas na base de baixo + 4 na de cima + 4 laterais = 12. Confere Euler: V − A + F = 8 − 12 + 6 = 2.\n8 é o número de vértices; 6 o de faces; 16 conta as laterais duas vezes; 10 esquece as laterais de um lado."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: cortar uma pirâmide por um plano paralelo à base troca os triângulos laterais por trapézios e cria uma nova base.\nAs figuras planas que formam a superfície de um tronco reto de pirâmide regular de base triangular são",
+   "alts": [
+    "2 triângulos equiláteros e 3 trapézios isósceles.",
+    "1 triângulo equilátero e 3 triângulos isósceles.",
+    "2 triângulos equiláteros e 3 retângulos.",
+    "2 triângulos equiláteros e 3 trapézios retângulos.",
+    "3 trapézios isósceles."
+   ],
+   "gab": "A",
+   "exp": "Bases: 2 triângulos equiláteros (paralelos, tamanhos diferentes). Laterais: cada triângulo isósceles perde a ponta → trapézio isósceles.\n1 triângulo + 3 triângulos é a pirâmide antes do corte, a pegadinha; retângulos é prisma; trapézio retângulo exigiria aresta lateral perpendicular à base."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A superfície de um sólido é formada por 2 hexágonos regulares paralelos, de tamanhos diferentes, e 6 trapézios isósceles iguais.\nEsse sólido é",
+   "alts": [
+    "um prisma hexagonal.",
+    "uma pirâmide hexagonal.",
+    "um tronco de pirâmide hexagonal.",
+    "um tronco de cone.",
+    "um prisma de base trapezoidal."
+   ],
+   "gab": "C",
+   "exp": "Duas bases paralelas de tamanhos diferentes + laterais em trapézio = tronco de pirâmide; base hexagonal → tronco de pirâmide hexagonal.\nPrisma teria bases iguais e laterais retangulares; pirâmide teria 1 base e triângulos; tronco de cone tem bases circulares."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um vaso de planta sem tampa tem a forma de um tronco reto de pirâmide de base quadrada, com a boca (quadrado maior) aberta para cima. Ele será montado colando peças planas de madeira.\nAs peças necessárias são",
+   "alts": [
+    "2 quadrados e 4 trapézios isósceles.",
+    "1 quadrado e 4 trapézios isósceles.",
+    "1 quadrado e 4 triângulos isósceles.",
+    "1 quadrado e 4 retângulos.",
+    "2 quadrados e 4 retângulos."
+   ],
+   "gab": "B",
+   "exp": "O tronco teria 2 quadrados + 4 trapézios isósceles, mas a boca é aberta: sobra 1 quadrado (fundo) + 4 trapézios.\n2 quadrados esquece que não há tampa; triângulos seriam de pirâmide; retângulos, de caixa (prisma)."
+  }
+ ],
+ "2021_azul_167": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um povoado de 50 habitantes terá um reservatório em forma de cilindro circular reto com 4 m de diâmetro interno. Ele deve abastecer a população por exatamente 8 dias, com consumo médio de 150 litros por habitante por dia. Use 3 como aproximação para π.\nA altura interna mínima do reservatório, em metro, é",
+   "alts": [
+    "1,25",
+    "4,38",
+    "5",
+    "5,63",
+    "20"
+   ],
+   "gab": "C",
+   "exp": "Volume = 50·150·8 = 60 000 L = 60 m³. Raio = 2 m → base = 3·2² = 12 m² → h = 60/12 = 5 m.\n1,25 usa o diâmetro como raio (3·4² = 48); 4,38 e 5,63 usam 7 e 9 dias; 20 divide só por π (esquece r²)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um reservatório cilíndrico de 6 m de diâmetro interno deve atender 60 pessoas por 6 dias, com consumo de 100 litros por pessoa por dia. Use π = 3.\nA altura interna mínima, em metro, é aproximadamente",
+   "alts": [
+    "0,33",
+    "1,33",
+    "1,56",
+    "4",
+    "12"
+   ],
+   "gab": "B",
+   "exp": "Volume = 60·100·6 = 36 000 L = 36 m³. Raio 3 → base = 3·9 = 27 m² → h = 36/27 ≈ 1,33 m.\n0,33 usa diâmetro como raio (3·36 = 108); 1,56 usa 7 dias; 4 esquece o π (36/9); 12 divide só por π."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o dado é o DIÂMETRO, e o consumo está em litro (1 m³ = 1 000 L).\nUm reservatório cilíndrico de 4 m de diâmetro deve abastecer 80 pessoas por 6 dias, com 125 L por pessoa por dia. Use π = 3.\nA altura interna mínima, em metro, é",
+   "alts": [
+    "1,25",
+    "5",
+    "15",
+    "20",
+    "5 000"
+   ],
+   "gab": "B",
+   "exp": "Volume = 80·125·6 = 60 000 L = 60 m³. Raio = 2 → base = 12 m² → h = 5 m.\n1,25 usa 4 m como raio, a pegadinha; 5 000 não converte litro para m³; 15 esquece o π (60/4); 20 esquece o r² (60/3)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um reservatório cilíndrico tem 4 m de diâmetro interno e 3 m de altura interna e é reabastecido quando esvazia. Ele atende 60 habitantes, cada um consumindo 100 litros por dia. Use π = 3.\nPor quantos dias o reservatório cheio abastece a população?",
+   "alts": [
+    "6",
+    "12",
+    "18",
+    "24",
+    "36"
+   ],
+   "gab": "A",
+   "exp": "Volume = 3·2²·3 = 36 m³ = 36 000 L. Consumo diário = 60·100 = 6 000 L → 36 000/6 000 = 6 dias.\n24 usa o diâmetro como raio (144 m³); 36 confunde o volume em m³ com dias; 12 e 18 erram o raio ou a altura."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma família de 4 pessoas quer uma caixa-d'água cilíndrica de 2 m de diâmetro interno que guarde água para 5 dias, com consumo de 150 litros por pessoa por dia. Use π = 3.\nA altura interna mínima da caixa, em metro, é",
+   "alts": [
+    "0,2",
+    "0,25",
+    "0,8",
+    "1",
+    "3"
+   ],
+   "gab": "D",
+   "exp": "Volume = 4·150·5 = 3 000 L = 3 m³. Raio 1 → base = 3·1² = 3 m² → h = 1 m.\n0,25 usa o diâmetro como raio (base 12); 0,2 esquece os 5 dias; 0,8 usa 4 dias; 3 é o volume, não a altura."
+  }
+ ],
+ "2020_azul_152": [
+  {
+   "tipo": "numeros",
+   "ctx": "Em um processo de aeração, um líquido sai de um tanque T1, passa por um aerador que aumenta seu volume em 20% e depois por outro que aumenta o volume em mais 10%, e é armazenado no tanque T2. Os tanques são prismas retos: a base de T1 mede c por L, e a base de T2 mede 2c por L. Seja x a altura da coluna de líquido que saiu de T1 e y a altura que chegou a T2.\nA relação entre y e x é",
+   "alts": [
+    "y = 0,6x",
+    "y = 0,65x",
+    "y = 0,66x",
+    "y = 1,3x",
+    "y = 1,32x"
+   ],
+   "gab": "C",
+   "exp": "Volume que sai: cLx. Chega: 1,2·1,1·cLx = 1,32cLx. Em T2 (área 2cL): y = 1,32cLx/(2cL) = 0,66x.\n1,32x esquece que a base de T2 é o dobro; 0,65x soma as porcentagens (1,3/2); 0,6x usa só os 20%."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um líquido sai de um tanque T1, ganha 25% de volume em um primeiro aerador e mais 20% em um segundo, e vai para o tanque T2. Os tanques são prismas retos: a base de T1 mede c por L e a de T2 mede c/3 por 3L. Seja x a altura que saiu de T1 e y a altura que chegou a T2.\nA relação entre y e x é",
+   "alts": [
+    "y = 0,45x",
+    "y = 1,2x",
+    "y = 1,25x",
+    "y = 1,45x",
+    "y = 1,5x"
+   ],
+   "gab": "E",
+   "exp": "Áreas iguais: (c/3)·3L = cL. Fator de volume: 1,25·1,2 = 1,5 → y = 1,5x.\n1,45x soma 25% + 20%; 1,25x e 1,2x usam só um aerador; 0,45x pega só o acréscimo."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: aumentos sucessivos se MULTIPLICAM; não se somam as porcentagens.\nUm líquido sai de T1, ganha 30% de volume em um aerador e mais 10% em outro, e chega a T2. As bases de T1 (c por L) e de T2 (c/2 por 2L) têm a mesma área. Sendo x a altura que saiu de T1 e y a que chegou a T2, a relação é",
+   "alts": [
+    "y = 1,1x",
+    "y = 1,3x",
+    "y = 1,4x",
+    "y = 1,43x",
+    "y = 2,4x"
+   ],
+   "gab": "D",
+   "exp": "1,3·1,1 = 1,43; mesma área de base → y = 1,43x.\n1,4x soma 30% + 10%, a pegadinha; 1,3x e 1,1x usam só um aerador; 2,4x soma 1,3 + 1,1."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um líquido passa por dois aeradores entre os tanques T1 e T2, que têm bases de mesma área. O primeiro aerador aumenta o volume em 15%. Sabe-se que a altura y que chega a T2 e a altura x que sai de T1 obedecem a y = 1,38x.\nO segundo aerador aumenta o volume em",
+   "alts": [
+    "5%",
+    "15%",
+    "20%",
+    "23%",
+    "38%"
+   ],
+   "gab": "C",
+   "exp": "1,15·k = 1,38 → k = 1,2 → aumento de 20%.\n23% é subtrair as porcentagens (38 − 15); 38% atribui tudo ao segundo; 15% repete o primeiro."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma massa de pão ocupa uma altura x em uma forma retangular A, de base 20 cm por 10 cm. Ela cresce 20% em volume na primeira fermentação e mais 25% na segunda e, então, é passada para uma forma B, de base 25 cm por 16 cm, ocupando nela uma altura y.\nA relação entre y e x é",
+   "alts": [
+    "y = 0,725x",
+    "y = 0,75x",
+    "y = 1,45x",
+    "y = 1,5x",
+    "y = 3x"
+   ],
+   "gab": "B",
+   "exp": "Volume final = 1,2·1,25·200x = 300x cm³. Base de B = 400 cm² → y = 300x/400 = 0,75x.\n1,5x esquece que B tem o dobro da área; 0,725x soma as porcentagens (1,45/2); 1,45x faz as duas coisas erradas; 3x multiplica pela razão das áreas em vez de dividir."
+  }
+ ],
+ "2020_azul_161": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja vende dois tipos de caixa-d'água cilíndrica, A e B, com o mesmo volume. A altura da caixa B é igual a um nono da altura da caixa A.\nSe R é o raio da caixa A, o raio da caixa B é",
+   "alts": [
+    "3R",
+    "R√3",
+    "R/3",
+    "9R",
+    "81R"
+   ],
+   "gab": "A",
+   "exp": "πR²h = πr²(h/9) → r² = 9R² → r = 3R.\n9R esquece a raiz (trata raio como área); 81R eleva em vez de tirar a raiz; R/3 inverte; R√3 tira raiz de 3 em vez de 9."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Duas caixas-d'água cilíndricas, A e B, têm o mesmo volume. A altura de B é 16% da altura de A.\nSe R é o raio de A, o raio de B é",
+   "alts": [
+    "2,5R",
+    "0,4R",
+    "4R",
+    "6,25R",
+    "16R"
+   ],
+   "gab": "A",
+   "exp": "r²·0,16h = R²h → r² = R²/0,16 = 6,25R² → r = 2,5R.\n6,25R esquece a raiz; 0,4R é √0,16 sem inverter; 16R e 4R tratam a porcentagem como fator direto."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: no volume do cilindro (πr²h), o raio entra AO QUADRADO; se a altura diminui k vezes, o raio não aumenta k vezes.\nDuas caixas-d'água cilíndricas, A e B, têm o mesmo volume, e a altura de B é 4% da altura de A. Se R é o raio de A, o raio de B é",
+   "alts": [
+    "R/5",
+    "25R",
+    "625R",
+    "5R",
+    "12,5R"
+   ],
+   "gab": "D",
+   "exp": "4% = 1/25 → r² = 25R² → r = 5R.\n25R compensa a altura direto no raio (sem raiz), a pegadinha; 625R eleva ao quadrado; 12,5R é 25/2; R/5 inverte."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Duas caixas-d'água cilíndricas, A e B, têm o mesmo volume. O raio da caixa B é o triplo do raio da caixa A.\nA altura de B, em relação à altura de A, é aproximadamente",
+   "alts": [
+    "3%",
+    "9%",
+    "11,1%",
+    "33,3%",
+    "300%"
+   ],
+   "gab": "C",
+   "exp": "Raio ×3 → área da base ×9 → altura ÷9 = 1/9 ≈ 11,1%.\n33,3% divide por 3 (esquece o quadrado); 9% confunde 1/9 com 9%; 300% aumenta em vez de diminuir; 3% não segue a conta."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "A mesma quantidade de massa de bolo é colocada em duas formas cilíndricas: a forma B tem o dobro do diâmetro da forma A. Considere que a massa preenche o fundo das formas por igual.\nA altura da massa na forma B será",
+   "alts": [
+    "o dobro da altura em A.",
+    "a mesma altura de A.",
+    "a metade da altura em A.",
+    "a oitava parte da altura em A.",
+    "a quarta parte da altura em A."
+   ],
+   "gab": "E",
+   "exp": "Diâmetro ×2 → raio ×2 → área do fundo ×4 → mesma massa fica com altura ÷4.\nA metade é o erro de não elevar ao quadrado; a oitava parte usa fator de volume (2³); o dobro inverte a relação."
+  }
+ ]
+}

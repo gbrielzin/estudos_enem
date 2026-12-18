@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisão MT e CN</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e2e0d8;--blue:#2457c5;--green:#1f7a3a;--amber:#b7791f;--red:#b3261e;--zone:#e5f4e9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--green:#6fd08a;--amber:#f0c05c;--red:#ff8a80;--zone:#1b3324}}
+:root[data-theme="dark"]{--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--green:#6fd08a;--amber:#f0c05c;--red:#ff8a80;--zone:#1b3324}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:900px;margin:0 auto;padding:24px 16px 64px}h1{margin:0 0 4px;font-size:1.6rem}h2{font-size:1.15rem;margin:28px 0 8px}
+.lead{color:var(--mute);margin:0 0 16px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}.arr{color:var(--mute)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.row{display:grid;grid-template-columns:42px 1fr 46px 70px;gap:6px;align-items:center;font-size:.85rem;padding:2px 4px;border-radius:6px}
+.row.z{background:var(--zone)}.bar{height:10px;border-radius:5px;background:var(--blue)}.st{font-size:.75rem;color:var(--mute)}
+.ok{color:var(--green)}.no{color:var(--red)}.out{opacity:.45}
+.legend span{display:inline-block;margin-right:12px;font-size:.85rem}
+</style></head><body><main>
+<h1>Decisão de cima: MT e CN</h1>
+<p class="lead">Pra revisar a lógica: dados de entrada → regra → ranking. 15/10/2026. Números "hoje" são estimativas do app.</p>
+
+<h2>1. Entradas</h2>
+<div class="card"><table>
+<tr><th>Área</th><th>ENEM 2025 (oficial)</th><th>Hoje (app)</th><th>Peso Unicamp CC not.*</th><th>Mínimo*</th></tr>
+<tr><td>Matemática</td><td>669</td><td>~695</td><td><b>4</b></td><td>600</td></tr>
+<tr><td>Natureza</td><td>475</td><td>~560</td><td><b>3</b></td><td><b>550</b> ← risco de eliminar</td></tr>
+<tr><td>Linguagens</td><td>561</td><td>sem dado novo</td><td>2</td><td>550</td></tr>
+<tr><td>Humanas</td><td>527</td><td>sem dado novo</td><td>1</td><td>500</td></tr>
+<tr><td>Redação</td><td>700</td><td>~700–880</td><td>1</td><td>500</td></tr>
+</table><p class="st">*Pesos e mínimos do Enem-Unicamp 2026 (conferir 2027). MT e CN caem no MESMO dia (15/11).</p></div>
+
+<h2>2. A decisão</h2>
+<div class="card flow">
+<span class="step">MT pesa mais (4)</span><span class="arr">+</span><span class="step">CN pode eliminar (mín. 550)</span><span class="arr">+</span><span class="step">mesmo dia de prova</span><span class="arr">→</span><span class="step"><b>as duas todo dia</b>: MT manhã (45%), CN tarde (35%)</span>
+</div>
+<div class="card">
+<b>Regra do teto (igual nas duas, número diferente):</b> treinar da faixa <b>nível − 0,5</b> até <b>nível + 1,5</b> em b. Nível em b ≈ (nota − 500) ÷ 100.
+<table style="margin-top:8px">
+<tr><th></th><th>Nível hoje</th><th>em b</th><th>Zona de treino (b)</th><th>Teto ≈ nota</th></tr>
+<tr><td>MT</td><td>~700</td><td>2,0</td><td>1,5 a <b>3,5</b></td><td>~850 (sonho 800 + 50)</td></tr>
+<tr><td>CN</td><td>~560</td><td>0,6</td><td>0,1 a <b>2,0</b></td><td>~700 (meta 600–650 + 50)</td></tr>
+</table>
+<p style="margin:10px 0 0"><b>Por quê:</b> na TRI, a questão muito abaixo do seu nível você já acerta; a muito acima tem pouca chance de virar acerto em 24 dias. O ganho está nas questões perto do seu nível, que você às vezes erra. Abaixo da zona entra só como revisão rápida.</p>
+<p class="st"><b>Limites:</b> b só compara dentro da mesma área (cada área tem a própria escala). 500 + 100·b é aproximação. A TRI também usa a (discriminação) e c (chute), que o teto ignora. O "nível hoje" é estimativa.</p>
+</div>
+
+<h2>2b. Qual TEMA treinar (cruzando os dados)</h2>
+<div class="card flow"><span class="step">Quantas questões o tema tem por prova<br><span class="st">corpus INEP 2009–2025 (média 2020–25)</span></span><span class="arr">×</span><span class="step">Quanto você erra<br><span class="st">1ª tentativa no app</span></span><span class="arr">=</span><span class="step"><b>Questões perdidas por prova</b><br><span class="st">quanto maior, mais ponto pra recuperar</span></span></div>
+<div class="card"><b>Natureza</b>: foco = os 5 primeiros, nessa ordem de rodízio
+<table style="margin-top:6px"><tr><th>Tema</th><th>Questões/prova</th><th>Seu acerto</th><th>Perdidas/prova</th><th></th></tr><tr><td>1º Química orgânica e polímeros</td><td>4.5</td><td>2/17 (12%)</td><td><b>4.0</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--blue);width:100%"></div></td></tr><tr><td>2º Eletricidade e magnetismo</td><td>4.7</td><td>6/20 (30%)</td><td><b>3.3</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--blue);width:83%"></div></td></tr><tr><td>3º Mecânica</td><td>4.2</td><td>9/22 (41%)</td><td><b>2.5</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--blue);width:63%"></div></td></tr><tr><td>4º Equilíbrio, ácido-base e cinética</td><td>2.5</td><td>1/9 (11%)</td><td><b>2.2</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--blue);width:56%"></div></td></tr><tr><td>5º Citologia e metabolismo</td><td>2.2</td><td>0/7 (0%)</td><td><b>2.2</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--blue);width:55%"></div></td></tr><tr><td>6º Fisiologia humana</td><td>2.7</td><td>3/12 (25%)</td><td><b>2.0</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:51%"></div></td></tr><tr><td>7º Genética e biotecnologia</td><td>3.2</td><td>6/16 (38%)</td><td><b>2.0</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:50%"></div></td></tr><tr><td>8º Ligações, materiais e separação</td><td>3.2</td><td>4/10 (40%)</td><td><b>1.9</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:48%"></div></td></tr><tr><td>9º Ondas, acústica e óptica</td><td>2.2</td><td>3/16 (19%)</td><td><b>1.8</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:45%"></div></td></tr><tr><td>10º Evolução, botânica e zoologia</td><td>2.7</td><td>8/18 (44%)</td><td><b>1.5</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:38%"></div></td></tr><tr><td>11º Ecologia e meio ambiente</td><td>2.8</td><td>12/24 (50%)</td><td><b>1.4</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:35%"></div></td></tr><tr><td>12º Saúde e microrganismos</td><td>2.2</td><td>5/10 (50%)</td><td><b>1.1</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:28%"></div></td></tr><tr><td>13º Estequiometria e química geral</td><td>1.3</td><td>9/18 (50%)</td><td><b>0.7</b></td><td style="width:30%"><div style="height:12px;border-radius:6px;background:var(--line);width:16%"></div></td></tr></table>
+<p class="st"><b>Limites:</b> amostra pequena por tema (7 a 24 questões); o tema da questão vem do rótulo do app e foi agrupado à mão nos temas do corpus; a classificação do corpus por palavra-chave acerta ~56% no tema exato. Use como mapa grosso. Termologia (3/11, 27%) não entrou porque o corpus junta ela em outro grupo.</p></div>
+<div class="card"><b>Matemática</b> (análise de 12/10, mesma conta)
+<table style="margin-top:6px"><tr><th>Tema</th><th>Questões/prova</th><th>Seu acerto</th><th>Perdidas/prova</th></tr><tr><td>1º Geometria espacial</td><td>6.6</td><td>53%</td><td><b>3.1</b></td></tr><tr><td>2º Geometria plana</td><td>6.0</td><td>57%</td><td><b>2.6</b></td></tr><tr><td>3º Porcentagem</td><td>7.9</td><td>72%</td><td><b>2.2</b></td></tr><tr><td>4º Estatística</td><td>4.1</td><td>52%</td><td><b>2.0</b></td></tr><tr><td>5º Razão e escala</td><td>3.7</td><td>50%</td><td><b>1.9</b></td></tr></table>
+<p class="st">Geometria (espacial + plana) soma ~5,7 perdidas/prova: por isso é o 1º do rodízio. Prob/comb entrou por escolha sua (erro percebido) e projeção ortogonal pelo dado da 2018_159.</p></div>
+<h2>3. Ranking ENEM 2018 (b do INEP, fácil → difícil)</h2>
+<p class="legend"><span>▮ verde claro = zona de treino</span><span class="ok">✓ acertou hoje</span><span class="no">✗ errou/branco</span><span>apagado = fora (acima do teto)</span></p>
+<div class="cols"><div class="card"><b>Natureza (prova 447)</b><div id="cn"></div></div><div class="card"><b>Matemática (prova 459)</b><div id="mt"></div></div></div>
+</main>
+<script>
+const D={"CN": [[113, 0.38], [100, 0.45], [97, 0.56], [124, 0.78], [126, 0.8], [115, 0.82], [127, 0.91], [132, 0.98], [98, 1.02], [117, 1.05], [93, 1.13], [128, 1.17], [106, 1.26], [119, 1.28], [111, 1.3], [112, 1.32], [101, 1.36], [96, 1.38], [102, 1.41], [133, 1.42], [103, 1.43], [99, 1.46], [108, 1.5], [95, 1.54], [94, 1.55], [92, 1.55], [123, 1.6], [114, 1.61], [118, 1.73], [91, 1.76], [135, 1.78], [134, 1.82], [116, 1.82], [130, 1.89], [121, 1.92], [110, 1.94], [129, 1.97], [122, 1.98], [120, 2.0], [107, 2.03], [105, 2.06], [125, 2.08], [131, 2.1], [104, 2.56], [109, 2.57]], "MT": [[159, 0.12], [172, 0.88], [144, 1.16], [168, 1.27], [147, 1.35], [146, 1.36], [177, 1.45], [171, 1.5], [142, 1.51], [160, 1.55], [164, 1.57], [162, 1.63], [155, 1.65], [145, 1.8], [166, 1.87], [143, 1.87], [167, 1.88], [140, 1.88], [179, 1.89], [157, 1.98], [176, 2.03], [148, 2.05], [170, 2.09], [149, 2.32], [136, 2.42], [141, 2.67], [153, 2.89], [158, 2.9], [152, 2.94], [138, 2.95], [165, 2.97], [178, 3.01], [175, 3.02], [169, 3.02], [139, 3.31], [151, 3.32], [154, 3.44], [161, 3.46], [150, 3.48], [174, 3.58], [156, 3.73], [137, 3.85], [173, 3.87], [180, 4.78]]};
+const MT_ST={171:'✓',179:'✓',140:'✗',180:'✗',173:'✗',151:'✗ → 7/8 página',153:'✗ → 12/12 página',139:'✗',170:'✗',159:'pulada'};
+function draw(id,arr,lo,hi,st){const el=document.getElementById(id);const mx=5;
+ arr.forEach(([n,b],i)=>{const r=document.createElement('div');const inz=b>=lo&&b<=hi;r.className='row'+(inz?' z':'')+(b>hi?' out':'');
+ const s=st[n]||'';r.innerHTML='<span>'+(i+1)+'º</span><div class="bar" style="width:'+Math.max(4,b/mx*100)+'%"></div><span>Q'+n+'</span><span class="st '+(s.startsWith('✓')?'ok':s?'no':'')+'">b '+b.toFixed(2)+' '+s+'</span>';el.appendChild(r);});}
+draw('cn',D.CN,0.1,2.0,{});draw('mt',D.MT,1.5,3.5,MT_ST);
+</script></body></html>

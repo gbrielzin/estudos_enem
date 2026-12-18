@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574.4000000000001 252" width="560" height="246" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="574.4000000000001" height="252" fill="#fff"/>
+<text x="287.2" y="24.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Velocidade média</text>
+<rect x="10.0" y="36.0" width="554.4" height="34.0" rx="0" fill="#e6e6e6" stroke="#e6e6e6" stroke-width="0"/>
+<rect x="10.0" y="36.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Horário de saída</text>
+<rect x="172.4" y="36.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Avenida central (km/h)</text>
+<rect x="385.2" y="36.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="58.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Anel viário (km/h)</text>
+<rect x="10.0" y="70.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">7h</text>
+<rect x="172.4" y="70.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">20</text>
+<rect x="385.2" y="70.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="92.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">36</text>
+<rect x="10.0" y="104.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">9h</text>
+<rect x="172.4" y="104.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">30</text>
+<rect x="385.2" y="104.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="126.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">40</text>
+<rect x="10.0" y="138.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">12h</text>
+<rect x="172.4" y="138.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">25</text>
+<rect x="385.2" y="138.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">45</text>
+<rect x="10.0" y="172.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15h</text>
+<rect x="172.4" y="172.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">35</text>
+<rect x="385.2" y="172.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="194.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">50</text>
+<rect x="10.0" y="206.0" width="162.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="91.2" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">18h</text>
+<rect x="172.4" y="206.0" width="212.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="278.8" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15</text>
+<rect x="385.2" y="206.0" width="179.2" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="474.8" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">30</text>
+</svg>

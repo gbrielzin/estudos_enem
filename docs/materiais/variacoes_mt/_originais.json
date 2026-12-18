@@ -1,0 +1,1346 @@
+{
+ "razao": [
+  {
+   "id": "2019_azul_148",
+   "ctx": "O rótulo da embalagem de um cosmético informa que a dissolução de seu conteúdo, de acordo com suas especificações, rende 2,7 litros desse produto pronto para o uso. Uma pessoa será submetida a um tratamento estético em que deverá tomar um banho de imersão com esse produto numa banheira com capacidade de 0,3 m³.\n\nPara evitar o transbordamento, essa banheira será preenchida em 80% de sua capacidade.\nPara esse banho, o número mínimo de embalagens desse cosmético é",
+   "alts": [
+    "9.",
+    "12.",
+    "89.",
+    "112.",
+    "134."
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_153",
+   "ctx": "Para chegar à universidade, um estudante utiliza um metrô e, depois, tem duas opções:\n•\t seguir num ônibus, percorrendo 2,0 km;\n•\t alugar uma bicicleta, ao lado da estação do metrô, seguindo 3,0 km pela ciclovia.\nO quadro fornece as velocidades médias do ônibus e da bicicleta, em km/h, no trajeto metrô−universidade.\nDia da semana Velocidade média Ônibus (km/h) Bicicleta (km/h) Segunda-feira 9 15 Terça-feira 20 22 Quarta-feira 15 24 Quinta-feira 12 15 Sexta-feira 10 18 Sábado 30 16\nA fim de poupar tempo no deslocamento para a universidade, em quais dias o aluno deve seguir pela ciclovia?",
+   "alts": [
+    "Às segundas, quintas e sextas-feiras.",
+    "Às terças e quintas-feiras e aos sábados.",
+    "Às segundas, quartas e sextas-feiras.",
+    "Às terças, quartas e sextas-feiras.",
+    "Às terças e quartas-feiras e aos sábados."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_153.png"
+  },
+  {
+   "id": "2019_azul_158",
+   "ctx": "Comum em lançamentos de empreendimentos imobiliários, as maquetes de condomínios funcionam como uma ótima ferramenta de marketing para as construtoras, pois, além de encantar clientes, auxiliam de maneira significativa os corretores na negociação e venda de imóveis.\n\nUm condomínio está sendo lançado em um novo bairro de uma cidade. Na maquete projetada pela construtora, em escala de 1 : 200, existe um reservatório de água com capacidade de 45 cm³.\n\nQuando todas as famílias estiverem residindo no condomínio, a estimativa é que, por dia, sejam consumidos 30.000 litros de água.\nEm uma eventual falta de água, o reservatório cheio será suficiente para abastecer o condomínio por quantos dias?",
+   "alts": [
+    "30",
+    "15",
+    "12",
+    "6",
+    "3"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2022_azul_162",
+   "ctx": "Uma loja de roupas fixou uma meta de vendas de 77 000 reais para um determinado mês de 30 dias. O gráfico mostra o volume de vendas dessa loja, em real, nos dez primeiros dias do mês e entre o dia dez e o dia vinte desse mês, nos seus dois únicos setores (infantil e adulto). Suponha que a variação no volume de vendas, para o período registrado, tenha se dado de forma linear, como mostrado no gráfico, e que essa tendência se mantenha a mesma para os próximos dez dias.\nAo final do trigésimo dia, quanto faltará no volume de vendas, em real, para que a meta fixada para o mês seja alcançada?",
+   "alts": [
+    "5 000",
+    "7 000",
+    "11 000",
+    "18 000",
+    "29 000"
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_162.png"
+  },
+  {
+   "id": "2021_azul_172",
+   "ctx": "Um ciclista amador de 61 anos de idade utilizou um monitor cardíaco para medir suas frequências cardíacas em quatro diferentes tipos de trechos do percurso. Os resultados das frequências cardíacas máximas alcançadas nesses trechos foram:\n\nSabe-se que a faixa aeróbica ideal para o ganho de condicionamento físico é entre 65% e 85% da frequência cardíaca máxima (Fc máx), que, por sua vez, é determinada pela fórmula:\n\nFc máx. = 220 – idades,\n\nem que a idade é dada em ano e Fc máx. é dada em bpm (batimento por minuto).\nOs trechos do percurso nos quais esse ciclista se mantém dentro de sua faixa aeróbica ideal, para o ganho de condicionamento físico, são:",
+   "alts": [
+    "Leve no plano, forte no plano, subida moderada e subida forte.",
+    "Leve no plano, forte no plano e subida moderada.",
+    "Forte no plano, subida moderada e subida forte.",
+    "Forte no plano e subida moderada.",
+    "Leve no plano e subida forte."
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_172.png"
+  },
+  {
+   "id": "2022_azul_144",
+   "ctx": "Cada número que identifica uma agência bancária tem quatro dígitos: N1, N2, N3, N4 mais um dígito verificador N5.\nN1 N2 N3 N4 N5 Todos esses dígitos são números naturais pertencentes ao conjunto {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}.\nPara a determinação de N5, primeiramente multiplica-se ordenadamente os quatro primeiros dígitos do número da agência por 5, 4, 3 e 2, respectivamente, somam-se os resultados e obtém-se S = 5 N1 + 4 N2 + 3 N3 + 2 N4.\nPosteriormente, encontra-se o resto da divisão de S por 11, denotando por R esse resto. Dessa forma, N5 é a diferença 11 − R.\nConsidere o número de uma agência bancária cujos quatro primeiros dígitos são 0100.\nQual é o dígito verificador N5 dessa agência bancária?\nA",
+   "alts": [
+    "0 B",
+    "6 C",
+    "7 D",
+    "8 E",
+    "9"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_146",
+   "ctx": "Um zootecnista pretende testar se uma nova ração  \npara coelhos é mais eficiente do que a que ele vem  \nutilizando atualmente. A ração atual proporciona uma  \nmassa média de 10 kg por coelho, com um desvio padrão  \nde 1 kg, alimentado com essa ração durante um período  \nde três meses.  \nO zootecnista selecionou uma amostra de coelhos e  \nos alimentou com a nova ração pelo mesmo período de  \ntempo. Ao final, anotou a massa de cada coelho, obtendo  \num desvio padrão de 1,5 kg para a distribuição das  \nmassas dos coelhos dessa amostra.  \nPara avaliar a eficiência dessa ração, ele utilizará  \no coeficiente de variação (CV) que é uma medida de  \ndispersão definida por CV =S/X, em que s representa o  \ndesvio padrão X, a média das massas dos coelhos que  \nforam alimentados com uma determinada ração.  \nO zootecnista substituirá a ração que vinha utilizando  \npela nova, caso o coeficiente de variação da distribuição  \ndas massas dos coelhos que foram alimentados com a  \nnova ração for menor do que o coeficiente de variação  \nda distribuição das massas dos coelhos que foram  \nalimentados com a ração atual.\nA substituição da ração ocorrerá se a média da distribuição das massas dos coelhos da amostra, em quilograma, for superior",
+   "alts": [
+    "5,0.",
+    "9,5.",
+    "10,0.",
+    "10,5.",
+    "15,0."
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_170",
+   "ctx": "A bula de um antibiótico infantil, fabricado na forma de xarope, recomenda que sejam ministrados, diariamente, no máximo 500 mg desse medicamento para cada quilograma de massa do paciente. Um pediatra prescreveu a dosagem máxima desse antibiótico para ser ministrada diariamente a uma criança de 20 kg pelo período de 5 dias.\n\nEsse medicamento pode ser comprado em frascos de 10 mL, 50 mL, 100 mL, 250 mL e 500 mL. Os pais dessa criança decidiram comprar a quantidade exata de medicamento que precisará ser ministrada no tratamento, evitando a sobra de medicamento.\n\nConsidere que 1 g desse medicamento ocupe um volume de 1 cm³.\nA capacidade do frasco, em mililitro, que esses pais deverão comprar é",
+   "alts": [
+    "10",
+    "50",
+    "100",
+    "250",
+    "500"
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2022_azul_151",
+   "ctx": "Um médico faz o acompanhamento clínico de um grupo de pessoas que realizam atividades físicas diariamente. Ele observou que a perda média de massa dessas pessoas para cada hora de atividade física era de 1,5 kg. Sabendo que a massa de 1 L de água é de 1 kg, ele recomendou que ingerissem, ao longo das 3 horas seguintes ao final da atividade, uma quantidade total de água correspondente a 40% a mais do que a massa perdida na atividade física, para evitar desidratação.\n\nSeguindo a recomendação médica, uma dessas pessoas ingeriu, certo dia, um total de 1,7 L de água após  \nterminar seus exercícios físicos.\nPara que a recomendação médica tenha efetivamente sido respeitada, a atividade física dessa pessoa, nesse dia, durou",
+   "alts": [
+    "30 minutos ou menos.",
+    "Mais de 35 e menos de 45 minutos.",
+    "Mais de 45 e menos de 55 minutos.",
+    "Mais de 60 e menos de 70 minutos.",
+    "70 minutos ou mais."
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_165",
+   "ctx": "Um automóvel apresenta um desempenho médio de 16 km/L. Um engenheiro desenvolveu um novo motor a combustão que economiza, em relação ao consumo do motor anterior, 0,1 L de combustível a cada 10 km percorridos.\nO valor do desempenho médio do automóvel com o novo motor, em quilômetro por litro, expresso com uma casa decimal, é",
+   "alts": [
+    "15,9",
+    "16,1",
+    "16,4",
+    "17,4",
+    "18,0"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_163",
+   "ctx": "A relação de Newton-Laplace estabelece que o módulo volumétrico de um fluído é diretamente proporcional ao quadrado da velocidade do som (em metro por segundo) no fluido e à sua densidade (em quilograma por meto cúbico), com uma constante de proporcionalidade adimensional.\nNessa relação, a unidade de medida adequada para o módulo volumétrico é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_163.png"
+  },
+  {
+   "id": "pratica_00354",
+   "ctx": "[ENEM 2013, questão 167]\nDisponível em: www.arq.ufsc.br. Acesso em: 3 mar. 2012.\n\nSuponha que uma peça, quando moldada em argila, possuía uma base retangular cujos lados mediam 30 cm e 15 cm. Após o cozimento, esses lados foram reduzidos em 20%.\nEm relação à área original, a área da base dessa peça, após o cozimento, ficou reduzida em",
+   "alts": [
+    "4%",
+    "20%",
+    "36%",
+    "64%",
+    "96%"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "pratica_00357",
+   "ctx": "[ENEM 2010, questão 172]\nEm 2006, a produção mundial de etanol foi de 40 bilhões de litros e a de biodiesel, de 6,5 bilhões. Neste mesmo ano, a produção brasileira de etanol correspondeu a 43% da produção mundial, ao passo que a produção dos Estados Unidos da América, usando milho, foi de 45%.\n\nDisponível em: planetasustentavel.abril.com.br.Acesso em: 02 maio 2009.\nConsiderando que, em 2009, a produção mundial de etanol seja a mesma de 2006 e que os Estados Unidos produzirão somente a metade de sua produção de 2006, para que o total produzido pelo Brasil e pelos Estados Unidos continue correspondendo a 88% da produção mundial, o Brasil deve aumentar sua produção em, aproximadamente,",
+   "alts": [
+    "22,5%.",
+    "50,0%.",
+    "52,3%.",
+    "65,5%.",
+    "77,5%."
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "pratica_00355",
+   "ctx": "[ENEM 2017, questão 173]\nPara uma temporada das corridas de Fórmula 1, a capacidade do tanque de combustível de cada carro passou a ser de 100 kg de gasolina. Uma equipe optou por utilizar uma gasolina com densidade de 750 gramas por litro, iniciando a corrida com o tanque cheio. Na primeira parada de reabastecimento, um carro dessa equipe apresentou um registro em seu computador de bordo acusando o consumo de quatro décimos da gasolina originalmente existente no tanque. Para minimizar o peso desse carro e garantir o término da corrida, a equipe de apoio reabasteceu o carro com a terça parte do que restou no tanque na chegada ao reabastecimento.\n\nDisponível em: www.superdanilof1page.com.br. Acesso em: 6 jul. 2015 (adaptado).\nA quantidade de gasolina utilizada, em litro, no reabastecimento foi",
+   "alts": [
+    "20/0,075",
+    "20/0,75",
+    "20/7,5",
+    "20 x 0,075",
+    "20 x 0,75"
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_137",
+   "ctx": "Uma  empresa de ônibus utiliza um sistema de vendas de passagens que fornece a imagem de todos os assentos do ônibus, diferenciando os assentos já vendidos, por uma cor mais escura, dos assentos ainda disponíveis. A empresa monitora, permanentemente, o número de assentos já vendidos e compara-o com o número total de assentos do ônibus para avaliar a necessidade de alocação de veículos extras.\nNa imagem tem-se a informação dos assentos já vendidos e dos ainda disponíveis em um determinado instante.\nA razão entre o número de assentos já vendidos e o total de assentos desse ônibus, no instante considerado na imagem, é",
+   "alts": [
+    "16/42",
+    "16/26",
+    "26/42",
+    "42/26",
+    "42/16"
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_137.png"
+  },
+  {
+   "id": "2019_azul_179",
+   "ctx": "Nos seis cômodos de uma casa há sensores de presença posicionados de forma que a luz de cada cômodo acende assim que uma pessoa nele adentra, e apaga assim que a pessoa se retira desse cômodo. Suponha que o acendimento e o desligamento sejam instantâneos.\n\nO morador dessa casa visitou alguns desses cômodos, ficando exatamente um minuto em cada um deles. O gráfico descreve o consumo acumulado de energia, em watt x minuto, em função do tempo t, em minuto, das lâmpadas de LED dessa casa, enquanto a figura apresenta a planta baixa da casa, na qual os cômodos estão numerados de 1 a 6, com as potências das respectivas lâmpadas indicadas.\nA sequência de deslocamento pelos cômodos, conforme o consumo de energia apresentado no gráfico, é",
+   "alts": [
+    "1 → 4 → 5 → 4 → 1 → 6 → 1 → 4",
+    "1 → 2 → 3 → 1 → 4 → 1 → 4 → 4",
+    "1 → 4 → 5 → 4 → 1 → 6 → 1 → 2 → 3",
+    "1 → 2 → 3 → 5 → 4 → 1 → 6 → 1 → 4",
+    "1 → 4 → 2 → 3 → 5 → 1 → 6 → 1 → 4"
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_179.png"
+  },
+  {
+   "id": "2023_azul_157",
+   "ctx": "Um professor, para promover a aprendizagem dos estudantes em estatística, propôs uma atividade. O objetivo era verificar o percentual de estudantes com massa corporal abaixo da média e altura acima da média de um grupo de estudantes. Para isso, usando uma balança e uma fita métrica, avaliou uma amostra de dez estudantes, anotando as medidas observadas. O gráfico apresenta a massa corporal, em quilograma, e a altura, em metro, obtidas na atividade\n\nApós a coleta dos dados, os estudantes calcularam a média dos valores obtidos, referentes à massa corporal e à altura, obtendo, respectivamente, 80 kg e 1,65 m.\nQual é o percentual de estudantes dessa amostra com massa corporal abaixo da média e altura acima da média?",
+   "alts": [
+    "10",
+    "20",
+    "30",
+    "50",
+    "70"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_157.png"
+  },
+  {
+   "id": "2023_azul_141",
+   "ctx": "Qual a probabilidade de o vencedor do sorteio ser um estudante do terceiro ano?",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_141.png"
+  },
+  {
+   "id": "2023_azul_150",
+   "ctx": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma vez que, a partir da primeira dose, a pessoa já começa a ter perda de sensibilidade de movimentos e de reflexos. Apesar de a eliminação e absorção do álcool depender de cada pessoa e de como o organismo consegue metabolizar a substância, ao final da primeira hora após a ingestão, a concentração de álcool (C) no sangue corresponde a aproximadamente 90% da quantidade (q) de álcool ingerida, e a eliminação total dessa concentração pode demorar até 12 horas.\n\nDisponível em: http://g1.globo.com. Acesso em: 1 dez. 2018 (adaptado).\nNessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por",
+   "alts": [
+    "C = 0,9q",
+    "C = 0,1q",
+    "C = 1 − 0,1q",
+    "C = 1 − 0,9q",
+    "C = q − 10"
+   ],
+   "gab": "A",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_143",
+   "ctx": "Em janeiro do ano passado, a direção de uma fábrica abriu uma creche para os filhos de seus funcionários, com 10 salas, cada uma com capacidade para atender 10 crianças a cada ano. As vagas são sorteadas entre os filhos dos funcionários inscritos, enquanto os não contemplados pelo sorteio formam uma lista de espera. No ano passado, a lista de espera teve 400 nomes e, neste ano, esse número cresceu 10%. A direção da fábrica realizou uma pesquisa e constatou que a lista de espera para o próximo ano terá a mesma quantidade de nomes da lista de espera deste ano. Decidiu, então, construir, ao longo desse ano, novas salas para a creche, também com capacidade de atendimento para 10 crianças cada, de modo que o número de nomes na lista de espera no próximo ano seja 25% menor que o deste ano.\nO número mínimo de salas que deverão ser construídas é",
+   "alts": [
+    "10",
+    "11",
+    "12",
+    "30",
+    "33"
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_171",
+   "ctx": "O calendário maia apresenta duas contagens simultâneas de anos, o chamado ano Tzolkim, composto por 260 dias e que determinava o calendário religioso, e o ano Haab, composto por 365 dias e que determinava o calendário agrícola. Um historiador encontrou evidências de que gerações de uma mesma família governaram certa comunidade maia pelo período de 20 ciclos, sendo cada ciclo formado por 52 anos Haab.\n\nDisponível em: www.suapesquisa.com. Acesso em: 20 ago. 2014.\nDe acordo com as informações fornecidas, durante quantos anos Tzolkim aquela comunidade maia foi governada por tal família?",
+   "alts": [
+    "741",
+    "1 040",
+    "1 460",
+    "2 100",
+    "5 200"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_146",
+   "ctx": "O serviço de meteorologia de uma cidade emite relatórios diários com a previsão do tempo. De posse dessas informações, a prefeitura emite três tipos de alertas para a população:\n\n• Alerta cinza: deverá ser emitido sempre que a previsão do tempo estimar que a temperatura será\n\ninferior a 10 °C, e a umidade relativa do ar for inferior a 40%;\n\n• Alerta laranja: deverá ser emitido sempre que a previsão do tempo estimar que a temperatura deve\n\nvariar entre 35 °C e 40 °C, e a umidade relativa do ar deve ficar abaixo de 30%;\n\n• Alerta vermelho: deverá ser emitido sempre que a previsão do tempo estimar que a temperatura será superior a 40 ºC, e a umidade relativa do ar for inferior a 25%.\n\nUm resumo da previsão do tempo nessa cidade, para um período de 15 dias, foi apresentado no gráfico.\n\nDecorridos os 15 dias de validade desse relatório, um funcionário percebeu que, no período a que se refere o gráfico, foram emitidos os seguintes alertas:\n\n• Dia 1: alerta cinza;\n\n• Dia 12: alerta laranja;\n\n• Dia 13: alerta vermelho.\nEm qual(is) desses dias o(s) aviso(s) foi(ram) emitido(s) corretamente?",
+   "alts": [
+    "1.",
+    "12.",
+    "1 e 12.",
+    "1 e 13.",
+    "1, 12 e 13."
+   ],
+   "gab": "A",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_167",
+   "ctx": "A cada bimestre, a diretora de uma escola compra uma quantidade de folhas de papel ofício proporcional ao número de alunos matriculados. No bimestre passado, ela comprou 6 000 folhas para serem utilizadas pelos 1 200 alunos matriculados. Neste bimestre, alguns alunos cancelaram suas matrículas e a escola tem, agora, 1 150 alunos. A diretora só pode gastar R$ 220,00 nessa compra, e sabe que o fornecedor da escola vende as folhas de papel ofício em embalagens de 100 unidades a R$ 4,00 a embalagem. Assim, será preciso convencer o fornecedor a dar um desconto à escola, de modo que seja possível comprar a quantidade total de papel ofício necessária para o bimestre.\nO desconto necessário no preço final da compra, em porcentagem, pertence ao intervalo",
+   "alts": [
+    "(5,0 ; 5,5).",
+    "(8,0 ; 8,5).",
+    "(11,5 ; 12,5).",
+    "(19,5 ; 20,5).",
+    "(3,5 ; 4,0)."
+   ],
+   "gab": "A",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_147",
+   "ctx": "Alguns estudos comprovam que os carboidratos fornecem energia ao corpo, preservam as proteínas estruturais dos músculos durante a prática de atividade física e ainda dão força para o cérebro coordenar os movimentos, o que de fato tem impacto positivo no desenvolvimento do praticante. O ideal é consumir 1 grama de carboidrato para cada minuto de caminhada.\nCIRINO, C. Boa pergunta: consumir carboidratos antes dos exercícios melhora o desempenho do atleta? Revista Saúde! É Vital, n. 330, nov. 2010 (adaptado).\nUm casal realizará diariamente 30 minutos de caminhada, ingerindo, antes dessa atividade, a quantidade ideal de carboidratos recomendada. Para ter o consumo ideal apenas por meio do consumo de pão de fôrma integral, o casal planeja garantir o suprimento de pães para um período de 30 dias ininterruptos. Sabe-se que cada pacote desse pão vem com 18 fatias, e que cada uma delas tem 15 gramas de carboidratos.\nA quantidade mínima de pacotes de pão de fôrma necessários para prover o suprimento a esse casal é",
+   "alts": [
+    "1",
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_173",
+   "ctx": "Entre maratonistas, um parâmetro utilizado é o de economia de corrida (EC). O valor desse parâmetro é calculado pela razão entre o consumo de oxigênio, em mililitro (mL) por minuto (min), e a massa, em quilograma (kg), do atleta correndo a uma velocidade constante.\n\nDisponível em: www.treinamentoonline.com.br. Acesso em: 23 out. 2019 (adaptado).\nUm maratonista, visando melhorar sua performance, auxiliado por um médico, mensura o seu consumo de oxigênio por minuto a velocidade constante. Com base nesse consumo e na massa do atleta, o médico calcula o EC do atleta.\nA unidade de medida da grandeza descrita pelo parâmetro EC é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_173.png"
+  },
+  {
+   "id": "2022_azul_175",
+   "ctx": "Ao escutar a notícia de que um filme recém-lançado arrecadou, no primeiro mês de lançamento, R$ 1,35 bilhão em bilheteria, um estudante escreveu corretamente o número que representa essa quantia, com todos os seus  \nalgarismos.\nO número escrito pelo estudante foi",
+   "alts": [
+    "135 000,00.",
+    "1 350 000,00.",
+    "13 500 000,00.",
+    "135 000 000,00.",
+    "1 350 000 000,00"
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_144",
+   "ctx": "Um professor aplica, durante os cinco dias úteis de uma semana, testes com quatro questões de múltipla escolha a cinco alunos. Os resultados foram representados na matriz.\n\nNessa matriz os elementos das linhas de 1 a 5 representam as quantidades de questões acertadas pelos alunos Ana, Bruno, Carlos, Denis e Érica, respectivamente, enquanto que as colunas de 1 a 5 indicam os dias da semana, de segunda-feira a sexta-feira, respectivamente, em que os testes foram aplicados.\nO teste que apresentou maior quantidade de acertos foi o aplicado na",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_144.png"
+  },
+  {
+   "id": "2019_azul_140",
+   "ctx": "A gripe é uma infecção respiratória aguda de curtaduração causada pelo vírus influenza. Ao entrar no nosso organismo pelo nariz, esse vírus multiplica-se, disseminando-se para a garganta e demais partes das vias respiratórias, incluindo os pulmões. O vírus influenza é uma partícula esférica que tem um diâmetro interno de 0,00011 mm.\n\n_Disponível em: www.gripenet.pt._\n\n_Acesso em: 2 nov. 2013 (adaptado)._\nEm notação científica, o diâmetro interno do vírus influenza, em mm, é",
+   "alts": [
+    "1,1x10​−1​​",
+    "1,1x10​−2​​",
+    "1,1x10​−3​​",
+    "1,1x10​−4​​",
+    "1,1x10​−5​​"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2022_azul_179",
+   "ctx": "A esperança de vida ao nascer é o número médio de anos que um indivíduo tende a viver a partir de seu nascimento, considerando dados da população. No Brasil, esse número vem aumentando consideravelmente, como mostra o gráfico.\n\nDisponível em: http://cod.ibge.gov.br. Acesso em: 6 mar. 2014 (adaptado).\n\nPode-se observar que a esperança de vida ao nascer em 2012 foi exatamente a média das registradas nos anos de 2011 e 2013. Suponha que esse fato também ocorreu com a esperança de vida ao nascer em 2013, em relação às esperanças de vida de 2012 e de 2014.\nCaso a suposição feita tenha sido confirmada, a esperança de vida ao nascer no Brasil no ano de 2014 terá sido, em ano, igual a",
+   "alts": [
+    "74,23.",
+    "74,51.",
+    "75,07.",
+    "75,23.",
+    "78,49."
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_179.png"
+  },
+  {
+   "id": "2020_azul_139",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nOs gráficos representam a produção de peças em uma indústria e as horas trabalhadas dos funcionários no período de cinco dias. Em cada dia, o gerente de produção aplica uma metodologia diferente de trabalho. Seu objetivo é avaliar a metodologia mais eficiente para utilizá-la como modelo nos próximos períodos. Sabe-se que, neste caso, quanto maior for a razão entre o número de peças produzidas e o número de horas trabalhadas, maior será a eficiência da metodologia.\nEm qual dia foi aplicada a metodologia mais eficiente?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_139.png"
+  }
+ ],
+ "estat": [
+  {
+   "id": "2021_azul_148",
+   "ctx": "O quadro apresenta o número de terremotos de magnitude maior ou igual a 7, na escala de Richter, ocorridos em nosso planeta nos anos 2000 e 2011.\nUm pesquisador acredita que a mediana representa bem o número anual típico de terremotos em um período. Segundo esse pesquisador, o número anual típico de terremotos de magnitude maior ou igual a 7 é",
+   "alts": [
+    "11.",
+    "15.",
+    "15,5.",
+    "15,7.",
+    "17,5."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_148.png"
+  },
+  {
+   "id": "2021_azul_144",
+   "ctx": "Uma pessoa realizou uma pesquisa com alguns alunos de uma escola, coletando suas idades, e organizou esses dados no gráfico.\nQual é a média das idades, em ano, desses alunos?",
+   "alts": [
+    "9",
+    "12",
+    "18",
+    "19",
+    "27"
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_144.png"
+  },
+  {
+   "id": "2019_azul_161",
+   "ctx": "Em uma fábrica de refrigerantes, é necessário que se faça periodicamente o controle no processo de engarrafamento para evitar que sejam envasadas garrafas fora da especificação do volume escrito no rótulo.\n\nDiariamente, durante 60 dias, foram anotadas as quantidades de garrafas fora dessas especificações. O resultado está apresentado no quadro.\nA média diária de garrafas fora das especificações no período considerado é",
+   "alts": [
+    "0,1",
+    "0,2",
+    "1,5",
+    "2,0",
+    "3,0"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_161.png"
+  },
+  {
+   "id": "2021_azul_151",
+   "ctx": "Um casal está planejando comprar um apartamento  \nde dois quartos num bairro de uma cidade e consultou  \na página de uma corretora de imóveis, encontrando  \n105 apartamentos de dois quartos à venda no bairro  \ndesejado. Eles usaram um aplicativo da corretora para  \ngerar a distribuição dos preços do conjunto de imóveis  \nselecionados.  \nO gráfico ilustra a distribuição de frequências dos  \npreços de venda dos apartamentos dessa lista (em  \nmil reais), no qual as faixas de preço são dadas por  \n\\]300, 400\\], \\]400, 5001, \\]500, 600\\], \\]00, 700\\], \\]700, 800\\],  \n\\]800, 900\\], \\]900, 1 000\\], \\]1 000, 1 100\\], \\]1 100, 1 200\\] e  \n\\]1 200, 1 300\\].  \nA mesma corretora anuncia que cerca de 50% dos  \napartamentos de dois quartos nesse bairro, publicados  \nem sua página, têm preço de venda inferior a 550 mil reais.  \nNo entanto, o casal achou que essa última informação  \nnão era compatível com o gráfico obtido.\nCom base no gráfico obtido, o menor preço, p (em mil reais), para o qual pelo menos 50% dos apartamentos apresenta preço inferior a p",
+   "alts": [
+    "600.",
+    "700.",
+    "800.",
+    "900.",
+    "1000."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_151.png"
+  },
+  {
+   "id": "2022_azul_149",
+   "ctx": "Uma das informações que pode auxiliar no dimensionamento do número de pediatras que devem atender em uma Unidade Básica de Saúde (UBS) é o número que representa a mediana da quantidade de crianças por família existente na região sob sua responsabilidade. O quadro mostra a distribuição das frequências do número de crianças por família na região de responsabilidade de uma UBS.\nO número que representa a mediana da quantidade de crianças por família nessa região é",
+   "alts": [
+    "1,0.",
+    "1,5.",
+    "1,9.",
+    "2,1.",
+    "2,5."
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_149.png"
+  },
+  {
+   "id": "2023_azul_156",
+   "ctx": "Uma pessoa caminha por 30 minutos e utiliza um aplicativo instalado em seu celular para monitorar a variação da intensidade do sinal de internet recebido pelo aparelho durante o deslocamento. Chegando ao seu destino, o aplicativo forneceu este gráfico:\nPor quantos minutos, durante essa caminhada, o celular dessa pessoa ficou sem receber sinal de internet?",
+   "alts": [
+    "6",
+    "8",
+    "10",
+    "14",
+    "24"
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_156.png"
+  },
+  {
+   "id": "2023_azul_151",
+   "ctx": "Um investidor iniciante observou o gráfico que apresenta a evolução dos valores de duas criptomoedas A e B em relação ao tempo.\n\nDurante horas consecutivas, esses valores foram observados em nove instantes, representados por horas exatas.\nEm quantos desses instantes a criptomoeda A estava mais valorizada do que a criptomoeda B?",
+   "alts": [
+    "3",
+    "4",
+    "6",
+    "7",
+    "9"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_151.png"
+  },
+  {
+   "id": "2023_azul_177",
+   "ctx": "A figura ilustra uma roda-gigante no exato instante em que a cadeira onde se encontra a pessoa P está no ponto mais alto dessa roda-gigante.\n\nCom o passar do tempo, à medida que a roda-gigante gira, com velocidade angular constante e no sentido horário, a altura da cadeira onde se encontra a pessoa P, em relação ao solo, vai se alterando.\nO gráfico que melhor representa a variação dessa altura, em função do tempo, contado a partir do instante em que a cadeira da pessoa P se encontra na posição mais alta da roda-gigante, é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_177.png"
+  },
+  {
+   "id": "2020_azul_164",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nA exposição a barulhos excessivos, como os que percebemos em geral em trânsitos intensos, casas noturnas e espetáculos musicais, podem provocar insônia, estresse, infarto, perda de audição, entre outras enfermidades. De acordo com a Organização Mundial da Saúde, todo e qualquer som que ultrapasse os 55 decibéis (unidade de intensidade do som) já pode ser considerado nocivo para a saúde. O gráfico foi elaborado a partir da medição do ruído produzido, durante um dia, em um canteiro de obras.\nDecibel Hora 55 0 0  1  2  3  4  5  6  7  8  9 10 11 12  13  14  15  16 17  18 19 20  21  22  23 24 Disponível em: www.revistaencontro.com.br. Acesso em: 12 ago. 2020 (adaptado).\nNesse dia, durante quantas horas o ruído esteve acima de 55 decibéis?",
+   "alts": [
+    "5",
+    "8",
+    "10",
+    "11",
+    "13"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_164.png"
+  },
+  {
+   "id": "2021_azul_139",
+   "ctx": "Uma rede de hamburgueria tem três franquias em  \ncidades distintas. Visando incluir um novo tipo de lanche  \nno cardápio, o gerente de marketing da rede sugeriu que  \nfossem colocados à venda cinco novos tipos de lanche,  \nem edições especiais. Os lanches foram oferecidos pelo  \nmesmo período de tempo em todos os franqueados,  \nO tipo que apresentasse a maior média por franquia  \nseria incluído definitivamente no cardápio. Terminado o  \nperíodo de experiência, a gerência recebeu um relatório  \ndescrevendo as quantidades vendidas, em unidade, de  \ncada um dos cinco tipos de lanche nas três franquias\nCom base nessas informações, a gerência decidiu incluir no cardápio o lanche de tipo",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_139.png"
+  },
+  {
+   "id": "2023_azul_180",
+   "ctx": "Um tipo de semente necessita de bastante água nos dois primeiros meses após o plantio. Um produtor pretende estabelecer o melhor momento para o plantio desse tipo de semente, nos meses de outubro a março. Após consultar a previsão do índice mensal de precipitação de chuva (ImPC) da região onde ocorrerá o plantio, para o período chuvoso de 2020-2021, ele obteve os seguintes dados:  \n• outubro/2020: ImPC = 250 mm;  \n• novembro/2020: ImPC = 150 mm;  \n• dezembro/2020: ImPC = 200 mm;  \n• janeiro/2021: ImPC = 450 mm;  \n• fevereiro/2021: ImPC = 100 mm;  \n• março/2021: ImPC = 200 mm.\n\nCom base nessas previsões, ele precisa escolher dois meses consecutivos em que a média mensal de precipitação seja a maior possível.\nNo início de qual desses meses o produtor deverá plantar esse tipo de semente?",
+   "alts": [
+    "Outubro.",
+    "Novembro.",
+    "Dezembro.",
+    "Janeiro.",
+    "Fevereiro."
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2022_azul_171",
+   "ctx": "Nos cinco jogos finais da última temporada, com uma média de 18 pontos por jogo, um jogador foi eleito o melhor do campeonato de basquete. Na atual temporada, cinco jogadores têm a chance de igualar ou melhorar essa média. No quadro estão registradas as pontuações desses cinco jogadores nos quatro primeiros jogos das finais deste ano.\n\nO quinto e último jogo será realizado para decidir a equipe campeã e qual o melhor jogador da temporada.\nO jogador que precisa fazer a menor quantidade de pontos no quinto jogo, para igualar a média de pontos do melhor jogador da temporada passada, é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_171.png"
+  },
+  {
+   "id": "2021_azul_143",
+   "ctx": "O gráfico apresenta o nível de ocupação dos cinco reservatórios de água que abasteciam uma cidade em 2 de Fevereiro de 2015.\nNessa data, o reservatório com o maior volume de água era o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_143.png"
+  },
+  {
+   "id": "2021_azul_147",
+   "ctx": "A Cifra de César é um exemplo de um método de codificação de mensagens usado por Júlio César para se comunicar com seus generais.  \nNo método, cada letra era trocada por uma letra que aparecia no alfabeto um número fixo de casas adiante (ou atrás) de forma cíclica. A seguir temos um exemplo em que cada letra é substituída pela que vem três posições à frente.\n\nPara quebrar um código como esse, a análise de frequências das letras de um texto é uma ferramenta importante.  \nUma análise do texto do romance O guarani, de José de Alencar, que é composto por 491 631 letras, gerou o seguinte gráfico de frequências:\nApós codificar esse texto com a regra do exemplo fornecido, faz-se nova analise de frequência no texto codificado.\nAs quatro letras mais frequentes, em ordem decrescente de frequência, do texto codificado são",
+   "alts": [
+    "A,E,O e S.",
+    "D, E, F e G.",
+    "D, E, F e G.",
+    "D,H,R e V.",
+    "X, B L e P."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_147.png"
+  },
+  {
+   "id": "2020_azul_180",
+   "ctx": "Com o objetivo de contratar uma empresa responsável pelo serviço de atendimento ao público, os executivos de uma agência bancária realizaram uma pesquisa de satisfação envolvendo cinco empresas especializadas nesse segmento. Os procedimentos analisados (com pesos que medem sua importância para a agência) e as respectivas notas que cada empresa recebeu estão organizados no quadro.\nProcedimento Peso Notas da empresa X Y Z W T Rapidez no atendimento 3 5 1 4 3 4 Clareza nas informações passadas aos clientes 5 1 4 3 3 2 Cortesia no atendimento 2 2 2 2 3 4\nA agência bancária contratará a empresa com a maior média ponderada das notas obtidas nos procedimentos analisados.\nApós a análise dos resultados da pesquisa de satisfação, os executivos da agência bancária contrataram a empresa",
+   "alts": [
+    "X.",
+    "Y.",
+    "Z.",
+    "W.",
+    "T."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_180.png"
+  }
+ ],
+ "geoesp": [
+  {
+   "id": "2019_azul_164",
+   "ctx": "Um mestre de obras deseja fazer uma laje com espessura de 5 cm utilizando concreto usinado, conforme as dimensões do projeto dadas na figura. O concreto para fazer a laje será fornecido por uma usina que utiliza caminhões com capacidades máximas de 2m³, 5m³ e 10m³ de concreto.\nQual a menor quantidade de caminhões, utilizando suas capacidades máximas, que o mestre de obras deverá pedir à usina de concreto para fazer a laje?",
+   "alts": [
+    "Dez caminhões com capacidade máxima de 10 m³.",
+    "Cinco caminhões com capacidade máxima de 10 m³.",
+    "Um caminhão com capacidade máxima de 5 m³.",
+    "Dez caminhões com capacidade máxima de 2 m³.",
+    "Um caminhão com capacidade máxima de 2 m³."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_164.png"
+  },
+  {
+   "id": "2022_azul_180",
+   "ctx": "Na figura estão destacadas duas trajetórias sobre a superfície do globo terrestre, descritas ao se percorrer parte dos meridianos 1, 2 e da Linha do Equador, sendo que os meridianos 1 e 2 estão contidos em planos perpendiculares entre si. O plano α é paralelo ao que contém a Linha do Equador.\nA vista superior da projeção ortogonal sobre o plano α dessas duas trajetórias é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_180.png"
+  },
+  {
+   "id": "2021_azul_168",
+   "ctx": "Num octaedro regular, duas faces são consideradas opostas quando não têm nem arestas, nem vértices em comum. Na figura, observa-se um octaedro regular e uma de suas planificações, na qual há uma face colorida na cor cinza escuro e outras quatro faces numeradas.\nQual(is) face(s) ficará(ão) oposta(s) à face de cor cinza escuro, quando o octaedro for reconstruído a partir da planificação dada?",
+   "alts": [
+    "1, 2, 3 e 4",
+    "1 e 3",
+    "1",
+    "2",
+    "4"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_168.png"
+  },
+  {
+   "id": "pratica_00353",
+   "ctx": "[ENEM 2017, questão 144]\nUma empresa especializada em conservação de piscinas utiliza um produto para tratamento da água cujas especificações técnicas sugerem que seja adicionado 1,5 mL desse produto para cada 1 000 L de água da piscina. Essa empresa foi contratada para cuidar de uma piscina de base retangular, de profundidade constante igual a 1,7 m, com largura e comprimento iguais a 3 m e 5 m, respectivamente. O nível da lâmina d’água dessa piscina é mantido a 50 cm da borda da piscina.\nA quantidade desse produto, em mililitro, que deve ser adicionada a essa piscina de modo a atender às suas especificações técnicas é",
+   "alts": [
+    "11,25.",
+    "27,00.",
+    "28,80.",
+    "32,25.",
+    "49,50."
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_136",
+   "ctx": "Um grupo de países criou uma instituição responsável por organizar o Programa Internacional de Nivelamento de Estudos (PINE) com o objetivo de melhorar os índices mundiais de educação. Em sua sede foi construída uma escultura suspensa, com a logomarca oficial do programa, em três dimensões, que é formada por suas iniciais, conforme mostrada na figura.\n\nEssa escultura está suspensa por cabos de aço, de maneira que o espaçamento entre letras adjacentes é o mesmo, todas têm igual espessura e ficam dispostas em posição ortogonal ao solo, como ilustrado a seguir.\n\nAo meio-dia, com o sol a pino, as letras que formam essa escultura projetam ortogonalmente suas sombras sobre o solo.\nA sombra projetada no solo é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_136.png"
+  },
+  {
+   "id": "2020_azul_168",
+   "ctx": "Num recipiente com a forma de paralelepípedo reto-retângulo, colocou-se água até a altura de 8 cm e um objeto, que ficou flutuando na superfície da água.\nPara retirar o objeto de dentro do recipiente, a altura da coluna de água deve ser de, pelo menos, 15 cm. Para a coluna de água chegar até essa altura, é necessário colocar dentro do recipiente bolinhas de volume igual a 6 cm³ cada, que ficarão totalmente submersas.\n17 cm 4 cm 3 cm 8 cm O número mínimo de bolinhas necessárias para que se possa retirar o objeto que flutua na água, seguindo as instruções dadas, é de",
+   "alts": [
+    "14.",
+    "16.",
+    "18.",
+    "30.",
+    "34."
+   ],
+   "gab": "A",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_172",
+   "ctx": "No período de fim de ano, o síndico de um condomínio resolveu colocar, em um poste, uma iluminação natalina em formato de cone, lembrando uma árvore de Natal, conforme as figuras 1 e 2.\nPoste Figura 2 Figura 1 h = 3 m c\nA árvore deverá ser feita colocando-se mangueiras de iluminação, consideradas segmentos de reta de mesmo comprimento, a partir de um ponto situado a 3 m de altura no poste até um ponto de uma circunferência de fixação, no chão, de tal forma que esta fique dividida em 20 arcos iguais. O poste está fixado no ponto C (centro da circunferência) perpendicularmente ao plano do chão.\nPara economizar, ele utilizará mangueiras de iluminação aproveitadas de anos anteriores, que juntas totalizaram pouco mais de 100 m de comprimento, dos quais ele decide usar exatamente 100 m e deixar o restante como reserva.\nPara que ele atinja seu objetivo, o raio, em metro, da circunferência deverá ser de",
+   "alts": [
+    "4,00.",
+    "4,87.",
+    "5,00.",
+    "5,83.",
+    "6,26."
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_172.png"
+  },
+  {
+   "id": "2021_azul_166",
+   "ctx": "O projeto de um contêiner, em forma de paralelepípedo reto retangular, previa a pintura dos dois lados (interno e externo) de cada uma das quatro paredes com tinta acrílica e a pintura do piso interno com tinta epóxi. O construtor havia pedido, a cinco fornecedores diferentes, orçamentos das tintas necessárias, mas, antes de iniciar a obra, resolveu mudar o projeto original, alterando o comprimento e a largura para o dobro do originalmente previsto, mantendo inalterada a altura. Ao pedir novos orçamentos aos fornecedores, para as novas dimensões, cada um deu uma resposta diferente sobre as novas quantidades de tinta necessárias.\n\nEm relação ao previsto para o projeto original, as novas quantidades de tinta necessárias informadas pelos fornecedores foram as seguintes:\n\n–  Fornecedor I: “O dobro, tanto para as paredes quanto para o piso”.\n\n– Fornecedor II: “O dobro para as paredes e quatro vezes para o piso”.\n\n– Fornecedor III: “Quatro vezes, tanto para as paredes quanto para o piso.”\n\n– Fornecedor IV: “Quatro vezes para as paredes e o dobro para o piso.”\n\n– Fornecedor V: “Oito vezes para as paredes e quatro vezes para o piso.”\n\nAnalisando as informações dos fornecedores, o construtor providenciará a quantidade adequada de material. Considere a porta de acesso do contêiner como parte de uma das paredes.\nQual dos fornecedores prestou as informações adequadas, devendo ser o escolhido pelo construtor para aquisição do material?",
+   "alts": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2022_azul_169",
+   "ctx": "Uma loja comercializa cinco modelos de caixas-d’água (I, II, III, IV e V), todos em formato de cilindro reto de base circular. Os modelos II, III, IV e V têm as especificações de suas dimensões dadas em relação às dimensões do modelo I, cuja profundidade é P e área da base é Ab, como segue:\n\n• modelo II: o dobro da profundidade e a metade da  \nárea da base do modelo I;  \n• modelo III: o dobro da profundidade e a metade do  \nraio da base do modelo I;  \n• modelo IV: a metade da profundidade e o dobro da  \nárea da base do modelo I;  \n• modelo V: a metade da profundidade e o dobro do  \nraio da base do modelo I.\n\nUma pessoa pretende comprar nessa loja o modelo  \nde caixa-d’água que ofereça a maior capacidade  \nvolumétrica\nO modelo escolhido deve ser o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_151",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nUma das Sete Maravilhas do Mundo Moderno é o Templo de Kukulkán, localizado na cidade de Chichén Itzá, no México. Geometricamente, esse templo pode ser representado por um tronco reto de pirâmide de base quadrada.\nAs quantidades de cada tipo de figura plana que formam esse tronco de pirâmide são",
+   "alts": [
+    "2 quadrados e 4 retângulos.",
+    "1 retângulo e 4 triângulos isósceles.",
+    "2 quadrados e 4 trapézios isósceles.",
+    "1 quadrado, 3 retângulos e 2 trapézios retângulos.",
+    "2 retângulos, 2 quadrados e 2 trapézios retângulos."
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_167",
+   "ctx": "Um povoado com 100 habitantes está passando por uma situação de seca prolongada e os responsáveis pela administração pública local decidem contratar a construção de um reservatório. Ele deverá ter a forma de um cilindro circular reto, cuja base tenha 5 metros de diâmetro interno, e atender à demanda de água da população por um período de exatamente sete dias consecutivos. No oitavo dia, o reservatório vazio é completamente reabastecido por carros-pipa.\n\nConsidere que o consumo médio diário por habitante é de 120 litros de água. Use 3 como aproximação para\nNas condições apresentadas, o reservatório deverá ser construído com uma altura interna mínima, em metro, igual a",
+   "alts": [
+    "1,12",
+    "3,10",
+    "4,35",
+    "4,48",
+    "5,60"
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_167.png"
+  },
+  {
+   "id": "2020_azul_152",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nUm processo de aeração, que consiste na introdução de ar num líquido, acontece do seguinte modo: uma bomba B retira o líquido de um tanque T1 e o faz passar pelo aerador A1, que aumenta o volume do líquido em 15%, e em seguida pelo aerador A2, ganhando novo aumento de volume de 10%. Ao final, ele fica armazenado num tanque T2, de acordo com a figura.\n\nT1 B T2 A1 A2 Os tanques T1 e T2 são prismas retos de bases retangulares, sendo que a base de T1 tem comprimento c e largura L, e a base de T2 tem comprimento c 2 e largura 2L.\nPara finalizar o processo de aeração sem derramamento do líquido em T2, o responsável deve saber a relação entre a altura da coluna de líquido que já saiu de T1, denotada por X, e a altura da coluna de líquido que chegou a T2, denotada por y.\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas y e x é dada por",
+   "alts": [
+    "y = 1,265x",
+    "y = 1,250x",
+    "y = 1,150x",
+    "y = 1,125x",
+    "y = x"
+   ],
+   "gab": "A",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_152.png"
+  },
+  {
+   "id": "2020_azul_161",
+   "ctx": "Uma loja de materiais de construção vende dois tipos de caixas-d’água: tipo A e tipo B. Ambas têm formato cilíndrico e possuem o mesmo volume, e a altura da caixa-d’água do tipo B é igual a 25% da altura da caixa-d’água do tipo A.\nSe R denota o raio da caixa-d’água do tipo A, então o raio da caixa-d’água do tipo B é",
+   "alts": [
+    "R 2",
+    "2 R",
+    "4 R",
+    "5 R",
+    "16 R"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_161.png"
+  }
+ ],
+ "prob": [
+  {
+   "id": "2020_azul_178",
+   "ctx": "Suponha que uma equipe de corrida de automóveis disponha de cinco tipos de pneu (I, II, III, IV, V), em que o fator de eficiência climática EC (índice que fornece o comportamento do pneu em uso, dependendo do clima) é apresentado:\n•\t EC do pneu I: com chuva 6, sem chuva 3;\n•\t EC do pneu II: com chuva 7, sem chuva −4;\n•\t EC do pneu III: com chuva −2, sem chuva 10;\n•\t EC do pneu IV: com chuva 2, sem chuva 8;\n•\t EC do pneu V: com chuva −6, sem chuva 7.\nO coeficiente de rendimento climático (CRC) de um pneu é calculado como a soma dos produtos dos fatores de EC, com ou sem chuva, pelas correspondentes probabilidades de se ter tais condições climáticas:\nele é utilizado para determinar qual pneu deve ser selecionado para uma dada corrida, escolhendo-se o pneu que apresentar o maior CRC naquele dia. No dia de certa corrida, a probabilidade de chover era de 70% e o chefe da equipe calculou o CRC de cada um dos cinco tipos de pneu.\nO pneu escolhido foi",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "A",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_159",
+   "ctx": "O dono de um restaurante situado às margens de uma rodovia percebeu que, ao colocar uma placa de propaganda de seu restaurante ao longo da rodovia, as vendas aumentaram. Pesquisou junto aos seus clientes e concluiu que a probabilidade de um motorista perceber uma placa de anúncio é 1/2.\n\nCom isso, após autorização do órgão competente, decidiu instalar novas placas com anúncios de seu restaurante ao longo dessa rodovia, de maneira que a probabilidade de um motorista perceber pelo menos uma das placas instaladas fosse superior a 99/100.\nA quantidade mínima de novas placas de propaganda a serem instaladas é",
+   "alts": [
+    "99",
+    "51",
+    "50",
+    "6",
+    "1"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_173",
+   "ctx": "Em um determinado ano, os computadores da receita federal de um país identificaram como inconsistentes 20% das declarações de imposto de renda que lhe foram encaminhadas.  \nUma declaração é classificada como inconsistente quando apresenta algum tipo de erro ou conflito nas informações prestadas. Essas declarações consideradas inconsistentes foram analisadas pelos auditores, que constataram que 25% delas eram fraudulentas.\n\nConstatou-se, ainda, que, dentre as declarações que não apresentaram inconsistências, 6,25% eram fraudulentas.\nQual é a probabilidade de, nesse ano, a declaração de um contribuinte ser considerada inconsistente, dado que ela era fraudulenta?",
+   "alts": [
+    "0,0500",
+    "0,1000",
+    "0,1125",
+    "0,3125",
+    "0,5000"
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_171",
+   "ctx": "Uma empresa confecciona e comercializa um brinquedo formado por uma locomotiva, pintada na cor preta, mais 12 vagões de iguais formato e tamanho, numerados de 1 a 12. Dos 12 vagões, 4 são pintados na cor vermelha, 3 na cor azul, 3 na cor verde e 2 na cor amarela. O trem é montado utilizando-se uma locomotiva e 12 vagões, ordenados crescentemente segundo suas  numerações, conforme ilustrado na figura.\nDe acordo com as possíveis variações nas colorações dos vagões, a quantidade de trens que podem ser montados, expressa por meio de combinações, é dada por",
+   "alts": [
+    "C412 x C312 x C312 x C212",
+    "C412 + C38 + C35 + C22",
+    "C412 x 2 x C38 x C25",
+    "C412 + 2 + C312 + C312",
+    "C412 x C38 x C35 x C22"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_171.png"
+  },
+  {
+   "id": "2022_azul_155",
+   "ctx": "Um prédio, com 9 andares e 8 apartamentos de 2 quartos por andar, está com todos os seus apartamentos à venda. Os apartamentos são identificados por números formados por dois algarismos, sendo que a dezena indica o andar onde se encontra o apartamento, e a unidade, um algarismo de 1 a 8, que diferencia os apartamentos de um mesmo andar. Quanto à incidência de sol nos quartos desses apartamentos, constatam-se as seguintes características, em função de seus números de identificação:  \n• naqueles que finalizam em 1 ou 2, ambos os quartos recebem sol apenas na parte da manhã;  \n• naqueles que finalizam em 3, 4, 5 ou 6, apenas um dos quartos recebe sol na parte da manhã;  \n• naqueles que finalizam em 7 ou 8, ambos os quartos recebem sol apenas na parte da tarde.\n\nUma pessoa pretende comprar 2 desses apartamentos em um mesmo andar, mas quer que, em ambos, pelo menos um dos quartos receba sol na parte da manhã.\nDe quantas maneiras diferentes essa pessoa poderá escolher 2 desses apartamentos para compra nas condições desejadas?",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_155.png"
+  },
+  {
+   "id": "2022_azul_141",
+   "ctx": "Em um jogo de bingo, as cartelas contêm 16 quadrículas dispostas em linhas e colunas. Cada quadrícula tem impresso um número, dentre os inteiros de 1 a 50, sem repetição de número. Na primeira rodada, um número é sorteado, aleatoriamente, dentre os 50 possíveis. Em todas as rodadas, o número sorteado é descartado e não participa dos sorteios das rodadas seguintes. Caso o jogador tenha em sua cartela o número sorteado, ele o assinala na cartela. Ganha o jogador que primeiro conseguir preencher quatro quadrículas que formam uma linha, uma coluna ou uma diagonal, conforme os tipos de situações ilustradas na Figura 1.\n\nO jogo inicia e, nas quatro primeiras rodadas, foram sorteados os seguintes números: 03, 27, 07 e 48. Ao final da quarta rodada, somente Pedro possuía uma cartela que continha esses quatro números sorteados, sendo que todos os demais jogadores conseguiram assinalar, no máximo, um desses números em suas cartelas. Observe na Figura 2 o cartão de Pedro após as quatro primeiras rodadas.\nA probabilidade de Pedro ganhar o jogo em uma das duas próximas rodadas é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_141.png"
+  },
+  {
+   "id": "2020_azul_163",
+   "ctx": "Nos livros Harry Potter, um anagrama do nome do personagem “TOM MARVOLO RIDDLE” gerou a frase “I AM LORD VOLDEMORT”.\nSuponha que Harry quisesse formar todos os anagramas da frase “I AM POTTER”, de tal forma que as vogais e consoantes aparecessem sempre intercaladas, e sem considerar o espaçamento entre as letras.\nNessas condições, o número de anagramas formados é dado por",
+   "alts": [
+    "9!",
+    "4! 5!",
+    "2 × 4! 5!",
+    "9! 2",
+    "4! 5! 2"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_163.png"
+  },
+  {
+   "id": "2020_azul_142",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nO Estatuto do Idoso, no Brasil, prevê certos direitos às pessoas com idade avançada, concedendo a estas, entre outros benefícios, a restituição de imposto de renda antes dos demais contribuintes. A tabela informa os nomes e as idades de 12 idosos que aguardam suas restituições de imposto de renda. Considere que, entre os idosos, a restituição seja concedida em ordem decrescente de idade e que, em subgrupos de pessoas com a mesma idade, a ordem seja decidida por sorteio.\nNome Idade (em ano) Orlando 89 Gustavo 86 Luana 86 Teresa 85 Márcia 84 Roberto 82 Heloisa 75 Marisa 75 Pedro 75 João 75 Antônio 72 Fernanda 70 Nessas condições, a probabilidade de João ser a sétima pessoa do grupo a receber sua restituição é igual a",
+   "alts": [
+    "1 12",
+    "7 12",
+    "1 8",
+    "5 6",
+    "1 4"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_142.png"
+  }
+ ],
+ "func": [
+  {
+   "id": "2019_azul_168",
+   "ctx": "Uma empresa tem diversos funcionários. Um deles é o gerente, que recebe R$ 1000,00 por semana.  \nOs outros funcionários são diaristas. Cada um trabalha 2 dias por semana, recebendo R$ 80,00 por dia trabalhado.\nChamando de X a quantidade total de funcionários da empresa, a quantia Y, em reais, que esta empresa gasta semanalmente para pagar seus funcionários é expressa por",
+   "alts": [
+    "Y = 80X + 920.",
+    "Y = 80X + 1000.",
+    "Y = 80X + 1080.",
+    "Y = 160X + 840.",
+    "Y = 160X + 1000."
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_161",
+   "ctx": "O administrador de um teatro percebeu que, com o ingresso do evento a R$20,00, um show conseguia atrair 200 pessoas e que, a cada R$1,00 de redução no preço do ingresso, o número de pessoas aumentava em 40. Ele sabe que os donos do teatro só admitem trabalhar com valores inteiros para os ingressos, pela dificuldade de disponibilizar troco, e pretende convencê-los a diminuir o preço do ingresso. Assim, apresentará um gráfico da arrecadação em função do valor do desconto no preço atual do ingresso.\nO gráfico que mais se assemelha ao que deve ser elaborado pelo administrador é",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_161.png"
+  },
+  {
+   "id": "2023_azul_162",
+   "ctx": "Para concretar a laje de sua residência, uma pessoa contratou uma construtora. Tal empresa informa que o preço _y_ do concreto bombeado é composto de duas partes: uma fixa, chamada de taxa de bombeamento, e uma variável, que depende do volume _x_ de concreto utilizado. Sabe-se que a taxa de bombeamento custa R$ 500,00 e que o metro cúbico do concreto bombeado é de R$ 250,00.\nA expressão que representa o preço y em função do volume x, em metro cúbico, é",
+   "alts": [
+    "Y = 250x",
+    "Y = 500x",
+    "Y = 750x",
+    "Y = 250x + 500",
+    "Y = 500x + 250"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_159",
+   "ctx": "Um agricultor é informado sobre um método de proteção para sua lavoura que consiste em inserir larvas específicas, de rápida reprodução. A reprodução dessas larvas faz com que sua população multiplique-se por 10 a cada 3 dias e, para evitar eventuais desequilíbrios, é possível cessar essa reprodução aplicando-se um produto X. O agricultor decide iniciar esse método com 100 larvas e dispõe de 5 litros do produto X, cuja aplicação recomendada é de exatamente 1 litro para cada população de 200 000 larvas. A quantidade total do produto X de que ele dispõe deverá ser aplicada de uma única vez.\nQuantos dias após iniciado esse método o agricultor deverá aplicar o produto X?",
+   "alts": [
+    "2",
+    "4",
+    "6",
+    "12",
+    "18"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_154",
+   "ctx": "Charles Richter e Beno Gutenberg desenvolveram a escala Richter, que mede a magnitude de um terremoto.  \nEssa escala pode variar de 0 a 10, com possibilidades de valores maiores.\n\nO quadro mostra a escala de magnitude local (Ms) de um terremoto que é utilizada para descrevê-lo.\n\nPara se calcular a magnitude local, usa-se a fórmula Ms = 3,30 + log(A.f), em que A representa a amplitude máxima da onda registrada por um sismógrafo em micrômetro (um) e f representa a frequência da onda, em hertz (Hz).\n\nOcorreu um terremoto com amplitude máxima de 2 000 μm e frequência de 0,2 Hz.\n\n**Disponivel em:** http://cejarj.cecierj.edu.br. Acesso em: 1 fev. 2015 (adaptado).\nUtilize 0,3 como aproximação para log 2. De acordo com os dados fornecidos, o terremoto ocorrido pode ser descrito como",
+   "alts": [
+    "Pequeno.",
+    "Ligeiro.",
+    "Moderado.",
+    "Grande.",
+    "Extremo."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_154.png"
+  },
+  {
+   "id": "2019_azul_137",
+   "ctx": "A _Hydrangea macrophyila_ é uma planta com flor azul ou cor-de-rosa, dependendo do pH do solo no qual está plantada. Em solo ácido (ou seja, com pH < 7) a flor é azul, enquanto que em solo alcalino (ou seja, com pH > 7) a flor é rosa. Considere que a _Hydrangea_ cor-de-rosa mais valorizada comercialmente numa determinada região seja aquela produzida em solo com pH inferior a 8.\n\nSabe-se que pH = – log10x, em que x é a concentração de íon hidrogênio (H+).\nPara produzir a Hydrangea cor-de-rosa de maior valor comercial, deve-se preparar o solo de modo que x assuma",
+   "alts": [
+    "Qualquer valor acima de 10^{-8}10​−8    \t​​.",
+    "Qualquer valor positivo inferior a 10^{-7}10​−7​​.",
+    "Valores maiores que 7 e menores que 8.",
+    "Valores maiores que 70 e menores que 80.",
+    "Valores maiores que 10^{-8}10​−8​​ e menores que 10^{-7}10​−7​​."
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_150",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nEnquanto um ser está vivo, a quantidade de carbono 14 nele existente não se altera. Quando ele morre, essa quantidade vai diminuindo. Sabe-se que a meia-vida do carbono 14 é de 5 730 anos, ou seja, num fóssil de um organismo que morreu há 5 730 anos haverá metade do carbono 14 que existia quando ele estava vivo. Assim, cientistas e arqueólogos usam a seguinte fórmula para saber a idade de um fóssil encontrado: Q t = Q0 ∙2 − t 5730 em que t é o tempo, medido em ano, Q t é a quantidade de carbono 14 medida no instante t e Q0 é a quantidade de carbono 14 no ser vivo correspondente.\nUm grupo de arqueólogos, numa de suas expedições, encontrou 5 fósseis de espécies conhecidas e mediram a quantidade de carbono 14 neles existente. Na tabela temos esses valores juntamente com a quantidade de carbono 14 nas referidas espécies vivas.\nFóssil Q0 Q(t) 1 128 32 2 256 8 3 512 64 4 1 024 512 5 2 048 128 O fóssil mais antigo encontrado nessa expedição foi",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_150.png"
+  }
+ ],
+ "pa": [
+  {
+   "id": "2023_azul_176",
+   "ctx": "Os números figurados pentagonais provavelmente foram introduzidos pelos pitagóricos por volta do século V a.C. As figuras ilustram como obter os seis primeiros deles, sendo os demais obtidos seguindo o mesmo padrão geométrico.\nO oitavo número pentagonal é",
+   "alts": [
+    "59",
+    "83",
+    "86",
+    "89",
+    "92"
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_176.png"
+  },
+  {
+   "id": "2021_azul_173",
+   "ctx": "Um lava-rápido oferece dois tipos de lavagem de veículos: lavagem simples, ao preço de R$ 20,00, e lavagem completa, ao preço de R$35,00. Para cobrir as despesas com produtos e funcionários, e não ter prejuízos, o lava-rápido deve ter uma receita diária de, pelo menos, R$300,00.\nPara não ter prejuízo, o menor número de lavagens diárias que o lava rápido deve efetuar é",
+   "alts": [
+    "6",
+    "8",
+    "9",
+    "15",
+    "20"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_179",
+   "ctx": "As características culturais variam de povo para povo. Há notícias de um povo que possuía formas de contar diferentes das nossas, como indicado no quadrinho a seguir.\nSegundo o padrão de contagem indicado na figura, as representações dos numerais cinco e sete, nessa cultura, devem ser, respectivamente,",
+   "alts": [
+    "Okosa urapum urapum urapum e okosa okosa urapum urapum urapum.",
+    "Okosa okosa urapum e okosa okosa okosa okosa urapum.",
+    "Okosa okosa urapum e okosa okosa okosa urapum.",
+    "Okosa urapum urapum e okosa urapum okosa urapum urapum.",
+    "Okosa okosa urapum e okosa okosa okosa okosa."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_179.png"
+  },
+  {
+   "id": "2023_azul_137",
+   "ctx": "Os 100 funcionários de uma empresa estão distribuídos em dois setores: Produção e Administração.\n\nOs funcionários de um mesmo setor recebem salários com valores iguais. O quadro apresenta a quantidade de funcionários por setor e seus respectivos salários.\nA média dos salários dos 100 funcionários dessa empresa, em real, é",
+   "alts": [
+    "2.000,00.",
+    "2.500,00.",
+    "3.250,00.",
+    "4.500,00.",
+    "9.000,00."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_137.png"
+  },
+  {
+   "id": "2023_azul_166",
+   "ctx": "Uma pessoa pratica quatro atividades físicas — caminhar, correr, andar de bicicleta e jogar futebol — como parte de seu programa de emagrecimento. Essas atividades são praticadas semanalmente de acordo com o quadro, que apresenta o número de horas diárias por atividade.\n\nEla deseja comemorar seu aniversário e escolhe o dia da semana em que o gasto calórico com as atividades físicas  praticadas for o maior. Para tanto, considera que os valores dos gastos calóricos das atividades por hora (cal/h) são os seguintes:\nO dia da semana em que será comemorado o aniversário é",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_166.png"
+  },
+  {
+   "id": "2023_azul_139",
+   "ctx": "O gerente de uma fábrica pretende comparar a evolução das vendas de dois produtos similares (I e II). Para isso, passou a verificar o número de unidades vendidas de cada um desses produtos em cada mês. Os resultados dessa verificação, para os meses de abril a junho, são apresentados na tabela.\n\nO gerente estava decidido a cessar a produção do produto II no mês seguinte àquele em que as vendas do produto I superassem as do produto II.  \nSuponha que a variação na quantidade de unidades vendidas dos produtos I e II se manteve, mês a mês, como no período representado na tabela.\nEm qual mês o produto II parou de ser produzido?",
+   "alts": [
+    "Junho.",
+    "Julho.",
+    "Agosto.",
+    "Setembro.",
+    "Outubro."
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_139.png"
+  },
+  {
+   "id": "2023_azul_175",
+   "ctx": "O metrô de um município oferece dois tipos de tíquetes com colorações diferentes, azul e vermelha, sendo vendidos em cartelas, cada qual com nove tíquetes da mesma cor e mesmo valor unitário. Duas cartelas de tíquetes azuis e uma cartela de tíquetes vermelhos são vendidas por R$ 32,40. Sabe-se que o preço de um tíquete azul menos o preço de um tíquete vermelho é igual ao preço de um tíquete vermelho mais cinco centavos.\nQual o preço, em real, de uma cartela de tíquetes vermelhos?",
+   "alts": [
+    "4,68",
+    "6,30",
+    "9,30",
+    "10,50",
+    "10,65"
+   ],
+   "gab": "B",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_164",
+   "ctx": "Uma pessoa pretende viajar por uma companhia aérea que despacha gratuitamente uma mala com até 10kg.\n\nEm duas viagens que realizou, essa pessoa utilizou a mesma mala e conseguiu 10 kg com as seguintes combinações de itens:\n\nPara ter certeza de que sua bagagem terá massa de 10 kg, ela decide levar essa mala com duas calças, um sapato e o máximo de camisetas, admitindo que itens do mesmo tipo têm a mesma massa.\nQual a quantidade máxima de camisetas que essa pessoa poderá levar?",
+   "alts": [
+    "22",
+    "24",
+    "26",
+    "33",
+    "39"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_164.png"
+  },
+  {
+   "id": "2023_azul_169",
+   "ctx": "O esquema mostra como a intensidade luminosa decresce com o aumento da profundidade em um rio, sendo  a intensidade na sua superfície.\n\nConsidere que a intensidade luminosa diminui, a cada metro acrescido na profundidade, segundo o mesmo padrão do esquema.\nA intensidade luminosa correspondente à profundidade de 6 m é igual a",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_169.png"
+  },
+  {
+   "id": "2022_azul_168",
+   "ctx": "Uma pessoa precisa se deslocar de automóvel do ponto P para o ponto Q, indicados na figura, na qual as linhas verticais e horizontais simbolizam ruas\n\nPor causa do sentido de tráfego nessas ruas, o caminho poligonal destacado é a possibilidade mais curta de efetuar esse deslocamento. Para descrevê-lo, deve-se especificar qual o sentido a ser tomado em cada cruzamento de ruas, em relação à direção de deslocamento do automóvel, que se movimentará continuamente. Para isso, empregam-se as letras E, F e D para indicar  \n“vire à esquerda”, “siga em frente” e “vire à direita”, respectivamente.\nA sequência de letras que descreve o caminho poligonal destacado é",
+   "alts": [
+    "DDEFDDEEFFD.",
+    "DFEFDDDEFFD.",
+    "DFEFDDEEFFD.",
+    "EFDFEEDDFFE.",
+    "EFDFEEEDFFE."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2022_azul_168.png"
+  },
+  {
+   "id": "2021_azul_176",
+   "ctx": "O sistema de numeração romano ainda é utilizado na indicação de capítulos e volumes de livros, na designação de séculos e, em ordem cronológica, de papas e reis de mesmo nome. São utilizadas sete letras do alfabeto:  \nQuatro fundamentais: I (vale 1); X (vale 10); C (vale 100) e M (vale 1 000).  \nTrês secundárias: V (vale 5); L (vale 50); e D (vale 500).\n\nAs regras para escrever números romanos são:  \n1\\. Não existe símbolo correspondente ao zero;  \n2\\. Os símbolos fundamentais podem ser repetidos até três vezes e seus valores são adicionados. Exemplo: XXX = 30;  \n3\\. Uma letra posta à esquerda de outra de maior valor indica subtração dos respectivos valores. Exemplo: IX = 10 – 1 = 9;  \n4\\. Uma letra posta à direita de outra de maior valor indica adição dos respectivos valores. Exemplo: XI = 10 + 1 = 11\n\nEm uma cidade europeia há uma placa indicando o ano de sua fundação: MCDLXIX.\nQuantos anos de fundação essa cidade comemorará em 2050?",
+   "alts": [
+    "379",
+    "381",
+    "579",
+    "581",
+    "601"
+   ],
+   "gab": "D",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2021_azul_174",
+   "ctx": "Após a consulta médica, um paciente deve seguir um tratamento composto por três medicamentos: X, Y e Z. O paciente, para adquirir os três medicamentos, faz um orçamento em três farmácias diferentes, conforme o quadro.\n\nDessas farmácias, algumas oferecem descontos:\n\n*   na compra dos medicamentos X e Y na Farmácia 2, recebe-se um desconto de 20% em ambos os produtos, independentemente da compra do medicamento Z, e não há desconto para o medicamento Z;\n*   na compra dos 3 medicamentos na Farmácia 3, recebe-se 20% de desconto no valor total da compra.\n\nO paciente deseja efetuar a compra de modo a minimizar duas despesa com os medicamentos.\nDe acordo com as informações fornecidas, o paciente deve comprar os medicamentos da seguinte forma:",
+   "alts": [
+    "X, Y e Z na Farmácia 1.",
+    "X e Y na Farmácia 1, e Z na Farmácia 3.",
+    "X e Y na Farmácia 2, e Z na Farmácia 3.",
+    "X na Farmácia 2, e Y e Z na Farmácia 3.",
+    "X, Y e Z na Farmácia 3."
+   ],
+   "gab": "C",
+   "tem_figura": true,
+   "img": "reta_mt_img/2021_azul_174.png"
+  }
+ ],
+ "geoplana": [
+  {
+   "id": "2021_azul_171",
+   "ctx": "O dono de uma loja pretende usar cartões imantados para a sua divulgação de sua loja. A empresa que fornecerá o serviço lhe informa que o custo de fabricação do cartão é de R$0,01 por centímetro quadrado e que disponibiliza modelos tendo como faces úteis para impressão:\n\n*   um triângulo equilátero de lado 12 cm;\n*   um quadrado de lado 8 cm;\n*   um retângulo de lados 11 cm e 8 cm;\n*   um hexágono regular de lado 6cm;\n*   um círculo de diâmetro 10 cm.\n\nO dono da loja está disposto a pagar, no máximo, R$0,80 por cartão. Ele escolherá, dentro desse limite de preço, o modelo que tiver maior área de impressão.\n\nUse 3 como aproximação para π e use 1,7 como aproximação para √3.\nNessas condições, o modelo que deverá ser escolhido tem como face útil para impressão um",
+   "alts": [
+    "Triângulo",
+    "Quadrado",
+    "Retângulo",
+    "Hexágono",
+    "Círculo"
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2019_azul_142",
+   "ctx": "Em um condomínio, uma área pavimentada, que tem a forma de um círculo com diâmetro medindo 6m, é cercado por grama. A administração do condomínio deseja ampliar essa área, mantendo seu formato circular, e aumentando, em 8m, o diâmetro dessa região, mantendo o revestimento da parte já existente. O condomínio dispõe, em estoque, de material suficiente para pavimentar mais 100 m² de área.\n\nO síndico do condomínio irá avaliar se esse material disponível será suficiente para pavimentar a região a ser ampliada.\n\nUtilize 3 como aproximação para π.\nA conclusão correta a que o síndico deverá chegar, considerando a nova área a ser pavimentada, é a de que o material disponível em estoque:",
+   "alts": [
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 21 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 24 m².",
+    "Será suficiente, pois a área da nova região a ser pavimentada mede 48 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 108 m².",
+    "Não será suficiente, pois a área da nova região a ser pavimentada mede 120 m²."
+   ],
+   "gab": "E",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2023_azul_155",
+   "ctx": "Na planta baixa de um clube, a piscina é representada por um quadrado cuja área real mede 400 m². Ao redor dessa piscina, será construída uma calçada, de largura constante igual a 5 m.\nQual é a medida da área, em metro quadrado, ocupada pela calçada?",
+   "alts": [
+    "1.000",
+    "900",
+    "600",
+    "500",
+    "400"
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_155.png"
+  },
+  {
+   "id": "2019_azul_177",
+   "ctx": "Um grupo de engenheiros está projetando um motor cujo esquema de deslocamento vertical do pistão dentro da câmara de combustão esta representado na figura.\n\ndescreve como varia a altura h, medida em centímetro, da parte superior do pistão dentro da câmara de combustão, em função do tempo t, medido em segundo. Nas figuras estão indicadas as alturas do pistão em dois instantes distintos.\n\nO valor do parâmetro β, que é dado por um número inteiro positivo, está relacionado com a velocidade de deslocamento do pistão. Para que o motor tenha uma boa potência, é necessário e suficiente que, em menos de 4 segundos após o início do funcionamento (instante t = 0), a altura da base do pistão alcance por três vezes o valor de 6 cm.\n\nPara os cálculos, utilize 3 como aproximação para π.\nO menor valor inteiro a ser atribuído ao parâmetro β, de forma que o motor a ser construído tenha boa potência, é",
+   "alts": [
+    "1.",
+    "2.",
+    "4.",
+    "5.",
+    "8."
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2019_azul_177.png"
+  },
+  {
+   "id": "2023_azul_165",
+   "ctx": "A figura representa uma escada com três degraus, construída em concreto maciço, com suas medidas especificadas.\n\nNessa escada, pisos e espelhos têm formato retangular, e as paredes laterais têm formato de um polígono cujos lados adjacentes são perpendiculares. Pisos, espelhos e paredes laterais serão revestidos em cerâmica.\nA área a ser revestida em cerâmica, em metro quadrado, mede",
+   "alts": [
+    "1,20.",
+    "1,35.",
+    "1,65.",
+    "1,80.",
+    "1,95."
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_165.png"
+  },
+  {
+   "id": "2023_azul_145",
+   "ctx": "Num certo momento de um jogo digital, a tela apresenta a imagem representada na figura. O ponto Q1 representa a posição de um jogador que está com a bola, os pontos Q2, Q3, Q4 , Q5 e Q6  \ntambém indicam posições de jogadores da mesma equipe, e os pontos A e B indicam os dois pés da trave mais próxima deles. No momento da partida retratado, o jogador Q1 tem a posse da bola, que será passada para um dos outros jogadores das posições Qn, n ∈ {2, 3, 4, 5, 6}, cujo ângulo AQnB tenha a mesma medida do ângulo AQ1 B.\nQual é o jogador que receberá a bola?",
+   "alts": [
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)",
+    "(ver imagem)"
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2023_azul_145.png"
+  },
+  {
+   "id": "2021_azul_178",
+   "ctx": "Uma unidade de medida comum usada para a expressar áreas de terrenos de grandes dimensões é o hectare, que equivale a 10 000 m². Um fazendeiro decide fazer um loteamento utilizando 3 hectares de sua fazenda, dos quais 0,9 hectare será usado para a construção de ruas e calçadas e o restante será dividido em terrenos com área de 300 m² cada um. Os 20 primeiros terrenos vendidos terão preços promocionais de R$ 20 000,00 cada, e os demais, R$ 30 000,00 cada.\nNas condições estabelecidas, o valor total, em real, obtido, pelo fazendeiro com a venda de todos os terrenos será igual a",
+   "alts": [
+    "700 000",
+    "1 600 000",
+    "1 900 000",
+    "2 200 000",
+    "2 800 000"
+   ],
+   "gab": "C",
+   "tem_figura": false,
+   "img": null
+  },
+  {
+   "id": "2020_azul_174",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nO fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas presentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea da via pública principal na área ocupada, bem como das vias afl uentes que apresentem aglomerações de pessoas que acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se um esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantifi cando a densidade, da seguinte forma:\n• 4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção;\n• 5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local;\n• 6 pessoas por metro quadrado, se elas estiverem paradas.\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas para cada carro de som fotografado.\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo esboço geométrico é dado na figura. Há três trechos na via principal: MN, NO e OP, e um trecho numa via afl uente da principal: QR .\nLegenda:\n30 m 100 m 100 m 300 m 200 m Via principal M N R O P Q 30 m Andando em uma mesma direção ou Movimentando sem deixar o local Parado Carro de som Obs.: a figura não está em escala (considere as medidas dadas).\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a",
+   "alts": [
+    "110 000.",
+    "104 000.",
+    "93 000.",
+    "92 000.",
+    "87 000."
+   ],
+   "gab": "B",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_174.png"
+  },
+  {
+   "id": "2020_azul_162",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nA lei municipal para a edificação de casas em lotes de uma cidade determina que sejam obedecidos os seguintes critérios:\n•\t afastamento mínimo de 4 m da rua;\n•\t afastamento mínimo de 1 m da divisa com outro lote;\n•\t área total construída da casa entre 40% e 50% da área total do lote.\nUm construtor submeteu para aprovação na prefeitura dessa cidade uma planta com propostas para a construção de casas em seus 5 lotes. Cada lote tem área medindo 200 m².\nA imagem apresenta um esquema, sem escala, no qual estão representados os lotes, as ruas e os afastamentos considerados nos projetos entre as casas e as divisas dos lotes. As medidas indicadas no esquema estão expressas em metro.\n\n1 Rua Casa 3 Casa 5 Casa 4 Lote Lote Casa 1 Casa 2 Lote Lote 10 4 1 1 10 10 10 4 4 4 2 2 1 1 4 1 1 2 2 20 20 20 Rua 4 4 1 1\nA prefeitura aprovará apenas a planta da casa",
+   "alts": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "gab": "E",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_162.png"
+  },
+  {
+   "id": "2020_azul_171",
+   "ctx": "⚠️ Esta questão pode depender de figura/gráfico/tabela que a extração de texto não capturou (o ENEM desenha isso como vetor, não como imagem separada) -- confere contra o PDF original antes de confiar só neste texto.\n\nAzulejo designa peça de cerâmica vitrificada e/ou esmaltada usada, sobretudo, no revestimento de paredes. A origem das técnicas de fabricação de azulejos é oriental, mas sua expansão pela Europa traz consigo uma diversificação de estilos, padrões e usos, que podem ser decorativos, utilitários e arquitetônicos.\nDisponível em: www.itaucultural.org.br. Acesso em: 31 jul. 2012.\nAzulejos no formato de octógonos regulares serão utilizados para cobrir um painel retangular conforme ilustrado na figura.\nEntre os octógonos e na borda lateral dessa área, será necessária a colocação de 15 azulejos de outros formatos para preencher os 15 espaços em branco do painel. Uma loja oferece azulejos nos seguintes formatos:\n1 – Triângulo retângulo isósceles;\n2 – Triângulo equilátero;\n3 – Quadrado.\nOs azulejos necessários para o devido preenchimento das áreas em branco desse painel são os de formato",
+   "alts": [
+    "1.",
+    "3.",
+    "1 e 2.",
+    "1 e 3.",
+    "2 e 3."
+   ],
+   "gab": "D",
+   "tem_figura": true,
+   "img": "reta_mt_img/2020_azul_171.png"
+  }
+ ]
+}

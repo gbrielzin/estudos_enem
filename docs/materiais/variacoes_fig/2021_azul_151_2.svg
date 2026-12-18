@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<text x="540.0" y="22.0" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="end" fill="#000" font-weight="bold">Distribuição dos preços</text>
+<line x1="65.0" y1="310.0" x2="70.0" y2="310.0" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">0</text>
+<line x1="65.0" y1="274.3" x2="70.0" y2="274.3" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">5</text>
+<line x1="65.0" y1="238.6" x2="70.0" y2="238.6" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="243.6" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">10</text>
+<line x1="65.0" y1="202.9" x2="70.0" y2="202.9" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="207.9" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">15</text>
+<line x1="65.0" y1="167.1" x2="70.0" y2="167.1" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="172.1" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">20</text>
+<line x1="65.0" y1="131.4" x2="70.0" y2="131.4" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="136.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">25</text>
+<line x1="65.0" y1="95.7" x2="70.0" y2="95.7" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="100.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">30</text>
+<line x1="65.0" y1="60.0" x2="70.0" y2="60.0" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="65.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" fill="#000">35</text>
+<line x1="103.7" y1="310.0" x2="103.7" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="103.7" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">300</text>
+<line x1="171.0" y1="310.0" x2="171.0" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="171.0" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">400</text>
+<line x1="238.3" y1="310.0" x2="238.3" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="238.3" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">500</text>
+<line x1="305.6" y1="310.0" x2="305.6" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="305.6" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">600</text>
+<line x1="372.9" y1="310.0" x2="372.9" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="372.9" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">700</text>
+<line x1="440.2" y1="310.0" x2="440.2" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="440.2" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">800</text>
+<line x1="507.6" y1="310.0" x2="507.6" y2="315.0" stroke="#000" stroke-width="1.5"/>
+<text x="507.6" y="332.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000">900</text>
+<line x1="70.0" y1="310.0" x2="544.0" y2="310.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="544.0,310.0 535.7,313.5 535.7,306.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="70.0" y1="310.0" x2="70.0" y2="46.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="70.0,46.0 73.5,54.3 66.5,54.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="300.0" y="358.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Preço (em mil reais)</text>
+<text x="62.0" y="36.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Número de imóveis</text>
+<line x1="70.0" y1="274.3" x2="530.0" y2="274.3" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="238.6" x2="530.0" y2="238.6" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="202.9" x2="530.0" y2="202.9" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="167.1" x2="530.0" y2="167.1" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="131.4" x2="530.0" y2="131.4" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="95.7" x2="530.0" y2="95.7" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="70.0" y1="60.0" x2="530.0" y2="60.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<rect x="103.7" y="167.1" width="67.3" height="142.9" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="137.3" y="161.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">20</text>
+<rect x="171.0" y="202.9" width="67.3" height="107.1" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="204.6" y="196.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">15</text>
+<rect x="238.3" y="238.6" width="67.3" height="71.4" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="272.0" y="232.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">10</text>
+<rect x="305.6" y="274.3" width="67.3" height="35.7" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="339.3" y="268.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">5</text>
+<rect x="372.9" y="95.7" width="67.3" height="214.3" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="406.6" y="89.7" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">30</text>
+<rect x="440.2" y="167.1" width="67.3" height="142.9" rx="0" fill="#ccc" stroke="#000" stroke-width="1.5"/>
+<text x="473.9" y="161.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">20</text>
+</svg>

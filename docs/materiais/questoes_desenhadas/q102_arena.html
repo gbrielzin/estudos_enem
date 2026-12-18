@@ -1,0 +1,170 @@
+<title>Arena do Milho Doce</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: placar da arena no topo, depois a explicação vencedora em blocos e o treino interativo */
+:root{
+  --bg:#f6f5ee; --panel:#ffffff; --ink:#22261c; --muted:#646a58; --line:#d9d8c8;
+  --corn:#d9a514; --corn-soft:#fbf1cf; --heat:#c4402a; --heat-soft:#fbe4de; --cold:#2a6fb0; --cold-soft:#e0ecf8;
+  --ok:#2f7d4f; --bad:#b0352a;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Source Sans 3",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17180f; --panel:#202217; --ink:#ecebdf; --muted:#a7a993; --line:#363a28;
+  --corn:#f0c23c; --corn-soft:#3a3214; --heat:#ff7a62; --heat-soft:#3d1f19; --cold:#71aef0; --cold-soft:#17283b;
+  --ok:#5cc386; --bad:#ff7a6c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#17180f; --panel:#202217; --ink:#ecebdf; --muted:#a7a993; --line:#363a28;
+  --corn:#f0c23c; --corn-soft:#3a3214; --heat:#ff7a62; --heat-soft:#3d1f19; --cold:#71aef0; --cold-soft:#17283b;
+  --ok:#5cc386; --bad:#ff7a6c; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--body)}
+.wrap{max-width:960px;margin:0 auto;padding-inline:16px;padding-block:28px 56px;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:800}
+h2{font-size:1.3rem;font-weight:600}
+.eyebrow{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead{color:var(--muted);max-width:65ch;margin:6px 0 0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:12px;min-width:0}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+tr.win td{background:var(--corn-soft)}
+.stars{color:var(--corn);white-space:nowrap;letter-spacing:1px}
+.ladder{display:grid;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
+.ladder li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:10px;counter-increment:s}
+.ladder li::before{content:counter(s);font-family:var(--display);font-weight:800;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;background:var(--corn);color:var(--panel)}
+.ans{margin-top:4px;padding:6px 10px;border-radius:6px;background:var(--corn-soft)}
+button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:4px 10px}
+button:focus-visible{outline:3px solid var(--cold);outline-offset:2px}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.panels{grid-template-columns:1fr}}
+.panel{border-radius:10px;padding:12px;display:grid;gap:6px;justify-items:center;text-align:center}
+.panel.normal{background:var(--corn-soft)} .panel.hot{background:var(--heat-soft)} .panel.cold{background:var(--cold-soft)}
+.panel svg{width:100%;max-width:240px;height:auto}
+.panel svg text{font-family:var(--body);fill:var(--ink)}
+.traps{display:grid;gap:8px}
+.trap{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:8px}
+.trap b{font-family:var(--display)}
+.rule{font-family:var(--display);font-size:1.15rem;padding:12px 14px;border-radius:8px;background:var(--heat-soft)}
+.rule small{display:block;font-family:var(--body);font-size:.9rem;color:var(--muted)}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:10px 12px}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.fb{min-height:1.5em;font-weight:600}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">ENEM 2024 · Natureza · questão 102 (azul) · gabarito A</div>
+    <h1>Por que o milho continua doce?</h1>
+    <p class="lead">Espigas na água fervente e depois na gelada: parte da glicose não vira amido e o sabor doce fica. Cinco agentes explicaram a questão por ângulos diferentes. Abaixo, o placar e a explicação montada com o melhor de cada um.</p>
+  </header>
+
+  <section class="box">
+    <h2>Placar da arena</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Ângulo</th><th>Nota</th><th>Ponto forte</th><th>Defeito</th></tr></thead>
+        <tbody>
+          <tr class="win"><td><b>Crítico</b> 🏆</td><td class="stars">★★★★★</td><td>Achou a lacuna principal: o texto nunca fala "enzima", você deduz. Explicou por que só parte da glicose foi salva.</td><td>Seco, sem imagem.</td></tr>
+          <tr><td><b>Mapa de dúvidas</b></td><td class="stars">★★★★☆</td><td>12 dúvidas na ordem da leitura; "chave derretida não abre a porta".</td><td>Longo para a véspera.</td></tr>
+          <tr><td><b>Armadilhas</b></td><td class="stars">★★★★☆</td><td>A palavra que derruba cada alternativa errada.</td><td>Disse que o frio "para" a reação; ele desacelera.</td></tr>
+          <tr><td><b>Desenho</b></td><td class="stars">★★★☆☆</td><td>Quadrinhos fáceis de lembrar.</td><td>Enzima como "tesoura", mas a reação junta glicoses. Trocado por grampeador.</td></tr>
+          <tr><td><b>Analogia</b></td><td class="stars">★★★☆☆</td><td>Fábrica com a equipe demitida; "escaldar e gelar".</td><td>Funcionário demitido volta; enzima desnaturada não.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>1. Escadinha: responda de cabeça e depois confira</h2>
+    <ol class="ladder" id="ladder">
+      <li><div>Glicose é doce e amido não. Se o milho perde a doçura, o que aconteceu com a glicose?<div class="ans" hidden>Virou amido. Amido é um monte de glicoses grudadas em fila, sem gosto doce.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+      <li><div>Essa transformação acontece sozinha?<div class="ans" hidden>Não. Toda transformação dentro de um ser vivo tem um "operário": a <b>enzima</b>. O texto não fala essa palavra; você deduz.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+      <li><div>Enzima é proteína. O que o calor forte faz com proteína?<div class="ans" hidden>Deforma, como a clara do ovo na frigideira. Isso é <b>desnaturação</b>, e não tem volta.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+      <li><div>Então, o que a água fervente fez?<div class="ans" hidden>Desligou o operário. Sem enzima funcionando, a glicose que sobrou não vira amido e o milho continua doce.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+      <li><div>E a água gelada?<div class="ans" hidden>Só para o cozimento, para o milho não amolecer. É coadjuvante. Quem salvou a glicose foi o calor.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+      <li><div>Por que só <i>parte</i> da glicose foi salva?<div class="ans" hidden>Desde a colheita a enzima já estava trabalhando. O que já virou amido não volta; a fervura só impediu que o resto virasse.</div><div><button type="button" class="rev">Ver resposta</button></div></div></li>
+    </ol>
+  </section>
+
+  <section class="box">
+    <h2>2. Os quadrinhos</h2>
+    <div class="panels">
+      <div class="panel normal">
+        <svg viewBox="0 0 240 130" role="img" aria-label="Enzima grampeando glicoses em amido">
+          <g fill="var(--corn)" stroke="var(--ink)"><circle cx="30" cy="40" r="12"/><circle cx="62" cy="40" r="12"/><circle cx="94" cy="40" r="12"/></g>
+          <text x="30" y="44" text-anchor="middle" font-size="12">G</text><text x="62" y="44" text-anchor="middle" font-size="12">G</text><text x="94" y="44" text-anchor="middle" font-size="12">G</text>
+          <path d="M115 40 L150 40" stroke="var(--ink)" stroke-width="2"/><path d="M146 35 L152 40 L146 45" fill="none" stroke="var(--ink)" stroke-width="2"/>
+          <rect x="158" y="30" width="72" height="20" rx="10" fill="var(--panel)" stroke="var(--ink)"/>
+          <text x="194" y="44" text-anchor="middle" font-size="12">G-G-G</text>
+          <rect x="112" y="58" width="44" height="16" rx="3" fill="var(--muted)"/><rect x="112" y="52" width="44" height="6" rx="2" fill="var(--ink)"/>
+          <text x="134" y="92" text-anchor="middle" font-size="12">enzima = grampeador</text>
+          <text x="120" y="118" text-anchor="middle" font-size="13" font-weight="600">doce → amido (sem doce)</text>
+        </svg>
+        <b>Normal</b>
+      </div>
+      <div class="panel hot">
+        <svg viewBox="0 0 240 130" role="img" aria-label="Calor entorta a enzima">
+          <path d="M70 60 Q95 40 115 64 T160 58" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M60 95 q8 -14 0 -26 M80 98 q8 -14 0 -26 M100 98 q8 -14 0 -26 M140 98 q8 -14 0 -26 M160 95 q8 -14 0 -26" fill="none" stroke="var(--heat)" stroke-width="3" stroke-linecap="round"/>
+          <text x="120" y="30" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--heat)">água fervente</text>
+          <text x="120" y="118" text-anchor="middle" font-size="13" font-weight="600">grampeador entortou = desnaturou</text>
+        </svg>
+        <b>Calor desliga</b>
+      </div>
+      <div class="panel cold">
+        <svg viewBox="0 0 240 130" role="img" aria-label="Glicoses soltas, milho doce">
+          <g fill="var(--corn)" stroke="var(--ink)"><circle cx="70" cy="50" r="12"/><circle cx="110" cy="38" r="12"/><circle cx="150" cy="54" r="12"/><circle cx="185" cy="36" r="12"/></g>
+          <text x="70" y="54" text-anchor="middle" font-size="12">G</text><text x="110" y="42" text-anchor="middle" font-size="12">G</text><text x="150" y="58" text-anchor="middle" font-size="12">G</text><text x="185" y="40" text-anchor="middle" font-size="12">G</text>
+          <text x="35" y="45" font-size="22" style="fill:var(--cold)">❄</text>
+          <text x="120" y="92" text-anchor="middle" font-size="12" style="fill:var(--muted)">gelo só para o cozimento</text>
+          <text x="120" y="118" text-anchor="middle" font-size="13" font-weight="600">glicose solta = DOCE</text>
+        </svg>
+        <b>Frio só freia</b>
+      </div>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>3. As alternativas erradas e a palavra que derruba cada uma</h2>
+    <div class="traps">
+      <div class="trap"><b>B</b><span><b>"conversão... pela redução de temperatura"</b>: o frio parece o herói, mas só desacelera. Quem desliga a enzima é o calor.</span></div>
+      <div class="trap"><b>C</b><span><b>"degradação das reservas"</b>: é o oposto do que aconteceu. A glicose foi conservada.</span></div>
+      <div class="trap"><b>D</b><span><b>"oxigênio"</b>: o texto não fala de oxigênio. Glicose virar amido é montar, não respirar.</span></div>
+      <div class="trap"><b>E</b><span><b>"desidratação"</b>: o milho estava mergulhado na água.</span></div>
+    </div>
+    <div class="rule">Calor desliga, frio só freia.<small>Regra: calor + "uma transformação deixou de acontecer" → enzima desnaturada.</small></div>
+  </section>
+
+  <section class="box">
+    <h2>4. Agora sozinho: abacaxi na gelatina</h2>
+    <p style="margin:0">O abacaxi cru contém uma enzima que quebra as proteínas da gelatina. Por isso, uma gelatina feita com abacaxi cru não endurece. Já com abacaxi em calda, que foi cozido, ela endurece normalmente.</p>
+    <p style="margin:0"><b>A gelatina endurece com o abacaxi em calda porque</b></p>
+    <div class="opts" id="opts">
+      <button type="button" class="opt" data-ok="0" data-why="O açúcar não endurece gelatina; o que mudou foi o cozimento.">A) o açúcar da calda endurece a gelatina.</button>
+      <button type="button" class="opt" data-ok="1" data-why="Isso. Cozinhar = calor = enzima desnaturada, igual ao milho.">B) o cozimento desnaturou a enzima do abacaxi.</button>
+      <button type="button" class="opt" data-ok="0" data-why="Água a mais deixaria a gelatina mais mole, não mais dura.">C) o cozimento adicionou água ao abacaxi.</button>
+      <button type="button" class="opt" data-ok="0" data-why="Frio só freia; e se ativasse a enzima, a gelatina não endureceria.">D) o frio da geladeira ativou a enzima do abacaxi.</button>
+      <button type="button" class="opt" data-ok="0" data-why="Oxigênio não aparece no texto, mesma armadilha da D do milho.">E) o abacaxi cozido perdeu o oxigênio.</button>
+    </div>
+    <div class="fb" id="fb" aria-live="polite"></div>
+  </section>
+
+  <p class="small">Arena feita com 5 agentes em paralelo + juiz, em 11/10/2026. Cópia em docs/materiais/questoes_desenhadas/q102_arena.html.</p>
+</div>
+
+<script>
+document.querySelectorAll('.rev').forEach(b=>b.addEventListener('click',()=>{
+  const a=b.parentElement.previousElementSibling; a.hidden=!a.hidden; b.textContent=a.hidden?'Ver resposta':'Esconder';
+}));
+const fb=document.getElementById('fb');
+document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+  const ok=b.dataset.ok==='1';
+  b.classList.add(ok?'right':'wrong');
+  fb.textContent=(ok?'✓ ':'✗ ')+b.dataset.why;
+  fb.style.color=ok?'var(--ok)':'var(--bad)';
+}));
+</script>

@@ -1,0 +1,24 @@
+nome,id_play,id_apple,tipo
+b2b_plurall,com.kongros.plurall,900660848,sistema de ensino (Somos/Cogna)
+b2b_geekie_one,com.sglearner,1194018858,plataforma adaptativa (Arco)
+b2b_sas,br.com.arcotech.portal.sas,6502290612,sistema de ensino (Arco)
+b2b_sas_conecta,br.com.eem.sasconecta,1483814862,sistema de ensino (Arco)
+b2b_bernoulli_mb4,br.com.bernoulli.mb4,6444601581,sistema de ensino
+b2b_bernoulli_xp,br.com.bernoulli.meubernoullixp,1491927150,sistema de ensino
+b2b_bernoulli_play,br.com.bernoulli.bplay,1503196075,sistema de ensino
+b2b_poliedro_pmais,com.p4edmobile,6471833604,sistema de ensino
+b2b_letrus,br.com.letrus.aluno.twa,1663276644,redacao IA (redes publicas e privadas)
+b2b_arvore,arvoredelivros.com.br.arvore,1094879125,leitura (redes)
+b2b_evo_revisa,com.evolucional.evorevisa,6744114282,simulado TRI (Evolucional)
+b2b_etapa_digital,com.poligno.etapa,1450636954,sistema de ensino
+b2b_sfb_conteudos,com.santillana.fariasbrito,1489704053,sistema de ensino (Farias Brito/Santillana)
+b2b_compartilha,com.santillana.multiui.compartir,1483761782,sistema de ensino (Santillana)
+b2b_solucoes_moderna,br.com.solucoesmoderna.aprova,6450999733,sistema de ensino (Moderna)
+b2b_elefante_letrado,com.elefanteletrado,-,leitura (escolas)
+b2b_educacross,com.CrossReality.EducaCrossMatematica,-,matematica gamificada (redes)
+b2g_escola_parana,br.gov.pr.celepar.escolapr,1205482604,governo PR
+b2g_corrige_pr,com.seed.corrige_vs2,-,correcao redacao governo PR
+b2g_escola_rs,br.com.procergs.estudante,-,governo RS
+b2g_netescola_go,br.gov.go.seduc.netescola,-,governo GO
+b2g_jornada_estudante,br.gov.mec.jornada.estudante,-,MEC
+b2g_quiz_enem_ce,br.gov.ce.seduc.quizenem,-,governo CE

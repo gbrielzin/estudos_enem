@@ -1,6 +1,6 @@
 ---
 name: conteudo
-description: Transforma um PR mergeado do ENEM GI em roteiro de vídeo curto (TikTok/Reels/Shorts) e post de LinkedIn no formato build in public do Gabriel — gancho, problema real, o erro/pergunta dele, solução, número, aprendizado. Use quando ele pedir /conteudo <n>, "vira vídeo", "post do PR", ou logo depois de um merge.
+description: Transforma um PR mergeado do JunctionED (antigo ENEM GI) em roteiro de vídeo curto (TikTok/Reels/Shorts) e post de LinkedIn no formato build in public do Gabriel — gancho, problema real, o erro/pergunta dele, solução, número, aprendizado. Use quando ele pedir /conteudo <n>, "vira vídeo", "post do PR", ou logo depois de um merge.
 ---
 
 # /conteudo <número do PR>
@@ -15,7 +15,7 @@ Antes de tudo, siga o passo 0 de `docs/modelo_por_tarefa.md` com a linha de rote
 
 - `gh pr view <n> --json title,body,mergedAt,additions,deletions,files` — confirme que está **mergeado**; se não, pare (só publica o que está no master).
 - `gh api repos/{owner}/{repo}/pulls/<n>/comments` — as perguntas dele são o melhor gancho.
-- Comentários de achado do `/code-review`, números da descrição (testes, contagens, antes/depois).
+- Comentários de achado do `/code-review`, números da descrição (testes, contagens, antes/depois). O número do post sai da seção "Número" do PR; se ela disser "não medido" ou não existir, o post vai sem número de desempenho (contagem de testes/arquivos do diff ainda vale).
 - Contexto do projeto: `docs/linkedin_projeto.md` seção 7 (roteiros já feitos, pra não repetir).
 
 ## 2. Escolher o ângulo (um só)

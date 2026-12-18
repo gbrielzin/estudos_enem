@@ -13,7 +13,7 @@ interface TrilhaFixaPathProps {
 
 /**
  * Trilha fixa entrelaçada entre matérias (ver db.trilha_fixa() em
- * core/db.py, ordem de ROI em docs/arquitetura_questoes/arquitetura-
+ * core/db.py, ordem de ROI em docs/questoes/arquitetura/arquitetura-
  * trilha.docx) -- visual espelha o mockup "Trilha fixa" do Claude
  * Design (App ENEM.dc.html, TURNO 5): matéria concluída colapsa num
  * resumo compacto, a matéria ativa mostra a trilha de nós normal

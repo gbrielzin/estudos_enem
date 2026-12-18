@@ -1,0 +1,246 @@
+{
+ "93": {
+  "n": 93,
+  "assunto": "o que é composto orgânico",
+  "gab": "E",
+  "vocab": [
+   "<b>Concepção científica atual</b> = como a química define hoje (o oposto de “senso comum”, que é o jeito que o povo fala)."
+  ],
+  "prop": "<p><b>Composto orgânico = tem carbono como base</b> (o esqueleto da molécula é de C). Só isso.</p><p>Não tem a ver com ser natural, saudável, biodegradável ou sem agrotóxico. Esse é o “orgânico” da feira, não o da química. O plástico é orgânico e não se degrada.</p>",
+  "roteiro": "<ol><li><b>Gatilho:</b> “senso comum” × “concepção científica atual” → a questão quer a definição <b>da química</b>.</li><li>Definição da química: <b>carbono como elemento principal</b> → <b>E</b>.</li></ol><p><b>Armadilhas:</b> A e D são o “orgânico” da feira (saúde, sem agrotóxico); B “biodegradável” (o plástico é orgânico e não degrada); C “gás carbônico” (o CO₂ é justamente uma exceção, conta como inorgânico).</p>",
+  "variacao": {
+   "q": "Pela definição da química, qual destes é um composto <b>orgânico</b>?",
+   "o": [
+    "água (H₂O)",
+    "sal de cozinha (NaCl)",
+    "plástico PET (feito de C, H e O)",
+    "gás oxigênio (O₂)",
+    "amônia (NH₃)"
+   ],
+   "r": 2,
+   "ex": "É o único com esqueleto de carbono. Os outros não têm C."
+  }
+ },
+ "94": {
+  "n": 94,
+  "assunto": "quem reage com a base (H que sai)",
+  "gab": "A",
+  "vocab": [
+   "<b>Base de Brönsted-Lowry</b> = quem <b>captura H⁺</b> (o próprio enunciado explica: “capaz de capturar um próton”). Base <b>pega</b> H.",
+   "<b>Grupamento</b> = um pedaço da molécula com nome (a figura já circula cada um).",
+   "<b>Fenila</b> = só o anel de benzeno, <b>sem OH</b>. Não confunda com <b>fenol</b> (que tem OH no anel)."
+  ],
+  "prop": "<p>Se a base pega H, procure na molécula <b>um H que consiga sair</b>.</p><p class=\"nota\"><b>Regra:</b> H que sai fácil é <b>H preso em O ou em N</b> (O–H, N–H). H preso em carbono (C–H) não sai.</p><p>É a mesma ideia do fenol e do ácido carboxílico que você já viu: os dois têm O–H.</p>",
+  "roteiro": "<ol><li><b>Gatilho:</b> “base … capaz de capturar um próton (H⁺)” → procure o H que pode sair (O–H ou N–H).</li><li>Passe por cada grupamento circulado:<ul><li>metila (H₃C): H em <b>carbono</b> ✗</li><li>fenila (o anel): H em carbono, e <b>não tem OH</b> ✗</li><li>nitro (NO₂): <b>não tem H</b> ✗</li><li>éter (O de ponte): <b>não tem H</b> ✗</li><li>sulfonamida: tem <b>N–H</b> ✓</li></ul></li><li>Resposta: <b>A</b>.</li></ol><p><b>Armadilha principal:</b> C “fenila” para quem lembra de “fenol reage com base”. Fenila não tem o OH. Bônus: o SO₂ colado no N puxa elétrons e deixa esse H ainda mais fácil de sair.</p>",
+  "variacao": {
+   "q": "Uma molécula tem estes grupamentos. Qual reage com uma base (que captura H⁺)?",
+   "o": [
+    "metila (CH₃)",
+    "éter (C–O–C)",
+    "fenol (OH preso no anel)",
+    "cetona (C=O no meio)",
+    "fenila (anel sem nada)"
+   ],
+   "r": 2,
+   "ex": "Só o fenol tem H preso em O. Os outros só têm H em carbono ou não têm H."
+  },
+  "base": "<p><b>Ácido e base, do zero.</b> Toda a ideia é <b>um H⁺ (próton) passando de um pro outro</b>:</p>\n<ul><li><b>Ácido</b> = quem <b>solta</b> H⁺. Ex.: limão, vinagre, refrigerante.</li><li><b>Base</b> = quem <b>pega</b> H⁺. Ex.: sabão, soda cáustica, bicarbonato.</li><li>Quando um ácido encontra uma base, o H⁺ <b>pula</b> do ácido pra base. Isso é a “reação ácido-base”.</li></ul>\n<div class=\"regua\" role=\"img\" aria-label=\"escala de pH de 0 a 14\"><div class=\"barra-ph\"></div><div class=\"marcas\"><span>0</span><span>7</span><span>14</span></div><div class=\"marcas ex\"><span>ácido<br><small>limão · vinagre</small></span><span>neutro<br><small>água pura</small></span><span>básico<br><small>sabão · soda</small></span></div></div>\n<p>A régua de <b>pH (0 a 14)</b> que você lembrou mede isso: abaixo de 7 é ácido, 7 é neutro, acima de 7 é básico. <b>Nesta questão você não precisa da régua</b>, só da ideia de “quem solta e quem pega H⁺”.</p>\n<p class=\"nota\"><b>Se você não souber um nome (hidróxido, Brönsted-Lowry…):</b> procure no enunciado. O ENEM costuma <b>definir o termo difícil</b> logo depois dele, com “isto é…” ou “ou seja…”. Aqui ele escreve: “base de Brönsted-Lowry, <b>isto é, uma espécie química capaz de capturar um próton (H⁺)</b>”. A própria questão te dá a definição.</p>",
+  "raciocinio": "<b>Raciocínio que serve pra toda questão desse tipo:</b> (1) a pergunta fala de base? Então alguém tem que <b>soltar H⁺</b>. (2) Procure na molécula um <b>H preso em O ou N</b> (O–H ou N–H). (3) É esse grupo que reage. Se a pergunta fosse “reage com ácido”, seria o contrário: procure quem <b>pega</b> H⁺ (geralmente um N sem H sobrando, as aminas).",
+  "escada": [
+   {
+    "t": "Quem solta, quem pega",
+    "ex": "<p>Ácido <b>solta</b> H⁺. Base <b>pega</b> H⁺. No dia a dia: o que é azedo costuma ser ácido; o que é escorregadio (sabão) costuma ser base.</p>",
+    "q": "O suco de limão é…",
+    "o": [
+     "ácido (solta H⁺)",
+     "base (pega H⁺)"
+    ],
+    "r": 0,
+    "h": "Limão é azedo: ácido."
+   },
+   {
+    "t": "Nem todo H sai: só o preso em O ou N",
+    "ex": "<p>Olhe onde o H está grudado:</p><div class=\"mols\"><div class=\"mol2\"><span>H₃C–O–<b class=\"hs\">H</b></span><small>metanol: o H do <b>O</b> pode sair</small></div><div class=\"mol2\"><span>H₃C–CH₃</span><small>etano: só H em <b>C</b>, nenhum sai</small></div></div><p class=\"nota\">Regra: <b>O–H</b> ou <b>N–H</b> = pode sair. <b>C–H</b> = não sai.</p>",
+    "q": "Em CH₃–CH₂–O–H, qual H pode sair?",
+    "o": [
+     "um H do CH₃",
+     "um H do CH₂",
+     "o H do O–H"
+    ],
+    "r": 2,
+    "h": "Só H preso em O ou N sai."
+   },
+   {
+    "t": "Com base, quem reage é quem tem H pra soltar",
+    "ex": "<p>A base quer <b>pegar</b> um H⁺. Então ela só reage com quem tem H que sai (O–H ou N–H).</p><div class=\"mols\"><div class=\"mol2\"><span>CH₃–CO–O<b class=\"hs\">H</b></span><small>ácido acético (vinagre): tem O–H → <b>reage com base</b></small></div><div class=\"mol2\"><span>CH₃–O–CH₃</span><small>éter: O sem H → não reage</small></div></div>",
+    "q": "Qual destes reage com uma base?",
+    "o": [
+     "CH₃–O–CH₃ (éter)",
+     "CH₃–CH₂–CH₃ (só C e H)",
+     "CH₃–COOH (ácido acético)",
+     "CH₃–CO–CH₃ (cetona)"
+    ],
+    "r": 2,
+    "h": "Procure o único com O–H."
+   },
+   {
+    "t": "N–H também conta",
+    "ex": "<p>O H preso em <b>N</b> também pode sair, principalmente se o N está colado num grupo que “puxa” elétrons (como C=O ou SO₂).</p><div class=\"mols\"><div class=\"mol2\"><span>–SO₂–N<b class=\"hs\">H</b>–</span><small>sulfonamida: o H do N sai</small></div><div class=\"mol2\"><span>–CO–N<b class=\"hs\">H</b>–</span><small>amida: o H do N pode sair</small></div></div>",
+    "q": "Numa molécula com –CH₃, –NO₂ e –SO₂–NH–, quem tem H pra soltar?",
+    "o": [
+     "–CH₃",
+     "–NO₂",
+     "–SO₂–NH–"
+    ],
+    "r": 2,
+    "h": "CH₃ tem H em carbono; NO₂ não tem H."
+   },
+   {
+    "t": "O contrário: quem PEGA H⁺ (reage com ácido)",
+    "ex": "<p>Se a questão disser que a molécula reage com <b>ácido</b>, ela tem que <b>pegar</b> H⁺. Quem pega bem é o <b>N das aminas</b> (–NH₂): ele tem um “par de elétrons sobrando” pra segurar o H⁺.</p><div class=\"mols\"><div class=\"mol2\"><span>CH₃–NH₂ + H⁺ → CH₃–NH₃⁺</span><small>amina pegando H⁺</small></div></div><p class=\"nota\"><b>Resumo:</b> reage com <b>base</b> → procure quem <b>solta</b> (O–H, N–H). Reage com <b>ácido</b> → procure quem <b>pega</b> (N de amina).</p>",
+    "q": "Qual destes grupos pega H⁺ de um ácido?",
+    "o": [
+     "éster (–COO–)",
+     "amina (–NH₂)",
+     "fenila (anel)",
+     "metila (–CH₃)"
+    ],
+    "r": 1,
+    "h": "Quem pega é o N da amina."
+   }
+  ]
+ },
+ "131": {
+  "n": 131,
+  "assunto": "LED, série e paralelo",
+  "gab": "B",
+  "base": "<p><b>As 3 grandezas, do zero:</b></p><ul><li><b>Tensão (V, volts)</b> = o “empurrão” da bateria. Ela se reparte entre o que está no caminho.</li><li><b>Corrente (A, ampères; mA = miliampère = 0,001 A)</b> = quanto passa pelo fio.</li><li><b>Resistência (Ω, ohms; kΩ = 1000 Ω)</b> = o quanto algo freia a corrente.</li></ul><p class=\"nota\"><b>Lei de Ohm:</b> U = R × i. <b>Atalho de unidade:</b> kΩ × mA = V (os “mil” e o “milésimo” se cancelam). Ex.: 1,5 kΩ × 1 mA = 1,5 V.</p>",
+  "escada": [
+   {
+    "t": "A corrente sai do + e o LED tem mão única",
+    "ex": "<svg class=\"circ\" viewBox=\"0 0 320 140\" role=\"img\" aria-label=\"circuito com LED no sentido certo\" style=\"max-width:320px;width:100%\"><defs><marker id=\"ponta\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#DC2626\"/></marker></defs><line x1=\"26\" y1=\"60\" x2=\"54\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"70\" x2=\"47\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-width=\"5\"/><text x=\"12\" y=\"64\" font-size=\"14\" fill=\"currentColor\">+</text><text x=\"14\" y=\"76\" font-size=\"14\" fill=\"currentColor\">−</text><line x1=\"40\" y1=\"60\" x2=\"40\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"20\" x2=\"280\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"115\" x2=\"40\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"115\" x2=\"40\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(160,20) rotate(0)\"><polygon points=\"-9,-9 -9,9 7,0\" fill=\"#F59E0B\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"7\" y1=\"-9\" x2=\"7\" y2=\"9\" stroke=\"currentColor\" stroke-width=\"2.4\"/></g><line x1=\"70\" y1=\"10\" x2=\"130\" y2=\"10\" stroke=\"#DC2626\" stroke-width=\"2.2\" marker-end=\"url(#ponta)\"/><line x1=\"292\" y1=\"40\" x2=\"292\" y2=\"95\" stroke=\"#DC2626\" stroke-width=\"2.2\" marker-end=\"url(#ponta)\"/><text x=\"110\" y=\"50\" font-size=\"12\" fill=\"currentColor\">o triângulo do LED aponta</text><text x=\"110\" y=\"66\" font-size=\"12\" fill=\"currentColor\">pra onde a corrente vai</text></svg><p>A corrente sai do <b>+</b> da bateria (traço longo), dá a volta e entra no <b>−</b>. O LED só acende se o <b>triângulo apontar no mesmo sentido</b> da corrente.</p>",
+    "q": "Se o triângulo do LED apontar contra o sentido da corrente, ele…",
+    "o": [
+     "acende mais forte",
+     "não acende",
+     "acende normal"
+    ],
+    "r": 1,
+    "h": "O enunciado diz: conduz em um único sentido."
+   },
+   {
+    "t": "Em série, as tensões se somam",
+    "ex": "<svg class=\"circ\" viewBox=\"0 0 320 125\" role=\"img\" aria-label=\"resistor e LED em série\" style=\"max-width:320px;width:100%\"><line x1=\"16\" y1=\"55\" x2=\"44\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"23\" y1=\"65\" x2=\"37\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-width=\"5\"/><text x=\"2\" y=\"59\" font-size=\"14\" fill=\"currentColor\">+</text><text x=\"4\" y=\"71\" font-size=\"14\" fill=\"currentColor\">−</text><line x1=\"30\" y1=\"55\" x2=\"30\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"20\" x2=\"110\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><polyline points=\"110.0,20 117.5,13 125.0,27 132.5,13 140.0,27 147.5,13 155.0,27 162.5,13 170.0,20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"20\" x2=\"215\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(225,20) rotate(0)\"><polygon points=\"-9,-9 -9,9 7,0\" fill=\"#F59E0B\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"7\" y1=\"-9\" x2=\"7\" y2=\"9\" stroke=\"currentColor\" stroke-width=\"2.4\"/></g><line x1=\"232\" y1=\"20\" x2=\"290\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"20\" x2=\"290\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"105\" x2=\"30\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"105\" x2=\"30\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"105\" y=\"45\" font-size=\"12\" fill=\"currentColor\">resistor: 1,5 V</text><text x=\"200\" y=\"45\" font-size=\"12\" fill=\"currentColor\">LED: 3,0 V</text><text x=\"60\" y=\"92\" font-size=\"12\" fill=\"currentColor\">bateria 4,5 V = 1,5 + 3,0</text></svg><p>Coisas <b>uma atrás da outra</b> (série) dividem a tensão da bateria, e a <b>mesma corrente</b> passa por todas.</p>",
+    "q": "Bateria de 4,5 V com um LED de 3,0 V em série. Quanta tensão sobra pro resistor?",
+    "o": [
+     "1,5 V",
+     "3,0 V",
+     "4,5 V",
+     "7,5 V"
+    ],
+    "r": 0,
+    "h": "4,5 − 3,0."
+   },
+   {
+    "t": "Lei de Ohm escolhe o resistor",
+    "ex": "<p>O resistor fica com 1,5 V e precisa deixar passar exatamente 1 mA. U = R × i → R = U ÷ i.</p><p class=\"nota\">1,5 V ÷ 1 mA = <b>1,5 kΩ</b> (atalho: V ÷ mA = kΩ).</p>",
+    "q": "Com 1,5 V em cima e corrente de 1 mA, qual resistor serve?",
+    "o": [
+     "1,5 Ω",
+     "1,5 kΩ",
+     "3,0 kΩ",
+     "4,5 kΩ"
+    ],
+    "r": 1,
+    "h": "V ÷ mA dá kΩ."
+   },
+   {
+    "t": "Em paralelo, cada ramo pega a tensão inteira",
+    "ex": "<svg class=\"circ\" viewBox=\"0 0 320 155\" role=\"img\" aria-label=\"dois ramos em paralelo\" style=\"max-width:320px;width:100%\"><line x1=\"16\" y1=\"70\" x2=\"44\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"23\" y1=\"80\" x2=\"37\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-width=\"5\"/><text x=\"2\" y=\"74\" font-size=\"14\" fill=\"currentColor\">+</text><text x=\"4\" y=\"86\" font-size=\"14\" fill=\"currentColor\">−</text><line x1=\"30\" y1=\"70\" x2=\"30\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"20\" x2=\"230\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"80\" x2=\"30\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"130\" x2=\"230\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"rotate(90 150 60)\"><polyline points=\"135.0,60 138.8,53 142.5,67 146.2,53 150.0,67 153.8,53 157.5,67 161.2,53 165.0,60\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></g><line x1=\"150\" y1=\"75\" x2=\"150\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(150,100) rotate(90)\"><polygon points=\"-9,-9 -9,9 7,0\" fill=\"#F59E0B\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"7\" y1=\"-9\" x2=\"7\" y2=\"9\" stroke=\"currentColor\" stroke-width=\"2.4\"/></g><line x1=\"150\" y1=\"108\" x2=\"150\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"20\" x2=\"230\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"rotate(90 230 60)\"><polyline points=\"215.0,60 218.8,53 222.5,67 226.2,53 230.0,67 233.8,53 237.5,67 241.2,53 245.0,60\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></g><line x1=\"230\" y1=\"75\" x2=\"230\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(230,100) rotate(90)\"><polygon points=\"-9,-9 -9,9 7,0\" fill=\"#F59E0B\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"7\" y1=\"-9\" x2=\"7\" y2=\"9\" stroke=\"currentColor\" stroke-width=\"2.4\"/></g><line x1=\"230\" y1=\"108\" x2=\"230\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/><text x=\"60\" y=\"150\" font-size=\"12\" fill=\"currentColor\">cada ramo recebe os 4,5 V inteiros</text></svg><p>Coisas <b>lado a lado</b> (paralelo) recebem <b>cada uma a tensão toda</b> da bateria. Então cada ramo precisa do seu próprio resistor + LED.</p>",
+    "q": "Dois LEDs de 3 V cada <b>em série</b> numa bateria de 4,5 V acendem?",
+    "o": [
+     "sim",
+     "não: precisariam de 6 V"
+    ],
+    "r": 1,
+    "h": "Em série as tensões somam: 3 + 3."
+   }
+  ],
+  "prop": "<p><b>Montar o circuito do LED:</b> cada LED precisa de 3 V e 1 mA, no sentido certo. Bateria de 4,5 V: sobra 1,5 V, que o resistor de 1,5 kΩ segura com 1 mA. Então cada LED vai <b>em série com um resistor</b>, e os dois conjuntos vão <b>em paralelo</b> (cada um pega os 4,5 V).</p>",
+  "raciocinio": "<b>Raciocínio que serve pra toda questão de circuito montado:</b> (1) quanto cada peça precisa (V e A)? (2) o que vai em série soma tensão; o que vai em paralelo pega a tensão inteira. (3) U = R × i fecha a conta. (4) confira o sentido (diodo/LED).",
+  "roteiro": "<ol><li>Cada LED: 3 V e 1 mA. Bateria: 4,5 V → sobra <b>1,5 V</b> pra um resistor; 1,5 V ÷ 1 mA = <b>1,5 kΩ</b> ✓ (é o resistor que você tem).</li><li>Então cada ramo = <b>1 resistor + 1 LED</b>, e os 2 ramos em <b>paralelo</b>: sobram B e C.</li><li><b>Sentido:</b> a corrente sai do + (em cima) e desce pelos ramos. Em <b>B</b> os triângulos apontam pra baixo, com a corrente ✓. Em C apontam pra cima ✗.</li></ol><p><b>Armadilhas:</b> D põe os dois LEDs em série (precisaria de 6 V) · A e E dividem 1 mA entre dois LEDs (0,5 mA cada, abaixo do I<sub>máx</sub>) · C tem os LEDs ao contrário.</p>",
+  "variacao": {
+   "q": "Um LED de 2,0 V e 10 mA numa bateria de 5,0 V. Que resistor em série?",
+   "o": [
+    "200 Ω",
+    "300 Ω",
+    "500 Ω",
+    "3 kΩ"
+   ],
+   "r": 1,
+   "ex": "Sobra 5,0 − 2,0 = 3,0 V. 3,0 V ÷ 10 mA = 0,3 kΩ = 300 Ω."
+  }
+ },
+ "132": {
+  "n": 132,
+  "assunto": "lâmpadas em série e fio como régua de tensão",
+  "gab": "B",
+  "base": "<p><b>Potência (W, watts)</b> = tensão × corrente: <b>P = U × i</b>. Na lâmpada vem escrito “6 V – 9 W”: ela foi feita pra funcionar com 6 V e gastar 9 W.</p><p class=\"nota\">Então a corrente dela é <b>i = P ÷ U</b> = 9 ÷ 6 = <b>1,5 A</b>.</p>",
+  "escada": [
+   {
+    "t": "Corrente de cada lâmpada",
+    "ex": "<p>i = P ÷ U. Faça pras duas: L₁ (6 V – 9 W) e L₂ (12 V – 18 W).</p>",
+    "q": "Qual a corrente da L₂ (12 V – 18 W)?",
+    "o": [
+     "1,5 A",
+     "0,67 A",
+     "6 A",
+     "216 A"
+    ],
+    "r": 0,
+    "h": "18 ÷ 12."
+   },
+   {
+    "t": "Em série: mesma corrente, tensões somam",
+    "ex": "<p>As duas têm 1,5 A: dá pra ligar em série (a mesma corrente passa nas duas). Pra acenderem certo, a L₁ fica com 6 V e a L₂ com 12 V: juntas, <b>18 V</b>.</p>",
+    "q": "Que fração dos 18 V fica na L₁?",
+    "o": [
+     "1/2",
+     "1/3",
+     "2/3",
+     "1/6"
+    ],
+    "r": 1,
+    "h": "6 de 18."
+   },
+   {
+    "t": "Fio uniforme = régua de tensão",
+    "ex": "<svg class=\"circ\" viewBox=\"0 0 340 90\" role=\"img\" aria-label=\"fio de 48 cm dividido como régua de tensão\" style=\"max-width:340px;width:100%\"><line x1=\"20\" y1=\"40\" x2=\"320\" y2=\"40\" stroke=\"#B45309\" stroke-width=\"4\"/><circle cx=\"20\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"14\" y=\"66\" font-size=\"12\" fill=\"currentColor\">0 V</text><text x=\"12\" y=\"26\" font-size=\"11\" fill=\"currentColor\">0 cm</text><circle cx=\"70\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"64\" y=\"66\" font-size=\"12\" fill=\"currentColor\">3 V</text><text x=\"62\" y=\"26\" font-size=\"11\" fill=\"currentColor\">8 cm</text><circle cx=\"120\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"114\" y=\"66\" font-size=\"12\" fill=\"currentColor\">6 V</text><text x=\"112\" y=\"26\" font-size=\"11\" fill=\"currentColor\">16 cm</text><circle cx=\"170\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"164\" y=\"66\" font-size=\"12\" fill=\"currentColor\">9 V</text><text x=\"162\" y=\"26\" font-size=\"11\" fill=\"currentColor\">24 cm</text><circle cx=\"220\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"214\" y=\"66\" font-size=\"12\" fill=\"currentColor\">12 V</text><text x=\"212\" y=\"26\" font-size=\"11\" fill=\"currentColor\">32 cm</text><circle cx=\"270\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"264\" y=\"66\" font-size=\"12\" fill=\"currentColor\">15 V</text><text x=\"262\" y=\"26\" font-size=\"11\" fill=\"currentColor\">40 cm</text><circle cx=\"320\" cy=\"40\" r=\"4\" fill=\"currentColor\"/><text x=\"314\" y=\"66\" font-size=\"12\" fill=\"currentColor\">18 V</text><text x=\"312\" y=\"26\" font-size=\"11\" fill=\"currentColor\">48 cm</text><text x=\"20\" y=\"86\" font-size=\"12\" fill=\"currentColor\">48 cm com 18 V: cada 8 cm = 3 V</text></svg><p>Num fio resistivo igual do começo ao fim, a tensão cresce <b>proporcional ao comprimento</b>, como uma régua. 48 cm com 18 V: cada 8 cm vale 3 V.</p>",
+    "q": "Num fio de 48 cm com 18 V, a quantos cm do início ficam 6 V?",
+    "o": [
+     "8 cm",
+     "16 cm",
+     "24 cm",
+     "32 cm"
+    ],
+    "r": 1,
+    "h": "6 V é 1/3 de 18 V; 1/3 de 48 cm."
+   }
+  ],
+  "prop": "<p><b>Ligar um ponto do fio no meio das lâmpadas força as tensões.</b> O amperímetro (ideal, sem resistência) faz o ponto P (entre as lâmpadas) ficar com a mesma tensão do ponto do fio onde ele encosta. Escolha o ponto do fio que deixa <b>6 V de um lado e 12 V do outro</b>.</p>",
+  "raciocinio": "<b>Raciocínio de divisor de tensão:</b> (1) descubra quanto cada peça precisa (P = U × i). (2) em série, some e veja a fração de cada uma. (3) num fio uniforme, a fração da tensão = a fração do comprimento.",
+  "roteiro": "<ol><li>L₁: 9 W ÷ 6 V = 1,5 A · L₂: 18 W ÷ 12 V = 1,5 A → mesma corrente, série funciona; total <b>6 + 12 = 18 V</b>.</li><li>L₁ (do lado do Q) precisa de 6 V = <b>1/3</b> dos 18 V.</li><li>No fio de 48 cm, 1/3 = <b>16 cm</b> a partir do Q. Os 5 pontos dividem em 6 trechos de 8 cm: A = 8 cm, <b>B = 16 cm</b>.</li><li>Resposta: <b>B</b>.</li></ol><p><b>Armadilhas:</b> C = meio do fio (dividiria 9 V e 9 V, como se as lâmpadas fossem iguais) · D = 2/3 a partir do Q (trocou o lado da L₁ com a da L₂).</p>",
+  "variacao": {
+   "q": "Mesmo fio de 48 cm, mas agora L₁ (12 V) do lado do Q e L₂ (6 V) do lado do R. Em qual ponto ligar?",
+   "o": [
+    "A (8 cm)",
+    "B (16 cm)",
+    "C (24 cm)",
+    "D (32 cm)",
+    "E (40 cm)"
+   ],
+   "r": 3,
+   "ex": "L₁ precisa de 12 V = 2/3 de 18 V → 2/3 de 48 cm = 32 cm = D."
+  }
+ }
+}

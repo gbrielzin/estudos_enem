@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<line x1="40.0" y1="370.0" x2="520.0" y2="370.0" stroke="#000" stroke-width="2.2"/>
+<line x1="40.0" y1="382.0" x2="52.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="80.0" y1="382.0" x2="92.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="120.0" y1="382.0" x2="132.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="160.0" y1="382.0" x2="172.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="200.0" y1="382.0" x2="212.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="240.0" y1="382.0" x2="252.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="280.0" y1="382.0" x2="292.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="320.0" y1="382.0" x2="332.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="360.0" y1="382.0" x2="372.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="400.0" y1="382.0" x2="412.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="440.0" y1="382.0" x2="452.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<line x1="480.0" y1="382.0" x2="492.0" y2="370.0" stroke="#000" stroke-width="1"/>
+<rect x="150.0" y="30.0" width="200.0" height="340.0" rx="0" fill="none" stroke="#000" stroke-width="1.8"/>
+<text x="250.0" y="358.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#555" font-style="italic">(fora de escala)</text>
+<circle cx="250.0" cy="130.0" r="70" fill="#fff" stroke="#000" stroke-width="2.2"/>
+<line x1="250.0" y1="68.4" x2="250.0" y2="60.0" stroke="#000" stroke-width="2"/>
+<line x1="280.8" y1="76.7" x2="285.0" y2="69.4" stroke="#000" stroke-width="2"/>
+<line x1="303.3" y1="99.2" x2="310.6" y2="95.0" stroke="#000" stroke-width="2"/>
+<line x1="311.6" y1="130.0" x2="320.0" y2="130.0" stroke="#000" stroke-width="2"/>
+<line x1="303.3" y1="160.8" x2="310.6" y2="165.0" stroke="#000" stroke-width="2"/>
+<line x1="280.8" y1="183.3" x2="285.0" y2="190.6" stroke="#000" stroke-width="2"/>
+<line x1="250.0" y1="191.6" x2="250.0" y2="200.0" stroke="#000" stroke-width="2"/>
+<line x1="219.2" y1="183.3" x2="215.0" y2="190.6" stroke="#000" stroke-width="2"/>
+<line x1="196.7" y1="160.8" x2="189.4" y2="165.0" stroke="#000" stroke-width="2"/>
+<line x1="188.4" y1="130.0" x2="180.0" y2="130.0" stroke="#000" stroke-width="2"/>
+<line x1="196.7" y1="99.2" x2="189.4" y2="95.0" stroke="#000" stroke-width="2"/>
+<line x1="219.2" y1="76.7" x2="215.0" y2="69.4" stroke="#000" stroke-width="2"/>
+<line x1="250.0" y1="130.0" x2="250.0" y2="60.0" stroke="#000" stroke-width="3.5"/>
+<circle cx="250.0" cy="130.0" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="264.0" y="50.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#000" font-weight="bold">ponta (12h)</text>
+<text x="242.0" y="98.5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#1f3a5f" font-weight="bold">1 m</text>
+<line x1="250.0" y1="130.0" x2="398.0" y2="130.0" stroke="#000" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="390.0" y1="368.0" x2="390.0" y2="132.0" stroke="#000" stroke-width="1.4"/>
+<polygon points="390.0,132.0 393.5,140.3 386.5,140.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="390.0" y1="132.0" x2="390.0" y2="368.0" stroke="#000" stroke-width="1.4"/>
+<polygon points="390.0,368.0 386.5,359.7 393.5,359.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="400.0" y="255.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">20 m</text>
+</svg>

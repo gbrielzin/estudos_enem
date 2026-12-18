@@ -1,0 +1,376 @@
+<title>Pedágio dos Gráficos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout: uma coluna de leitura; o laboratório é a única peça larga (gráficos à esquerda, controle à direita; empilha no celular).
+   Cor: cada grandeza tem sua cor (I azul, II verde-água, III roxo); vermelho só para a linha do gráfico, como na prova. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#1b2130; --muted:#586174; --line:#d8dce4; --grid:#b9c0cc;
+  --red:#c8322b; --c1:#2456c4; --c2:#0d8577; --c3:#8a3db6; --ok:#1b7a3a; --bad:#b3261e;
+  --band1:rgba(36,86,196,.13); --band2:rgba(13,133,119,.15); --chip:#eef1f6;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --grid:#4a5363;
+  --red:#ff6e61; --c1:#7ea4ff; --c2:#3ccfbd; --c3:#cf9dff; --ok:#62d68d; --bad:#ff8a80;
+  --band1:rgba(126,164,255,.16); --band2:rgba(60,207,189,.16); --chip:#232a35; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --grid:#4a5363;
+  --red:#ff6e61; --c1:#7ea4ff; --c2:#3ccfbd; --c3:#cf9dff; --ok:#62d68d; --bad:#ff8a80;
+  --band1:rgba(126,164,255,.16); --band2:rgba(60,207,189,.16); --chip:#232a35; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-inline:16px;padding-block:24px 64px;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+h2{font-size:1.35rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.lead{color:var(--muted);max-width:62ch}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.i{color:var(--c1);font-weight:700}.ii{color:var(--c2);font-weight:700}.iii{color:var(--c3);font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+section{display:grid;gap:14px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:14px}
+.qtext{max-width:70ch}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.charts figure{margin:0;display:grid;gap:4px;min-width:0}
+.charts figcaption{font-size:.85rem;color:var(--muted);text-align:center}
+svg{width:100%;height:auto;display:block}
+svg text{font-family:var(--body)}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.alts b{display:inline-block;width:1.6em}
+/* laboratório */
+.lab{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px;align-items:start}
+.lab .svgbox{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px}
+.panel{display:grid;gap:14px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px)}
+.ctrl{display:grid;gap:6px}
+.ctrl label{font-weight:700}
+input[type=range]{width:100%;accent-color:var(--c1);height:28px}
+.readout{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:1.15rem}
+.readout .arrow{color:var(--muted)}
+.readout span.v{padding:2px 10px;border-radius:999px;background:var(--chip)}
+.hint{font-size:.9rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem}
+/* passos */
+.steps{display:grid;gap:12px;max-width:72ch}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;gap:8px}
+.step .tag{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.step ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.tip{border-left:3px solid var(--c2);padding:4px 0 4px 12px}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:6px;padding:10px 16px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg)}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--c1);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* variações */
+.vars{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.var{min-width:0}
+.choices{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.choices button{background:transparent;color:var(--ink);border:1.5px solid var(--line);padding:8px 4px;font-weight:400}
+.choices button[aria-pressed="true"]{border-color:var(--c1);background:var(--band1);font-weight:700}
+.choices button.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+.choices button.wrong{border-color:var(--bad);color:var(--bad);font-weight:700}
+.result{display:grid;gap:8px}
+.result .verdict{font-weight:700}
+.result .verdict.ok{color:var(--ok)}.result .verdict.no{color:var(--bad)}
+@media (max-width:760px){.lab{grid-template-columns:1fr}.panel{position:static}.vars{grid-template-columns:1fr}}
+@media (max-width:460px){.charts{grid-template-columns:1fr}.choices{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (prefers-reduced-motion:no-preference){.step{animation:in .25s ease-out}@keyframes in{from{transform:translateY(4px)}to{transform:none}}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="eyebrow">ENEM 2024 · caderno azul · 2º dia · questão 141</span>
+    <h1>Pedágio dos Gráficos</h1>
+    <p class="lead">Dois gráficos ligados por uma grandeza que aparece nos dois. Aqui nada de resposta aparece sozinho: você clica quando quiser ver.</p>
+  </header>
+
+  <!-- 1. Questão -->
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">A questão</h2>
+    <div class="paper">
+      <p class="qtext">Três grandezas (I, II e III) se relacionam entre si. Os gráficos a seguir, formados por segmentos de reta, descrevem as relações de dependência existentes entre as grandezas I e II, e entre as grandezas II e III.</p>
+      <div class="charts">
+        <figure><svg id="q1" viewBox="0 0 300 300" role="img" aria-label="Gráfico 1: Grandeza II em função da Grandeza I, pontos (0,0), (2,3), (4,4)"></svg></figure>
+        <figure><svg id="q2" viewBox="0 0 300 300" role="img" aria-label="Gráfico 2: Grandeza III em função da Grandeza II, pontos (0,4), (3,1), (4,3)"></svg></figure>
+      </div>
+      <p class="qtext">O valor máximo assumido pela grandeza III, quando a grandeza I varia de 1 a 3, é</p>
+      <ul class="alts num"><li><b>A</b>1,0.</li><li><b>B</b>2,5.</li><li><b>C</b>3,0.</li><li><b>D</b>3,5.</li><li><b>E</b>4,0.</li></ul>
+    </div>
+  </section>
+
+  <!-- 2. Laboratório -->
+  <section aria-labelledby="t-lab">
+    <h2 id="t-lab">Laboratório: siga o caminho da I até a III</h2>
+    <div class="lab">
+      <div class="svgbox"><svg id="lab" viewBox="0 0 350 750" role="img" aria-label="Gráfico 1 em cima e gráfico 2 embaixo; a Grandeza II sai do eixo da esquerda do gráfico 1 e entra no eixo de baixo do gráfico 2"></svg></div>
+      <div class="panel">
+        <div class="ctrl">
+          <label for="sI">Arraste a <span class="i">Grandeza I</span></label>
+          <input id="sI" type="range" min="0" max="4" step="0.1" value="1">
+          <p class="hint" id="labHint">Os valores só aparecem depois que você mexer no controle.</p>
+        </div>
+        <div class="readout num" aria-live="polite">
+          <span class="v i" id="rI">I = 1</span><span class="arrow">→</span>
+          <span class="v ii" id="rII">II = ?</span><span class="arrow">→</span>
+          <span class="v iii" id="rIII">III = ?</span>
+        </div>
+        <div class="legend">
+          <span><span class="i">■</span> I: eixo de baixo do gráfico 1</span>
+          <span><span class="ii">■</span> II: sai pela esquerda do 1 e entra por baixo do 2</span>
+          <span><span class="iii">■</span> III: eixo da esquerda do gráfico 2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Passo a passo -->
+  <section aria-labelledby="t-steps">
+    <h2 id="t-steps">Passo a passo</h2>
+    <p class="lead">Um passo de cada vez. Tente pensar antes de abrir o próximo.</p>
+    <div class="steps" id="steps"></div>
+    <div class="row"><button id="next">Mostrar próximo passo</button><span class="hint num" id="stepCount"></span></div>
+  </section>
+
+  <!-- 4. Variações -->
+  <section aria-labelledby="t-vars">
+    <h2 id="t-vars">Agora você sozinho</h2>
+    <p class="lead">Cinco variações, da mais parecida para a mais diferente. Leia com atenção o intervalo da I e se a pergunta pede o máximo ou o mínimo. Escolha uma alternativa e clique em Conferir.</p>
+    <div class="vars" id="vars"></div>
+  </section>
+</div>
+
+<script>
+// ---------- matemática ----------
+function f(p, x){ for(let i=0;i<p.length-1;i++){ const [a,b]=p[i],[c,d]=p[i+1]; if(x>=a-1e-9 && x<=c+1e-9) return b+(d-b)*(x-a)/(c-a); } return NaN; }
+function br(v){ return (Math.round(v*100)/100).toString().replace('.',','); }
+
+// ---------- desenho ----------
+const NS='http://www.w3.org/2000/svg';
+function chart(o){
+  // o: x,y,w,h, pts, xl, yl, xc, yc, band:[a,b], bandFill, hi:[a,b], marks:[[x,y,label]]
+  const sx=v=>o.x+v/4*o.w, sy=v=>o.y+o.h-v/4*o.h;
+  let s='';
+  if(o.band){ s+=`<rect x="${sx(o.band[0])}" y="${o.y}" width="${sx(o.band[1])-sx(o.band[0])}" height="${o.h}" fill="${o.bandFill}"/>`; }
+  for(let i=1;i<=4;i++){
+    s+=`<line x1="${sx(i)}" y1="${o.y}" x2="${sx(i)}" y2="${o.y+o.h}" stroke="var(--grid)" stroke-dasharray="3 4" fill="none"/>`;
+    s+=`<line x1="${o.x}" y1="${sy(i)}" x2="${o.x+o.w}" y2="${sy(i)}" stroke="var(--grid)" stroke-dasharray="3 4" fill="none"/>`;
+  }
+  for(let i=0;i<=4;i++){
+    s+=`<text x="${sx(i)}" y="${o.y+o.h+18}" text-anchor="middle" font-size="13" fill="var(--muted)">${i}</text>`;
+    s+=`<text x="${o.x-9}" y="${sy(i)+4}" text-anchor="end" font-size="13" fill="var(--muted)">${i}</text>`;
+  }
+  s+=`<line x1="${o.x}" y1="${o.y+o.h}" x2="${o.x+o.w}" y2="${o.y+o.h}" stroke="${o.xc}" stroke-width="2.5"/>`;
+  s+=`<line x1="${o.x}" y1="${o.y}" x2="${o.x}" y2="${o.y+o.h}" stroke="${o.yc}" stroke-width="2.5"/>`;
+  s+=`<text x="${o.x+o.w/2}" y="${o.y+o.h+38}" text-anchor="middle" font-size="14" font-weight="700" fill="${o.xc}">${o.xl}</text>`;
+  s+=`<text transform="translate(${o.x-30} ${o.y+o.h/2}) rotate(-90)" text-anchor="middle" font-size="14" font-weight="700" fill="${o.yc}">${o.yl}</text>`;
+  const pl=o.pts.map(p=>sx(p[0])+','+sy(p[1])).join(' ');
+  s+=`<polyline points="${pl}" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round"/>`;
+  if(o.hi){
+    const xs=[o.hi[0],...o.pts.map(p=>p[0]).filter(x=>x>o.hi[0]&&x<o.hi[1]),o.hi[1]];
+    s+=`<polyline points="${xs.map(x=>sx(x)+','+sy(f(o.pts,x))).join(' ')}" fill="none" stroke="${o.hiColor}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>`;
+  }
+  o.pts.forEach(p=>{ s+=`<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="4" fill="var(--red)"/>`; });
+  (o.marks||[]).forEach(m=>{
+    s+=`<circle cx="${sx(m[0])}" cy="${sy(m[1])}" r="6" fill="var(--surface)" stroke="${m[3]||'var(--c3)'}" stroke-width="2.5"/>`;
+    const up = m[1] < 3.4;
+    s+=`<text x="${sx(m[0])}" y="${sy(m[1])+(up?-12:22)}" text-anchor="middle" font-size="13" font-weight="700" fill="${m[3]||'var(--c3)'}" stroke="var(--surface)" stroke-width="4" paint-order="stroke">${m[2]}</text>`;
+  });
+  return {svg:s,sx,sy};
+}
+function small(id, pts, xl, yl, xc, yc, extra){
+  const c=chart(Object.assign({x:52,y:16,w:228,h:228,pts,xl,yl,xc,yc},extra||{}));
+  document.getElementById(id).innerHTML=c.svg;
+}
+
+// ---------- questão original ----------
+const G1=[[0,0],[2,3],[4,4]], G2=[[0,4],[3,1],[4,3]];
+small('q1',G1,'Grandeza I','Grandeza II','var(--ink)','var(--ink)');
+small('q2',G2,'Grandeza II','Grandeza III','var(--ink)','var(--ink)');
+
+// ---------- laboratório ----------
+const lab={band1:false,band2:false,marks:false,touched:false,I:1};
+const P1={x:70,y:30,w:260,h:260}, P2={x:70,y:400,w:260,h:260}, ROUTE_X=12, ROUTE_Y=730;
+function drawLab(){
+  const I=lab.I, II=f(G1,I), III=f(G2,II);
+  const c1=chart(Object.assign({},P1,{pts:G1,xl:'Grandeza I',yl:'Grandeza II',xc:'var(--c1)',yc:'var(--c2)',
+    band:lab.band1?[1,3]:null,bandFill:'var(--band1)',
+    marks:lab.band1?[[1,1.5,'(1 ; 1,5)','var(--c2)'],[3,3.5,'(3 ; 3,5)','var(--c2)']]:[]}));
+  const c2=chart(Object.assign({},P2,{pts:G2,xl:'Grandeza II',yl:'Grandeza III',xc:'var(--c2)',yc:'var(--c3)',
+    band:lab.band2?[1.5,3.5]:null,bandFill:'var(--band2)',hi:lab.band2?[1.5,3.5]:null,hiColor:'var(--c2)',
+    marks:lab.marks?[[1.5,2.5,'2,5'],[3,1,'1 (bico)'],[3.5,2,'2']]:[]}));
+  let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c2)"/></marker></defs>`;
+  s+=c1.svg+c2.svg;
+  if(lab.touched){
+    const px=c1.sx(I), py=c1.sy(II), qx=c2.sx(II), qy=c2.sy(III);
+    // gráfico 1: guias
+    s+=`<line x1="${px}" y1="${P1.y+P1.h}" x2="${px}" y2="${py}" stroke="var(--c1)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    s+=`<line x1="${px}" y1="${py}" x2="${P1.x}" y2="${py}" stroke="var(--c2)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    // travessia da II
+    s+=`<path d="M${P1.x} ${py} H${ROUTE_X} V${ROUTE_Y} H${qx} V${P2.y+P2.h+4}" fill="none" stroke="var(--c2)" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ah)" opacity=".9"/>`;
+    s+=`<text x="${Math.min(Math.max(qx,60),300)}" y="${ROUTE_Y+16}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--c2)">II = ${br(II)}</text>`;
+    // gráfico 2: guias
+    s+=`<line x1="${qx}" y1="${P2.y+P2.h}" x2="${qx}" y2="${qy}" stroke="var(--c2)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    s+=`<line x1="${qx}" y1="${qy}" x2="${P2.x}" y2="${qy}" stroke="var(--c3)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    s+=`<circle cx="${px}" cy="${py}" r="7" fill="var(--c1)" stroke="var(--surface)" stroke-width="2"/>`;
+    s+=`<circle cx="${qx}" cy="${qy}" r="7" fill="var(--c3)" stroke="var(--surface)" stroke-width="2"/>`;
+    s+=`<text x="${P1.x+6}" y="${py-6}" font-size="12" font-weight="700" fill="var(--c2)" stroke="var(--surface)" stroke-width="4" paint-order="stroke">${br(II)}</text>`;
+    s+=`<text x="${P2.x+6}" y="${qy-6}" font-size="12" font-weight="700" fill="var(--c3)" stroke="var(--surface)" stroke-width="4" paint-order="stroke">${br(III)}</text>`;
+    document.getElementById('rII').textContent='II = '+br(II);
+    document.getElementById('rIII').textContent='III = '+br(III);
+  }
+  document.getElementById('rI').textContent='I = '+br(I);
+  document.getElementById('lab').innerHTML=s;
+}
+const slider=document.getElementById('sI');
+slider.addEventListener('input',()=>{
+  lab.I=parseFloat(slider.value);
+  if(!lab.touched){lab.touched=true;document.getElementById('labHint').textContent='Repare: o número da II sai pela esquerda do gráfico 1 e entra por baixo do gráfico 2.';}
+  drawLab();
+});
+drawLab();
+
+// ---------- passos ----------
+const STEPS=[
+ {tag:'Gatilho',html:`<h3>Dois gráficos, uma grandeza nos dois</h3>
+  <p>A <span class="ii">Grandeza II</span> aparece nos dois gráficos. Isso é um <b>pedágio</b>: você não vai da I direto pra III.</p>
+  <p class="num"><span class="i">I</span> → gráfico 1 → <span class="ii">II</span> → gráfico 2 → <span class="iii">III</span></p>
+  <p class="hint">No laboratório: arraste a I e veja o número da II andar pela seta até o gráfico 2.</p>`},
+ {tag:'Passo 1',html:`<h3>Leve as pontas da I pro gráfico 1</h3>
+  <p>A pergunta diz que a <span class="i">I</span> vai de 1 a 3. Teste só as duas pontas:</p>
+  <ul class="num">
+   <li><span class="i">I = 1</span> fica no meio do segmento de (0, 0) até (2, 3). Valor da II: (0 + 3) ÷ 2 = <span class="ii">1,5</span>.</li>
+   <li><span class="i">I = 3</span> fica no meio do segmento de (2, 3) até (4, 4). Valor da II: (3 + 4) ÷ 2 = <span class="ii">3,5</span>.</li>
+  </ul>
+  <p>Então a <span class="ii">II</span> anda de <b>1,5 até 3,5</b>.</p>
+  <p class="tip"><b>Dica de conta:</b> no meio do segmento, o valor é a média das pontas.</p>
+  <p class="hint">No laboratório: a faixa azul no gráfico 1 é a I entre 1 e 3.</p>`, act:()=>{lab.band1=true}},
+ {tag:'Passo 2',html:`<h3>No gráfico 2, olhe só o seu trecho</h3>
+  <p>A <span class="ii">II</span> é o eixo de baixo do gráfico 2. Olhe <b>somente</b> a parte entre 1,5 e 3,5. O resto do gráfico não conta.</p>
+  <p>Numa linha feita de retas, o maior e o menor valor só podem estar em dois lugares: <b>nas pontas do trecho</b> ou <b>num bico</b> que fique dentro dele.</p>
+  <p>Dentro do trecho existe um bico: o ponto (3, 1).</p>
+  <p class="hint">No laboratório: a faixa verde no gráfico 2 é o seu trecho.</p>`, act:()=>{lab.band2=true}},
+ {tag:'Passo 3',html:`<h3>Teste as pontas e o bico</h3>
+  <ul class="num">
+   <li>Ponta <span class="ii">II = 1,5</span>: meio do segmento de (0, 4) até (3, 1), então <span class="iii">III = (4 + 1) ÷ 2 = 2,5</span>.</li>
+   <li>Bico <span class="ii">II = 3</span>: <span class="iii">III = 1</span>.</li>
+   <li>Ponta <span class="ii">II = 3,5</span>: meio do segmento de (3, 1) até (4, 3), então <span class="iii">III = (1 + 3) ÷ 2 = 2</span>.</li>
+  </ul>
+  <p>O maior dos três é <b>2,5</b>. Resposta: <b>B</b>.</p>`, act:()=>{lab.marks=true}},
+ {tag:'Armadilhas',html:`<h3>De onde vêm as alternativas erradas</h3>
+  <ul class="num">
+   <li><b>E (4,0)</b>: pegou o ponto mais alto do gráfico 2 inteiro, sem respeitar o trecho de 1,5 a 3,5.</li>
+   <li><b>D (3,5)</b>: parou na II e esqueceu de ir até a III.</li>
+   <li><b>C (3,0)</b>: usou o ponto (4, 3), que está fora do trecho.</li>
+   <li><b>A (1,0)</b>: respondeu o menor valor, mas a pergunta pede o maior.</li>
+  </ul>`},
+ {tag:'Apelido',html:`<h3>Pedágio</h3>
+  <p><span class="i">I</span> paga no gráfico 1. <span class="ii">II</span> paga no gráfico 2. Só depois você chega na <span class="iii">III</span>.</p>
+  <p class="hint">Viu dois gráficos com uma grandeza em comum? Pense: pedágio.</p>`}
+];
+let shown=0;
+const stepsBox=document.getElementById('steps'), nextBtn=document.getElementById('next'), stepCount=document.getElementById('stepCount');
+function updCount(){ stepCount.textContent = shown<STEPS.length ? `${shown} de ${STEPS.length} abertos` : 'Todos os passos abertos'; nextBtn.disabled = shown>=STEPS.length; }
+nextBtn.addEventListener('click',()=>{
+  const st=STEPS[shown]; if(!st) return;
+  const d=document.createElement('div'); d.className='step';
+  d.innerHTML=`<span class="tag">${st.tag}</span>`+st.html;
+  stepsBox.appendChild(d);
+  if(st.act){ st.act(); drawLab(); }
+  shown++; updCount();
+  nextBtn.textContent = shown<STEPS.length ? `Mostrar próximo passo (${STEPS[shown].tag})` : 'Fim';
+});
+nextBtn.textContent=`Mostrar próximo passo (${STEPS[0].tag})`;
+updCount();
+
+// ---------- variações ----------
+const VARS=[
+ {id:'v1', ia:1, ib:3, g1:[[0,1],[2,3],[4,4]], g2:[[0,4],[2,0],[4,4]], ask:'máximo', alts:[0,2,3,3.5,4], right:2,
+  path:[[2,0,'0 (bico)'],[3.5,3,'3']],
+  why:`<span class="i">I = 1</span> → meio de (0, 1) e (2, 3) → <span class="ii">II = 2</span> → no gráfico 2 cai bem no bico → <span class="iii">III = 0</span>.<br>
+  <span class="i">I = 3</span> → meio de (2, 3) e (4, 4) → <span class="ii">II = 3,5</span> → de II = 2 até 4, a III sobe 4, ou seja, 2 a cada 1. De 2 até 3,5 são 1,5 → sobe 3 → <span class="iii">III = 3</span>.<br>
+  O bico (II = 2) está na ponta do trecho, então já foi testado. Maior valor: <b>3,0 (C)</b>.`,
+  traps:['Esse é o menor valor (o bico). A pergunta pede o maior.','Você usou a I direto no gráfico 2 e pulou o gráfico 1.',null,'Esse é o maior valor da II. Faltou pagar o segundo pedágio e chegar na III.','Os pontos (0, 4) e (4, 4) estão fora do trecho de 2 a 3,5.']},
+ {id:'v2', ia:1, ib:3, g1:[[0,0],[2,2],[4,3]], g2:[[0,4],[2,2],[4,4]], ask:'mínimo', alts:[1,2,2.5,3,4], right:1,
+  path:[[1,3,'3'],[2,2,'2 (bico)'],[2.5,2.5,'2,5']],
+  why:`<span class="i">I = 1</span> → meio de (0, 0) e (2, 2) → <span class="ii">II = 1</span> → meio de (0, 4) e (2, 2) → <span class="iii">III = 3</span>.<br>
+  <span class="i">I = 3</span> → meio de (2, 2) e (4, 3) → <span class="ii">II = 2,5</span> → no segmento de (2, 2) até (4, 4) a III sobe 1 a cada 1 → <span class="iii">III = 2,5</span>.<br>
+  O bico em <span class="ii">II = 2</span> está dentro do trecho de 1 a 2,5 → <span class="iii">III = 2</span>.<br>
+  Menor dos três: <b>2,0 (B)</b>. Aqui o bico é a resposta.`,
+  traps:['Esse é o menor valor da II. Faltou pagar o segundo pedágio e chegar na III.',null,'Você testou só as pontas (3 e 2,5) e esqueceu o bico, que está dentro do trecho.','Esse é o maior valor do trecho. A pergunta pede o menor.','O ponto (0, 4) está fora do trecho de 1 a 2,5.']},
+ {id:'v3', ia:0, ib:2, g1:[[0,1],[2,3],[4,4]], g2:[[0,3],[2,1],[4,4]], ask:'máximo', alts:[1,2,2.5,3,4], right:2,
+  path:[[1,2,'2'],[2,1,'1 (bico)'],[3,2.5,'2,5']],
+  why:`Atenção: aqui a I vai de <b>0 a 2</b>.<br>
+  <span class="i">I = 0</span> → no gráfico 1, <span class="ii">II = 1</span> → meio de (0, 3) e (2, 1) → <span class="iii">III = 2</span>.<br>
+  <span class="i">I = 2</span> → é o ponto (2, 3) → <span class="ii">II = 3</span> → meio de (2, 1) e (4, 4) → <span class="iii">III = (1 + 4) ÷ 2 = 2,5</span>.<br>
+  O bico em <span class="ii">II = 2</span> dá <span class="iii">III = 1</span>. Num V o bico é o ponto mais baixo, então ele nunca é o máximo.<br>
+  Maior dos três: <b>2,5 (C)</b>.`,
+  traps:['Esse é o bico, o menor valor. A pergunta pede o maior.','Você testou só uma ponta (II = 1). Faltou testar a outra, II = 3.',null,'Esse é o maior valor da II. Faltou pagar o segundo pedágio e chegar na III.','O ponto (4, 4) está fora do trecho de 1 a 3.']},
+ {id:'v4', ia:1, ib:3, g1:[[0,4],[2,3],[4,1]], g2:[[0,4],[2,1],[4,3]], ask:'mínimo', alts:[1,2,2.5,3,4], right:0,
+  path:[[2,1,'1 (bico)'],[3.5,2.5,'2,5']],
+  why:`Aqui o gráfico 1 <b>desce</b>: quando a I aumenta, a II diminui. Então a I menor dá a II maior.<br>
+  <span class="i">I = 1</span> → meio de (0, 4) e (2, 3) → <span class="ii">II = 3,5</span> → no segmento de (2, 1) até (4, 3) a III sobe 1 a cada 1 → <span class="iii">III = 2,5</span>.<br>
+  <span class="i">I = 3</span> → meio de (2, 3) e (4, 1) → <span class="ii">II = 2</span> → é o bico → <span class="iii">III = 1</span>.<br>
+  O trecho da II é de 2 a 3,5 (do menor pro maior). O bico está na ponta, já testado. Menor valor: <b>1,0 (A)</b>.`,
+  traps:[null,'Esse é o menor valor da II. Faltou pagar o segundo pedágio e chegar na III.','Esse é o maior valor do trecho. A pergunta pede o menor.','O ponto (4, 3) está fora do trecho de 2 a 3,5.','O ponto (0, 4) está fora do trecho de 2 a 3,5.']},
+ {id:'v5', ia:2, ib:4, g1:[[0,0],[2,1],[4,3]], g2:[[0,0],[2,4],[4,1]], ask:'máximo', alts:[1,2,2.5,3,4], right:4,
+  path:[[1,2,'2'],[2,4,'4 (bico)'],[3,2.5,'2,5']],
+  why:`Aqui a I vai de <b>2 a 4</b>, e o gráfico 2 tem formato de Λ (sobe e depois desce).<br>
+  <span class="i">I = 2</span> → é o ponto (2, 1) → <span class="ii">II = 1</span> → meio de (0, 0) e (2, 4) → <span class="iii">III = 2</span>.<br>
+  <span class="i">I = 4</span> → é o ponto (4, 3) → <span class="ii">II = 3</span> → meio de (2, 4) e (4, 1) → <span class="iii">III = (4 + 1) ÷ 2 = 2,5</span>.<br>
+  O bico em <span class="ii">II = 2</span> está dentro do trecho de 1 a 3 → <span class="iii">III = 4</span>. Num Λ o bico é o ponto mais alto.<br>
+  Maior dos três: <b>4,0 (E)</b>. Aqui o bico é a resposta.`,
+  traps:['O ponto (4, 1) está fora do trecho de 1 a 3.','Esse é o menor valor do trecho. A pergunta pede o maior.','Você testou só as pontas (2 e 2,5) e esqueceu o bico, que está dentro do trecho.','Esse é o maior valor da II. Faltou pagar o segundo pedágio e chegar na III.',null]}
+];
+const L='ABCDE';
+const varsBox=document.getElementById('vars');
+VARS.forEach((v,k)=>{
+  const el=document.createElement('div'); el.className='paper var';
+  const pts=a=>a.map(p=>`(${br(p[0])}, ${br(p[1])})`).join(', ');
+  el.innerHTML=`<span class="eyebrow">Variação ${k+1} · pede o ${v.ask}</span>
+   <div class="charts">
+    <figure><svg id="${v.id}a" viewBox="0 0 300 300" role="img" aria-label="Gráfico 1, pontos ${pts(v.g1)}"></svg><figcaption>Gráfico 1</figcaption></figure>
+    <figure><svg id="${v.id}b" viewBox="0 0 300 300" role="img" aria-label="Gráfico 2, pontos ${pts(v.g2)}"></svg><figcaption>Gráfico 2</figcaption></figure>
+   </div>
+   <p>O valor <b>${v.ask}</b> assumido pela grandeza III, quando a grandeza I varia de ${v.ia} a ${v.ib}, é</p>
+   <div class="choices num" role="group" aria-label="Alternativas">${v.alts.map((a,i)=>`<button type="button" id="${v.id}-${i}" aria-pressed="false">${L[i]}) ${br(a).includes(',')?br(a):br(a)+',0'}</button>`).join('')}</div>
+   <div class="row"><button type="button" id="${v.id}-ok" disabled>Conferir</button></div>
+   <div class="result" id="${v.id}-res" hidden></div>`;
+  varsBox.appendChild(el);
+  const drawV=(done)=>{
+    small(v.id+'a',v.g1,'Grandeza I','Grandeza II','var(--c1)','var(--c2)', done?{band:[v.ia,v.ib],bandFill:'var(--band1)',marks:[[v.ia,f(v.g1,v.ia),br(f(v.g1,v.ia)),'var(--c2)'],[v.ib,f(v.g1,v.ib),br(f(v.g1,v.ib)),'var(--c2)']]}:null);
+    const lo=Math.min(f(v.g1,v.ia),f(v.g1,v.ib)), hi=Math.max(f(v.g1,v.ia),f(v.g1,v.ib));
+    small(v.id+'b',v.g2,'Grandeza II','Grandeza III','var(--c2)','var(--c3)', done?{band:[lo,hi],bandFill:'var(--band2)',hi:[lo,hi],hiColor:'var(--c2)',marks:v.path}:null);
+  };
+  drawV(false);
+  let pick=null;
+  const okBtn=document.getElementById(v.id+'-ok'), res=document.getElementById(v.id+'-res');
+  v.alts.forEach((a,i)=>{
+    const b=document.getElementById(`${v.id}-${i}`);
+    b.addEventListener('click',()=>{
+      if(okBtn.dataset.done) return;
+      pick=i; v.alts.forEach((_,j)=>document.getElementById(`${v.id}-${j}`).setAttribute('aria-pressed',j===i?'true':'false'));
+      okBtn.disabled=false;
+    });
+  });
+  okBtn.addEventListener('click',()=>{
+    if(pick===null) return;
+    okBtn.dataset.done='1'; okBtn.disabled=true;
+    const right=pick===v.right;
+    document.getElementById(`${v.id}-${v.right}`).classList.add('right');
+    if(!right) document.getElementById(`${v.id}-${pick}`).classList.add('wrong');
+    res.hidden=false;
+    res.innerHTML=`<p class="verdict ${right?'ok':'no'}">${right?'Certo!':'Ainda não. A certa é '+L[v.right]+'.'}</p>
+      ${right?'':`<p><b>Por que ${L[pick]} engana:</b> ${v.traps[pick]}</p>`}
+      <p class="num">${v.why}</p>
+      <div class="row"><button type="button" class="ghost" id="${v.id}-again">Tentar de novo</button></div>`;
+    drawV(true);
+    document.getElementById(v.id+'-again').addEventListener('click',()=>{
+      delete okBtn.dataset.done; pick=null; res.hidden=true; res.innerHTML='';
+      v.alts.forEach((_,j)=>{const b=document.getElementById(`${v.id}-${j}`); b.classList.remove('right','wrong'); b.setAttribute('aria-pressed','false');});
+      okBtn.disabled=true; drawV(false);
+    });
+  });
+});
+</script>

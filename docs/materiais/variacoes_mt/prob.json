@@ -1,0 +1,539 @@
+{
+ "2020_azul_178": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma equipe de corrida dispõe de cinco tipos de pneu (I, II, III, IV, V). O fator de eficiência climática (EC) de cada um é:\n• pneu I: com chuva 5, sem chuva 2;\n• pneu II: com chuva 8, sem chuva −3;\n• pneu III: com chuva −1, sem chuva 9;\n• pneu IV: com chuva 3, sem chuva 6;\n• pneu V: com chuva −4, sem chuva 8;\nO coeficiente de rendimento climático (CRC) de um pneu é a soma dos produtos de cada EC (com chuva e sem chuva) pela probabilidade da condição correspondente. A equipe escolhe o pneu de maior CRC.\nNo dia da corrida, a probabilidade de chover é de 60%.\nO pneu escolhido foi",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "D",
+   "exp": "CRC = 0,6·(com chuva) + 0,4·(sem chuva): I = 3,8; II = 3,6; III = 3,0; IV = 4,2; V = 0,8 → IV. Trocar os pesos (0,4 na chuva) leva ao III; olhar só o EC com chuva leva ao II."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma equipe de corrida dispõe de cinco tipos de pneu (I, II, III, IV, V). O fator de eficiência climática (EC) de cada um é:\n• pneu I: com chuva 6, sem chuva 3;\n• pneu II: com chuva −2, sem chuva 6;\n• pneu III: com chuva 9, sem chuva 1;\n• pneu IV: com chuva 1, sem chuva 5;\n• pneu V: com chuva 10, sem chuva −1;\nO coeficiente de rendimento climático (CRC) de um pneu é a soma dos produtos de cada EC (com chuva e sem chuva) pela probabilidade da condição correspondente. A equipe escolhe o pneu de maior CRC.\nNo dia da corrida, a probabilidade de chover é de 20%.\nO pneu escolhido foi",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "B",
+   "exp": "CRC = 0,2·(com chuva) + 0,8·(sem chuva): I = 3,6; II = 4,4; III = 2,6; IV = 4,2; V = 1,2 → II. Quem põe 0,8 na chuva (pesos trocados) escolhe o V; quem olha só o EC com chuva escolhe o V também."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma equipe de corrida dispõe de cinco tipos de pneu (I, II, III, IV, V). O fator de eficiência climática (EC) de cada um é:\n• pneu I: com chuva 8, sem chuva 1;\n• pneu II: com chuva 2, sem chuva 9;\n• pneu III: com chuva 5, sem chuva 5;\n• pneu IV: com chuva 6, sem chuva 3;\n• pneu V: com chuva −1, sem chuva 12;\nO coeficiente de rendimento climático (CRC) de um pneu é a soma dos produtos de cada EC (com chuva e sem chuva) pela probabilidade da condição correspondente. A equipe escolhe o pneu de maior CRC.\nAtenção: a previsão do tempo informou que a probabilidade de NÃO chover no dia da corrida é de 30%.\nO pneu escolhido foi",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "A",
+   "exp": "Não chover = 30% → chover = 70%. CRC = 0,7·(com chuva) + 0,3·(sem chuva): I = 5,9; II = 4,1; III = 5,0; IV = 5,1; V = 2,9 → I. Quem usa 30% como chance de chuva (armadilha) chega ao V."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma equipe de corrida está em dúvida entre dois pneus. O pneu A tem fator de eficiência climática (EC) 10 com chuva e 2 sem chuva; o pneu B tem EC 4 com chuva e 6 sem chuva. O coeficiente de rendimento climático (CRC) é a soma dos produtos de cada EC pela probabilidade da condição correspondente, e a equipe escolhe o pneu de maior CRC.\nA partir de qual probabilidade de chuva os dois pneus passam a ter o mesmo CRC, de modo que, acima dela, o pneu A é o escolhido?",
+   "alts": [
+    "20%",
+    "30%",
+    "40%",
+    "60%",
+    "70%"
+   ],
+   "gab": "C",
+   "exp": "Chame de p a chance de chuva: A = 10p + 2(1 − p) = 2 + 8p; B = 4p + 6(1 − p) = 6 − 2p. Iguala: 2 + 8p = 6 − 2p → p = 0,4 = 40%. 60% é a chance de NÃO chover (inverteu); 20% vem de dividir 4 por 20 somando tudo errado."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um vendedor de praia leva apenas um tipo de produto por dia e escolhe o que tiver maior lucro esperado. O lucro esperado é a soma dos produtos do lucro em cada clima pela probabilidade desse clima. Os lucros, em real, são:\n• Sorvete: dia de sol 50, dia nublado −10;\n• Pastel: dia de sol 20, dia nublado 30;\n• Açaí: dia de sol 40, dia nublado 10;\n• Caldo de cana quente: dia de sol −5, dia nublado 60;\n• Suco natural: dia de sol 35, dia nublado 15;\nPara amanhã, a probabilidade de fazer sol é de 60%.\nO produto que ele deve levar é",
+   "alts": [
+    "Açaí.",
+    "Sorvete.",
+    "Pastel.",
+    "Caldo de cana quente.",
+    "Suco natural."
+   ],
+   "gab": "A",
+   "exp": "Esperado = 0,6·(sol) + 0,4·(nublado): sorvete 26; pastel 24; açaí 28; caldo 21; suco 27 → açaí. Pesos trocados (0,4 no sol) levam ao caldo de cana; somar sem pesar também leva ao caldo."
+  }
+ ],
+ "2019_azul_159": [
+  {
+   "tipo": "numeros",
+   "ctx": "O dono de uma lanchonete à beira de uma estrada já tem uma placa de propaganda instalada. Uma pesquisa mostrou que a probabilidade de um motorista perceber uma placa é 1/2, independentemente das outras placas. Ele quer instalar novas placas de modo que a probabilidade de um motorista perceber pelo menos uma das placas seja superior a 31/32.\nA quantidade mínima de novas placas a serem instaladas é",
+   "alts": [
+    "4",
+    "5",
+    "6",
+    "16",
+    "31"
+   ],
+   "gab": "B",
+   "exp": "Ninguém perceber n placas: (1/2)^n. Precisa (1/2)^n < 1/32 = (1/2)^5 → n = 6 placas no total. Como já existe 1, são 5 novas. 6 é o total (esqueceu a placa que já existe); 4 sai de usar \"maior ou igual\" e ainda descontar a existente."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma loja já tem um cartaz de promoção na vitrine. A probabilidade de um cliente que passa na calçada notar um cartaz é 9/10, independentemente dos outros cartazes. O gerente quer colocar novos cartazes para que a probabilidade de o cliente notar pelo menos um deles seja superior a 999/1000.\nA quantidade mínima de novos cartazes é",
+   "alts": [
+    "999",
+    "100",
+    "4",
+    "3",
+    "2"
+   ],
+   "gab": "D",
+   "exp": "Não notar n cartazes: (1/10)^n. Precisa (1/10)^n < 1/1000 → n = 4 cartazes no total (com 3, dá exatamente 999/1000, que não é superior). Já existe 1 → 3 novos. 4 é o total; 2 vem de aceitar \"igual\" e descontar o existente."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um restaurante de estrada JÁ possui uma placa de anúncio. A probabilidade de um motorista perceber uma placa é 1/2, de forma independente. O dono quer que a probabilidade de o motorista perceber PELO MENOS UMA placa seja superior a 90%. Cuidado: somar as probabilidades das placas não funciona, porque um mesmo motorista pode perceber mais de uma.\nQuantas placas NOVAS, no mínimo, devem ser instaladas?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+   ],
+   "gab": "C",
+   "exp": "Pelo menos uma = 1 − nenhuma. Nenhuma com n placas: (1/2)^n < 1/10 → n = 4 (1/16) no total. Tira a que já existe → 3 novas. 4 é o total; 1 vem de somar 1/2 + 1/2 = 100% com 2 placas; 2 é a soma com uma a mais \"por segurança\"."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma placa de anúncio foi instalada duas vezes ao longo de uma estrada, em pontos distantes. A probabilidade de um motorista perceber cada placa é a mesma, e uma não interfere na outra. Uma pesquisa mostrou que a probabilidade de um motorista perceber pelo menos uma das duas placas é 0,64.\nQual é a probabilidade de um motorista perceber uma única placa isolada?",
+   "alts": [
+    "0,32",
+    "0,36",
+    "0,40",
+    "0,60",
+    "0,80"
+   ],
+   "gab": "C",
+   "exp": "Nenhuma das duas: 1 − 0,64 = 0,36 = (1 − p)² → 1 − p = 0,6 → p = 0,4. 0,32 é dividir 0,64 por 2 (soma); 0,80 é tirar a raiz de 0,64 sem fazer o \"1 −\"; 0,60 é a chance de NÃO perceber uma placa."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um estudante tem dificuldade para acordar e já usa um alarme no celular. A probabilidade de ele acordar com um alarme é 2/3, e cada alarme age de forma independente. Ele quer que a probabilidade de acordar com pelo menos um alarme seja superior a 99%.\nQuantos alarmes a mais, no mínimo, ele deve programar?",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "D",
+   "exp": "Não acordar com n alarmes: (1/3)^n < 1/100. (1/3)^4 = 1/81 ainda é maior; (1/3)^5 = 1/243 serve → 5 alarmes no total, 4 a mais. 5 é o total (esqueceu o que já existe); 1 vem de somar 2/3 + 2/3 > 1."
+  }
+ ],
+ "2019_azul_173": [
+  {
+   "tipo": "numeros",
+   "ctx": "Em certo ano, o sistema da receita de um país marcou como inconsistentes 25% das declarações de imposto de renda recebidas. Os auditores verificaram que 20% das declarações inconsistentes eram fraudulentas. Entre as declarações sem inconsistência, 10% eram fraudulentas.\nQual é a probabilidade de uma declaração ter sido marcada como inconsistente, dado que ela era fraudulenta?",
+   "alts": [
+    "0,0500",
+    "0,1250",
+    "0,4000",
+    "0,6000",
+    "0,8750"
+   ],
+   "gab": "C",
+   "exp": "Inconsistente e fraude: 0,25 × 0,20 = 0,05. Consistente e fraude: 0,75 × 0,10 = 0,075. Fraude total = 0,125. Resposta: 0,05 / 0,125 = 0,4. 0,0500 é só a interseção (não dividiu); 0,1250 é a chance de fraude; 0,6000 é a de ser consistente dado fraude."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma fiscalização marcou como inconsistentes 40% das declarações de um grupo. Das inconsistentes, 25% eram fraudulentas. Das que não tinham inconsistência, 10% eram fraudulentas.\nQual é a probabilidade de uma declaração ser inconsistente, dado que ela era fraudulenta?",
+   "alts": [
+    "0,1000",
+    "0,1600",
+    "0,3750",
+    "0,6250",
+    "0,8400"
+   ],
+   "gab": "D",
+   "exp": "Inconsistente e fraude: 0,4 × 0,25 = 0,10. Consistente e fraude: 0,6 × 0,10 = 0,06. Fraude total: 0,16. Resposta: 0,10 / 0,16 = 0,625. 0,1000 é a interseção; 0,1600 é a chance de fraude; 0,3750 é consistente dado fraude; 0,8400 é a de não ser fraude."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Num lote de declarações, 20% foram marcadas como inconsistentes. Das inconsistentes, 30% eram fraudulentas; das consistentes, 5% eram fraudulentas. Atenção: a pergunta NÃO é \"dado que é inconsistente, qual a chance de ser fraude\". A condição agora é a fraude.\nSabendo que uma declaração era fraudulenta, qual é a probabilidade de ela ter sido marcada como inconsistente?",
+   "alts": [
+    "0,06",
+    "0,10",
+    "0,30",
+    "0,40",
+    "0,60"
+   ],
+   "gab": "E",
+   "exp": "Inconsistente e fraude: 0,2 × 0,3 = 0,06. Consistente e fraude: 0,8 × 0,05 = 0,04. Fraude total: 0,10. Resposta: 0,06 / 0,10 = 0,6. 0,30 é inverter a condição (fraude dado inconsistente); 0,06 é a interseção; 0,10 é a chance de fraude; 0,40 é consistente dado fraude."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em certo ano, 20% das declarações de imposto foram marcadas como inconsistentes, e 25% das inconsistentes eram fraudulentas. Os auditores concluíram que, entre todas as declarações fraudulentas, exatamente metade tinha sido marcada como inconsistente.\nQual porcentagem das declarações consistentes era fraudulenta?",
+   "alts": [
+    "5,00%",
+    "6,25%",
+    "10,00%",
+    "12,50%",
+    "25,00%"
+   ],
+   "gab": "B",
+   "exp": "Inconsistente e fraude: 0,2 × 0,25 = 0,05. Se isso é metade das fraudes, fraude total = 0,10 e consistente e fraude = 0,05. Entre as consistentes (80%): 0,05 / 0,8 = 6,25%. 5% esquece de dividir por 0,8; 10% é o total de fraudes; 25% é repetir a taxa das inconsistentes."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Numa escola, 40% dos alunos do 3º ano fizeram cursinho. Entre os que fizeram cursinho, 45% foram aprovados no vestibular; entre os que não fizeram, 20% foram aprovados.\nEscolhendo ao acaso um aluno aprovado, qual é a probabilidade de ele ter feito cursinho?",
+   "alts": [
+    "0,18",
+    "0,30",
+    "0,45",
+    "0,60",
+    "0,65"
+   ],
+   "gab": "D",
+   "exp": "Cursinho e aprovado: 0,4 × 0,45 = 0,18. Sem cursinho e aprovado: 0,6 × 0,2 = 0,12. Aprovados: 0,30. Resposta: 0,18 / 0,30 = 0,6. 0,45 é inverter a condição (aprovado dado cursinho); 0,18 é a interseção; 0,30 é a chance de aprovação; 0,65 é somar 0,45 + 0,20."
+  }
+ ],
+ "2019_azul_171": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um brinquedo é formado por uma locomotiva e 10 vagões de mesmo formato, numerados de 1 a 10 e sempre montados em ordem crescente de numeração. Dos 10 vagões, 4 são vermelhos, 3 azuis, 2 verdes e 1 amarelo; o que muda de um trem para outro é apenas quais números recebem cada cor.\nA quantidade de trens diferentes que podem ser montados é dada por",
+   "alts": [
+    "C(10,4) × C(6,3) × C(3,2) × C(1,1)",
+    "C(10,4) × C(10,3) × C(10,2) × C(10,1)",
+    "C(10,4) + C(6,3) + C(3,2) + C(1,1)",
+    "C(10,4) × C(6,3) × C(4,2) × C(2,1)",
+    "10!"
+   ],
+   "gab": "A",
+   "exp": "Escolhe as posições dos vermelhos: C(10,4); sobram 6 → azuis C(6,3); sobram 3 → verdes C(3,2); o último é amarelo C(1,1). Multiplica (etapas sucessivas). Usar C(10,·) em todas esquece que as posições já foram ocupadas; somar trata as etapas como alternativas; C(4,2) × C(2,1) erra a conta do que sobra (6 − 3 = 3, não 4); 10! conta vagões da mesma cor como diferentes."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um trem de brinquedo tem 6 vagões numerados de 1 a 6, montados em ordem crescente. Dois vagões são vermelhos, dois azuis e dois verdes, e só a distribuição das cores entre os números diferencia um trem do outro.\nQuantos trens diferentes podem ser montados?",
+   "alts": [
+    "22",
+    "90",
+    "120",
+    "720",
+    "3 375"
+   ],
+   "gab": "B",
+   "exp": "C(6,2) × C(4,2) × C(2,2) = 15 × 6 × 1 = 90 (o mesmo que 6!/(2!·2!·2!)). 22 é somar 15 + 6 + 1; 720 é 6! sem descontar as cores repetidas; 3 375 é 15 × 15 × 15 (escolher sempre entre os 6); 120 é dividir 6! só por 3!."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um trem de brinquedo tem 8 vagões numerados de 1 a 8, montados em ordem crescente. Três vagões são vermelhos, três azuis e dois verdes. Cuidado: cada número recebe uma só cor, então, depois de escolher onde ficam os vermelhos, essas posições não podem mais ser escolhidas para os azuis.\nQuantos trens diferentes podem ser montados?",
+   "alts": [
+    "67",
+    "280",
+    "560",
+    "40 320",
+    "87 808"
+   ],
+   "gab": "C",
+   "exp": "C(8,3) × C(5,3) × C(2,2) = 56 × 10 × 1 = 560. 87 808 = 56 × 56 × 28 é escolher sempre entre as 8 posições (a armadilha); 67 é somar as etapas; 40 320 = 8! trata vagões de mesma cor como diferentes; 280 divide por 2 sem motivo."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um trem de brinquedo tem 7 vagões numerados de 1 a 7, montados em ordem crescente. Cada vagão é vermelho ou azul, e há mais vagões vermelhos do que azuis. Variando apenas quais números recebem cada cor, é possível montar exatamente 35 trens diferentes.\nQuantos vagões vermelhos tem esse trem?",
+   "alts": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "gab": "B",
+   "exp": "C(7,k) = 35 vale para k = 3 e k = 4 (C(7,3) = C(7,4) = 35). Como há mais vermelhos que azuis, são 4 vermelhos e 3 azuis. 3 é o número de azuis (a outra solução, esquecendo a condição); 5 vem de dividir 35 por 7."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Para a festa junina, uma turma vai pendurar um varal com 10 bandeirinhas em fila, todas do mesmo tamanho: 5 amarelas, 3 vermelhas e 2 azuis. Duas arrumações são diferentes quando alguma posição do varal muda de cor.\nO número de arrumações diferentes do varal é dado por",
+   "alts": [
+    "10!",
+    "5! × 3! × 2!",
+    "C(10,5) + C(5,3) + C(2,2)",
+    "C(10,5) × C(10,3) × C(10,2)",
+    "C(10,5) × C(5,3) × C(2,2)"
+   ],
+   "gab": "E",
+   "exp": "Escolhe as posições das amarelas C(10,5), depois das vermelhas entre as 5 que sobraram C(5,3), e as azuis ficam com o resto C(2,2); multiplica. C(10,·) em todas reaproveita posições ocupadas; somar trata etapas como alternativas; 10! conta bandeirinhas iguais como diferentes."
+  }
+ ],
+ "2022_azul_155": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um prédio tem 6 andares com 7 apartamentos por andar. O número de cada apartamento tem dois algarismos: a dezena indica o andar e a unidade, de 1 a 7, diferencia os apartamentos do mesmo andar. Sobre o sol nos quartos:\n• finais 1 e 2: os dois quartos recebem sol só de manhã;\n• finais 3, 4 e 5: apenas um quarto recebe sol de manhã;\n• finais 6 e 7: os dois quartos recebem sol só à tarde.\nUma pessoa quer comprar 2 apartamentos no mesmo andar, ambos com pelo menos um quarto com sol de manhã.\nDe quantas maneiras ela pode escolher os 2 apartamentos?",
+   "alts": [
+    "435",
+    "120",
+    "60",
+    "18",
+    "6"
+   ],
+   "gab": "C",
+   "exp": "Servem os finais 1 a 5 (5 por andar). Em cada andar: C(5,2) = 10; nos 6 andares: 6 × 10 = 60. 120 conta a ordem da compra; 18 usa só os finais 3 a 5; 6 usa só 1 e 2; 435 = C(30,2) ignora \"mesmo andar\"."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um prédio tem 5 andares com 6 apartamentos por andar, identificados por andar (dezena) e por um algarismo de 1 a 6 (unidade). Os apartamentos de final 1 a 4 têm pelo menos um quarto com sol de manhã; os de final 5 e 6 só recebem sol à tarde.\nUma pessoa quer comprar 2 apartamentos no mesmo andar, ambos com sol de manhã em pelo menos um quarto. De quantas maneiras pode escolher?",
+   "alts": [
+    "6",
+    "30",
+    "60",
+    "75",
+    "190"
+   ],
+   "gab": "B",
+   "exp": "Por andar: C(4,2) = 6; com 5 andares: 5 × 6 = 30. 6 esquece de multiplicar pelos andares; 60 conta a ordem; 75 = 5 × C(6,2) ignora o sol; 190 = C(20,2) ignora \"mesmo andar\"."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um prédio tem 4 andares com 8 apartamentos por andar (finais 1 a 8). Finais 1 e 2: os dois quartos com sol de manhã. Finais 3 a 6: só um quarto com sol de manhã. Finais 7 e 8: sol só à tarde.\nUma pessoa vai comprar 2 apartamentos no mesmo andar, e em cada um deles PELO MENOS UM quarto deve receber sol de manhã. Atenção: comprar o 31 e o 34 é a mesma compra que comprar o 34 e o 31.\nDe quantas maneiras ela pode escolher?",
+   "alts": [
+    "120",
+    "112",
+    "60",
+    "24",
+    "4"
+   ],
+   "gab": "C",
+   "exp": "\"Pelo menos um quarto\" inclui os finais 1 a 6 → 6 por andar. C(6,2) = 15 por andar × 4 andares = 60. 120 conta a ordem (armadilha); 24 = 4 × C(4,2) usa só finais 3-6; 4 usa só 1 e 2; 112 = 4 × C(8,2) ignora o sol."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Num prédio, cada andar tem 8 apartamentos, de finais 1 a 8. Os de finais 1 a 6 têm pelo menos um quarto com sol de manhã; os de finais 7 e 8, não. Um corretor contou que existem exatamente 180 maneiras de escolher 2 apartamentos de um mesmo andar, ambos com sol de manhã em pelo menos um quarto (sem importar a ordem).\nQuantos andares tem esse prédio?",
+   "alts": [
+    "6",
+    "12",
+    "30",
+    "90",
+    "180"
+   ],
+   "gab": "B",
+   "exp": "Por andar: C(6,2) = 15. Andares = 180 / 15 = 12. 6 vem de dividir por 30 (contou a ordem); 30 vem de dividir por C(4,2) = 6 (só finais 3-6); 90 é dividir 180 por 2."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um estacionamento tem 4 andares com 9 vagas por andar, numeradas de 1 a 9 em cada andar. Em todos os andares, as vagas de 1 a 5 são cobertas e as de 6 a 9 são descobertas. Uma empresa quer alugar 2 vagas cobertas no mesmo andar.\nDe quantas maneiras diferentes ela pode escolher as 2 vagas?",
+   "alts": [
+    "190",
+    "144",
+    "80",
+    "40",
+    "10"
+   ],
+   "gab": "D",
+   "exp": "Por andar: C(5,2) = 10; nos 4 andares: 40. 10 esquece os andares; 80 conta a ordem; 144 = 4 × C(9,2) ignora a cobertura; 190 = C(20,2) ignora \"mesmo andar\"."
+  }
+ ],
+ "2022_azul_141": [
+  {
+   "tipo": "numeros",
+   "ctx": "Num bingo, os números vão de 1 a 40 e cada número sorteado é descartado. Depois de 4 rodadas, a cartela de Pedro está a um único número de completar uma linha, e nenhuma outra linha, coluna ou diagonal dele está perto de ser completada. Nenhum outro jogador pode ganhar nas próximas duas rodadas.\nA probabilidade de Pedro ganhar em uma das duas próximas rodadas é",
+   "alts": [
+    "1/36",
+    "1/20",
+    "1/18",
+    "1/9",
+    "1/4"
+   ],
+   "gab": "C",
+   "exp": "Restam 40 − 4 = 36 números. Ganhar em 2 rodadas = o número dele sair na 5ª (1/36) ou sair na 6ª sem ter saído na 5ª (35/36 × 1/35 = 1/36): total 2/36 = 1/18. 1/36 olha só uma rodada; 1/20 = 2/40 esquece os 4 já descartados."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Num bingo com números de 1 a 30, cada número sorteado é descartado. Após 5 rodadas, Pedro pode ganhar de duas formas: se sair o número 14 (completa uma linha) ou se saírem os números 8 e 21 (completam uma coluna). Ninguém mais pode ganhar nas próximas duas rodadas.\nA probabilidade de Pedro ganhar em uma das duas próximas rodadas é",
+   "alts": [
+    "1/300",
+    "1/25",
+    "2/25",
+    "1/12",
+    "1/6"
+   ],
+   "gab": "D",
+   "exp": "Restam 25 números; sequências possíveis em 2 rodadas: 25 × 24 = 600. O 14 aparecer em uma delas: 2 × 24 = 48; sair 8 e 21 (em qualquer ordem): 2. Total 50/600 = 1/12. 2/25 esquece a coluna; 1/300 conta só a coluna; 1/25 olha só uma rodada."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Num bingo com números de 1 a 50, cada número sorteado é descartado (sem reposição). Após 4 rodadas, a cartela 4 × 4 de Pedro está assim:\n• 1ª linha: 03, 48 e 27 marcados; falta o 12;\n• 4ª coluna: 27 e 07 marcados; faltam o 05 e o 45;\n• diagonal principal: 03 e 07 marcados; faltam o 11 e o 19.\nNinguém mais pode ganhar nas próximas duas rodadas. Atenção: Pedro ganha também se completar a coluna ou a diagonal, não só a linha.\nA probabilidade de Pedro ganhar em uma das duas próximas rodadas é",
+   "alts": [
+    "1/46",
+    "1/25",
+    "1/23",
+    "46/1035",
+    "47/1035"
+   ],
+   "gab": "E",
+   "exp": "Restam 46 números: 46 × 45 = 2 070 sequências. O 12 sair em uma das duas: 2 × 45 = 90; saírem 05 e 45: 2; saírem 11 e 19: 2. Total 94/2 070 = 47/1 035. 1/23 = 90/2 070 só vê a linha; 46/1 035 esquece a diagonal; 1/46 olha uma rodada; 1/25 = 2/50 não descarta os sorteados.",
+   "fig": "variacoes_fig/2022_azul_141_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Num bingo em que os números sorteados são descartados, Pedro precisa de um único número para ganhar, e ninguém mais pode ganhar nas próximas duas rodadas. O organizador calculou que a probabilidade de Pedro ganhar em uma das duas próximas rodadas é 1/15.\nQuantos números ainda estavam disponíveis para sorteio antes dessas duas rodadas?",
+   "alts": [
+    "15",
+    "28",
+    "30",
+    "32",
+    "60"
+   ],
+   "gab": "C",
+   "exp": "Com N números: chance = 1/N (sai já) + (N − 1)/N × 1/(N − 1) (sai na seguinte) = 2/N. 2/N = 1/15 → N = 30. 15 considera só uma rodada; 60 inverte a conta (divide 1/15 por 2)."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma caixa tem 20 bombons de mesma aparência, dos quais 2 são de morango. Ana pega, ao acaso, um bombom, come e depois pega outro (sem devolver o primeiro).\nQual é a probabilidade de Ana pegar pelo menos um bombom de morango?",
+   "alts": [
+    "1/190",
+    "1/10",
+    "19/100",
+    "37/190",
+    "1/5"
+   ],
+   "gab": "D",
+   "exp": "Pelo menos um = 1 − nenhum. Nenhum: 18/20 × 17/19 = 153/190. Resposta: 37/190. 19/100 = 1 − (18/20)² trata como se devolvesse; 1/5 soma 2/20 + 2/20; 1/10 olha só uma retirada; 1/190 é pegar os dois de morango."
+  }
+ ],
+ "2020_azul_163": [
+  {
+   "tipo": "numeros",
+   "ctx": "Considere todos os anagramas da palavra CAMELO em que vogais e consoantes aparecem sempre intercaladas (nunca duas vogais ou duas consoantes juntas).\nO número desses anagramas é",
+   "alts": [
+    "720",
+    "360",
+    "144",
+    "72",
+    "36"
+   ],
+   "gab": "D",
+   "exp": "CAMELO: 3 vogais (A, E, O) e 3 consoantes (C, M, L). Com 6 letras dá para começar por vogal ou por consoante: 2 × 3! × 3! = 72. 36 esquece que há 2 padrões; 720 = 6! ignora a regra; 144 dobra de novo sem motivo."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Considere os anagramas da palavra CAMINHO em que vogais e consoantes aparecem sempre intercaladas.\nQuantos são esses anagramas?",
+   "alts": [
+    "30",
+    "72",
+    "144",
+    "288",
+    "5 040"
+   ],
+   "gab": "C",
+   "exp": "CAMINHO: 3 vogais (A, I, O) e 4 consoantes (C, M, N, H). Com 7 letras, só cabe o padrão C V C V C V C (começa e termina em consoante): 3! × 4! = 144. 288 multiplica por 2 como se desse para começar por vogal; 5 040 = 7!; 30 soma 3! + 4!."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Considere os anagramas da palavra TOMATE em que vogais e consoantes aparecem sempre intercaladas. Atenção: a letra T aparece duas vezes, e trocar um T pelo outro não gera um anagrama novo.\nQuantos são esses anagramas?",
+   "alts": [
+    "18",
+    "36",
+    "72",
+    "360",
+    "720"
+   ],
+   "gab": "B",
+   "exp": "Vogais O, A, E (3) e consoantes T, M, T (3). Dois padrões (começa por vogal ou por consoante): 2 × 3! × 3!/2! = 2 × 6 × 3 = 36. 72 ignora o T repetido (armadilha); 18 esquece os 2 padrões; 360 = 6!/2 ignora a intercalação."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma palavra tem letras todas diferentes e a mesma quantidade de vogais e de consoantes. Ela tem exatamente 1 152 anagramas em que vogais e consoantes aparecem intercaladas.\nQuantas letras tem essa palavra?",
+   "alts": [
+    "4",
+    "6",
+    "8",
+    "12",
+    "24"
+   ],
+   "gab": "C",
+   "exp": "Com n vogais e n consoantes há 2 padrões: 2 × n! × n! = 1 152 → (n!)² = 576 → n! = 24 → n = 4. A palavra tem 4 + 4 = 8 letras. 4 é só o número de vogais; 24 é o valor de n!; 6 esquece o fator 2 e chuta."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Para uma foto, 3 meninos e 4 meninas, todos diferentes, vão ficar lado a lado em uma fila. O fotógrafo quer que nunca fiquem duas pessoas do mesmo sexo uma ao lado da outra.\nDe quantas maneiras diferentes a fila pode ser formada?",
+   "alts": [
+    "72",
+    "144",
+    "288",
+    "1 440",
+    "5 040"
+   ],
+   "gab": "B",
+   "exp": "7 lugares com 4 meninas e 3 meninos alternados: só funciona menina-menino-menina-...-menina. Total: 4! × 3! = 144. 288 multiplica por 2 como se a fila pudesse começar com menino; 5 040 = 7! ignora a regra; 72 divide por 2 sem motivo."
+  }
+ ],
+ "2020_azul_142": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma lista de 10 idosos aguarda a restituição do imposto de renda, que é paga em ordem decrescente de idade. Entre pessoas com a mesma idade, a ordem é decidida por sorteio. As idades são:\n• Alberto: 91 anos;\n• Cecília: 88 anos;\n• Dirceu: 88 anos;\n• Elza: 83 anos;\n• Fábio: 80 anos;\n• Glória: 80 anos;\n• Hugo: 80 anos;\n• Irene: 77 anos;\n• Jair: 74 anos;\n• Lúcia: 71 anos;\nA probabilidade de Glória ser a sexta pessoa a receber a restituição é",
+   "alts": [
+    "1/10",
+    "1/7",
+    "1/3",
+    "1/2",
+    "3/5"
+   ],
+   "gab": "C",
+   "exp": "Quatro pessoas são mais velhas que 80 anos, então os três de 80 anos (Fábio, Glória, Hugo) ocupam as posições 5, 6 e 7 por sorteio. Glória na 6ª: 1/3. 1/10 divide pelo total da lista; 3/5 = 6/10 usa a posição sobre o total; 1/7 olha as 7 primeiras posições."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A restituição de imposto de 15 idosos é paga em ordem decrescente de idade; empates são decididos por sorteio. As idades são:\n• Ari: 90 anos;\n• Bia: 89 anos;\n• Caio: 87 anos;\n• Dora: 86 anos;\n• Eli: 86 anos;\n• Fátima: 85 anos;\n• Gil: 84 anos;\n• Hélio: 82 anos;\n• Iara: 78 anos;\n• Jonas: 78 anos;\n• Kátia: 78 anos;\n• Lia: 78 anos;\n• Mauro: 78 anos;\n• Nair: 73 anos;\n• Otto: 70 anos;\nQual a probabilidade de Kátia ser a décima pessoa a receber?",
+   "alts": [
+    "1/15",
+    "2/15",
+    "1/10",
+    "1/5",
+    "2/3"
+   ],
+   "gab": "D",
+   "exp": "Oito pessoas têm mais de 78 anos, então os cinco de 78 anos ocupam as posições 9 a 13 por sorteio. Kátia na 10ª: 1/5. 1/15 divide pelo total; 2/3 = 10/15 usa a posição sobre o total; 1/10 confunde com \"décima\"."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "A restituição de 12 idosos sai em ordem decrescente de idade; empates são decididos por sorteio. As idades são:\n• Orlando: 89 anos;\n• Gustavo: 86 anos;\n• Luana: 86 anos;\n• Teresa: 85 anos;\n• Márcia: 84 anos;\n• Roberto: 82 anos;\n• Heloisa: 75 anos;\n• Marisa: 75 anos;\n• Pedro: 75 anos;\n• João: 75 anos;\n• Antônio: 72 anos;\n• Fernanda: 70 anos;\nAtenção: o sorteio só acontece dentro do grupo de mesma idade, então João nunca disputa posição com quem é mais velho ou mais novo que ele.\nQual a probabilidade de João ser a sétima OU a oitava pessoa a receber?",
+   "alts": [
+    "1/16",
+    "1/8",
+    "1/6",
+    "1/4",
+    "1/2"
+   ],
+   "gab": "E",
+   "exp": "Seis pessoas são mais velhas que 75, então os quatro de 75 anos ocupam as posições 7 a 10. Sétima ou oitava: 2 das 4 posições → 2/4 = 1/2. 1/4 responde só \"sétima\"; 1/6 = 2/12 divide pelo total da lista; 1/16 multiplica 1/4 × 1/4 em vez de somar."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A restituição de 10 idosos sai em ordem decrescente de idade; empates são decididos por sorteio. As idades são:\n• Antônio: 92 anos;\n• Benedita: 90 anos;\n• Carlos: 87 anos;\n• Dalva: 79 anos;\n• Elias: 79 anos;\n• Flora: 79 anos;\n• Geraldo: 79 anos;\n• Helena: 79 anos;\n• Ivo: 76 anos;\n• Joana: 71 anos;\nQual é a probabilidade de Elias NÃO ser a quarta pessoa a receber?",
+   "alts": [
+    "1/5",
+    "1/4",
+    "3/5",
+    "4/5",
+    "9/10"
+   ],
+   "gab": "D",
+   "exp": "Três pessoas são mais velhas que 79, então os cinco de 79 anos ocupam as posições 4 a 8. Ser o 4º: 1/5. NÃO ser: 1 − 1/5 = 4/5. 1/5 é a chance de ser (esqueceu o \"não\"); 9/10 = 1 − 1/10 divide pelo total da lista."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Num processo seletivo com 5 vagas, 12 candidatos são classificados em ordem decrescente de nota, e empates são decididos por sorteio. Os 5 primeiros são aprovados. As notas foram:\n• Bruno: 98;\n• Carla: 95;\n• Davi: 93;\n• Ana: 90;\n• Edu: 90;\n• Fábia: 90;\n• Gabi: 86;\n• Hiro: 84;\n• Ivo: 81;\n• Jade: 80;\n• Kauã: 77;\n• Léo: 72;\nQual é a probabilidade de Ana ser aprovada?",
+   "alts": [
+    "1/12",
+    "1/3",
+    "5/12",
+    "1/2",
+    "2/3"
+   ],
+   "gab": "E",
+   "exp": "Três candidatos têm nota maior que 90, então Ana, Edu e Fábia (nota 90) disputam as posições 4, 5 e 6 por sorteio. Aprovada se ficar em 4º ou 5º: 2/3. 1/3 considera só uma vaga; 5/12 = vagas/total ignora as notas; 1/12 divide 1 pelo total."
+  }
+ ]
+}

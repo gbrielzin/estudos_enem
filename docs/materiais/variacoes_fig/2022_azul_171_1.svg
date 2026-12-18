@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 226" width="560" height="226" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="226" fill="#fff"/>
+<rect x="79.8" y="10.0" width="400.4" height="34.0" rx="0" fill="#e6e6e6" stroke="#e6e6e6" stroke-width="0"/>
+<rect x="79.8" y="10.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="32.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Jogador</text>
+<rect x="166.6" y="10.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="32.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Jogo 1</text>
+<rect x="245.0" y="10.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="32.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Jogo 2</text>
+<rect x="323.4" y="10.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="32.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Jogo 3</text>
+<rect x="401.8" y="10.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="32.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Jogo 4</text>
+<rect x="79.8" y="44.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="66.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">I</text>
+<rect x="166.6" y="44.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="66.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">14</text>
+<rect x="245.0" y="44.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="66.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">16</text>
+<rect x="323.4" y="44.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="66.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15</text>
+<rect x="401.8" y="44.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="66.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">12</text>
+<rect x="79.8" y="78.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">II</text>
+<rect x="166.6" y="78.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">20</text>
+<rect x="245.0" y="78.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">10</text>
+<rect x="323.4" y="78.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">12</text>
+<rect x="401.8" y="78.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="100.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">13</text>
+<rect x="79.8" y="112.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">III</text>
+<rect x="166.6" y="112.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15</text>
+<rect x="245.0" y="112.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15</text>
+<rect x="323.4" y="112.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">16</text>
+<rect x="401.8" y="112.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">14</text>
+<rect x="79.8" y="146.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">IV</text>
+<rect x="166.6" y="146.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">18</text>
+<rect x="245.0" y="146.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">17</text>
+<rect x="323.4" y="146.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">10</text>
+<rect x="401.8" y="146.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="168.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">16</text>
+<rect x="79.8" y="180.0" width="86.8" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="123.2" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">V</text>
+<rect x="166.6" y="180.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="205.8" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">22</text>
+<rect x="245.0" y="180.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="284.2" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">8</text>
+<rect x="323.4" y="180.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="362.6" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">14</text>
+<rect x="401.8" y="180.0" width="78.4" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1.3"/>
+<text x="441.0" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000">15</text>
+</svg>

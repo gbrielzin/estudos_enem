@@ -1,6 +1,6 @@
 # ADR-0007: Extrair API REST (FastAPI) e reescrever o cliente em Expo/React Native
 
-Status: aceito
+Status: aceito (Streamlit removido em 2026-11-17)
 Data: 2026-09-15 (retroativo — decisão já em vigor desde a criação de `core/api.py` e `mobile/`)
 
 ## Contexto
@@ -63,3 +63,17 @@ ponto, `core/cartao_resposta.py` vira código morto a ser removido, não
 mais uma segunda superfície ativa) — ou quando a API precisar sair da wifi
 doméstica, momento em que autenticação/CORS restritivo deixam de ser
 opcionais.
+
+## Atualização 2026-11-17: Streamlit removido
+
+O gatilho de "Quando revisitar" aconteceu: depois do ENEM o Streamlit deixou
+de ser usado como ferramenta pessoal. Saíram `core/cartao_resposta.py`,
+`ui_theme.py`, `enem_theme.py`, `theme.css`, `triagem.py`, `core/.streamlit/`
+e o `streamlit` do `requirements.txt`. O deploy no Streamlit Community Cloud
+saiu do `docs/DEPLOY.md`; o que está no ar é a Railway (API + app web).
+
+Perda conhecida: a tela de triagem manual de matéria (`nao_classificado`) não
+tem equivalente na API. As correções já feitas continuam em
+`gabaritos_reais/correcoes_manuais.csv` e o `reconstruir_base.py` ainda as
+aplica. Se precisar classificar questão nova à mão, recuperar do histórico:
+`git show d62e720:core/triagem.py`.

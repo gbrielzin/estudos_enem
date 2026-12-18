@@ -1,0 +1,283 @@
+<title>Log do Zero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout: uma coluna; a escada de potências de 10 é a peça visual do kit; depois treino, questão e variações.
+   Cor: o número (potência) em azul, o log (expoente) em laranja; certo/errado em verde/vermelho. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#1b2130; --muted:#586174; --line:#d8dce4; --chip:#eef1f6;
+  --pow:#2456c4; --pow-soft:rgba(36,86,196,.12); --log:#c25e00; --log-soft:rgba(194,94,0,.12);
+  --ok:#1b7a3a; --bad:#b3261e; --okbg:rgba(27,122,58,.12); --badbg:rgba(179,38,30,.10);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --chip:#232a35;
+  --pow:#7ea4ff; --pow-soft:rgba(126,164,255,.16); --log:#ff9f4a; --log-soft:rgba(255,159,74,.16);
+  --ok:#62d68d; --bad:#ff8a80; --okbg:rgba(98,214,141,.14); --badbg:rgba(255,138,128,.12); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12151b; --surface:#1a1f28; --ink:#e8ebf1; --muted:#9ba4b4; --line:#2d3441; --chip:#232a35;
+  --pow:#7ea4ff; --pow-soft:rgba(126,164,255,.16); --log:#ff9f4a; --log-soft:rgba(255,159,74,.16);
+  --ok:#62d68d; --bad:#ff8a80; --okbg:rgba(98,214,141,.14); --badbg:rgba(255,138,128,.12); color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:980px;margin:0 auto;padding-inline:16px;padding-block:24px 64px;display:grid;gap:30px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+h2{font-size:1.35rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.lead{color:var(--muted);max-width:62ch}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+.pw{color:var(--pow);font-weight:700}.lg{color:var(--log);font-weight:700}
+section{display:grid;gap:14px}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;gap:12px}
+.qtext{max-width:70ch}
+.big-q{font-family:var(--display);font-size:clamp(1.2rem,3vw,1.6rem);font-weight:600;max-width:34ch}
+.alts{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.alts b{display:inline-block;width:1.6em}
+.calc{font-variant-numeric:tabular-nums;background:var(--chip);border-radius:6px;padding:10px 12px;display:grid;gap:2px}
+.hint{font-size:.9rem;color:var(--muted)}
+.tip{border-left:3px solid var(--log);padding:4px 0 4px 12px}
+/* escada */
+.stairs-box{overflow-x:auto}
+.stairs{display:grid;grid-template-columns:repeat(7,minmax(46px,1fr));gap:6px;align-items:end;min-width:340px}
+.stair{display:grid;gap:4px;justify-items:stretch;text-align:center}
+.stair button{border:1.5px solid var(--pow);background:var(--pow-soft);color:var(--ink);border-radius:4px 4px 0 0;padding:6px 2px;font-weight:700;font-variant-numeric:tabular-nums;display:flex;align-items:flex-start;justify-content:center;font-size:clamp(.72rem,2.2vw,.95rem)}
+.stair button[aria-pressed="true"]{background:var(--pow);color:var(--surface)}
+.stair .lgv{color:var(--log);font-weight:700;font-variant-numeric:tabular-nums;font-size:.95rem}
+.jumps{display:grid;grid-template-columns:repeat(7,minmax(46px,1fr));gap:6px;min-width:340px;font-size:.75rem;color:var(--muted);text-align:center}
+.stair-out{font-size:1.15rem;min-height:2.6em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.uses>div{background:var(--chip);border-radius:6px;padding:10px 12px;font-size:.92rem}
+.props{display:grid;gap:8px}
+.prop{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 14px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}
+.prop code{font-family:inherit;font-weight:700;font-size:1.05rem}
+.given{display:flex;flex-wrap:wrap;gap:8px}
+.given span{background:var(--log-soft);color:var(--ink);border-radius:999px;padding:4px 12px;font-weight:700}
+/* botões */
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:6px;padding:10px 16px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg)}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--pow);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* treino do kit */
+.drills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.drill{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px;display:grid;gap:8px;min-width:0}
+.drill .q{font-size:1.15rem;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.opts button{background:transparent;color:var(--ink);border:1.5px solid var(--line);padding:8px 4px;font-weight:400;font-variant-numeric:tabular-nums}
+.opts button.right{border-color:var(--ok);color:var(--ok);background:var(--okbg);font-weight:700}
+.opts button.wrong{border-color:var(--bad);color:var(--bad);background:var(--badbg);font-weight:700}
+.fb{font-size:.92rem}
+/* passos */
+.steps{display:grid;gap:12px;max-width:72ch}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;gap:8px}
+.step .tag{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.step ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+/* variações */
+.vars{display:grid;gap:18px;max-width:760px}
+.lvl{font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.choices button{background:transparent;color:var(--ink);border:1.5px solid var(--line);padding:8px 4px;font-weight:400;font-variant-numeric:tabular-nums}
+.choices button[aria-pressed="true"]{border-color:var(--pow);background:var(--chip);font-weight:700}
+.choices button.right{border-color:var(--ok);color:var(--ok);font-weight:700}
+.choices button.wrong{border-color:var(--bad);color:var(--bad);font-weight:700}
+.result{display:grid;gap:8px}
+.verdict{font-weight:700}.verdict.ok{color:var(--ok)}.verdict.no{color:var(--bad)}
+@media (max-width:680px){.drills{grid-template-columns:1fr}.uses{grid-template-columns:1fr}.prop{grid-template-columns:1fr}}
+@media (max-width:440px){.choices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <span class="eyebrow">Kit do zero · depois ENEM 2024 azul, questão 170</span>
+    <h1>Log do Zero</h1>
+    <p class="lead">Primeiro a ideia, depois um treino curto, depois a questão. Nenhuma resposta da questão aparece sem você clicar.</p>
+  </header>
+
+  <!-- 1. Kit -->
+  <section aria-labelledby="t-kit">
+    <h2 id="t-kit">1. O que é log</h2>
+    <div class="paper">
+      <p class="big-q">Log é uma pergunta: <span class="pw">10</span> elevado a <span class="lg">quanto</span> dá esse número?</p>
+      <p class="hint">Clique num degrau da escada.</p>
+      <div class="stairs-box">
+        <div class="stairs" id="stairs"></div>
+        <div class="jumps" id="jumps" aria-hidden="true"></div>
+      </div>
+      <div class="stair-out num" id="stairOut" aria-live="polite">Escolha um degrau.</div>
+      <p class="tip">Cada degrau para a direita <b>multiplica o número por 10</b>, mas o log sobe <b>só 1</b>. O log conta os zeros.</p>
+      <div class="uses">
+        <div><b>Terremoto (Richter)</b><br>Energias gigantes viram números de 1 a 10.</div>
+        <div><b>Som (decibel)</b><br>Um som 1 000 vezes mais intenso tem só 30 dB a mais.</div>
+        <div><b>pH</b><br>Concentrações como 0,0000001 viram pH 7.</div>
+      </div>
+      <p class="hint">É por isso que o log aparece nesses três assuntos: ele encolhe números enormes ou minúsculos.</p>
+    </div>
+    <div class="paper">
+      <h3>As 3 regras que o ENEM usa</h3>
+      <div class="props num">
+        <div class="prop"><code>log(a · b) = log a + log b</code><span>Multiplicar vira somar. Ex.: log(10 · 100) = 1 + 2 = 3.</span></div>
+        <div class="prop"><code>log(a ÷ b) = log a − log b</code><span>Dividir vira subtrair. Ex.: log(1000 ÷ 10) = 3 − 1 = 2.</span></div>
+        <div class="prop"><code>log(aⁿ) = n · log a</code><span>A potência desce multiplicando. Ex.: log(2³) = 3 · log 2.</span></div>
+      </div>
+      <p>Valores que a prova costuma dar:</p>
+      <div class="given num"><span>log 2 ≈ 0,3</span><span>log 3 ≈ 0,48</span></div>
+    </div>
+  </section>
+
+  <!-- 2. Mini-treino -->
+  <section aria-labelledby="t-drill">
+    <h2 id="t-drill">2. Mini-treino do kit</h2>
+    <p class="lead">Seis perguntas rápidas. Clique na resposta e veja na hora se acertou.</p>
+    <div class="drills" id="drills"></div>
+    <p class="hint num" id="drillScore"></p>
+  </section>
+
+  <!-- 3. Questão -->
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">3. A questão 170</h2>
+    <div class="paper">
+      <p class="qtext">Em uma região com grande incidência de terremotos, observou-se que dois terremotos ocorridos apresentaram magnitudes M<sub>1</sub> e M<sub>2</sub>, medidos segundo a escala Richter, e liberaram energias iguais a E<sub>1</sub> e E<sub>2</sub>, respectivamente. Entre os estudiosos do assunto, é conhecida uma expressão algébrica relacionando esses valores dada por</p>
+      <p class="calc" style="justify-self:start;font-size:1.1rem">M<sub>2</sub> − M<sub>1</sub> = <sup>2</sup>⁄<sub>3</sub> · log ( E<sub>2</sub> ⁄ E<sub>1</sub> )</p>
+      <p class="qtext">Estudos mais abrangentes observaram que o primeiro terremoto apresentou a magnitude M<sub>1</sub> = 6,9 e a energia liberada foi um décimo da observada no segundo terremoto.</p>
+      <p class="qtext">O valor aproximado da magnitude M<sub>2</sub> do segundo terremoto, expresso com uma casa decimal, é igual a</p>
+      <ul class="alts num"><li><b>A</b>5,4</li><li><b>B</b>6,2</li><li><b>C</b>7,6</li><li><b>D</b>8,2</li><li><b>E</b>8,4</li></ul>
+    </div>
+    <div class="steps" id="steps"></div>
+    <div class="row"><button id="next">Mostrar próximo passo</button><span class="hint num" id="stepCount"></span></div>
+  </section>
+
+  <!-- 4. Variações -->
+  <section aria-labelledby="t-vars">
+    <h2 id="t-vars">4. Agora você sozinho</h2>
+    <p class="lead">Seis variações, da mais parecida para a mais diferente. Escolha uma alternativa e clique em Conferir.</p>
+    <div class="vars" id="vars"></div>
+  </section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+// ---------- escada ----------
+const ST=[{n:'0,01',e:-2},{n:'0,1',e:-1},{n:'1',e:0},{n:'10',e:1},{n:'100',e:2},{n:'1 000',e:3},{n:'10 000',e:4}];
+$('stairs').innerHTML=ST.map((s,i)=>`<div class="stair"><button type="button" id="st${i}" aria-pressed="false" style="height:${40+i*22}px">${s.n}</button><span class="lgv">log = ${String(s.e).replace('-','−')}</span></div>`).join('');
+$('jumps').innerHTML=ST.map((s,i)=>`<span>${i? '×10 · +1' : ''}</span>`).join('');
+ST.forEach((s,i)=>$('st'+i).addEventListener('click',()=>{
+  ST.forEach((_,j)=>$('st'+j).setAttribute('aria-pressed',j===i?'true':'false'));
+  const e=String(s.e).replace('-','−');
+  let extra = s.e===0 ? ' (qualquer número elevado a 0 dá 1)' : s.e<0 ? ` (expoente negativo = dividir: 1 ÷ ${s.e===-1?'10':'100'})` : '';
+  $('stairOut').innerHTML=`<span class="pw">10<sup>${e}</sup> = ${s.n}</span><span>então</span><span class="lg">log ${s.n} = ${e}</span><span class="hint">${extra}</span>`;
+}));
+
+// ---------- mini-treino ----------
+const DR=[
+ {q:'log 100 = ?', o:['1','2','10','100'], r:1, w:['100 tem dois zeros: 10² = 100.','','10 é a base, não o expoente.','O log não é o próprio número. Pergunte: 10 elevado a quanto dá 100?'], ok:'10² = 100, então log 100 = 2.'},
+ {q:'log 0,1 = ?', o:['−1','0','0,1','1'], r:0, w:['','log 1 é que dá 0.','O log não é o próprio número.','10¹ = 10, não 0,1.'], ok:'0,1 = 1 ÷ 10 = 10⁻¹, então log 0,1 = −1.'},
+ {q:'log 1 = ?', o:['0','1','10','não existe'], r:0, w:['','10¹ = 10, não 1.','10 é a base.','Existe: 10⁰ = 1.'], ok:'10⁰ = 1, então log 1 = 0.'},
+ {q:'log 10 000 = ?', o:['3','4','5','1 000'], r:1, w:['Conte de novo os zeros de 10 000: são 4.','','Conte de novo os zeros: são 4.','O log não é o número.'], ok:'10 000 tem 4 zeros: 10⁴ = 10 000, então log 10 000 = 4.'},
+ {q:'log (1 000 ÷ 10) = ?', o:['1','2','3','100'], r:1, w:['Use a regra: log 1000 − log 10 = 3 − 1.','','Faltou descontar o log 10.','100 é o resultado da divisão; falta o log dele.'], ok:'log 1000 − log 10 = 3 − 1 = 2 (ou: 1000 ÷ 10 = 100, e log 100 = 2).'},
+ {q:'log 2³ = ? (use log 2 = 0,3)', o:['0,3','0,6','0,9','0,027'], r:2, w:['Esse é só log 2. Faltou o expoente 3.','Isso seria log 2² (2 · 0,3).','','Você elevou 0,3 ao cubo. A regra manda multiplicar: 3 · 0,3.'], ok:'O expoente desce multiplicando: 3 · 0,3 = 0,9.'}
+];
+const drillState={};
+function drillScore(){ const done=Object.keys(drillState).length, ok=Object.values(drillState).filter(Boolean).length;
+  $('drillScore').textContent = done ? `Primeira tentativa: ${ok} de ${done} certas.` : ''; }
+DR.forEach((d,k)=>{
+  const el=document.createElement('div'); el.className='drill';
+  el.innerHTML=`<span class="q num">${d.q}</span><div class="opts" role="group" aria-label="Opções">${d.o.map((o,i)=>`<button type="button" id="d${k}-${i}">${o}</button>`).join('')}</div><p class="fb" id="d${k}-fb" aria-live="polite"></p>`;
+  $('drills').appendChild(el);
+  d.o.forEach((_,i)=>$(`d${k}-${i}`).addEventListener('click',()=>{
+    const right=i===d.r;
+    if(!(k in drillState)){ drillState[k]=right; drillScore(); }
+    d.o.forEach((_,j)=>$(`d${k}-${j}`).classList.remove('right','wrong'));
+    $(`d${k}-${i}`).classList.add(right?'right':'wrong');
+    $(`d${k}-fb`).innerHTML = right ? `<b style="color:var(--ok)">Certo.</b> ${d.ok}` : `<b style="color:var(--bad)">Ainda não.</b> ${d.w[i]} Tente outra.`;
+  }));
+});
+
+// ---------- passos da questão ----------
+const STEPS=[
+ {tag:'Gatilho',html:`<h3>Log com uma razão e uma frase de "vezes"</h3>
+   <p>Apareceu <b>log</b> de uma <b>razão</b> (E₂ ÷ E₁) e uma frase como <b>"um décimo"</b> ou <b>"dez vezes"</b>. A frase vira o número dentro do log.</p>`},
+ {tag:'Regra',html:`<h3>Três traduções</h3><ul>
+   <li>Traduza a frase em razão: quem está em cima, quem está embaixo.</li>
+   <li>A razão vira potência de 10.</li>
+   <li>O log é o expoente (conte os zeros).</li></ul>`},
+ {tag:'Passo 1',html:`<h3>Traduzir "um décimo"</h3>
+   <div class="calc"><span>"A energia do 1º foi um décimo da do 2º": E₁ = E₂ ÷ 10</span><span>Então o 2º é 10 vezes o 1º: <b>E₂ ÷ E₁ = 10</b></span></div>
+   <p class="tip"><b>Cuidado:</b> a fórmula pede E₂ em cima. O 2º terremoto é o mais forte, então a razão é 10, não 1/10.</p>`},
+ {tag:'Passo 2',html:`<h3>Log da razão</h3>
+   <div class="calc"><span>log 10 = <b>1</b> (10¹ = 10, um zero)</span></div>`},
+ {tag:'Passo 3',html:`<h3>Substituir na fórmula</h3>
+   <div class="calc"><span>M₂ − 6,9 = (2/3) · 1</span><span>2/3 ≈ 0,67</span><span>M₂ ≈ 6,9 + 0,67 = 7,57 ≈ <b>7,6</b></span></div>
+   <p>Resposta: <b>C</b>.</p>`},
+ {tag:'Conferência',html:`<h3>Faz sentido?</h3>
+   <p>O 2º terremoto liberou <b>mais</b> energia (E₂ é 10 vezes E₁), então M₂ tem que ser <b>maior</b> que 6,9. 7,6 > 6,9 ✓. E a diferença é pequena (menos de 1), porque o log encolhe o "×10" para "+1" e ainda multiplica por 2/3.</p>`},
+ {tag:'Armadilhas',html:`<h3>De onde vêm as erradas</h3><ul>
+   <li><b>B (6,2)</b>: inverteu a razão. log(1/10) = −1, e 6,9 − 0,67 ≈ 6,2. Mas o 2º é o mais forte.</li>
+   <li><b>E (8,4)</b>: usou 3/2 no lugar de 2/3: 6,9 + 1,5 = 8,4.</li>
+   <li><b>A (5,4)</b>: as duas coisas juntas: 3/2 e razão invertida: 6,9 − 1,5 = 5,4.</li>
+   <li><b>D (8,2)</b>: 6,9 + 2 · (2/3) ≈ 6,9 + 1,33 = 8,23. É o que dá se a pessoa usar log = 2, como se a razão fosse 100 ("um décimo" lido como 1/100).</li></ul>`},
+ {tag:'Apelido',html:`<h3>Log conta os zeros</h3><p>10 → 1, 100 → 2, 1 000 → 3. Achou a razão, contou os zeros, jogou na fórmula.</p>`}
+];
+let shown=0; const nextBtn=$('next');
+function updCount(){ $('stepCount').textContent= shown<STEPS.length?`${shown} de ${STEPS.length} abertos`:'Todos os passos abertos'; nextBtn.disabled=shown>=STEPS.length;
+  nextBtn.textContent= shown<STEPS.length?`Mostrar próximo passo (${STEPS[shown].tag})`:'Fim'; }
+nextBtn.addEventListener('click',()=>{ const s=STEPS[shown]; if(!s) return; const d=document.createElement('div'); d.className='step';
+  d.innerHTML=`<span class="tag">${s.tag}</span>`+s.html; $('steps').appendChild(d); shown++; updCount(); });
+updCount();
+
+// ---------- variações ----------
+const F=`M₂ − M₁ = (2/3) · log(E₂ ÷ E₁)`;
+const VARS=[
+ {lvl:'fácil', q:`Use a mesma fórmula: ${F}. O 1º terremoto teve magnitude M₁ = 5,0 e o 2º liberou <b>100 vezes</b> mais energia que o 1º. A magnitude M₂, com uma casa decimal, é`,
+  alts:['2,0','3,7','5,7','6,3','8,0'], right:3,
+  traps:['Usou 3/2 e inverteu a razão: 5,0 − 3 = 2,0.','Inverteu a razão: log(1/100) = −2 → 5,0 − 1,33.','Contou só um zero: usou log = 1 → 5,0 + 0,67.',null,'Usou 3/2 no lugar de 2/3: 5,0 + 3 = 8,0.'],
+  conta:['E₂ ÷ E₁ = 100 → log 100 = 2','M₂ − 5,0 = (2/3) · 2 = 4/3 ≈ 1,33','M₂ ≈ 6,33 ≈ <b>6,3</b>']},
+ {lvl:'fácil', q:`Use a mesma fórmula: ${F}. O 1º terremoto teve M₁ = 7,2. A energia do 2º foi <b>um centésimo</b> da energia do 1º. A magnitude M₂, com uma casa decimal, é`,
+  alts:['4,2','5,9','6,5','8,5','10,2'], right:1,
+  traps:['Usou 3/2 no lugar de 2/3: 7,2 − 3 = 4,2.',null,'Usou log = −1 em vez de −2 (contou um zero só).','Não inverteu: usou razão 100 em vez de 1/100. Mas o 2º é o mais fraco, então M₂ tem que ser menor.','Usou 3/2 e não inverteu: 7,2 + 3.'],
+  conta:['E₂ = E₁ ÷ 100 → E₂ ÷ E₁ = 1/100 = 10⁻²','log(1/100) = −2','M₂ − 7,2 = (2/3) · (−2) ≈ −1,33 → M₂ ≈ 5,87 ≈ <b>5,9</b>','Confere: o 2º é mais fraco, então M₂ < M₁ ✓']},
+ {lvl:'médio', q:`Em acústica, o nível sonoro (em dB) segue <b>L₂ − L₁ = 10 · log(I₂ ÷ I₁)</b>, em que I é a intensidade do som. Um som tem L₁ = 60 dB. Outro som tem intensidade <b>1 000 vezes</b> maior. O nível L₂, em dB, é`,
+  alts:['30','63','90','180','10 060'], right:2,
+  traps:['Inverteu a razão: 60 − 30.','Esqueceu de multiplicar por 10: 60 + 3.',null,'Multiplicou 60 por 3 em vez de somar 10 · 3.','Esqueceu o log: usou 10 · 1 000 direto.'],
+  conta:['I₂ ÷ I₁ = 1 000 → log 1 000 = 3','L₂ − 60 = 10 · 3 = 30','L₂ = <b>90 dB</b>']},
+ {lvl:'médio', q:`O pH de uma solução é <b>pH = −log[H⁺]</b>. Uma solução tem pH 3, ou seja, [H⁺] = 10⁻³. Outra solução tem concentração [H⁺] <b>100 vezes menor</b>. O pH da segunda solução é`,
+  alts:['0,03','1','2','4','5'], right:4,
+  traps:['Dividiu o pH por 100. O log transforma ÷100 em −2 no expoente.','Andou 2 degraus no sentido errado: 3 − 2.','Andou 1 degrau e no sentido errado: 3 − 1.','Contou só um zero: 100 vezes = 2 degraus, não 1.',null],
+  conta:['[H⁺] = 10⁻³ ÷ 100 = 10⁻³ ÷ 10² = 10⁻⁵','log 10⁻⁵ = −5','pH = −(−5) = <b>5</b>','Confere: menos H⁺ = menos ácido = pH maior ✓']},
+ {lvl:'difícil', q:`Use a mesma fórmula: ${F}, com <b>log 2 = 0,3</b>. O 1º terremoto teve M₁ = 6,0 e o 2º liberou <b>8 vezes</b> mais energia. A magnitude M₂, com uma casa decimal, é`,
+  alts:['6,6','6,7','7,4','7,6','9,6'], right:0,
+  traps:[null,'Tratou log 8 como 1 (como se fosse log 10).','Usou 3/2 no lugar de 2/3: 6,0 + 1,5 · 0,9 = 7,35 ≈ 7,4.','Fez log 8 = 8 · 0,3 = 2,4. Mas 8 = 2³, então log 8 = 3 · 0,3.','Usou 3/2 e log 8 = 2,4: 6,0 + 3,6.'],
+  conta:['8 = 2³ → log 8 = 3 · log 2 = 3 · 0,3 = 0,9','M₂ − 6,0 = (2/3) · 0,9 = 0,6','M₂ = <b>6,6</b>']},
+ {lvl:'difícil', q:`Use a mesma fórmula: ${F}. Dois terremotos têm magnitudes que diferem em <b>2</b> (M₂ − M₁ = 2). Quantas vezes a energia do 2º é maior que a do 1º?`,
+  alts:['3','30','100','1 000','1 000 000'], right:3,
+  traps:['Parou no log. log(E₂ ÷ E₁) = 3 quer dizer que a razão é 10³.','Fez 10 × 3. O log é o expoente: 10 elevado a 3.','Esqueceu o 2/3: usou log = 2.',null,'Multiplicou 2 · 3 = 6 e fez 10⁶. O certo é 2 ÷ (2/3) = 3.'],
+  conta:['2 = (2/3) · log(E₂ ÷ E₁)','log(E₂ ÷ E₁) = 2 ÷ (2/3) = 2 · 3/2 = 3','E₂ ÷ E₁ = 10³ = <b>1 000</b>']}
+];
+const L='ABCDE';
+VARS.forEach((v,k)=>{
+  const el=document.createElement('div'); el.className='paper';
+  el.innerHTML=`<div class="row"><span class="eyebrow">Variação ${k+1}</span><span class="lvl">${v.lvl}</span></div>
+    <p class="qtext">${v.q}</p>
+    <div class="choices" role="group" aria-label="Alternativas">${v.alts.map((a,i)=>`<button type="button" id="v${k}-${i}" aria-pressed="false">${L[i]}) ${a}</button>`).join('')}</div>
+    <div class="row"><button type="button" id="v${k}-ok" disabled>Conferir</button></div>
+    <div class="result" id="v${k}-res" hidden></div>`;
+  $('vars').appendChild(el);
+  let pick=null; const ok=$(`v${k}-ok`), res=$(`v${k}-res`);
+  v.alts.forEach((_,i)=>$(`v${k}-${i}`).addEventListener('click',()=>{ if(ok.dataset.done) return; pick=i;
+    v.alts.forEach((_,j)=>$(`v${k}-${j}`).setAttribute('aria-pressed',j===i?'true':'false')); ok.disabled=false; }));
+  ok.addEventListener('click',()=>{
+    if(pick===null) return; ok.dataset.done='1'; ok.disabled=true;
+    const right=pick===v.right;
+    $(`v${k}-${v.right}`).classList.add('right'); if(!right) $(`v${k}-${pick}`).classList.add('wrong');
+    res.hidden=false;
+    res.innerHTML=`<p class="verdict ${right?'ok':'no'}">${right?'Certo!':'Ainda não. A certa é '+L[v.right]+'.'}</p>
+      ${right?'':`<p><b>Por que ${L[pick]} engana:</b> ${v.traps[pick]}</p>`}
+      <div class="calc">${v.conta.map(c=>`<span>${c}</span>`).join('')}</div>
+      <div class="row"><button type="button" class="ghost" id="v${k}-again">Tentar de novo</button></div>`;
+    $(`v${k}-again`).addEventListener('click',()=>{ delete ok.dataset.done; pick=null; res.hidden=true; res.innerHTML='';
+      v.alts.forEach((_,j)=>{const b=$(`v${k}-${j}`); b.classList.remove('right','wrong'); b.setAttribute('aria-pressed','false');}); ok.disabled=true; });
+  });
+});
+</script>

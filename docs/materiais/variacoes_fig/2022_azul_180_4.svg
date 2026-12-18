@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="330" fill="#fff"/>
+<line x1="40.0" y1="250.0" x2="520.0" y2="250.0" stroke="#000" stroke-width="2"/>
+<line x1="40.0" y1="262.0" x2="52.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="80.0" y1="262.0" x2="92.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="120.0" y1="262.0" x2="132.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="160.0" y1="262.0" x2="172.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="200.0" y1="262.0" x2="212.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="240.0" y1="262.0" x2="252.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="280.0" y1="262.0" x2="292.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="320.0" y1="262.0" x2="332.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="360.0" y1="262.0" x2="372.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="400.0" y1="262.0" x2="412.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="440.0" y1="262.0" x2="452.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<line x1="480.0" y1="262.0" x2="492.0" y2="250.0" stroke="#000" stroke-width="1"/>
+<path d="M130,250 A150,150 0 0 1 430,250" fill="none" stroke="#000" stroke-width="5"/>
+<line x1="280.0" y1="250.0" x2="394.9" y2="153.6" stroke="#1f3a5f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="280.0" cy="250.0" r="3" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="330.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1f3a5f" font-weight="bold">2 m</text>
+<line x1="110.0" y1="20.0" x2="110.0" y2="70.0" stroke="#000" stroke-width="1.5"/>
+<polygon points="110.0,70.0 106.5,61.7 113.5,61.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="200.0" y1="20.0" x2="200.0" y2="70.0" stroke="#000" stroke-width="1.5"/>
+<polygon points="200.0,70.0 196.5,61.7 203.5,61.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="360.0" y1="20.0" x2="360.0" y2="70.0" stroke="#000" stroke-width="1.5"/>
+<polygon points="360.0,70.0 356.5,61.7 363.5,61.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="450.0" y1="20.0" x2="450.0" y2="70.0" stroke="#000" stroke-width="1.5"/>
+<polygon points="450.0,70.0 446.5,61.7 453.5,61.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="280.0" y="40.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-style="italic">raios de sol (meio-dia)</text>
+</svg>

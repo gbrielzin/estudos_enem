@@ -139,7 +139,7 @@ def _confirmar_caderno_azul(ano: int, questoes: list[dict]) -> tuple[int, int]:
 def montar_texto(q: dict) -> str:
     """Mesmo formato que extrair_enunciados_pdf.py produz (corpo,
     depois cada alternativa em 'LETRA texto' na própria linha, em
-    ordem A-E) -- pra _separar_alternativas() em cartao_resposta.py
+    ordem A-E) -- pra quem separa as alternativas (app mobile/API)
     funcionar igual não importa a origem do enunciado. Alternativa sem
     texto (é imagem, ex: questão 93) vira '(ver imagem)' pra continuar
     batendo com o padrão ^[A-E]\\s+(.+)$ que o parser exige."""

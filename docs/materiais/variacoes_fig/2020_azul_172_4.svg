@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="420" fill="#fff"/>
+<path d="M90,330 A200,50 0 0 0 490,330" fill="none" stroke="#000" stroke-width="1.8"/>
+<path d="M90,330 A200,50 0 0 1 490,330" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="290.0" y1="70.0" x2="490.0" y2="330.0" stroke="#000" stroke-width="1.6"/>
+<circle cx="490.0" cy="330.0" r="2.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="431.4" y2="365.4" stroke="#000" stroke-width="1.6"/>
+<circle cx="431.4" cy="365.4" r="2.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="290.0" y2="380.0" stroke="#000" stroke-width="1.6"/>
+<circle cx="290.0" cy="380.0" r="2.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="148.6" y2="365.4" stroke="#000" stroke-width="1.6"/>
+<circle cx="148.6" cy="365.4" r="2.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="90.0" y2="330.0" stroke="#000" stroke-width="1.6"/>
+<circle cx="90.0" cy="330.0" r="2.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="148.6" y2="294.6" stroke="#888" stroke-width="0.8" stroke-dasharray="4 4"/>
+<circle cx="148.6" cy="294.6" r="2.5" fill="#888" stroke="#888" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="290.0" y2="280.0" stroke="#888" stroke-width="0.8" stroke-dasharray="4 4"/>
+<circle cx="290.0" cy="280.0" r="2.5" fill="#888" stroke="#888" stroke-width="1.5"/>
+<line x1="290.0" y1="70.0" x2="431.4" y2="294.6" stroke="#888" stroke-width="0.8" stroke-dasharray="4 4"/>
+<circle cx="431.4" cy="294.6" r="2.5" fill="#888" stroke="#888" stroke-width="1.5"/>
+<line x1="290.0" y1="40.0" x2="290.0" y2="330.0" stroke="#555" stroke-width="5"/>
+<circle cx="290.0" cy="330.0" r="3.5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="282.0" y="350.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#000" font-weight="bold">C</text>
+<text x="296.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000" font-style="italic">mastro</text>
+<line x1="290.0" y1="70.0" x2="-15.5" y2="70.0" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="290.0" y1="330.0" x2="-15.5" y2="330.0" stroke="#666" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="55.0" y1="200.0" x2="55.0" y2="70.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="55.0,70.0 58.1,77.4 51.9,77.4" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="55.0" y1="200.0" x2="55.0" y2="330.0" stroke="#000" stroke-width="1.3"/>
+<polygon points="55.0,330.0 51.9,322.6 58.1,322.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="49.0" y="205.6" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" fill="#000" font-weight="bold">1,5 m</text>
+<line x1="290.0" y1="330.0" x2="490.0" y2="330.0" stroke="#1f3a5f" stroke-width="1.8"/>
+<text x="390.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1f3a5f" font-weight="bold">r</text>
+<line x1="290.0" y1="70.0" x2="490.0" y2="330.0" stroke="#1f3a5f" stroke-width="3.2"/>
+<text x="416.0" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1f3a5f" font-weight="bold">corda</text>
+<text x="280.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-style="italic">8 cordas iguais</text>
+</svg>

@@ -6,9 +6,9 @@
     ],
     "allow": [
       "Bash(npx tsc --noEmit)",
-      "Bash(python -m unittest discover -p \"test_*.py\")",
+      "Bash(py -3 -m unittest discover -p \"test_*.py\")",
       "Bash(npm test)",
-      "Bash(python -m ruff check . --select F,E9)",
+      "Bash(py -3 -m ruff check . --select F,E9)",
       "mcp__claude-in-chrome__tabs_context_mcp",
       "mcp__claude-in-chrome__read_console_messages",
       "mcp__playwright__browser_take_screenshot",
@@ -24,7 +24,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/testes_core.py\"",
+            "command": "py -3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/testes_core.py\"",
             "timeout": 180,
             "statusMessage": "Rodando testes do core..."
           }

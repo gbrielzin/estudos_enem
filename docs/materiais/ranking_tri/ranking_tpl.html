@@ -1,0 +1,43 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ranking TRI ENEM</title>
+<style>:root{--bg:#fff;--fg:#111;--mut:#666;--card:#f4f6fb;--line:#e3e3e8;--acc:#3e63dd}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eee;--mut:#9aa;--card:#1a1d26;--line:#2c2f3a}}
+body{font-family:system-ui,sans-serif;max-width:1000px;margin:0 auto;padding:16px;background:var(--bg);color:var(--fg);line-height:1.5}
+h1{margin-bottom:0}.sub{color:var(--mut);margin-top:4px}.card{background:var(--card);border-radius:10px;padding:12px 16px;margin:14px 0}
+.kpis{display:flex;gap:12px;flex-wrap:wrap}.kpi{background:var(--card);border-radius:10px;padding:10px 14px;flex:1;min-width:150px}.kpi b{font-size:1.5rem;display:block}
+.row{display:flex;align-items:flex-start;gap:8px;margin:4px 0}.lab{width:44px;flex:none;font-size:.85rem;color:var(--mut);padding-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:2px}.chip{font-size:.62rem;color:#fff;border-radius:3px;padding:1px 3px;min-width:20px;text-align:center}
+table{border-collapse:collapse;width:100%;font-size:.88rem}td,th{border-bottom:1px solid var(--line);padding:3px 6px;text-align:left}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+pre{background:var(--card);padding:10px;border-radius:8px;overflow-x:auto;font-size:.8rem}.hb{display:inline-block;width:80px;height:8px;background:var(--line);border-radius:4px;margin-right:6px;vertical-align:middle}.hb div{height:100%;background:#22a45d;border-radius:4px}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin:2px;font-size:.8rem}</style></head><body>
+<h1>Ranking de dificuldade do ENEM</h1>
+<p class="sub">%N% questões de Matemática e Natureza, %ANOS%, ordenadas pelo parâmetro <b>b</b> da TRI (microdados oficiais do INEP)</p>
+<div class="kpis"><div class="kpi"><b>%N%</b>itens analisados</div><div class="kpi"><b>3</b>consultas SQL com window functions</div><div class="kpi"><b>b ≈ (nota − 500)/100</b>escala de dificuldade</div></div>
+
+<h2>1. Cada prova, da questão mais fácil pra mais difícil</h2>
+<p>Cada linha é uma prova. Cada quadradinho é uma questão (o número é a posição no caderno azul), na ordem do ranking: verde = fácil, vermelho = difícil. Os apagados ficam acima do meu teto de treino (MT b ≤ 3,5; CN b ≤ 2,0).</p>
+<div class="card">%SEC1%</div>
+
+<h2>2. Ranking global: as mais fáceis de todos os ENEMs</h2>
+<div class="cols"><div><h3>Matemática (top 25)</h3>%TOPMT%</div><div><h3>Natureza (top 25)</h3>%TOPCN%</div></div>
+
+<h2>3. Resumo por ano</h2>
+<div class="cols"><div><h3>Matemática</h3>%RESMT%</div><div><h3>Natureza</h3>%RESCN%</div></div>
+
+<h2>4. Como foi feito (pipeline)</h2>
+<div class="card"><ol>
+<li><b>Extract:</b> CSVs <code>ITENS_PROVA_&lt;ano&gt;</code> dos microdados do INEP (um por ano, 2009–2025).</li>
+<li><b>Load:</b> carga numa tabela SQLite (<code>item</code>), descartando itens anulados (<code>IN_ITEM_ABAN = 1</code>) e cadernos adaptados.</li>
+<li><b>Transform:</b> uma prova de referência por ano × área (caderno azul da aplicação regular). Tabela <code>fato</code> com granularidade de <b>1 linha = 1 item</b>.</li>
+<li><b>Análise:</b> ranking com <code>ROW_NUMBER() OVER (PARTITION BY …)</code>, ranking global com <code>RANK()</code>, <code>PERCENT_RANK()</code> e <code>NTILE(5)</code>.</li>
+<li><b>Uso:</b> o ranking vira a ordem de estudo: só itens dentro da minha zona (nível − 0,5 até nível + 1,5), do mais fácil ao mais difícil.</li></ol></div>
+<h3>Ranking dentro de cada prova</h3><pre>%QPROVA%</pre>
+<h3>Ranking global, percentil e quintil</h3><pre>%QGLOBAL%</pre>
+<h3>Resumo por ano</h3><pre>%QANO%</pre>
+
+<h2>5. Termos que aparecem aqui</h2>
+<div class="card">
+<span class="tag">ETL</span><span class="tag">granularidade</span><span class="tag">tabela fato</span><span class="tag">window function</span><span class="tag">PARTITION BY</span><span class="tag">ROW_NUMBER / RANK</span><span class="tag">PERCENT_RANK (percentil)</span><span class="tag">NTILE (quintil)</span><span class="tag">TRI: a (discriminação), b (dificuldade), c (acerto ao acaso)</span><span class="tag">dados abertos (microdados INEP)</span>
+<p><b>Limitações (vale dizer na entrevista):</b> a posição vem do caderno azul que o INEP marca como regular. Em alguns anos a numeração do INEP difere do caderno impresso (ex.: 2016 e 2017). O b compara itens dentro do mesmo ano e área; entre anos, a escala é a do INEP, mas é aproximada.</p></div>
+<p class="sub">Arquivos: ranking_por_prova.csv, ranking_global.csv, resumo_por_ano.csv (prontos pro Tableau).</p>
+</body></html>

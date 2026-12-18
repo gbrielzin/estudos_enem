@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<rect x="55.0" y="196.5" width="66.0" height="103.5" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="55.0" y="70.0" width="66.0" height="230.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="88.0" y="190.5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">45%</text>
+<text x="88.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Carro I</text>
+<text x="88.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">80 L</text>
+<rect x="151.0" y="208.0" width="66.0" height="92.0" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="151.0" y="185.0" width="66.0" height="115.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="184.0" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">80%</text>
+<text x="184.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Carro II</text>
+<text x="184.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">40 L</text>
+<rect x="247.0" y="219.5" width="66.0" height="80.5" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="247.0" y="98.8" width="66.0" height="201.2" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="280.0" y="213.5" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">40%</text>
+<text x="280.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Carro III</text>
+<text x="280.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">70 L</text>
+<rect x="343.0" y="213.8" width="66.0" height="86.2" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="343.0" y="127.5" width="66.0" height="172.5" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="376.0" y="207.8" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">50%</text>
+<text x="376.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Carro IV</text>
+<text x="376.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">60 L</text>
+<rect x="439.0" y="203.0" width="66.0" height="97.0" rx="0" fill="#9aa9bd" stroke="#9aa9bd" stroke-width="0"/>
+<rect x="439.0" y="170.6" width="66.0" height="129.4" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="472.0" y="197.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">75%</text>
+<text x="472.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">Carro V</text>
+<text x="472.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">45 L</text>
+<text x="280.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#444" font-style="italic">Capacidade total e porcentagem ocupada</text>
+</svg>

@@ -352,7 +352,7 @@ export function getTrilha(
 /**
  * Trilha fixa entrelaçada entre matérias de Ciências da Natureza, na
  * ordem de ROI definida em
- * docs/arquitetura_questoes/arquitetura-trilha.docx -- sem parâmetro
+ * docs/questoes/arquitetura/arquitetura-trilha.docx -- sem parâmetro
  * de matéria (ao contrário de getTrilha), porque a ordem/composição
  * dos nós é fixa no backend (db.TRILHA_FIXA_NOS).
  */

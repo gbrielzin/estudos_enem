@@ -1,0 +1,185 @@
+<title>Acústica da sala · 101</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: coluna única; gráfico grande no centro com passos numerados embaixo */
+:root{
+  --bg:#eef2f4; --card:#fff; --ink:#18242b; --muted:#5b6b74; --line:#cdd8de;
+  --curve:#1f6f8b; --noise:#8a97a0; --need:#1d7a46; --need-soft:#dcf1e4; --bad:#b3362c; --bad-soft:#f8e0dd; --hi:#e2a12b;
+  --f-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --f-body:"Atkinson Hyperlegible",system-ui,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;--curve:#5fb3d1;--noise:#7d8b93;--need:#5cc98a;--need-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;--hi:#f0b84a}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;--curve:#5fb3d1;--noise:#7d8b93;--need:#5cc98a;--need-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;--hi:#f0b84a}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body)}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px;padding-block:8px 64px}
+h1,h2{font-family:var(--f-display);letter-spacing:.02em;text-wrap:balance}
+h1{font-size:2rem;margin:16px 0 4px}
+h2{font-size:1.4rem;margin:28px 0 8px}
+.sub{color:var(--muted);margin:0 0 12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+summary{cursor:pointer;font-weight:700}
+details img{display:block;max-width:100%;margin-top:10px;background:#fff;border-radius:6px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:14px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-body);fill:var(--ink)}
+.step-box{margin-top:10px;min-height:7.5em}
+.step-n{font-family:var(--f-display);font-size:1.15rem;color:var(--curve)}
+.step-t{margin:4px 0 0}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.ctrl button{font:700 .95rem var(--f-body);padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctrl button.main{background:var(--curve);border-color:var(--curve);color:var(--card)}
+.ctrl button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots span{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dots span.on{background:var(--curve)}
+button:focus-visible{outline:2px solid var(--curve);outline-offset:2px}
+.recipe{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.recipe ol{margin:0;padding-left:1.3em}
+.recipe li{margin:4px 0}
+.var{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:12px}
+.var p{margin:0 0 8px}
+.alts{display:flex;flex-wrap:wrap;gap:8px}
+.alts button{font:700 .95rem var(--f-body);padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.alts button.right{background:var(--need-soft);border-color:var(--need);color:var(--need)}
+.alts button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.fb{min-height:1.5em;margin-top:8px;font-size:.95rem}
+.fb.ok{color:var(--need);font-weight:700}.fb.bad{color:var(--bad)}
+@media (prefers-reduced-motion:no-preference){svg .anim{transition:opacity .35s}}
+</style>
+
+<div class="wrap">
+  <h1>Questão 101: até onde o aluno entende o professor?</h1>
+  <p class="sub">Clica em "Próximo passo" e acompanha o desenho. Cada passo mexe numa coisa só.</p>
+
+  <details><summary>Ver a questão original (2024 azul)</summary><img src="img/q101.png" alt="Questão 101 do ENEM 2024 azul"></details>
+
+  <div class="stage">
+    <svg id="g" viewBox="0 0 600 360" role="img" aria-label="Gráfico do nível sonoro da fala pela distância"></svg>
+    <div class="step-box"><div class="step-n" id="sn"></div><p class="step-t" id="st"></p></div>
+    <div class="ctrl">
+      <button type="button" id="prev">Voltar</button>
+      <button type="button" id="next" class="main">Próximo passo</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+
+  <h2>Receita (vale pra qualquer gráfico desse tipo)</h2>
+  <div class="recipe"><ol>
+    <li><b>Lê os eixos:</b> em pé = quanto (dB); deitado = onde (metros).</li>
+    <li><b>Monta o número-alvo:</b> barulho + margem (45 + 5 = 50).</li>
+    <li><b>Do alvo, anda na horizontal</b> até bater na curva.</li>
+    <li><b>Desce</b> até o eixo deitado e lê a distância.</li>
+    <li><b>Confere:</b> antes do ponto a fala está acima do alvo (entende); depois, abaixo (não entende).</li>
+  </ol></div>
+
+  <h2>Agora você: mesmo gráfico, números novos</h2>
+  <div id="vars"></div>
+</div>
+
+<script>
+// pontos da curva lidos do gráfico da prova (metros, dB)
+const P=[[1,60],[2,53],[3,50],[4,46],[4.5,45],[5,44.6],[6,44],[7,42],[8,41],[9,39.5],[10,38]];
+const X=m=>60+m*50, Y=d=>310-d*4;           // escala: 0-10 m, 0-70 dB
+const xAt=d=>{for(let i=0;i<P.length-1;i++){const[a,da]=P[i],[b,db]=P[i+1];if((da-d)*(db-d)<=0){return a+(da-d)/(da-db)*(b-a)}}return null};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const svg=document.getElementById("g");
+const NS="http://www.w3.org/2000/svg";
+const mk=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e};
+
+function base(){
+  svg.innerHTML="";
+  const g=mk("g",{});svg.appendChild(g);
+  for(let d=0;d<=70;d+=10){g.appendChild(mk("line",{x1:X(0),x2:X(10),y1:Y(d),y2:Y(d),stroke:css("--line"),"stroke-width":1}));
+    g.appendChild(mk("text",{x:X(0)-8,y:Y(d)+4,"text-anchor":"end","font-size":12},d))}
+  for(let m=0;m<=10;m++){g.appendChild(mk("text",{x:X(m),y:Y(0)+18,"text-anchor":"middle","font-size":12},m))}
+  g.appendChild(mk("line",{x1:X(0),x2:X(10),y1:Y(0),y2:Y(0),stroke:css("--ink"),"stroke-width":1.5}));
+  g.appendChild(mk("line",{x1:X(0),x2:X(0),y1:Y(0),y2:Y(70),stroke:css("--ink"),"stroke-width":1.5}));
+  g.appendChild(mk("text",{x:X(10),y:Y(0)+36,"text-anchor":"end","font-size":13},"distância do professor (m)"));
+  g.appendChild(mk("text",{x:14,y:Y(35),"font-size":13,transform:`rotate(-90 14 ${Y(35)})`,"text-anchor":"middle"},"nível sonoro da fala (dB)"));
+  const d="M"+P.map(([m,v])=>`${X(m)},${Y(v)}`).join(" L");
+  svg.appendChild(mk("path",{d,fill:"none",stroke:css("--curve"),"stroke-width":3.5,"stroke-linecap":"round"}));
+}
+function hline(db,color,label,dash){
+  svg.appendChild(mk("line",{x1:X(0),x2:X(10),y1:Y(db),y2:Y(db),stroke:color,"stroke-width":2.5,"stroke-dasharray":dash||""}));
+  svg.appendChild(mk("text",{x:X(10)+4,y:Y(db)+4,"font-size":12,fill:color},label));
+}
+function hit(db,color,lab){
+  const m=xAt(db);
+  svg.appendChild(mk("line",{x1:X(0),x2:X(m),y1:Y(db),y2:Y(db),stroke:color,"stroke-width":3}));
+  svg.appendChild(mk("line",{x1:X(m),x2:X(m),y1:Y(db),y2:Y(0),stroke:color,"stroke-width":3,"stroke-dasharray":"6 4"}));
+  svg.appendChild(mk("circle",{cx:X(m),cy:Y(db),r:7,fill:color}));
+  svg.appendChild(mk("text",{x:X(m),y:Y(0)-8,"text-anchor":"middle","font-size":14,"font-weight":700,fill:color},lab));
+  return m;
+}
+function zones(m){
+  svg.insertBefore(mk("rect",{x:X(0),y:Y(70),width:X(m)-X(0),height:Y(0)-Y(70),fill:css("--need-soft")}),svg.firstChild);
+  svg.insertBefore(mk("rect",{x:X(m),y:Y(70),width:X(10)-X(m),height:Y(0)-Y(70),fill:css("--bad-soft")}),svg.firstChild);
+  svg.appendChild(mk("text",{x:(X(0)+X(m))/2,y:Y(66),"text-anchor":"middle","font-size":13,"font-weight":700,fill:css("--need")},"entende"));
+  svg.appendChild(mk("text",{x:(X(m)+X(10))/2,y:Y(66),"text-anchor":"middle","font-size":13,"font-weight":700,fill:css("--bad")},"não entende"));
+}
+function teacher(){ // marca o professor no 1 m
+  svg.appendChild(mk("circle",{cx:X(1),cy:Y(60),r:7,fill:css("--hi")}));
+  svg.appendChild(mk("text",{x:X(1)+10,y:Y(60)-8,"font-size":12},"1 m do professor: 60 dB"));
+}
+
+const STEPS=[
+ {t:"Passo 1 · O que o gráfico conta",
+  d:"A linha azul é a <b>voz do professor</b>. Em pé (vertical) é o <b>quão alto</b> ela chega, em dB. Deitado (horizontal) é <b>onde o aluno senta</b>, em metros. Quanto mais longe, mais baixa a voz: por isso a linha desce.",
+  draw(){base();teacher()}},
+ {t:"Passo 2 · O barulho da sala",
+  d:"O texto diz que o ruído de fundo pode chegar a <b>45 dB</b>. É o barulho que compete com a voz (ventilador, conversa, rua). Desenhei como linha cinza: ela vale pra sala inteira, em qualquer distância.",
+  draw(){base();teacher();hline(45,css("--noise"),"ruído 45","6 5")}},
+ {t:"Passo 3 · A voz precisa ganhar do barulho por 5",
+  d:"Pra ser compreendida, a fala tem que estar <b>5 dB acima</b> do ruído. Então o alvo é <b>45 + 5 = 50 dB</b>. É essa linha verde que importa. O 45 sozinho não basta: com a voz em 45, empata com o barulho.",
+  draw(){base();teacher();hline(45,css("--noise"),"ruído 45","6 5");hline(50,css("--need"),"alvo 50")}},
+ {t:"Passo 4 · Do alvo até a curva",
+  d:"Sai do 50, no eixo em pé, e anda <b>na horizontal</b> até encostar na linha azul. Nesse ponto a voz do professor vale exatamente 50 dB.",
+  draw(){base();teacher();hline(45,css("--noise"),"ruído 45","6 5");const m=xAt(50);svg.appendChild(mk("line",{x1:X(0),x2:X(m),y1:Y(50),y2:Y(50),stroke:css("--need"),"stroke-width":3}));svg.appendChild(mk("circle",{cx:X(m),cy:Y(50),r:7,fill:css("--need")}))}},
+ {t:"Passo 5 · Desce e lê a distância",
+  d:"Do ponto, <b>desce reto</b> até o eixo deitado: dá <b>3 m</b>. Até 3 m a voz está acima de 50 (entende). Depois de 3 m fica abaixo (não entende). A maior distância é <b>3,0 m → A</b>.",
+  draw(){base();const m=xAt(50);zones(m);teacher();hline(45,css("--noise"),"ruído 45","6 5");hit(50,css("--need"),"≈ 3 m")}},
+ {t:"Passo 6 · A armadilha (letra B)",
+  d:"Quem esquece a margem de 5 procura <b>45</b> na curva e cai em ≈ 4,5-5 m, a <b>letra B</b>. É o passo esquecido virando alternativa: o ENEM sempre põe a resposta de quem pulou um passo.",
+  draw(){base();teacher();hit(45,css("--bad"),"≈ 4,5 m (B)");hit(50,css("--need"),"3 m (A)")}}
+];
+let i=0;
+const dots=document.getElementById("dots");
+STEPS.forEach(()=>dots.appendChild(document.createElement("span")));
+function show(){
+  STEPS[i].draw();
+  document.getElementById("sn").textContent=STEPS[i].t;
+  document.getElementById("st").innerHTML=STEPS[i].d;
+  document.getElementById("prev").disabled=i===0;
+  document.getElementById("next").textContent=i===STEPS.length-1?"Recomeçar":"Próximo passo";
+  [...dots.children].forEach((d,k)=>d.className=k<=i?"on":"");
+}
+document.getElementById("next").onclick=()=>{i=i===STEPS.length-1?0:i+1;show()};
+document.getElementById("prev").onclick=()=>{if(i>0){i--;show()}};
+show();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",show);
+new MutationObserver(show).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+
+// variações
+const VARS=[
+ {q:"Mesmo gráfico. Numa sala mais silenciosa, o ruído de fundo chega a <b>38 dB</b>, e a fala precisa ficar <b>4 dB acima</b> do ruído. A maior distância em que o aluno ainda entende é mais próxima de",
+  alts:["3,0 m","5,0 m","7,0 m","8,5 m","10,0 m"],g:2,
+  why:"Alvo = 38 + 4 = 42 dB. Na curva, 42 dB fica em ≈ 7 m. A letra E (10 m) é quem esqueceu a margem e procurou 38."},
+ {q:"Mesmo gráfico. Numa sala barulhenta, o ruído de fundo chega a <b>48 dB</b>, e a fala precisa ficar <b>5 dB acima</b>. A maior distância é mais próxima de",
+  alts:["1,0 m","2,0 m","3,0 m","4,5 m","6,0 m"],g:1,
+  why:"Alvo = 48 + 5 = 53 dB. Na curva, 53 dB fica em 2 m. Faz sentido: sala mais barulhenta, o aluno tem que sentar mais perto."}
+];
+const L="ABCDE",box=document.getElementById("vars");
+VARS.forEach((v,k)=>{
+  const c=document.createElement("div");c.className="var";
+  c.innerHTML=`<p><b>Variação ${k+1}.</b> ${v.q}</p><div class="alts"></div><div class="fb"></div>`;
+  const a=c.querySelector(".alts"),fb=c.querySelector(".fb");
+  v.alts.forEach((t,j)=>{const b=document.createElement("button");b.type="button";b.textContent=`${L[j]}) ${t}`;
+    b.onclick=()=>{if(c.dataset.done)return;
+      if(j===v.g){b.className="right";fb.className="fb ok";fb.textContent="Certa. "+v.why;c.dataset.done=1}
+      else{b.className="wrong";fb.className="fb bad";fb.textContent="Não é essa. Refaz a receita: alvo = ruído + margem, horizontal até a curva, desce."}};
+    a.appendChild(b)});
+  box.appendChild(c);
+});
+</script>

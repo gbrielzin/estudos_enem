@@ -52,10 +52,41 @@ docs/diario_aprendizados.md
 docs/entrevista.md
 
 # Cartilhas do INEP baixadas e textos extraídos (material de terceiros, só consulta local)
-docs/redacao_pesquisa/cartilhas/
+docs/redacao_pesquisa/02_fontes/cartilhas/
 
 # Banco de redações nota 1000 (texto de terceiros, só análise local)
-docs/redacao_pesquisa/banco_1000/
+docs/redacao_pesquisa/03_dados/banco_1000/
 
 # Logs e extensões que o MCP do Playwright salva na raiz
 .playwright-mcp/
+
+# Avaliações de 1-2 estrelas das lojas (texto de terceiros, só análise local)
+docs/negocio/pesquisa_mercado/avaliacoes/
+
+# --- Auditoria de organização 2026-11-12 (ver docs/auditoria_organizacao_2026-11-12.md) ---
+# Caches de ferramenta (regeneráveis)
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.py[cod]
+
+# Saídas/temporários gerados
+*.pkl
+*.bak
+*.db.bak*
+*.tmp
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.claude/scheduled_tasks.lock
+
+# Variáveis de ambiente locais (o exemplo continua versionado)
+.env.*
+!.env.example
+
+# Registro pessoal de questões (dado bruto de estudo, igual ao registro_estudo.csv)
+docs/registro_questoes.csv
+
+# Treinos pessoais de redação (texto e nota real minha, igual ao registro_estudo.csv)
+docs/redacao_pesquisa/04_treinos/

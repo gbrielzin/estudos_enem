@@ -1,0 +1,156 @@
+<title>Treino PA · 10 variações</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: coluna única de cartões numerados; régua de postes no topo (o padrão da PA: vãos iguais) */
+:root{
+  --bg:#f3f5f2; --card:#ffffff; --fg:#1c2420; --muted:#5d6b63; --line:#d5ddd7;
+  --accent:#1f6f54; --accent-soft:#e1efe8; --ok:#1d7a3e; --ok-bg:#e3f4e8; --bad:#b2392f; --bad-bg:#fbe9e6;
+  --f-display:"Bricolage Grotesque",Georgia,serif; --f-body:"Atkinson Hyperlegible",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121815; --card:#1a221e; --fg:#e4ebe6; --muted:#9aa9a0; --line:#2c3832;
+  --accent:#5cc49b; --accent-soft:#1d3329; --ok:#6fd38f; --ok-bg:#183323; --bad:#f08a7e; --bad-bg:#3a1f1c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121815; --card:#1a221e; --fg:#e4ebe6; --muted:#9aa9a0; --line:#2c3832;
+  --accent:#5cc49b; --accent-soft:#1d3329; --ok:#6fd38f; --ok-bg:#183323; --bad:#f08a7e; --bad-bg:#3a1f1c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--f-body)}
+.wrap{max-width:680px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px;display:grid;gap:18px}
+h1{font:700 1.9rem/1.1 var(--f-display);margin:0;text-wrap:balance}
+.ruler{height:22px;background:repeating-linear-gradient(90deg,var(--accent) 0 3px,transparent 3px 32px);border-bottom:3px solid var(--accent);opacity:.75}
+.lead{color:var(--muted);margin:0}
+.rules{background:var(--accent-soft);border-radius:10px;padding:14px 16px;display:grid;gap:6px}
+.rules b{color:var(--accent)}
+.score{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-mono);font-size:.9rem}
+.score button,.btn{font:700 .95rem var(--f-body);border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:8px 14px;cursor:pointer}
+.btn.fill{background:var(--accent);color:var(--card)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px}
+.qhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.qnum{font:700 1.15rem var(--f-display)}
+.tag{font:500 .75rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.timer{font:500 .85rem var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.txt p{margin:0 0 8px}
+.cmd{font-weight:700}
+.alts{display:grid;gap:8px}
+.alt{display:flex;gap:10px;align-items:baseline;text-align:left;font:1rem var(--f-body);color:var(--fg);background:transparent;border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.alt b{font-family:var(--f-mono)}
+.alt:disabled{cursor:default}
+.alt.right{border-color:var(--ok);background:var(--ok-bg)}
+.alt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.verdict{font-weight:700}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--bad)}
+details{border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details ol,details ul{margin:8px 0 0;padding-left:20px}
+.mono{font-family:var(--f-mono);font-size:.92em}
+#out{width:100%;min-height:120px;font:13px var(--f-mono);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <div class="ruler" aria-hidden="true"></div>
+  <h1>Treino PA: vãos iguais</h1>
+  <p class="lead">10 questões no estilo ENEM, da média para a difícil. Faça sozinho, por raciocínio. A fórmula só se precisar.</p>
+  <div class="rules">
+    <div><b>O raciocínio:</b> distância entre o primeiro e o último ÷ tamanho do passo = número de <b>vãos</b>.</div>
+    <div><b>Postes = vãos + 1</b> (linha aberta). Em volta fechada: <b>postes = vãos</b>.</div>
+    <div><b>Soma:</b> (primeiro + último) ÷ 2 × quantidade. É a média das pontas vezes quantos.</div>
+    <div>Toque em <b>Começar</b> só quando for ler a questão: o tempo conta a partir dali.</div>
+  </div>
+  <div class="score"><span id="placar">0/10 feitas · 0 ✓</span><button id="copiar">Copiar resultados</button><button id="zerar">Recomeçar</button></div>
+  <textarea id="out" readonly hidden aria-label="Resultados para copiar"></textarea>
+  <div id="lista" class="wrap" style="padding:0"></div>
+</div>
+
+<script>
+const Q=[
+{tag:"vãos + 1",txt:["Uma prefeitura vai arborizar uma avenida retilínea de 2,4 km. Serão plantadas mudas de ipê nos dois lados da avenida, com a primeira muda de cada lado exatamente no início da avenida, a última exatamente no fim, e distância de 30 m entre duas mudas consecutivas do mesmo lado."],cmd:"A quantidade de mudas que a prefeitura deve comprar é",alts:["80","81","160","162","164"],ans:3,
+pista:"Converta 2,4 km para metros antes de dividir. Depois: quantos vãos de 30 m cabem? Postes (mudas) = vãos + 1. E são dois lados.",
+res:["2,4 km = 2 400 m.","2 400 ÷ 30 = 80 vãos.","Mudas de um lado = 80 + 1 = 81.","Dois lados: 81 × 2 = 162 (D)."],
+arm:"80 = esqueceu o +1 · 81 = esqueceu o outro lado · 160 = esqueceu o +1 e dobrou · 164 = somou +1 depois de dobrar duas vezes."},
+{tag:"termo geral",txt:["Um professor monta, com palitos de fósforo, uma sequência de figuras formadas por quadrados lado a lado, em linha. A figura com 1 quadrado usa 4 palitos; com 2 quadrados, 7 palitos; com 3 quadrados, 10 palitos, e assim por diante.","Um aluno recebeu uma caixa com 151 palitos e quer montar a maior figura possível dessa sequência, usando todos os palitos."],cmd:"O número de quadrados dessa figura é",alts:["37","49","50","51","53"],ans:2,
+pista:"O 1º quadrado gasta 4. Cada quadrado novo aproveita um lado do anterior: gasta só 3. Quanto sobra depois do primeiro?",
+res:["Primeiro quadrado: 4 palitos. Sobram 151 − 4 = 147.","Cada quadrado a mais custa 3: 147 ÷ 3 = 49 quadrados a mais.","Total: 1 + 49 = 50 (C).","Conferência: 4 + 49 × 3 = 151 ✓."],
+arm:"37 = dividiu 151 por 4 (como se cada quadrado fosse separado) · 49 = esqueceu o primeiro · 51 = somou 1 a mais."},
+{tag:"termo geral",txt:["Um jovem começou a guardar dinheiro: no 1º mês guardou R$ 50,00 e, a cada mês seguinte, passou a guardar R$ 15,00 a mais do que no mês anterior."],cmd:"O primeiro mês em que ele vai guardar exatamente R$ 365,00 será o",alts:["21º","22º","23º","24º","25º"],ans:1,
+pista:"Quanto o valor precisa subir do 1º mês até R$ 365? Cada aumento de R$ 15 é um vão. Mês = aumentos + 1.",
+res:["Subida total: 365 − 50 = 315.","Aumentos de 15: 315 ÷ 15 = 21 aumentos (21 vãos).","Mês = 21 + 1 = 22º (B).","Conferência: 50 + 21 × 15 = 365 ✓."],
+arm:"21º = esqueceu o +1 · 24º = dividiu 365 por 15 sem tirar os 50 iniciais."},
+{tag:"vãos + 1 com tempo",txt:["Uma linha de ônibus tem a primeira partida do terminal às 5h00 e, a partir daí, uma partida a cada 12 minutos, sempre no horário exato. A última partida do dia acontece às 23h00."],cmd:"O número de partidas dessa linha em um dia é",alts:["18","72","89","90","91"],ans:4,
+pista:"Converta o período inteiro para minutos. Cada intervalo de 12 min é um vão. Partidas = vãos + 1 (tem partida no começo e no fim).",
+res:["De 5h00 a 23h00 = 18 h = 18 × 60 = 1 080 min.","1 080 ÷ 12 = 90 vãos.","Partidas = 90 + 1 = 91 (E)."],
+arm:"18 = número de horas · 90 = esqueceu a partida das 5h00 (o +1) · 72 = contou 4 por hora."},
+{tag:"volta fechada",txt:["Um sítio tem um terreno retangular de 60 m por 40 m. O dono vai cercar todo o contorno com postes de madeira, colocando um poste em cada canto e mantendo sempre 4 m entre dois postes vizinhos."],cmd:"A quantidade de postes necessária é",alts:["46","48","49","50","51"],ans:3,
+pista:"Aqui a linha FECHA: o último poste é o mesmo que o primeiro. Em volta fechada, postes = vãos (sem +1).",
+res:["Contorno (perímetro): 60 + 40 + 60 + 40 = 200 m.","Vãos: 200 ÷ 4 = 50.","Volta fechada: postes = vãos = 50 (D).","Conferência por lado: 60 m tem 15 vãos, 40 m tem 10 vãos → 15+10+15+10 = 50 ✓."],
+arm:"51 = usou o +1 de linha aberta · 46 = descontou os 4 cantos · 49 e 48 = contou cantos duas vezes e tirou depois."},
+{tag:"vãos + 1 com calendário",txt:["Um médico receitou um antibiótico que deve ser tomado de 8 em 8 horas. O paciente tomou a 1ª dose às 7h de uma segunda-feira e não atrasou nenhuma dose."],cmd:"A 20ª dose será tomada no(a)",alts:["domingo, às 7h.","domingo, às 15h.","domingo, às 23h.","segunda-feira, às 7h.","segunda-feira, às 15h."],ans:1,
+pista:"Da 1ª até a 20ª dose são quantos intervalos de 8 h? (Doses = vãos + 1, então vãos = doses − 1.) Depois transforme as horas em dias + horas.",
+res:["Vãos: 20 − 1 = 19 intervalos.","19 × 8 = 152 h.","152 h = 6 dias (144 h) + 8 h.","Segunda 7h + 6 dias = domingo 7h; + 8 h = domingo 15h (B)."],
+arm:"domingo 7h = usou 18 vãos · domingo 23h = usou 20 vãos (esqueceu o −1) · segunda = contou 7 dias."},
+{tag:"soma",txt:["Uma arquibancada tem 15 fileiras. A primeira fileira, mais próxima do campo, tem 20 lugares, e cada fileira tem 4 lugares a mais do que a fileira da frente."],cmd:"A capacidade total da arquibancada é de",alts:["680 lugares.","720 lugares.","750 lugares.","1 140 lugares.","1 440 lugares."],ans:1,
+pista:"Primeiro ache a última fileira (15 fileiras = 14 vãos de 4). Depois: total = média entre a 1ª e a última × número de fileiras.",
+res:["Vãos entre a 1ª e a 15ª: 14. Aumento: 14 × 4 = 56.","Última fileira: 20 + 56 = 76 lugares.","Média das pontas: (20 + 76) ÷ 2 = 48.","Total: 48 × 15 = 720 (B). Dica de conta: 48 × 15 = 48 × 10 + 48 × 5 = 480 + 240."],
+arm:"750 = usou 15 vãos (última = 80) · 1 140 = multiplicou só a última fileira por 15 · 1 440 = esqueceu de dividir por 2."},
+{tag:"duas sequências",txt:["Uma empresa A tem hoje 200 funcionários e contrata 12 novos funcionários por mês. Uma empresa B, do mesmo setor, tem hoje 380 funcionários e contrata 3 novos por mês. Nenhuma das duas demite."],cmd:"Mantido esse ritmo, as duas empresas terão o mesmo número de funcionários depois de",alts:["9 meses.","12 meses.","15 meses.","20 meses.","60 meses."],ans:3,
+pista:"Não calcule as duas sequências. Olhe a DIFERENÇA: quanto A está atrás de B, e quanto A tira dessa diferença por mês?",
+res:["Diferença hoje: 380 − 200 = 180.","Por mês A ganha 12 e B ganha 3: a diferença cai 12 − 3 = 9 por mês.","180 ÷ 9 = 20 meses (D).","Conferência: A = 200 + 240 = 440; B = 380 + 60 = 440 ✓."],
+arm:"15 = 180 ÷ 12 (esqueceu que B também cresce) · 60 = 180 ÷ 3 · 12 = número que aparece no texto."},
+{tag:"termo geral + soma",txt:["Um corredor amador segue um plano de treino: na 1ª semana corre 4 km no total, e a cada semana seguinte corre 1,5 km a mais do que na semana anterior. Ele vai encerrar o plano na semana em que correr exatamente 25 km."],cmd:"A distância total percorrida por ele, somando todas as semanas do plano, será de",alts:["175 km.","203 km.","210 km.","217,5 km.","435 km."],ans:3,
+pista:"Passo 1: quantas semanas? (subida total ÷ 1,5 = vãos; semanas = vãos + 1). Passo 2: soma = média entre 4 e 25 × semanas.",
+res:["Subida: 25 − 4 = 21 km. Vãos: 21 ÷ 1,5 = 14.","Semanas: 14 + 1 = 15.","Média das pontas: (4 + 25) ÷ 2 = 14,5 km.","Total: 14,5 × 15 = 217,5 km (D). Dica: 14,5 × 15 = 145 + 72,5."],
+arm:"203 = usou 14 semanas (esqueceu o +1) · 435 = esqueceu de dividir por 2 · 175 = fez 25 × 14 ÷ 2."},
+{tag:"soma ao contrário",txt:["Um supermercado vai montar uma pilha de latas em forma de triângulo, encostada na parede: 1 lata no topo, 2 latas na fileira de baixo, 3 na seguinte, e assim por diante, cada fileira com uma lata a mais que a de cima. O repositor tem 210 latas e quer usar todas."],cmd:"A fileira da base dessa pilha terá",alts:["20 latas.","21 latas.","42 latas.","105 latas.","210 latas."],ans:0,
+pista:"Teste as alternativas de cima pra baixo. Para somar 1 + 2 + … + n, junte as pontas em pares: (1 + n) + (2 + n−1) + … Cada par vale n + 1.",
+res:["Testando 20: soma = (1 + 20) ÷ 2 × 20 = 10,5 × 20 = 210 ✓.","Ou por pares: 1+20, 2+19, …, 10+11 → 10 pares de 21 = 210.","Base = 20 latas (A)."],
+arm:"21 = valor do par (1 + 20) · 105 = 210 ÷ 2 · 42 = 210 ÷ 5."}
+];
+const L="ABCDE", KEY="treino_pa_10_v1";
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const fmt=s=>Math.floor(s/60)+"min"+String(s%60).padStart(2,"0")+"s";
+const lista=document.getElementById("lista");
+function render(){
+  lista.innerHTML="";
+  Q.forEach((q,i)=>{
+    const s=st[i]||{}; const c=document.createElement("section"); c.className="q";
+    let h=`<div class="qhead"><span class="qnum">Questão ${i+1}</span><span class="tag">${q.tag}</span><span class="timer" id="t${i}"></span></div>`;
+    if(!s.start){h+=`<button class="btn fill" data-start="${i}">Começar</button>`;c.innerHTML=h;lista.appendChild(c);return}
+    h+=`<div class="txt">${q.txt.map(p=>`<p>${p}</p>`).join("")}<p class="cmd">${q.cmd}</p></div><div class="alts">`;
+    q.alts.forEach((a,j)=>{let cls="alt";if(s.pick!=null){if(j===q.ans)cls+=" right";else if(j===s.pick)cls+=" wrong"}
+      h+=`<button class="${cls}" data-q="${i}" data-a="${j}" ${s.pick!=null?"disabled":""}><b>${L[j]}</b><span>${a}</span></button>`});
+    h+=`</div>`;
+    if(s.pick!=null){const ok=s.pick===q.ans;
+      h+=`<div class="verdict ${ok?"ok":"no"}">${ok?"✓ Certo":"✗ Errado"} · ${fmt(s.secs)}</div>
+      <details><summary>Pista de raciocínio</summary><p>${q.pista}</p></details>
+      <details ${ok?"":"open"}><summary>Resolução</summary><ol>${q.res.map(r=>`<li>${r}</li>`).join("")}</ol><p><b>Armadilhas:</b> ${q.arm}</p></details>`}
+    else h+=`<details><summary>Travou? Pista (sem entregar)</summary><p>${q.pista}</p></details>`;
+    c.innerHTML=h;lista.appendChild(c)});
+  placar();
+}
+function placar(){const f=Object.values(st).filter(s=>s.pick!=null);const ok=Object.entries(st).filter(([i,s])=>s.pick===Q[i].ans).length;
+  document.getElementById("placar").textContent=`${f.length}/10 feitas · ${ok} ✓`}
+lista.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.start!=null){st[b.dataset.start]={start:Date.now()};save();render();return}
+  if(b.dataset.q!=null){const i=+b.dataset.q,s=st[i];if(s.pick!=null)return;
+    s.pick=+b.dataset.a;s.secs=Math.round((Date.now()-s.start)/1000);s.pista=!!s.usouPista;save();render()}
+});
+lista.addEventListener("toggle",e=>{const d=e.target;if(d.tagName!=="DETAILS"||!d.open)return;
+  const q=d.closest(".q");const btn=q&&q.querySelector("[data-q]");if(!btn)return;const i=+btn.dataset.q;
+  if(st[i]&&st[i].pick==null){st[i].usouPista=true;save()}},true);
+setInterval(()=>{Q.forEach((q,i)=>{const s=st[i],el=document.getElementById("t"+i);if(!el)return;
+  if(s&&s.start&&s.pick==null)el.textContent=fmt(Math.round((Date.now()-s.start)/1000))})},1000);
+document.getElementById("copiar").addEventListener("click",()=>{
+  const linhas=Q.map((q,i)=>{const s=st[i];if(!s||s.pick==null)return `PA-${i+1} não feita`;
+    return `PA-${i+1} ${L[s.pick]} ${s.pick===q.ans?"✓":"✗ (gab "+L[q.ans]+")"} ${s.secs}s${s.usouPista?" com pista":""}`});
+  const t=linhas.join("\n"),out=document.getElementById("out");out.value=t;out.hidden=false;
+  navigator.clipboard.writeText(t).then(()=>{document.getElementById("copiar").textContent="Copiado"}).catch(()=>{out.select()});
+});
+document.getElementById("zerar").addEventListener("click",function(){
+  if(this.dataset.c){st={};save();render();this.textContent="Recomeçar";delete this.dataset.c}
+  else{this.dataset.c="1";this.textContent="Toque de novo para apagar tudo"}});
+render();
+</script>

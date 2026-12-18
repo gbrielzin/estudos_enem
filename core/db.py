@@ -1166,7 +1166,7 @@ def trilha_banco_pratica(
 
 
 # Trilha fixa entrelaçada, especificada em
-# docs/arquitetura_questoes/arquitetura-trilha.docx: ordem de matérias
+# docs/questoes/arquitetura/arquitetura-trilha.docx: ordem de matérias
 # escolhida por ROI (assunto de maior incidência/menor esforço de
 # aprendizado primeiro), não pela ordem alfabética/curricular. Cada
 # item é (materia, fase) -- fase=None pega o banco inteiro da matéria
@@ -1364,7 +1364,7 @@ def trilha_fixa(tamanho_no: int = 5) -> list[dict]:
 
 
 # Trilha da semana (beta com amigos, out/2026): 8 tópicos de maior retorno
-# (recorrência em docs/padroes_de_prova.md), só questão OFICIAL fácil ou
+# (recorrência em docs/dados_prova/padroes_de_prova.md), só questão OFICIAL fácil ou
 # média pela TRI, da mais fácil para a mais difícil. Diferente da trilha
 # fixa acima (banco de prática, só Natureza, nós em sequência): aqui os nós
 # ficam todos abertos -- a pessoa escolhe por onde começar -- e só os
@@ -3248,7 +3248,7 @@ def detalhe_rodada(ano: int, caderno: str, grande_area: str, numero_tentativa: i
 # Mesmo modelo de acertos_por_nota.py / valor_por_questao.py: 3PL com
 # D=1,7. A escala exata do INEP não é pública, então theta vira nota por
 # uma reta calibrada contra a NOTA OFICIAL de candidatos reais (microdados
-# 2023 e 2024, ver docs/inep_parametros_itens.md, seção "Calibração"):
+# 2023 e 2024, ver docs/dados_prova/inep_parametros_itens.md, seção "Calibração"):
 # com "500 + 100*theta" o app errava ~28 pontos em Matemática (e ~95 a
 # menos para quem acerta 40 de 45); calibrado, o erro médio fica em
 # ~12-16. Matemática deu a mesma reta nos dois anos; Natureza usa o ajuste

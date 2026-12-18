@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 730" width="560" height="730" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="730" fill="#fff"/>
+<rect x="40.0" y="144.3" width="288.0" height="165.7" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="184.0" y="223.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">SALA</text>
+<text x="184.0" y="241.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(20 W)</text>
+<circle cx="57.0" cy="293.0" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="57.0" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<rect x="40.0" y="20.0" width="163.2" height="124.3" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="121.6" y="78.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">QUARTO</text>
+<text x="121.6" y="96.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(13 W)</text>
+<circle cx="57.0" cy="127.3" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="57.0" y="132.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<rect x="203.2" y="20.0" width="96.0" height="124.3" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="251.2" y="78.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">BANHEIRO</text>
+<text x="251.2" y="96.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(2 W)</text>
+<circle cx="220.2" cy="127.3" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="220.2" y="132.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<rect x="299.2" y="20.0" width="220.8" height="124.3" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="409.6" y="78.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">SUÍTE</text>
+<text x="409.6" y="96.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(15 W)</text>
+<circle cx="316.2" cy="127.3" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="316.2" y="132.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+<rect x="328.0" y="144.3" width="192.0" height="74.6" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="441.0" y="169.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">BANHEIRO</text>
+<text x="441.0" y="185.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">DA SUÍTE</text>
+<text x="441.0" y="203.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(5 W)</text>
+<circle cx="345.0" cy="181.6" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="345.0" y="186.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
+<rect x="328.0" y="218.9" width="192.0" height="91.1" rx="0" fill="none" stroke="#000" stroke-width="3"/>
+<text x="441.0" y="260.4" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">COZINHA</text>
+<text x="441.0" y="278.4" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">(10 W)</text>
+<circle cx="345.0" cy="264.4" r="12" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="345.0" y="269.4" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">6</text>
+<line x1="184.0" y1="340.0" x2="184.0" y2="316.0" stroke="#000" stroke-width="2"/>
+<polygon points="184.0,316.0 187.5,324.3 180.5,324.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="184.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">ENTRADA</text>
+<line x1="118.8" y1="410.0" x2="118.8" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="118.8" y1="680.0" x2="118.8" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="167.7" y1="410.0" x2="167.7" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="167.7" y1="680.0" x2="167.7" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="216.5" y1="410.0" x2="216.5" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="216.5" y1="680.0" x2="216.5" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="265.3" y1="410.0" x2="265.3" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="265.3" y1="680.0" x2="265.3" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="314.2" y1="410.0" x2="314.2" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="314.2" y1="680.0" x2="314.2" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="363.0" y1="410.0" x2="363.0" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="363.0" y1="680.0" x2="363.0" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="411.9" y1="410.0" x2="411.9" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="411.9" y1="680.0" x2="411.9" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="460.7" y1="410.0" x2="460.7" y2="680.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="460.7" y1="680.0" x2="460.7" y2="685.0" stroke="#000" stroke-width="1.5"/>
+<line x1="70.0" y1="680.0" x2="500.0" y2="680.0" stroke="#000" stroke-width="2"/>
+<polygon points="500.0,680.0 491.7,683.5 491.7,676.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="70.0" y1="680.0" x2="70.0" y2="400.0" stroke="#000" stroke-width="2"/>
+<polygon points="70.0,400.0 73.5,408.3 66.5,408.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="48.0" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold" transform="rotate(-90 48.0 545.0)">Energia (W·min)</text>
+<text x="490.0" y="710.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" fill="#000" font-weight="bold">Tempo (min)</text>
+<polyline points="70.0,680.0 118.8,639.1 167.7,618.7 216.5,577.9 265.3,547.2 314.2,537.0 363.0,506.3 411.9,465.5 460.7,438.9" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="70.0" cy="680.0" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="64.0" y="702.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000" font-weight="bold">(0 ; 0)</text>
+<circle cx="118.8" cy="639.1" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="125.8" y="659.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(1 ; 20)</text>
+<circle cx="167.7" cy="618.7" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="174.7" y="638.7" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(2 ; 30)</text>
+<circle cx="216.5" cy="577.9" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="223.5" y="597.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(3 ; 50)</text>
+<circle cx="265.3" cy="547.2" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="272.3" y="567.2" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(4 ; 65)</text>
+<circle cx="314.2" cy="537.0" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="321.2" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(5 ; 70)</text>
+<circle cx="363.0" cy="506.3" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="370.0" y="526.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(6 ; 85)</text>
+<circle cx="411.9" cy="465.5" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="418.9" y="485.5" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(7 ; 105)</text>
+<circle cx="460.7" cy="438.9" r="4" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="467.7" y="458.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">(8 ; 118)</text>
+</svg>

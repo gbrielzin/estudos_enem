@@ -1,0 +1,239 @@
+<title>Portões MT e CN</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Archivo+Narrow:wght@600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: trilho vertical de portões (cadeado → aberto), uma questão por tela no celular */
+:root{
+  --bg:#eef1f6; --card:#ffffff; --fg:#17202e; --muted:#5b6678; --line:#d3d9e3;
+  --accent:#2747b8; --accent-soft:#e2e8fa; --ok:#1b7a43; --ok-bg:#e1f3e8; --bad:#b33a2e; --bad-bg:#fbe8e5; --warn:#8a5a00; --warn-bg:#fff1d6;
+  --f-display:"Archivo Narrow","Arial Narrow",sans-serif; --f-body:"Atkinson Hyperlegible",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#10141c; --card:#181e29; --fg:#e3e8f1; --muted:#97a2b5; --line:#2a3344;
+  --accent:#8aa4ff; --accent-soft:#1f2942; --ok:#6fd39a; --ok-bg:#16301f; --bad:#f2897c; --bad-bg:#3a1e1b; --warn:#f0c060; --warn-bg:#3a2e12; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10141c; --card:#181e29; --fg:#e3e8f1; --muted:#97a2b5; --line:#2a3344;
+  --accent:#8aa4ff; --accent-soft:#1f2942; --ok:#6fd39a; --ok-bg:#16301f; --bad:#f2897c; --bad-bg:#3a1e1b; --warn:#f0c060; --warn-bg:#3a2e12; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--f-body)}
+.wrap{max-width:700px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px;display:grid;gap:16px}
+h1{font:700 2rem/1.05 var(--f-display);margin:0;letter-spacing:.01em;text-wrap:balance}
+h2{font:700 1.4rem/1.15 var(--f-display);margin:0;text-wrap:balance}
+p{margin:0}
+.muted{color:var(--muted)}
+.rule{background:var(--accent-soft);border-radius:10px;padding:14px 16px;display:grid;gap:6px}
+.rule b{color:var(--accent)}
+.grupo{font:500 .75rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.gate{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+.gate.locked{opacity:.6}
+.gate.pass{border-color:var(--ok)}
+.ghead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pill{font:500 .75rem var(--f-mono);padding:3px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.pill.ok{background:var(--ok-bg);color:var(--ok)} .pill.bad{background:var(--bad-bg);color:var(--bad)} .pill.warn{background:var(--warn-bg);color:var(--warn)}
+.bar{height:10px;background:var(--line);border-radius:99px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:99px}
+.bar s{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--fg)}
+.nums{font:500 .85rem var(--f-mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button{font:700 .95rem var(--f-body);border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:9px 14px;cursor:pointer}
+button.fill{background:var(--accent);color:var(--card)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul.peg{margin:0;padding-left:20px;display:grid;gap:4px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px}
+.qtop{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.timer{font:500 .9rem var(--f-mono);font-variant-numeric:tabular-nums}
+.txt{white-space:pre-line;min-width:0;overflow-wrap:anywhere}
+.q img{border:1px solid var(--line);border-radius:8px;background:#fff}
+.alts{display:grid;gap:8px}
+.alt{display:flex;gap:10px;text-align:left;font-weight:400;color:var(--fg);border-color:var(--line);align-items:baseline;width:100%}
+.alt b{color:var(--accent);min-width:1.2em}
+.alt.right{background:var(--ok-bg);border-color:var(--ok)} .alt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.letters{display:flex;gap:8px;flex-wrap:wrap}
+textarea{width:100%;box-sizing:border-box;font:1rem var(--f-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:64px}
+.fb{border-radius:10px;padding:12px 14px;display:grid;gap:6px}
+.fb.ok{background:var(--ok-bg)} .fb.bad{background:var(--bad-bg)}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:30px;height:30px;padding:0;border-radius:6px;font:500 .75rem var(--f-mono);border:1.5px solid var(--line);color:var(--muted)}
+.dot.cur{border-color:var(--accent);color:var(--accent)}
+.dot.r{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)} .dot.w{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)} .dot.f{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
+pre.out{white-space:pre-wrap;font:500 .8rem var(--f-mono);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:220px;overflow:auto}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+const D = /*__DADOS__*/null;
+const KEY = "portoes_v1";
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { S = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function st(k){ return S[k] || (S[k] = { resp:{}, fix:{}, nota:{} }); }
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = s => { s = Math.round(s||0); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+
+function placar(L){
+  const s = st(L.chave); let ac=0, er=0, fixed=0;
+  L.qs.forEach(q => { const r = s.resp[q.id]; if(!r) return; if(r.ok) ac++; else { er++; if(s.fix[q.id]) fixed++; } });
+  const resp = ac+er, maxPossivel = ac + (L.qs.length - resp);
+  const passou = ac >= L.meta && er === fixed;
+  return { ac, er, fixed, resp, maxPossivel, passou };
+}
+function aberta(i){
+  const L = D.listas[i];
+  if (L.area === "CN") return true;
+  for (let j = i-1; j >= 0; j--) if (D.listas[j].area === L.area) return placar(D.listas[j]).passou;
+  return true;
+}
+
+let view = { tela:"home" }, tick = null;
+function render(){
+  clearInterval(tick);
+  const app = document.getElementById("app");
+  if (view.tela === "home") app.innerHTML = home();
+  else if (view.tela === "pdf") app.innerHTML = porProva();
+  else app.innerHTML = questao();
+  bind();
+  window.scrollTo(0,0);
+}
+
+function home(){
+  let h = `<h1>Portões MT e CN</h1>
+  <div class="rule">
+    <p><b>Regra:</b> só abre o próximo assunto de Matemática quando você bater a <b>meta de acertos de primeira</b> (80% da lista) <b>e</b> cada erro estiver refeito comigo + 1 variação sozinho.</p>
+    <p>Só questão real <b>intermediária</b> (b do INEP no 2º tercil). 2024 e 2025 azul ficam de fora.</p>
+    <p class="muted">Ordem de MT = o que mais cai × onde você mais erra. Natureza corre em paralelo.</p>
+  </div>
+  <div class="btns"><button class="fill" data-pdf>Fazer no PDF: sequência numerada</button></div>`;
+  let areaAnt = null;
+  D.listas.forEach((L,i) => {
+    if (L.area !== areaAnt) { h += `<div class="grupo">${L.area === "MT" ? "Matemática, em ordem" : "Natureza"}</div>`; areaAnt = L.area; }
+    const p = placar(L), ok = aberta(i), n = L.qs.length;
+    const status = p.passou ? `<span class="pill ok">liberou</span>` : !ok ? `<span class="pill">trancado</span>` :
+      p.maxPossivel < L.meta ? `<span class="pill bad">meta impossível: refazer erros e reiniciar</span>` :
+      p.er > p.fixed ? `<span class="pill warn">${p.er-p.fixed} erro(s) pra refazer comigo</span>` : `<span class="pill">em andamento</span>`;
+    h += `<section class="gate ${ok?"":"locked"} ${p.passou?"pass":""}">
+      <div class="ghead"><h2>${esc(L.titulo)}</h2>${status}</div>
+      <p><b>Fazer ${n} questões · acertar ${L.meta}</b> <span class="muted">(${L.qs.filter(q=>q.nivel==="fácil").length} fáceis, ${L.qs.filter(q=>q.nivel!=="fácil").length} intermediárias)</span></p>
+      <div class="bar" aria-label="acertos"><i style="width:${n?p.ac/n*100:0}%"></i><s style="left:${n?L.meta/n*100:0}%"></s></div>
+      <p class="nums">${p.ac} acertos · ${p.er} erros · ${p.resp}/${n} feitas · meta ${L.meta}</p>
+      <details><summary>Pegadinhas de ${esc(L.titulo.toLowerCase())}</summary><ul class="peg">${L.pegadinhas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>
+      <div class="btns">
+        <button class="fill" data-abrir="${i}" ${ok?"":"disabled"}>${p.resp? "Continuar" : "Começar"}</button>
+        <button data-copiar="${i}" ${p.resp?"":"disabled"}>Copiar resultados</button>
+        ${p.resp? `<button data-reset="${i}">Reiniciar lista</button>`:""}
+      </div>
+      <pre class="out" id="out${i}" hidden></pre>
+      <p class="muted" id="conf${i}" hidden></p>
+    </section>`;
+  });
+  return h;
+}
+
+function porProva(){
+  // Só a lista de MT da vez (a primeira aberta que ainda não passou) + Natureza, em sequência numerada.
+  const idxMT = D.listas.findIndex((L,i) => L.area === "MT" && aberta(i) && !placar(L).passou);
+  const idxCN = D.listas.findIndex(L => L.area === "CN");
+  let h = `<div class="btns"><button data-home>← Portões</button></div>
+  <h1>Sequência no PDF</h1>
+  <div class="rule"><p>Faça na ordem: 1, 2, 3… A sequência já vem agrupada por prova, então você troca de PDF o mínimo possível.</p>
+  <p>Marque a letra aqui assim que terminar cada uma.</p></div>`;
+  [idxMT, idxCN].filter(i => i >= 0).forEach(i => {
+    const L = D.listas[i], s = st(L.chave), p = placar(L);
+    const itens = L.qs.map(q => { const [prova, num] = q.ref.split(" nº "); return { q, prova, num:+num }; })
+      .sort((a,b) => a.prova.localeCompare(b.prova) || a.num - b.num);
+    h += `<section class="gate"><div class="ghead"><h2>${L.area === "MT" ? "Matemática agora" : "Natureza"}: ${esc(L.titulo)}</h2><span class="nums">${p.ac}/${L.meta} acertos</span></div>
+      <div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums">`;
+    let provaAnt = null;
+    itens.forEach(({q, prova, num}, k) => {
+      const r = s.resp[q.id];
+      if (prova !== provaAnt) { h += `<tr><td colspan="3" style="padding:10px 0 4px;font:700 1rem var(--f-display);color:var(--accent)">PDF: ENEM ${esc(prova)}</td></tr>`; provaAnt = prova; }
+      const res = !r ? `<span class="letters">${"ABCDE".split("").map(l=>`<button class="dot" data-pq="${i}|${q.id}|${l}">${l}</button>`).join("")}</span>`
+        : r.ok ? `<span class="pill ok">✓ ${r.letra}</span>`
+        : `<span class="pill bad">✗ ${r.letra} · gab ${q.gab}</span> ${s.fix[q.id]?`<span class="pill warn">refeita</span>`:`<span class="muted">→ "refazer ${esc(q.ref)}"</span>`}`;
+      h += `<tr style="border-top:1px solid var(--line)"><td class="nums" style="padding:8px 8px 8px 0;white-space:nowrap">${k+1}.</td>
+        <td style="padding:8px 8px 8px 0;white-space:nowrap"><b>nº ${num}</b></td><td style="padding:8px 0">${res}</td></tr>`;
+    });
+    h += `</table></div></section>`;
+  });
+  if (idxMT < 0) h += `<p class="muted">Todas as listas de MT passaram.</p>`;
+  return h;
+}
+
+function questao(){
+  const L = D.listas[view.li], s = st(L.chave), q = L.qs[view.qi], r = s.resp[q.id];
+  const dots = L.qs.map((x,k) => { const rr = s.resp[x.id]; const c = !rr ? "" : rr.ok ? "r" : s.fix[x.id] ? "f" : "w";
+    return `<button class="dot ${c} ${k===view.qi?"cur":""}" data-ir="${k}" aria-label="questão ${k+1}">${k+1}</button>`; }).join("");
+  const p = placar(L);
+  let alts;
+  if (q.alts) alts = `<div class="alts">${q.alts.map((a,k)=>{ const L2="ABCDE"[k];
+      const cls = r ? (L2===q.gab?"right": L2===r.letra?"wrong":"") : "";
+      return `<button class="alt ${cls}" data-letra="${L2}" ${r?"disabled":""}><b>${L2}</b><span>${esc(a)}</span></button>`; }).join("")}</div>`;
+  else alts = `<p class="muted">Alternativas estão na imagem/texto acima. Marque a letra:</p><div class="letters">${"ABCDE".split("").map(L2=>{
+      const cls = r ? (L2===q.gab?"right": L2===r.letra?"wrong":"") : "";
+      return `<button class="alt ${cls}" style="width:auto" data-letra="${L2}" ${r?"disabled":""}><b>${L2}</b></button>`; }).join("")}</div>`;
+  const nota = L.area==="CN" ? `<label for="nota"><b>Antes de marcar:</b> o texto disse ___, então ___</label><textarea id="nota" ${r?"readonly":""}>${esc(s.nota[q.id]||"")}</textarea>` : "";
+  let fb = "";
+  if (r) {
+    fb = r.ok ? `<div class="fb ok"><b>Certo de primeira (${fmt(r.t)}).</b><p>Explique o procedimento em voz alta em 3 passos antes de passar pra próxima.</p></div>`
+      : `<div class="fb bad"><b>Errou: você marcou ${r.letra}, gabarito ${q.gab} (${fmt(r.t)}).</b>
+         <p>Mande pro Claude: <b>"refazer ${esc(q.ref)}"</b>. Refaz comigo e depois faz 1 variação sozinho.</p>
+         <label><input type="checkbox" id="fix" ${s.fix[q.id]?"checked":""}> Refiz com o Claude e acertei a variação sozinho</label></div>`;
+  }
+  return `<div class="btns"><button data-home>← Portões</button></div>
+  <div class="qtop"><h2>${esc(L.titulo)}</h2><span class="nums">${p.ac}/${L.meta} acertos</span></div>
+  <div class="dots">${dots}</div>
+  <article class="q">
+    <div class="qtop"><span class="pill ${q.nivel==="fácil"?"ok":"warn"}">${q.nivel}</span><span class="nums">${esc(q.ref)}${q.antes?` · já ${q.antes==="acertou"?"acertou":"errou"} antes`:""}</span><span class="timer" id="timer">${r?fmt(r.t):"0:00"}</span></div>
+    ${q.texto?`<div class="txt">${esc(q.texto)}</div>`:""}
+    ${q.img?`<img src="${esc(q.img)}" alt="Enunciado ${esc(q.ref)}">`:""}
+    ${nota}
+    ${alts}
+    ${fb}
+  </article>
+  <div class="btns"><button data-prev ${view.qi?"":"disabled"}>Anterior</button><button class="fill" data-next ${view.qi<L.qs.length-1?"":"disabled"}>Próxima</button></div>`;
+}
+
+function bind(){
+  const app = document.getElementById("app");
+  app.querySelectorAll("[data-abrir]").forEach(b => b.onclick = () => {
+    const i = +b.dataset.abrir, L = D.listas[i], s = st(L.chave);
+    let qi = L.qs.findIndex(q => !s.resp[q.id]); if (qi < 0) qi = 0;
+    view = { tela:"q", li:i, qi }; render(); });
+  app.querySelectorAll("[data-copiar]").forEach(b => b.onclick = () => {
+    const i = +b.dataset.copiar, L = D.listas[i], s = st(L.chave), p = placar(L);
+    const linhas = [`${L.titulo}: ${p.ac}/${L.qs.length} acertos (meta ${L.meta}), ${p.er} erros, ${p.fixed} refeitos`];
+    L.qs.forEach(q => { const r = s.resp[q.id]; if (r) linhas.push(`${q.id} | ${r.letra} | gab ${q.gab} | ${r.ok?"acertou":"errou"} | ${Math.round(r.t)}s${s.nota[q.id]?" | "+s.nota[q.id].replace(/\n/g," "):""}`); });
+    const txt = linhas.join("\n"), out = document.getElementById("out"+i);
+    out.textContent = txt; out.hidden = false;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(()=>{ b.textContent="Copiado"; }).catch(()=>{
+      const rg = document.createRange(); rg.selectNodeContents(out); const se = getSelection(); se.removeAllRanges(); se.addRange(rg); b.textContent="Texto selecionado"; });
+  });
+  app.querySelectorAll("[data-reset]").forEach(b => b.onclick = () => {
+    const i = +b.dataset.reset, c = document.getElementById("conf"+i);
+    if (b.dataset.armed) { delete S[D.listas[i].chave]; save(); render(); return; }
+    b.dataset.armed = 1; b.textContent = "Toque de novo pra apagar"; c.hidden = false; c.textContent = "Isso apaga as respostas desta lista neste aparelho.";
+  });
+  const home = app.querySelector("[data-home]"); if (home) home.onclick = () => { view = { tela:"home" }; render(); };
+  const pdf = app.querySelector("[data-pdf]"); if (pdf) pdf.onclick = () => { view = { tela:"pdf" }; render(); };
+  app.querySelectorAll("[data-pq]").forEach(b => b.onclick = () => {
+    const [i, id, l] = b.dataset.pq.split("|"), L = D.listas[+i], q = L.qs.find(x => x.id === id);
+    const y = window.scrollY;
+    st(L.chave).resp[id] = { letra:l, ok:l===q.gab, t:0, pdf:true }; save(); render(); window.scrollTo(0, y);
+  });
+  if (view.tela !== "q") return;
+  const L = D.listas[view.li], s = st(L.chave), q = L.qs[view.qi];
+  app.querySelectorAll("[data-ir]").forEach(b => b.onclick = () => { view.qi = +b.dataset.ir; render(); });
+  const pv = app.querySelector("[data-prev]"); if (pv) pv.onclick = () => { view.qi--; render(); };
+  const nx = app.querySelector("[data-next]"); if (nx) nx.onclick = () => { view.qi++; render(); };
+  const nota = document.getElementById("nota"); if (nota) nota.oninput = () => { s.nota[q.id] = nota.value; save(); };
+  const fix = document.getElementById("fix"); if (fix) fix.onchange = () => { s.fix[q.id] = fix.checked; save(); render(); };
+  if (!s.resp[q.id]) {
+    const t0 = Date.now(), el = document.getElementById("timer");
+    tick = setInterval(() => { el.textContent = fmt((Date.now()-t0)/1000); }, 1000);
+    app.querySelectorAll("[data-letra]").forEach(b => b.onclick = () => {
+      s.resp[q.id] = { letra:b.dataset.letra, ok:b.dataset.letra===q.gab, t:(Date.now()-t0)/1000 }; save(); render(); });
+  }
+}
+render();
+</script>

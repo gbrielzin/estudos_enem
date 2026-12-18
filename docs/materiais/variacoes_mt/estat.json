@@ -1,0 +1,1057 @@
+{
+ "2021_azul_148": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um instituto registrou o número de terremotos de magnitude maior ou igual a 7 ocorridos no planeta durante dez anos consecutivos:\n2012: 14; 2013: 8; 2014: 17; 2015: 12; 2016: 23; 2017: 11; 2018: 15; 2019: 18; 2020: 10; 2021: 16.\nUm pesquisador considera que a mediana representa bem o número anual típico de terremotos no período.\nSegundo esse pesquisador, o número anual típico de terremotos é",
+   "alts": [
+    "14",
+    "14,4",
+    "14,5",
+    "15,5",
+    "17"
+   ],
+   "gab": "C",
+   "exp": "Ordenando: 8, 10, 11, 12, 14, 15, 16, 17, 18, 23. São 10 valores: mediana = (14 + 15)/2 = 14,5.\n14,4 é a média; 15,5 é (menor + maior)/2; 17 é o meio da lista SEM ordenar (23 e 11); 14 é só o 5º valor ordenado.",
+   "fig": "variacoes_fig/2021_azul_148_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "O número de terremotos de magnitude maior ou igual a 7 registrados em oito anos seguidos foi:\nAno 1: 21; Ano 2: 13; Ano 3: 9; Ano 4: 18; Ano 5: 14; Ano 6: 27; Ano 7: 16; Ano 8: 12.\nConsiderando a mediana como o número anual típico, esse número é",
+   "alts": [
+    "14",
+    "15",
+    "16",
+    "16,25",
+    "18"
+   ],
+   "gab": "B",
+   "exp": "Ordenando: 9, 12, 13, 14, 16, 18, 21, 27. Mediana = (14 + 16)/2 = 15.\n16 é o meio sem ordenar (18 e 14); 16,25 é a média (130/8); 18 é (9 + 27)/2; 14 é só o 4º valor.",
+   "fig": "variacoes_fig/2021_azul_148_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: os dados abaixo estão na ordem dos anos, e não em ordem de tamanho.\nNúmero de terremotos de magnitude maior ou igual a 7 em nove anos:\n15, 13, 16, 11, 27, 12, 17, 19, 14.\nO número anual típico, dado pela mediana desses valores, é",
+   "alts": [
+    "14",
+    "15",
+    "16",
+    "19",
+    "27"
+   ],
+   "gab": "B",
+   "exp": "Ordenando: 11, 12, 13, 14, 15, 16, 17, 19, 27. Com 9 valores, a mediana é o 5º: 15.\n27 é o valor do meio SEM ordenar (a pegadinha); 16 é a média (144/9); 19 é (11 + 27)/2; 14 é o 4º ordenado."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em seis anos foram registrados 12, 18, 15, 10 e 20 terremotos de magnitude maior ou igual a 7 em cinco desses anos. O dado do sexto ano, x, foi perdido, mas sabe-se que a mediana dos seis valores é 16.\nO valor de x é",
+   "alts": [
+    "13",
+    "15",
+    "16",
+    "17",
+    "21"
+   ],
+   "gab": "D",
+   "exp": "Conhecidos ordenados: 10, 12, 15, 18, 20. Com 6 valores, a mediana é a média do 3º e do 4º. Para dar 16, x fica entre 15 e 18: (15 + x)/2 = 16 → x = 17.\n21 vem de usar a MÉDIA (6·16 − 75); 16 é achar que x = mediana; 15 e 13 dariam mediana 15 e 14."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um restaurante anotou o tempo de entrega, em minuto, de dez pedidos, na ordem em que saíram:\n32, 25, 41, 28, 60, 30, 35, 27, 38, 29.\nPara divulgar um tempo típico que não seja distorcido pelo pedido que atrasou muito, o dono decidiu usar a mediana.\nO tempo divulgado, em minuto, será",
+   "alts": [
+    "30",
+    "31",
+    "34,5",
+    "42,5",
+    "45"
+   ],
+   "gab": "B",
+   "exp": "Ordenando: 25, 27, 28, 29, 30, 32, 35, 38, 41, 60. Mediana = (30 + 32)/2 = 31.\n34,5 é a média (puxada pelo 60); 45 é o meio sem ordenar (60 e 30); 42,5 é (25 + 60)/2; 30 é só o 5º valor."
+  }
+ ],
+ "2021_azul_144": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma pessoa pesquisou as idades de alguns alunos de uma escola e organizou os dados assim:\n10 anos: 4 alunos; 15 anos: 10 alunos; 20 anos: 6 alunos.\nQual é a média das idades, em ano, desses alunos?",
+   "alts": [
+    "10",
+    "15",
+    "15,5",
+    "20",
+    "103,3"
+   ],
+   "gab": "C",
+   "exp": "Média = (10·4 + 15·10 + 20·6)/(4 + 10 + 6) = 310/20 = 15,5.\n15 é a média simples das idades (ou a moda); 103,3 é dividir 310 por 3 (número de idades) em vez de 20 alunos.",
+   "fig": "variacoes_fig/2021_azul_144_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em uma pesquisa com alunos de um curso, as idades foram organizadas assim:\n12 anos: 3 alunos; 16 anos: 5 alunos; 20 anos: 12 alunos.\nQual é a média das idades, em ano, desses alunos?",
+   "alts": [
+    "6,67",
+    "12",
+    "16",
+    "17,8",
+    "20"
+   ],
+   "gab": "D",
+   "exp": "Média = (12·3 + 16·5 + 20·12)/20 = 356/20 = 17,8.\n16 é a média simples de 12, 16 e 20 (ignora quantos alunos têm cada idade); 20 é a moda; 6,67 é a média das frequências (20/3).",
+   "fig": "variacoes_fig/2021_azul_144_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: cada idade aparece um número diferente de vezes.\nAs idades de um grupo de alunos foram: 14 anos (5 alunos), 16 anos (3 alunos) e 18 anos (12 alunos).\nA média das idades, em ano, desse grupo é",
+   "alts": [
+    "6,67",
+    "16",
+    "16,7",
+    "18",
+    "111,3"
+   ],
+   "gab": "C",
+   "exp": "Média ponderada = (14·5 + 16·3 + 18·12)/20 = 334/20 = 16,7.\n16 é a média simples (14 + 16 + 18)/3, a pegadinha; 18 é a moda; 111,3 é 334 dividido por 3; 6,67 é 20/3.",
+   "fig": "variacoes_fig/2021_azul_144_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Num grupo de alunos, 6 têm 10 anos, 12 têm 20 anos e os demais, x alunos, têm 30 anos. Sabe-se que a média das idades do grupo é 22 anos.\nO valor de x é",
+   "alts": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "gab": "E",
+   "exp": "(10·6 + 20·12 + 30x)/(18 + x) = 22 → 300 + 30x = 396 + 22x → 8x = 96 → x = 12.\nTestando os outros: x = 10 dá ≈ 21,4; x = 8 dá ≈ 20,8; x = 6 copia a 1ª frequência. O erro comum é esquecer de somar x no total de alunos."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um show vendeu 30 ingressos de meia-entrada a R$ 20,00, 50 ingressos inteiros a R$ 40,00 e 20 ingressos VIP a R$ 100,00.\nO preço médio, em real, pago por ingresso vendido foi",
+   "alts": [
+    "20,00",
+    "33,33",
+    "40,00",
+    "46,00",
+    "53,33"
+   ],
+   "gab": "D",
+   "exp": "Preço médio = (20·30 + 40·50 + 100·20)/100 = 4 600/100 = 46.\n53,33 é a média simples dos três preços; 40 é o preço mais vendido (moda); 33,33 é 100/3 (média das quantidades).",
+   "fig": "variacoes_fig/2021_azul_144_4.svg"
+  }
+ ],
+ "2019_azul_161": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma fábrica controla quantas garrafas saem fora da especificação de volume. Durante 50 dias, anotou-se:\n0 garrafa fora: 40 dias; 1 garrafa: 6 dias; 2 garrafas: 3 dias; 3 garrafas: 1 dia.\nA média diária de garrafas fora da especificação no período é",
+   "alts": [
+    "0,2",
+    "0,3",
+    "1,5",
+    "3,75",
+    "15"
+   ],
+   "gab": "B",
+   "exp": "Total de garrafas = 0·40 + 1·6 + 2·3 + 3·1 = 15. Média = 15/50 = 0,3.\n0,2 é contar só os dias com defeito (10/50); 1,5 é a média de 0, 1, 2, 3; 3,75 é 15/4; 15 é o total, não a média.",
+   "fig": "variacoes_fig/2019_azul_161_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Durante 40 dias, uma envasadora registrou as garrafas fora da especificação:\n0 garrafa: 28 dias; 1 garrafa: 8 dias; 2 garrafas: 2 dias; 3 garrafas: 2 dias.\nA média diária de garrafas fora da especificação é",
+   "alts": [
+    "0,3",
+    "0,45",
+    "1,5",
+    "4,5",
+    "18"
+   ],
+   "gab": "B",
+   "exp": "Total = 1·8 + 2·2 + 3·2 = 18 garrafas. Média = 18/40 = 0,45.\n0,3 é somar os dias com defeito (12) sem multiplicar; 1,5 é a média de 0 a 3; 4,5 é 18/4; 18 é o total.",
+   "fig": "variacoes_fig/2019_azul_161_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a coluna da direita conta DIAS, não garrafas.\nEm 30 dias de controle de uma fábrica:\nGarrafas fora por dia → quantidade de dias\n0 → 20; 1 → 6; 2 → 3; 3 → 1.\nA média diária de garrafas fora da especificação é",
+   "alts": [
+    "0,5",
+    "1,5",
+    "3,75",
+    "7,5",
+    "15"
+   ],
+   "gab": "A",
+   "exp": "Garrafas = 0·20 + 1·6 + 2·3 + 3·1 = 15. Média = 15/30 = 0,5.\n7,5 é a média da coluna de dias (30/4), a pegadinha; 1,5 é a média de 0, 1, 2, 3; 3,75 é 15/4; 15 é o total.",
+   "fig": "variacoes_fig/2019_azul_161_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em 40 dias de controle, uma fábrica teve 3 garrafas fora da especificação em 1 dia, 2 garrafas em 2 dias, 1 garrafa em x dias e nenhuma nos demais dias. A média diária foi de 0,25 garrafa.\nO valor de x é",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "7",
+    "10"
+   ],
+   "gab": "C",
+   "exp": "Total de garrafas = 0,25·40 = 10. Então 3·1 + 2·2 + 1·x = 10 → 7 + x = 10 → x = 3.\n10 é o total de garrafas; 7 é esquecer o 1·x e devolver o já contado; 1 e 2 copiam frequências da tabela."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um time disputou 20 jogos em uma temporada. Ele não marcou gol em 4 jogos, marcou 1 gol em 8 jogos, 2 gols em 5 jogos e 3 gols em 3 jogos.\nA média de gols marcados por jogo nessa temporada foi",
+   "alts": [
+    "0,8",
+    "1",
+    "1,35",
+    "1,5",
+    "27"
+   ],
+   "gab": "C",
+   "exp": "Gols = 0·4 + 1·8 + 2·5 + 3·3 = 27. Média = 27/20 = 1,35.\n1,5 é a média de 0, 1, 2, 3; 1 é a moda; 0,8 é 16 jogos com gol/20; 27 é o total de gols.",
+   "fig": "variacoes_fig/2019_azul_161_4.svg"
+  }
+ ],
+ "2021_azul_151": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um casal consultou 80 apartamentos à venda em um bairro. Os preços, em mil reais, estão distribuídos nas faixas (cada faixa inclui o limite inferior e não inclui o superior):\n200 a 300: 4; 300 a 400: 6; 400 a 500: 10; 500 a 600: 12; 600 a 700: 16; 700 a 800: 14; 800 a 900: 10; 900 a 1 000: 8.\nO menor preço p, entre os limites das faixas, para o qual pelo menos 50% dos apartamentos custam menos que p é, em mil reais,",
+   "alts": [
+    "400",
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "gab": "D",
+   "exp": "50% de 80 = 40. Acumulado: 4, 10, 20, 32, 48. Abaixo de 600 há 32 (não basta); abaixo de 700 há 48 ≥ 40 → p = 700.\n600 para no acumulado 32; 800 é o fim da faixa seguinte; 500 e 400 ficam bem abaixo da metade.",
+   "fig": "variacoes_fig/2021_azul_151_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma imobiliária listou 60 casas por faixa de preço, em mil reais (cada faixa inclui o limite inferior e não inclui o superior):\n100 a 200: 3; 200 a 300: 9; 300 a 400: 12; 400 a 500: 6; 500 a 600: 15; 600 a 700: 9; 700 a 800: 6.\nO menor preço p, entre os limites das faixas, tal que pelo menos 50% das casas custam menos que p é, em mil reais,",
+   "alts": [
+    "300",
+    "400",
+    "500",
+    "600",
+    "700"
+   ],
+   "gab": "C",
+   "exp": "50% de 60 = 30. Acumulado: 3, 12, 24, 30 → abaixo de 500 já há 30 casas → p = 500.\n600 vem de olhar a faixa mais alta do gráfico (500 a 600, com 15); 400 para em 24; 700 e 300 não batem com a metade.",
+   "fig": "variacoes_fig/2021_azul_151_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a faixa com mais imóveis não é necessariamente onde está a metade deles.\nDe 100 imóveis, os preços em mil reais (limite inferior incluído, superior não) ficaram assim:\n300 a 400: 20; 400 a 500: 15; 500 a 600: 10; 600 a 700: 5; 700 a 800: 30; 800 a 900: 20.\nO menor preço p, entre os limites das faixas, tal que pelo menos 50% dos imóveis custam menos que p é, em mil reais,",
+   "alts": [
+    "600",
+    "700",
+    "800",
+    "900",
+    "1 000"
+   ],
+   "gab": "B",
+   "exp": "Acumulado: 20, 35, 45, 50 → abaixo de 700 já estão 50 imóveis = 50% → p = 700.\n800 é o fim da faixa mais alta (moda), a pegadinha; 600 é o meio da escala (300 a 900) e só tem 45; 900 e 1 000 passam muito da metade.",
+   "fig": "variacoes_fig/2021_azul_151_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma corretora tem 120 apartamentos anunciados, por faixa de preço em mil reais (limite inferior incluído, superior não):\n300 a 400: 10; 400 a 500: 15; 500 a 600: 20; 600 a 700: x; 700 a 800: 25; 800 a 900: 20; 900 a 1 000: 15.\nSabe-se que exatamente 50% dos apartamentos custam menos de 700 mil reais.\nO valor de x é",
+   "alts": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "60"
+   ],
+   "gab": "B",
+   "exp": "50% de 120 = 60 apartamentos abaixo de 700. Antes de 600 há 10 + 15 + 20 = 45 → x = 60 − 45 = 15.\nConfere: 45 + 15 + 25 + 20 + 15 = 120. 60 é a própria metade; 20 e 25 copiam faixas vizinhas."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma empresa tem 200 funcionários, com salários distribuídos nas faixas, em mil reais (limite inferior incluído, superior não):\n1 a 2: 30; 2 a 3: 50; 3 a 4: 40; 4 a 5: 30; 5 a 6: 25; 6 a 7: 25.\nO sindicato quer saber o menor valor S, entre os limites das faixas, tal que pelo menos metade dos funcionários ganha menos que S.\nEsse valor, em real, é",
+   "alts": [
+    "2 000",
+    "2 500",
+    "3 000",
+    "3 500",
+    "4 000"
+   ],
+   "gab": "E",
+   "exp": "Metade de 200 = 100. Acumulado: 30, 80, 120 → abaixo de 3 000 há 80 (não basta); abaixo de 4 000 há 120 → S = 4 000.\n3 000 é o fim da faixa com mais gente (moda); 3 500 e 2 500 são meios de faixa, que não são limites.",
+   "fig": "variacoes_fig/2021_azul_151_4.svg"
+  }
+ ],
+ "2022_azul_149": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma Unidade Básica de Saúde levantou o número de crianças por família na sua região:\n0 criança: 50 famílias; 1: 150; 2: 200; 3: 60; 4: 30; 5: 10.\nA mediana da quantidade de crianças por família nessa região é",
+   "alts": [
+    "1",
+    "1,8",
+    "2",
+    "2,5",
+    "3"
+   ],
+   "gab": "C",
+   "exp": "Total = 500 famílias; a mediana é a média da 250ª e da 251ª. Acumulado: 50, 200, 400 → as duas caem em 2 → mediana = 2.\n1,8 é a média (900/500); 2,5 é a mediana de 0 a 5 (ignora as frequências); 1 e 3 são valores vizinhos.",
+   "fig": "variacoes_fig/2022_azul_149_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em uma região, o número de crianças por família foi registrado assim:\n0 criança: 20 famílias; 1: 40; 2: 40; 3: 60; 4: 20; 5: 20.\nO número que representa a mediana da quantidade de crianças por família é",
+   "alts": [
+    "1,5",
+    "2",
+    "2,4",
+    "2,5",
+    "3"
+   ],
+   "gab": "D",
+   "exp": "Total = 200; mediana = média da 100ª e 101ª. Acumulado: 20, 60, 100 → a 100ª é 2 e a 101ª é 3 → (2 + 3)/2 = 2,5.\n2,4 é a média (480/200); 3 é a moda; 2 é parar na 100ª sem olhar a 101ª.",
+   "fig": "variacoes_fig/2022_azul_149_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: a mediana deve ser calculada sobre as famílias, e não sobre as colunas do quadro.\nNúmero de crianças por família → número de famílias:\n0 → 300; 1 → 250; 2 → 200; 3 → 150; 4 → 70; 5 → 30.\nA mediana da quantidade de crianças por família é",
+   "alts": [
+    "0",
+    "1",
+    "1,53",
+    "2,5",
+    "175"
+   ],
+   "gab": "B",
+   "exp": "Total = 1 000; 500ª e 501ª famílias. Acumulado: 300, 550 → as duas têm 1 criança → mediana = 1.\n2,5 é a mediana de 0 a 5 (coluna de valores); 175 é a mediana da coluna de frequências; 1,53 é a média; 0 é a moda.",
+   "fig": "variacoes_fig/2022_azul_149_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em uma região, o número de crianças por família foi: 0 criança: 40 famílias; 1 criança: x famílias; 2: 100; 3: 60; 4: 20.\nSabe-se que a mediana do número de crianças por família é 1,5.\nO valor de x é",
+   "alts": [
+    "40",
+    "60",
+    "80",
+    "100",
+    "140"
+   ],
+   "gab": "E",
+   "exp": "Mediana 1,5 = (1 + 2)/2: as famílias com até 1 criança são exatamente metade do total. 40 + x = (220 + x)/2 → 80 + 2x = 220 + x → x = 140.\nConfere: total 360, acumulado até 1 = 180. Com 100 ou 80, a mediana seria 2."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma professora perguntou a 50 alunos quantos livros cada um leu nas férias:\nNenhum: 10 alunos; 1 livro: 15; 2 livros: 12; 3 livros: 8; 4 livros: 5.\nA mediana do número de livros lidos por aluno é",
+   "alts": [
+    "1",
+    "1,5",
+    "1,66",
+    "2",
+    "10"
+   ],
+   "gab": "B",
+   "exp": "Total = 50; 25º e 26º alunos. Acumulado: 10, 25 → 25º leu 1 e 26º leu 2 → mediana = 1,5.\n1,66 é a média (83/50); 1 é a moda; 2 é a mediana de 0 a 4 (só os valores); 10 é a mediana das frequências.",
+   "fig": "variacoes_fig/2022_azul_149_4.svg"
+  }
+ ],
+ "2023_azul_156": [
+  {
+   "tipo": "numeros",
+   "ctx": "Durante uma caminhada de 40 minutos, um aplicativo registrou a intensidade do sinal de internet do celular (0 significa sem sinal) (os pontos são ligados por segmentos de reta):\nmin 0: 4; min 4: 4; min 8: 0; min 12: 0; min 14: 3; min 18: 0; min 26: 0; min 30: 2; min 34: 0; min 36: 0; min 40: 5.\nPor quantos minutos o celular ficou sem sinal?",
+   "alts": [
+    "3",
+    "6",
+    "8",
+    "12",
+    "14"
+   ],
+   "gab": "E",
+   "exp": "Sem sinal = trechos em que a intensidade fica em 0: de 8 a 12 (4), de 18 a 26 (8) e de 34 a 36 (2) → 4 + 8 + 2 = 14.\n12 esquece o último trecho; 8 é só o maior; 6 conta as marcações com 0; 3 conta os trechos.",
+   "fig": "variacoes_fig/2023_azul_156_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um aplicativo mediu a intensidade do sinal de internet durante 20 minutos de caminhada (0 = sem sinal) (os pontos são ligados por segmentos de reta):\nmin 0: 3; min 2: 3; min 4: 0; min 7: 0; min 9: 2; min 11: 0; min 16: 0; min 18: 4; min 20: 4.\nPor quantos minutos o celular ficou sem sinal?",
+   "alts": [
+    "3",
+    "5",
+    "8",
+    "12",
+    "16"
+   ],
+   "gab": "C",
+   "exp": "Trechos em 0: de 4 a 7 (3) e de 11 a 16 (5) → 3 + 5 = 8.\n12 é contar do primeiro zero (4) ao último (16), incluindo o pico do minuto 9; 3 e 5 são só um dos trechos; 16 é o instante final.",
+   "fig": "variacoes_fig/2023_azul_156_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: enquanto a linha está descendo até 0 ou subindo a partir de 0, ainda há sinal; só conta o tempo em que a intensidade fica parada em 0.\nRegistro de 30 minutos (0 = sem sinal) (os pontos são ligados por segmentos de reta):\nmin 0: 4; min 3: 4; min 6: 0; min 9: 0; min 11: 3; min 13: 0; min 15: 0; min 18: 2; min 21: 2; min 24: 0; min 26: 0; min 30: 4.\nPor quantos minutos o celular ficou sem sinal?",
+   "alts": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "20"
+   ],
+   "gab": "D",
+   "exp": "Trechos em 0: 6 a 9 (3), 13 a 15 (2), 24 a 26 (2) → 7 minutos.\n6 é contar as marcações com valor 0 (6 pontos), a pegadinha; 20 é do primeiro zero (6) ao último (26); 5 esquece o último trecho; 3 conta os trechos.",
+   "fig": "variacoes_fig/2023_azul_156_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Numa caminhada de 30 minutos, o sinal de internet zerou no minuto 10 e ficou em 0 até o minuto t, quando voltou a subir. Mais tarde, ficou novamente sem sinal do minuto 22 ao minuto 25. No total, o celular ficou 9 minutos sem sinal.\nO valor de t é",
+   "alts": [
+    "13",
+    "16",
+    "19",
+    "22",
+    "25"
+   ],
+   "gab": "B",
+   "exp": "Segundo trecho: 25 − 22 = 3 min. Então o primeiro durou 9 − 3 = 6 → t = 10 + 6 = 16.\n19 é 10 + 9 (esquece o segundo trecho); 13 é 10 + 3; 22 e 25 são os limites do outro trecho."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O nível de água de uma caixa-d'água, em metro, foi registrado ao longo de um dia (0 = caixa vazia) (os pontos são ligados por segmentos de reta):\n0 h: 6; 4 h: 2; 6 h: 0; 9 h: 0; 12 h: 5; 15 h: 3; 17 h: 0; 21 h: 0; 24 h: 4.\nPor quantas horas, nesse dia, a caixa ficou vazia?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "7",
+    "15"
+   ],
+   "gab": "D",
+   "exp": "Trechos em 0: de 6 h a 9 h (3) e de 17 h a 21 h (4) → 7 horas.\n15 é do primeiro zero (6 h) ao último (21 h); 3 e 4 são só um trecho; 2 é o número de trechos.",
+   "fig": "variacoes_fig/2023_azul_156_4.svg"
+  }
+ ],
+ "2023_azul_151": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um investidor anotou, em oito horários, o valor (em milhar de real) de duas criptomoedas, no formato (A; B):\n8 h (2; 1); 9 h (3; 3); 10 h (4; 2,5); 11 h (3,5; 4); 12 h (5; 5); 13 h (4,5; 3); 14 h (2; 3,5); 15 h (6; 2).\nEm quantos desses instantes a criptomoeda A estava mais valorizada do que a B?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "gab": "C",
+   "exp": "A > B em 8 h, 10 h, 13 h e 15 h → 4 instantes. Às 9 h e 12 h os valores são iguais (não conta).\n6 conta também os empates; 2 é quando B > A; 8 é o total de instantes.",
+   "fig": "variacoes_fig/2023_azul_151_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Os valores de duas criptomoedas, em milhar de real, foram observados em sete horas exatas, no formato (A; B):\n1 h (1; 2); 2 h (2; 2); 3 h (3; 1); 4 h (4; 3); 5 h (2; 4); 6 h (5; 5); 7 h (6; 4).\nEm quantos desses instantes a criptomoeda A estava mais valorizada do que a B?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "gab": "B",
+   "exp": "A > B em 3 h, 4 h e 7 h → 3. Empates em 2 h e 6 h não contam.\n5 inclui os empates (A ≥ B); 2 é B > A; 4 e 7 não batem com a contagem.",
+   "fig": "variacoes_fig/2023_azul_151_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: neste registro, o PRIMEIRO número de cada par é o valor da moeda B, e o segundo é o da moeda A (em milhar de real).\n9 h (2; 3); 10 h (4; 4); 11 h (1; 5); 12 h (2; 3); 13 h (5; 1); 14 h (2; 2); 15 h (3; 4); 16 h (6; 3); 17 h (1; 2).\nEm quantos desses instantes a moeda A estava mais valorizada do que a B?",
+   "alts": [
+    "2",
+    "4",
+    "5",
+    "7",
+    "9"
+   ],
+   "gab": "C",
+   "exp": "A é o 2º número. A > B em 9 h, 11 h, 12 h, 15 h e 17 h → 5.\n2 é ler o par invertido (B > A), a pegadinha; 7 conta os empates (10 h e 14 h); 4 e 9 não batem.",
+   "fig": "variacoes_fig/2023_azul_151_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Valores de duas criptomoedas, em milhar de real, no formato (A; B):\n10 h (4; 2); 11 h (3; 3); 12 h (2; 5); 13 h (5; x); 14 h (6; 4); 15 h (1; 2).\nSabe-se que em exatamente 3 desses instantes a moeda A estava mais valorizada do que a B.\nUm valor possível para x é",
+   "alts": [
+    "4,5",
+    "5",
+    "5,5",
+    "6",
+    "7"
+   ],
+   "gab": "A",
+   "exp": "Sem 13 h, A > B só em 10 h e 14 h (2 instantes). Para chegar a 3, às 13 h precisa A > B: 5 > x → x < 5. Só 4,5 serve.\nx = 5 é empate (não conta), erro comum; 5,5, 6 e 7 deixam B maior."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "As temperaturas máximas, em °C, de duas cidades foram registradas durante uma semana, no formato (cidade A; cidade B):\nseg (24; 22); ter (26; 26); qua (27; 25); qui (28; 24); sex (25; 25); sáb (30; 27); dom (23; 22).\nEm quantos desses dias a cidade A foi mais quente que a cidade B?",
+   "alts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "gab": "D",
+   "exp": "A > B em seg, qua, qui, sáb e dom → 5 dias. Terça e sexta são empates.\n7 conta os empates; 2 é o número de empates; 3 e 4 erram a contagem.",
+   "fig": "variacoes_fig/2023_azul_151_4.svg"
+  }
+ ],
+ "2023_azul_177": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma roda-gigante tem raio de 10 m, e seu centro está a 12 m do solo. Ela gira com velocidade constante e dá uma volta completa a cada 8 minutos. No instante inicial, a cadeira de uma pessoa está no ponto mais alto.\nQual será a altura dessa cadeira, em metro, 8 minutos depois?",
+   "alts": [
+    "2",
+    "10",
+    "12",
+    "20",
+    "22"
+   ],
+   "gab": "E",
+   "exp": "8 min = uma volta completa → a cadeira volta ao topo: 12 + 10 = 22 m.\n2 m é o ponto mais baixo (meia volta, 4 min); 12 é a altura do centro; 20 é o diâmetro; 10 é o raio.",
+   "fig": "variacoes_fig/2023_azul_177_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma roda-gigante de raio 15 m tem o centro a 17 m do solo e completa uma volta a cada 12 minutos, girando no sentido horário com velocidade constante. Uma cadeira parte do ponto mais alto.\nQual a altura dessa cadeira, em metro, após 9 minutos?",
+   "alts": [
+    "2",
+    "9,5",
+    "17",
+    "24,5",
+    "32"
+   ],
+   "gab": "C",
+   "exp": "9 min = 3/4 de volta. Partindo do topo: 1/4 → altura do centro (descendo), 1/2 → fundo, 3/4 → altura do centro de novo (subindo) = 17 m.\n2 é o fundo (meia volta); 32 é o topo; 9,5 e 24,5 supõem que a cadeira está a meio caminho entre centro e extremos.",
+   "fig": "variacoes_fig/2023_azul_177_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: na roda-gigante, a altura NÃO varia em linha reta com o tempo; o gráfico altura × tempo é uma curva (sobe e desce como uma onda).\nUma roda-gigante tem raio 10 m, centro a 12 m do solo e dá uma volta a cada 12 minutos. A cadeira parte do ponto mais alto. Use cos 120° = −0,5.\nQual a altura da cadeira, em metro, após 4 minutos?",
+   "alts": [
+    "2",
+    "7",
+    "8,67",
+    "12",
+    "17"
+   ],
+   "gab": "B",
+   "exp": "4 min de 12 = 1/3 de volta = 120°. Altura = 12 + 10·cos 120° = 12 − 5 = 7 m.\n8,67 é fazer regra de três em linha reta (22 − 20·4/6), a pegadinha; 17 usa +5 (erro de sinal); 2 é o fundo; 12 é o centro.",
+   "fig": "variacoes_fig/2023_azul_177_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma roda-gigante tem raio 8 m, centro a 10 m do solo e dá uma volta a cada 6 minutos, com velocidade constante. Uma cadeira parte do ponto mais alto. Use cos 120° = −0,5.\nApós quantos minutos a cadeira estará, pela primeira vez, a 6 m do solo?",
+   "alts": [
+    "2",
+    "2,25",
+    "3",
+    "4",
+    "6"
+   ],
+   "gab": "A",
+   "exp": "10 + 8·cos θ = 6 → cos θ = −0,5 → θ = 120° = 1/3 de volta → 6/3 = 2 min.\n2,25 é regra de três linear (de 18 m a 2 m em 3 min); 3 é o ponto mais baixo; 4 é a segunda vez a 6 m (240°); 6 é a volta completa.",
+   "fig": "variacoes_fig/2023_azul_177_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O ponteiro dos minutos de um relógio de torre mede 1 m, e o centro do relógio está a 20 m do solo. Ao meio-dia, a ponta do ponteiro está no ponto mais alto. Use cos 60° = 0,5.\nÀs 12h10, a altura da ponta do ponteiro em relação ao solo, em metro, é",
+   "alts": [
+    "19",
+    "19,5",
+    "20",
+    "20,33",
+    "20,5"
+   ],
+   "gab": "E",
+   "exp": "10 min = 1/6 de volta = 60°. Altura = 20 + 1·cos 60° = 20,5 m.\n20,33 é regra de três linear (21 − 2·10/30); 20 é a altura do centro (12h15); 19,5 usa −0,5 (12h20); 19 é o ponto mais baixo (12h30).",
+   "fig": "variacoes_fig/2023_azul_177_4.svg"
+  }
+ ],
+ "2020_azul_164": [
+  {
+   "tipo": "numeros",
+   "ctx": "Sons acima de 55 decibéis já são considerados nocivos à saúde. Em um canteiro de obras, mediu-se o nível de ruído em cada hora de trabalho (o valor vale para a hora inteira):\n7-8 h: 50; 8-9 h: 62; 9-10 h: 70; 10-11 h: 58; 11-12 h: 54; 12-13 h: 45; 13-14 h: 60; 14-15 h: 66; 15-16 h: 55; 16-17 h: 72; 17-18 h: 57; 18-19 h: 48.\nDurante quantas horas o ruído esteve acima de 55 decibéis?",
+   "alts": [
+    "4",
+    "5",
+    "7",
+    "8",
+    "12"
+   ],
+   "gab": "C",
+   "exp": "Acima de 55: 62, 70, 58, 60, 66, 72, 57 → 7 horas.\n8 conta também a hora com exatamente 55 (que não está acima); 5 conta as horas em 55 ou menos; 4 as abaixo de 55; 12 é o total.",
+   "fig": "variacoes_fig/2020_azul_164_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Ao longo de um dia (0 h a 24 h), o gráfico do ruído de uma obra cruza a linha de 55 decibéis nos seguintes instantes:\n1,5 h (subindo); 4 h (descendo); 6 h (subindo); 9,5 h (descendo); 12 h (subindo); 18 h (descendo); 20 h (subindo); 22,5 h (descendo).\nNesse dia, durante quantas horas o ruído esteve acima de 55 decibéis?",
+   "alts": [
+    "8",
+    "9,5",
+    "12",
+    "14,5",
+    "21"
+   ],
+   "gab": "D",
+   "exp": "Trechos acima: 1,5→4 (2,5) + 6→9,5 (3,5) + 12→18 (6) + 20→22,5 (2,5) = 14,5 h.\n9,5 é o tempo ABAIXO (24 − 14,5); 21 é do primeiro ao último cruzamento; 8 é o número de cruzamentos; 12 soma só os dois maiores trechos.",
+   "fig": "variacoes_fig/2020_azul_164_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: \"acima de 55\" não inclui as horas em que o ruído foi exatamente 55.\nNível de ruído, em decibel, em cada hora de um turno de 10 horas:\n56, 55, 60, 55, 40, 55, 70, 52, 58, 55.\nDurante quantas horas o ruído esteve acima de 55 decibéis?",
+   "alts": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "gab": "B",
+   "exp": "Acima de 55: 56, 60, 70, 58 → 4 horas.\n8 inclui as quatro horas com 55 exatos, a pegadinha; 6 é o tempo que NÃO ficou acima; 2 conta só as abaixo de 55; 10 é o total.",
+   "fig": "variacoes_fig/2020_azul_164_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Em um dia, o ruído de uma obra ficou acima de 55 decibéis desde as 7 h até um horário t e, depois, das 13 h às 17h30. Nos demais horários, ficou abaixo desse nível. No total, o ruído ficou 9 horas acima de 55 decibéis.\nO horário t é",
+   "alts": [
+    "11h30",
+    "12h",
+    "12h30",
+    "13h",
+    "16h"
+   ],
+   "gab": "A",
+   "exp": "Segundo trecho: 17h30 − 13 h = 4,5 h. Primeiro: 9 − 4,5 = 4,5 h → t = 7 h + 4h30 = 11h30.\n16 h é 7 + 9 (esquece o segundo trecho); 12h30 usa 4 h no segundo trecho; 13 h é o início do outro trecho."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "A temperatura de um paciente foi monitorada durante um dia. Ela ficou acima de 37,5 °C das 2 h às 7 h, das 13 h às 15h30 e das 20 h às 23 h; nos demais horários, ficou abaixo disso.\nPor quantas horas, nesse dia, o paciente esteve com temperatura acima de 37,5 °C?",
+   "alts": [
+    "3",
+    "5",
+    "6",
+    "8",
+    "10,5"
+   ],
+   "gab": "E",
+   "exp": "(7 − 2) + (15,5 − 13) + (23 − 20) = 5 + 2,5 + 3 = 10,5 h.\n8 esquece o trecho de 2h30; 5 é só o primeiro trecho; 6 é o número de horários citados; 3 é o número de episódios."
+  }
+ ],
+ "2021_azul_139": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma rede de lanchonetes testou cinco novos lanches (I a V) em suas três franquias, pelo mesmo período. Será incluído no cardápio o lanche com a maior média de vendas por franquia. Unidades vendidas (franquias 1, 2 e 3):\nTipo I: 300; 320; 310\nTipo II: 330; 325; 335\nTipo III: 360; 280; 300\nTipo IV: 320; 330; 320\nTipo V: 310; 340; 290\nO lanche incluído no cardápio será o de tipo",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "B",
+   "exp": "Mesma quantidade de franquias → maior média = maior soma. Somas: I 930; II 990; III 940; IV 970; V 940 → II.\nIII tem o maior valor isolado (360), mas soma menos; IV é o segundo colocado.",
+   "fig": "variacoes_fig/2021_azul_139_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Cinco sabores de sorvete (I a V) foram vendidos em três lojas de uma rede, pelo mesmo período. Fica no cardápio o sabor com a maior média de vendas por loja. Unidades vendidas (lojas 1, 2 e 3):\nTipo I: 210; 205; 215\nTipo II: 250; 180; 190\nTipo III: 200; 220; 210\nTipo IV: 215; 215; 210\nTipo V: 205; 225; 200\nO sabor escolhido é o de tipo",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "D",
+   "exp": "Somas: I 630; II 620; III 630; IV 640; V 630 → maior média é IV (640/3 ≈ 213,3).\nII tem o maior valor isolado (250), mas a menor soma; I, III e V empatam em 630.",
+   "fig": "variacoes_fig/2021_azul_139_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o critério é a MÉDIA por franquia, e não o maior valor vendido em uma única franquia.\nVendas de cinco lanches (I a V) em três franquias (1, 2 e 3):\nTipo I: 400; 400; 460\nTipo II: 410; 410; 300\nTipo III: 380; 390; 420\nTipo IV: 395; 405; 440\nTipo V: 470; 350; 380\nO lanche com a maior média de vendas por franquia é o de tipo",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "A",
+   "exp": "Somas: I 1 260; II 1 120; III 1 190; IV 1 240; V 1 200 → I.\nV tem o maior valor isolado (470), a pegadinha; II é o que mais vende nas franquias 1 e 2 juntas, mas despenca na 3; IV fica em segundo.",
+   "fig": "variacoes_fig/2021_azul_139_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Na disputa por um lugar no cardápio, vence o lanche com a maior média de vendas nas três franquias. As somas das vendas dos lanches I, II, III e IV foram 1 235, 1 250, 1 210 e 1 215 unidades. O lanche V vendeu 430 unidades na franquia 1 e 410 na franquia 2; falta o resultado da franquia 3.\nA menor quantidade inteira que o lanche V precisa vender na franquia 3 para ter, sozinho, a maior média é",
+   "alts": [
+    "395",
+    "400",
+    "405",
+    "410",
+    "411"
+   ],
+   "gab": "E",
+   "exp": "Precisa superar a soma de II (1 250): 430 + 410 + x > 1 250 → x > 410 → x = 411.\n410 só empata; 395 superaria só o lanche I (1 235 − 840); 400 e 405 não bastam."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Em uma feira de ciências, três jurados deram notas de 0 a 10 a cinco projetos (I a V). Vence o projeto com a maior média. Notas (jurados 1, 2 e 3):\nProjeto I: 8; 9; 7\nProjeto II: 10; 6; 7\nProjeto III: 9; 8; 9\nProjeto IV: 7; 10; 8\nProjeto V: 9; 9; 6\nO projeto vencedor é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "C",
+   "exp": "Somas: I 24; II 23; III 26; IV 25; V 24 → III (média ≈ 8,67).\nII e IV têm um 10, mas a média não depende só da maior nota; IV é o segundo colocado.",
+   "fig": "variacoes_fig/2021_azul_139_4.svg"
+  }
+ ],
+ "2023_azul_180": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma semente precisa de muita água nos dois primeiros meses após o plantio. O produtor vai plantar entre outubro e fevereiro e consultou a previsão de chuva mensal:\n• outubro: 180 mm;\n• novembro: 220 mm;\n• dezembro: 300 mm;\n• janeiro: 260 mm;\n• fevereiro: 340 mm;\n• março: 120 mm;\nEle quer os dois meses consecutivos com a maior média de chuva.\nNo início de qual mês ele deve plantar?",
+   "alts": [
+    "Outubro.",
+    "Novembro.",
+    "Dezembro.",
+    "Janeiro.",
+    "Fevereiro."
+   ],
+   "gab": "D",
+   "exp": "Médias de pares: out-nov 200; nov-dez 260; dez-jan 280; jan-fev 300; fev-mar 230 → plantar em janeiro.\nFevereiro é o mês mais chuvoso sozinho (340), mas fev-mar dá só 230; dezembro é o segundo melhor par."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma cultura precisa de bastante chuva nos dois primeiros meses após o plantio. A previsão mensal de chuva é:\n• outubro: 300 mm;\n• novembro: 280 mm;\n• dezembro: 100 mm;\n• janeiro: 260 mm;\n• fevereiro: 150 mm;\n• março: 320 mm;\nO produtor escolherá os dois meses consecutivos com a maior média de chuva.\nNo início de qual mês ele deve plantar?",
+   "alts": [
+    "Outubro.",
+    "Novembro.",
+    "Dezembro.",
+    "Janeiro.",
+    "Fevereiro."
+   ],
+   "gab": "A",
+   "exp": "Médias: out-nov 290; nov-dez 190; dez-jan 180; jan-fev 205; fev-mar 235 → outubro.\nFevereiro levaria a fev-mar (235), atraído pelo maior mês (março, 320); janeiro dá 205."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: o que decide é a média de DOIS meses seguidos, e não o mês mais chuvoso sozinho.\nPrevisão de chuva:\n• outubro: 150 mm;\n• novembro: 200 mm;\n• dezembro: 380 mm;\n• janeiro: 90 mm;\n• fevereiro: 260 mm;\n• março: 220 mm;\nEm qual mês o produtor deve plantar, para que os dois primeiros meses tenham a maior média de chuva?",
+   "alts": [
+    "Outubro.",
+    "Novembro.",
+    "Dezembro.",
+    "Janeiro.",
+    "Fevereiro."
+   ],
+   "gab": "B",
+   "exp": "Médias: out-nov 175; nov-dez 290; dez-jan 235; jan-fev 175; fev-mar 240 → novembro.\nDezembro é o mês mais chuvoso (380), a pegadinha, mas é seguido de janeiro seco (média 235); fevereiro dá 240."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "A previsão de chuva para outubro, novembro, dezembro, fevereiro e março é 250, 150, 200, 100 e 200 mm, respectivamente; a de janeiro foi perdida. Sabe-se que a maior média de dois meses consecutivos é 325 mm, obtida em dezembro e janeiro.\nA previsão de chuva para janeiro, em milímetro, é",
+   "alts": [
+    "125",
+    "250",
+    "325",
+    "450",
+    "650"
+   ],
+   "gab": "D",
+   "exp": "(200 + J)/2 = 325 → 200 + J = 650 → J = 450.\n650 esquece de tirar dezembro; 125 é 325 − 200; 325 é achar que janeiro é a própria média."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma loja vai contratar um funcionário temporário por duas semanas seguidas e quer que sejam as duas semanas com a maior média de vendas previstas. Previsão de vendas, em unidade:\nsemana 1: 120; semana 2: 150; semana 3: 140; semana 4: 100; semana 5: 190; semana 6: 210.\nO temporário deve começar no início da",
+   "alts": [
+    "Semana 1.",
+    "Semana 2.",
+    "Semana 3.",
+    "Semana 4.",
+    "Semana 5."
+   ],
+   "gab": "E",
+   "exp": "Médias de pares: 1-2 135; 2-3 145; 3-4 120; 4-5 145; 5-6 200 → começar na semana 5.\nAs semanas 2 e 4 empatam em 145, bem abaixo; começar na semana 6 nem é possível (não há semana 7)."
+  }
+ ],
+ "2022_azul_171": [
+  {
+   "tipo": "numeros",
+   "ctx": "No ano passado, o melhor jogador de um campeonato de basquete teve média de 20 pontos nos cinco jogos finais. Neste ano, cinco jogadores podem igualar essa média. Pontos nos quatro primeiros jogos das finais:\nJogador I: 18; 22; 20; 19\nJogador II: 25; 20; 15; 22\nJogador III: 30; 10; 18; 20\nJogador IV: 21; 21; 19; 20\nJogador V: 16; 24; 22; 17\nO jogador que precisa fazer a menor quantidade de pontos no quinto jogo para igualar a média de 20 pontos é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "B",
+   "exp": "Média 20 em 5 jogos = 100 pontos. Faltam: I 21; II 18; III 22; IV 19; V 21 → II.\nIII fez o maior jogo isolado (30), mas é quem mais precisa; IV fica em segundo (19).",
+   "fig": "variacoes_fig/2022_azul_171_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "A meta de média de pontos nos cinco jogos de uma final é 15 pontos por jogo. Pontuação de cinco jogadores nos quatro primeiros jogos:\nJogador I: 14; 16; 15; 12\nJogador II: 20; 10; 12; 13\nJogador III: 15; 15; 16; 14\nJogador IV: 18; 17; 10; 16\nJogador V: 22; 8; 14; 15\nO jogador que precisa da menor pontuação no quinto jogo para atingir exatamente a média 15 é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "D",
+   "exp": "Total exigido = 15·5 = 75. Faltam: I 18; II 20; III 15; IV 14; V 16 → IV.\nV fez o maior jogo isolado (22); III é o mais regular e fica em segundo.",
+   "fig": "variacoes_fig/2022_azul_171_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: precisa de menos pontos quem já SOMOU mais nos quatro jogos, e não quem fez o maior número de pontos em um único jogo.\nMeta: média de 18 pontos em cinco jogos. Pontos nos quatro primeiros:\nJogador I: 30; 10; 12; 20\nJogador II: 12; 25; 18; 16\nJogador III: 17; 17; 17; 17\nJogador IV: 28; 14; 15; 17\nJogador V: 19; 19; 20; 18\nQuem precisa fazer a menor quantidade de pontos no quinto jogo é o jogador",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "E",
+   "exp": "Total exigido = 90. Somas: I 72; II 71; III 68; IV 74; V 76 → faltam 18, 19, 22, 16, 14 → V.\nI tem o jogo de 30 pontos, a pegadinha; IV tem 28 e é o segundo.",
+   "fig": "variacoes_fig/2022_azul_171_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um jogador marcou 15, 22, 18 e 21 pontos nos quatro primeiros jogos de uma final. Se marcar exatamente 24 pontos no quinto jogo, ele iguala a média de pontos por jogo do recordista do campeonato.\nA média de pontos por jogo desse recordista é",
+   "alts": [
+    "20",
+    "24",
+    "25",
+    "76",
+    "100"
+   ],
+   "gab": "A",
+   "exp": "Total = 15 + 22 + 18 + 21 + 24 = 100 em 5 jogos → média 20.\n25 divide 100 por 4 (esquece o 5º jogo); 24 é só a pontuação do último jogo; 76 e 100 são somas, não médias."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Para passar sem recuperação, um aluno precisa de média 7 em quatro provas. Notas de cinco alunos nas três primeiras provas:\nAluno I: 6; 7; 8\nAluno II: 9; 5; 6\nAluno III: 8; 8; 7\nAluno IV: 10; 4; 8\nAluno V: 5; 9; 7\nO aluno que precisa da menor nota na quarta prova para atingir exatamente a média 7 é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "C",
+   "exp": "Total exigido = 7·4 = 28. Faltam: I 7; II 8; III 5; IV 6; V 7 → III.\nIV tirou um 10, mas também um 4 (soma 22, falta 6); I e V empatam.",
+   "fig": "variacoes_fig/2022_azul_171_4.svg"
+  }
+ ],
+ "2021_azul_143": [
+  {
+   "tipo": "numeros",
+   "ctx": "Cinco reservatórios abastecem uma cidade. Em certo dia, a situação era:\nI: capacidade 120 bilhões de litros, ocupação 25%;\nII: capacidade 90 bilhões de litros, ocupação 40%;\nIII: capacidade 30 bilhões de litros, ocupação 90%;\nIV: capacidade 60 bilhões de litros, ocupação 45%;\nV: capacidade 50 bilhões de litros, ocupação 60%;\nNesse dia, o reservatório com o maior volume de água era o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "B",
+   "exp": "Volume = capacidade × ocupação: I 30; II 36; III 27; IV 27; V 30 → II.\nIII tem a maior porcentagem (90%), mas é pequeno; I tem a maior capacidade, mas está com só 25%.",
+   "fig": "variacoes_fig/2021_azul_143_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Situação de cinco reservatórios de uma região em um mesmo dia:\nI: capacidade 50 bilhões de litros, ocupação 60%;\nII: capacidade 150 bilhões de litros, ocupação 15%;\nIII: capacidade 40 bilhões de litros, ocupação 80%;\nIV: capacidade 90 bilhões de litros, ocupação 30%;\nV: capacidade 70 bilhões de litros, ocupação 50%;\nO reservatório com o maior volume de água nesse dia era o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "E",
+   "exp": "Volumes: I 30; II 22,5; III 32; IV 27; V 35 → V.\nIII tem a maior ocupação (80%); II tem a maior capacidade, mas só 15% → 22,5.",
+   "fig": "variacoes_fig/2021_azul_143_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: porcentagem de ocupação não é volume; um reservatório pequeno quase cheio pode ter menos água que um grande pela metade.\nI: capacidade 200 bilhões de litros, ocupação 10%;\nII: capacidade 60 bilhões de litros, ocupação 70%;\nIII: capacidade 150 bilhões de litros, ocupação 30%;\nIV: capacidade 30 bilhões de litros, ocupação 90%;\nV: capacidade 80 bilhões de litros, ocupação 50%;\nO reservatório com o maior volume de água era o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "C",
+   "exp": "Volumes: I 20; II 42; III 45; IV 27; V 40 → III.\nIV tem 90% (a pegadinha) mas só 27; I é o maior em capacidade, com só 20; II fica em segundo.",
+   "fig": "variacoes_fig/2021_azul_143_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O reservatório A tem capacidade de 120 bilhões de litros e está com 30% de ocupação. O reservatório B tem capacidade de 90 bilhões de litros.\nQual deve ser a ocupação mínima de B, em porcentagem, para que ele tenha pelo menos o mesmo volume de água que A?",
+   "alts": [
+    "22,5%",
+    "30%",
+    "36%",
+    "40%",
+    "75%"
+   ],
+   "gab": "D",
+   "exp": "Volume de A = 0,30 · 120 = 36 bilhões de litros. Em B: 36/90 = 0,40 → 40%.\n30% é achar que basta a mesma porcentagem; 22,5% inverte a proporção (30 · 90/120); 36% confunde volume com porcentagem; 75% é 90/120."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Cinco carros estão no posto. O marcador de combustível de cada um indica:\nI: capacidade 80 L de tanque, ocupação 45%;\nII: capacidade 40 L de tanque, ocupação 80%;\nIII: capacidade 70 L de tanque, ocupação 40%;\nIV: capacidade 60 L de tanque, ocupação 50%;\nV: capacidade 45 L de tanque, ocupação 75%;\nO carro com mais litros de combustível no tanque é o",
+   "alts": [
+    "I.",
+    "II.",
+    "III.",
+    "IV.",
+    "V."
+   ],
+   "gab": "A",
+   "exp": "Litros = tanque × porcentagem: I 36; II 32; III 28; IV 30; V 33,75 → I.\nII tem o marcador mais alto (80%), mas tanque pequeno; V é o segundo colocado.",
+   "fig": "variacoes_fig/2021_azul_143_4.svg"
+  }
+ ],
+ "2021_azul_147": [
+  {
+   "tipo": "numeros",
+   "ctx": "Na cifra de César, cada letra é trocada pela que aparece um número fixo de posições adiante no alfabeto de 26 letras, de forma cíclica (depois do Z volta ao A).\nEm um romance, as quatro letras mais frequentes são, em ordem decrescente, A, E, O e S. O texto é codificado trocando cada letra pela que vem 2 posições à frente.\nAs quatro letras mais frequentes do texto codificado, em ordem decrescente de frequência, são",
+   "alts": [
+    "A, E, O e S.",
+    "Y, C, M e Q.",
+    "C, G, Q e U.",
+    "D, H, R e V.",
+    "C, D, E e F."
+   ],
+   "gab": "C",
+   "exp": "A frequência acompanha a letra: A→C, E→G, O→Q, S→U → C, G, Q e U.\nD, H, R, V é deslocar 3 (regra de outro exemplo); Y, C, M, Q é andar para trás; A, E, O, S esquece de codificar; C, D, E, F são as letras seguintes a C."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Na cifra de César, cada letra é trocada pela que aparece um número fixo de posições adiante no alfabeto de 26 letras, de forma cíclica (depois do Z volta ao A).\nEm certo texto, as quatro letras mais frequentes são, em ordem decrescente, E, A, O e R. O texto é codificado com deslocamento de 4 posições à frente.\nAs quatro letras mais frequentes do texto codificado, em ordem decrescente, são",
+   "alts": [
+    "I, E, S e V.",
+    "I, E, S e U.",
+    "A, W, K e N.",
+    "E, A, O e R.",
+    "E, F, G e H."
+   ],
+   "gab": "A",
+   "exp": "E→I, A→E, O→S, R→V → I, E, S e V.\nI, E, S, U erra a última contagem (R+3); A, W, K, N anda 4 para trás; E, A, O, R não codifica; E, F, G, H são letras consecutivas."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Na cifra de César, cada letra é trocada pela que aparece um número fixo de posições adiante no alfabeto de 26 letras, de forma cíclica (depois do Z volta ao A).\nAtenção ao final do alfabeto: a contagem continua do A depois do Z.\nAs quatro letras mais frequentes de um texto são, em ordem decrescente, A, E, O e S. Ele é codificado com deslocamento de 8 posições à frente.\nAs quatro letras mais frequentes do texto codificado, em ordem decrescente, são",
+   "alts": [
+    "A, I, M e W.",
+    "H, L, V e Z.",
+    "I, M, W e Z.",
+    "S, W, G e K.",
+    "I, M, W e A."
+   ],
+   "gab": "E",
+   "exp": "A→I, E→M, O→W, S→(T,U,V,W,X,Y,Z,A) = A → I, M, W e A.\nI, M, W, Z para no Z sem voltar ao início (a pegadinha); A, I, M, W reordena em ordem alfabética; S, W, G, K anda para trás; H, L, V, Z desloca 7."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Na cifra de César, cada letra é trocada pela que aparece um número fixo de posições adiante no alfabeto de 26 letras, de forma cíclica (depois do Z volta ao A).\nAs quatro letras mais frequentes de um texto eram, em ordem decrescente, A, E, O e S. Depois de codificado, as quatro mais frequentes passaram a ser, na mesma ordem, F, J, T e X.\nO deslocamento usado na codificação foi de",
+   "alts": [
+    "4 casas à frente.",
+    "5 casas à frente.",
+    "5 casas para trás.",
+    "6 casas à frente.",
+    "10 casas à frente."
+   ],
+   "gab": "B",
+   "exp": "A→F: A, B, C, D, E, F = 5 posições à frente (confere: E→J, O→T, S→X).\n6 conta a própria letra de partida; 4 conta só as letras entre A e F; para trás daria V, Z, J, N."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um sistema codifica números trocando cada algarismo pelo que vem 3 posições à frente na sequência 0, 1, 2, ..., 9, de forma cíclica (depois do 9 volta ao 0).\nEm um arquivo, os quatro algarismos mais frequentes são, em ordem decrescente, 1, 0, 9 e 5.\nNo arquivo codificado, os quatro algarismos mais frequentes, em ordem decrescente, são",
+   "alts": [
+    "1, 0, 9 e 5.",
+    "4, 3, 12 e 8.",
+    "2, 3, 4 e 8.",
+    "4, 3, 2 e 8.",
+    "8, 7, 6 e 2."
+   ],
+   "gab": "D",
+   "exp": "1→4, 0→3, 9→(0,1,2) = 2, 5→8 → 4, 3, 2 e 8.\n4, 3, 12, 8 não volta ao 0 depois do 9; 2, 3, 4, 8 reordena em ordem crescente; 8, 7, 6, 2 anda para trás; 1, 0, 9, 5 não codifica."
+  }
+ ],
+ "2020_azul_180": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma agência bancária avaliou cinco empresas de atendimento (X, Y, Z, W e T) e contratará a de maior média ponderada.\nCritérios: rapidez (peso 2); clareza (peso 3); cortesia (peso 5).\nNotas, na ordem dos critérios:\nX: 5, 2, 3;\nY: 3, 4, 4;\nZ: 4, 5, 2;\nW: 1, 4, 5;\nT: 5, 5, 1;\nA empresa contratada será a",
+   "alts": [
+    "X.",
+    "Y.",
+    "Z.",
+    "W.",
+    "T."
+   ],
+   "gab": "D",
+   "exp": "Somas ponderadas (dividir por 10 não muda a ordem): X 31; Y 38; Z 33; W 39; T 30 → W.\nPela soma simples, Y, Z e T empatam em 11 e W tem só 10 — quem ignora os pesos erra.",
+   "fig": "variacoes_fig/2020_azul_180_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma escola avaliou cinco empresas de transporte (X, Y, Z, W e T) e contratará a de maior média ponderada.\nCritérios: pontualidade (peso 1); segurança (peso 4); preço (peso 5).\nNotas, na ordem dos critérios:\nX: 2, 4, 5;\nY: 5, 5, 2;\nZ: 4, 3, 4;\nW: 5, 3, 3;\nT: 1, 5, 4;\nA empresa contratada será a",
+   "alts": [
+    "X.",
+    "Y.",
+    "Z.",
+    "W.",
+    "T."
+   ],
+   "gab": "A",
+   "exp": "Ponderadas: X 2+16+25 = 43; Y 35; Z 36; W 32; T 41 → X.\nPela média simples, Y venceria (12), a armadilha; T é o segundo colocado ponderado.",
+   "fig": "variacoes_fig/2020_azul_180_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Atenção: os critérios têm pesos diferentes; a média simples das notas não decide.\nCritérios: rapidez (peso 3); clareza (peso 5); cortesia (peso 2).\nNotas, na ordem dos critérios:\nX: 5, 2, 5;\nY: 4, 3, 3;\nZ: 2, 4, 5;\nW: 3, 3, 5;\nT: 4, 5, 1;\nA empresa com a maior média ponderada é a",
+   "alts": [
+    "X.",
+    "Y.",
+    "Z.",
+    "W.",
+    "T."
+   ],
+   "gab": "E",
+   "exp": "Ponderadas: X 15+10+10 = 35; Y 33; Z 36; W 34; T 12+25+2 = 39 → T.\nX tem a maior soma simples (12), a pegadinha; T tem a menor soma simples (10), mas a nota 5 está no peso 5.",
+   "fig": "variacoes_fig/2020_azul_180_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Cinco empresas foram avaliadas em rapidez (peso 3), clareza (peso 5) e cortesia (peso 2), com notas inteiras de 1 a 5. A maior média ponderada entre as quatro primeiras empresas foi 3,6. A empresa W tirou 5 em rapidez e 1 em cortesia; falta a nota de clareza.\nA menor nota de clareza que faz W ter média ponderada maior que 3,6 é",
+   "alts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "gab": "D",
+   "exp": "Média de W = (3·5 + 5·x + 2·1)/10 > 3,6 → 17 + 5x > 36 → x > 3,8 → x = 4.\n5 vem da média simples: (5 + x + 1)/3 > 3,6 → x > 4,8; 3 dá 3,2, ainda abaixo."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma pessoa compara cinco celulares (X, Y, Z, W e T) e vai comprar o de maior média ponderada.\nCritérios: bateria (peso 4); câmera (peso 1); preço (peso 5).\nNotas, na ordem dos critérios:\nX: 5, 5, 1;\nY: 3, 2, 5;\nZ: 4, 4, 3;\nW: 2, 5, 4;\nT: 5, 1, 3;\nO celular escolhido será o",
+   "alts": [
+    "X.",
+    "Y.",
+    "Z.",
+    "W.",
+    "T."
+   ],
+   "gab": "B",
+   "exp": "Ponderadas: X 20+5+5 = 30; Y 12+2+25 = 39; Z 35; W 33; T 36 → Y.\nX, Z e W empatam na soma simples (11); T é o segundo ponderado. X tem 5 em câmera, que pesa só 1.",
+   "fig": "variacoes_fig/2020_azul_180_4.svg"
+  }
+ ]
+}

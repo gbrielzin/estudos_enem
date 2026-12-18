@@ -1,0 +1,231 @@
+<title>Lote 1 desenhado</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: uma coluna; cada questão é um cartão com desenho que avança por passos */
+:root{
+  --bg:#eef2f4; --card:#fff; --ink:#18242b; --muted:#5b6b74; --line:#cdd8de;
+  --a:#1f6f8b; --a-soft:#d8ebf2; --ok:#1d7a46; --ok-soft:#dcf1e4; --bad:#b3362c; --bad-soft:#f8e0dd; --hi:#d98a1c; --hi-soft:#fbecd4;
+  --f-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --f-body:"Atkinson Hyperlegible",system-ui,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;--a:#5fb3d1;--a-soft:#1d3440;--ok:#5cc98a;--ok-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;--hi:#f0b84a;--hi-soft:#3a2e17}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#11181c;--card:#1a2328;--ink:#e3eaee;--muted:#93a4ad;--line:#2d3a41;--a:#5fb3d1;--a-soft:#1d3440;--ok:#5cc98a;--ok-soft:#173327;--bad:#ef8a80;--bad-soft:#3a1f1c;--hi:#f0b84a;--hi-soft:#3a2e17}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body)}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px;padding-block:8px 64px}
+h1,h2{font-family:var(--f-display);letter-spacing:.02em;text-wrap:balance}
+h1{font-size:2rem;margin:16px 0 4px}
+.sub{color:var(--muted);margin:0 0 8px}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.nav a{color:var(--a);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 12px;background:var(--card);font-size:.9rem}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:22px}
+.q h2{font-size:1.5rem;margin:0 0 2px;color:var(--a)}
+.tag{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+details{margin-top:8px}
+summary{cursor:pointer;font-weight:700}
+details img{display:block;max-width:100%;margin-top:8px;background:#fff;border-radius:6px}
+.draw{margin-top:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-body)}
+.step-n{font-family:var(--f-display);font-size:1.15rem;color:var(--a);margin-top:10px}
+.step-t{margin:4px 0 0;min-height:4.8em}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.ctrl button{font:700 .95rem var(--f-body);padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctrl button.main{background:var(--a);border-color:var(--a);color:var(--card)}
+.ctrl button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots span{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dots span.on{background:var(--a)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.apelido{margin-top:12px;padding:8px 12px;border-radius:8px;background:var(--hi-soft);font-weight:700}
+.var{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.var p{margin:0 0 8px}
+.alts{display:flex;flex-direction:column;gap:6px}
+.alts button{text-align:left;font:.95rem var(--f-body);padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.alts button.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);font-weight:700}
+.alts button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.fb{min-height:1.4em;margin-top:8px;font-size:.95rem}
+.fb.ok{color:var(--ok);font-weight:700}.fb.bad{color:var(--bad)}
+</style>
+
+<div class="wrap">
+  <h1>Lote 1 desenhado: 8 questões</h1>
+  <p class="sub">Faz a questão no PDF primeiro. Depois abre aqui, passa os passos e faz a variação sozinho.</p>
+  <nav class="nav"><a href="#q111">111 exoesqueleto</a><a href="#q105">105 microplástico</a><a href="#q135">135 bauxita</a><a href="#q120">120 HTLV-1</a><a href="#q118">118 cárie</a><a href="#q130">130 motor</a><a href="#q102">102 milho</a><a href="#q113">113 redox</a></nav>
+  <div id="list"></div>
+</div>
+
+<script>
+const C=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+// helpers de desenho (strings SVG; cores lidas na hora de desenhar)
+const T=(x,y,s,o={})=>`<text x="${x}" y="${y}" font-size="${o.fs||14}" text-anchor="${o.a||"middle"}" font-weight="${o.w||400}" fill="${o.c||C("--ink")}">${s}</text>`;
+const R=(x,y,w,h,f,s,r=8)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s||"none"}" stroke-width="2"/>`;
+const Ar=(x1,y1,x2,y2,c)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="3" marker-end="url(#ah)"/>`;
+const defs=()=>`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${C("--muted")}"/></marker></defs>`;
+const svg=(inner,h=220)=>`<svg viewBox="0 0 600 ${h}" role="img">${defs()}${inner}</svg>`;
+// caranguejo simplificado: corpo + casca
+const crab=(x,y,s,shell,soft)=>`<ellipse cx="${x}" cy="${y}" rx="${28*s}" ry="${18*s}" fill="${soft?C("--hi-soft"):C("--hi")}" stroke="${C("--hi")}" stroke-width="2"/>`+
+  (shell?`<ellipse cx="${x}" cy="${y}" rx="${shell*s}" ry="${shell*0.66*s}" fill="none" stroke="${C("--ink")}" stroke-width="4"/>`:"")+
+  `<line x1="${x-24*s}" y1="${y+8*s}" x2="${x-38*s}" y2="${y+22*s}" stroke="${C("--hi")}" stroke-width="3"/><line x1="${x+24*s}" y1="${y+8*s}" x2="${x+38*s}" y2="${y+22*s}" stroke="${C("--hi")}" stroke-width="3"/>`;
+const cell=(x,y,c,r=16)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${C("--ink")}" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="${r*0.38}" fill="${C("--ink")}" opacity=".35"/>`;
+
+const Q=[
+{id:"q111",n:"111",tag:"Biologia · artrópodes",img:"img/q111.png",g:"D",
+ steps:[
+  {t:"Passo 1 · A armadura não estica",d:"O exoesqueleto é uma <b>armadura por fora</b>, dura (quitina + sal de cálcio). Coisa dura não estica. É como um caranguejo dentro de uma caixa do tamanho certo.",
+   s:()=>svg(crab(300,110,1.6,40)+T(300,200,"casca dura = não estica",{c:C("--muted")}))},
+  {t:"Passo 2 · O corpo cresce por dentro",d:"O animal continua crescendo, mas a casca não. Chega uma hora em que <b>o corpo aperta a casca</b>, e ele não tem como ficar maior.",
+   s:()=>svg(crab(300,110,2.05,40)+T(300,200,"corpo maior que a casca: aperta",{c:C("--bad"),w:700}))},
+  {t:"Passo 3 · A solução: trocar a armadura",d:"Ele <b>larga a casca velha</b> (muda ou ecdise), cresce rápido enquanto o corpo está mole e forma uma <b>casca nova, maior</b>. Isso se repete de tempos em tempos: <b>mudas periódicas → D</b>.",
+   s:()=>svg(crab(110,110,1.3,40)+T(110,200,"casca velha",{c:C("--muted")})+Ar(175,110,235,110,C("--muted"))+crab(300,110,1.6,0,true)+T(300,200,"sai mole e cresce",{c:C("--muted")})+Ar(365,110,425,110,C("--muted"))+crab(500,110,1.6,52)+T(500,200,"casca nova, maior",{c:C("--ok"),w:700}))},
+  {t:"Passo 4 · Por que as outras estão erradas",d:"<b>A</b>: sem casca na fase jovem ele fica sem proteção. <b>B</b>: casca quebrada não protege. <b>C</b>: \"ajustar continuamente\" é o que o <b>osso de dentro</b> faz (o nosso), não armadura dura. <b>E</b>: menos sal deixa a casca mole, e aí perde a proteção que o texto elogia.",
+   s:()=>svg(`<path d="M60,190 L160,190 L160,150 L260,150 L260,110 L360,110 L360,70 L460,70 L460,40 L540,40" fill="none" stroke="${C("--a")}" stroke-width="4"/>`+T(300,215,"tamanho do caranguejo ao longo do tempo: cresce em degraus (cada degrau = uma muda)",{fs:13,c:C("--muted")}),225)}
+ ],
+ apelido:"Armadura não estica: troca. (Criança troca de sapato, não estica o sapato.)",
+ v:{q:"Logo depois de uma muda, enquanto a casca nova ainda não endureceu, o crustáceo fica",alts:["mais protegido, porque a casca nova é maior.","mais vulnerável, porque o corpo está mole.","sem crescer, porque perdeu energia na troca.","com a casca velha, até a nova ficar pronta.","mais pesado, por causa do sal da casca nova."],g:1,why:"Corpo mole = sem armadura dura = mais fácil de ser comido. É por isso que eles se escondem na muda."}},
+
+{id:"q105",n:"105",tag:"Química + biologia · polaridade",img:"img/q105.png",g:"D",
+ steps:[
+  {t:"Passo 1 · Ache a palavra que decide",d:"No texto: \"poluentes orgânicos <b>apolares</b>\" e \"pesticidas <b>lipossolúveis</b>\". <b>Lipo = gordura</b>. Lipossolúvel = dissolve em gordura.",
+   s:()=>svg(R(70,70,200,70,C("--hi-soft"),C("--hi"))+T(170,112,"APOLAR",{fs:22,w:700})+R(330,70,200,70,C("--hi-soft"),C("--hi"))+T(430,112,"LIPOssolúvel",{fs:22,w:700})+T(300,190,"as duas palavras dizem a mesma coisa: gosta de gordura",{c:C("--muted")}))},
+  {t:"Passo 2 · Semelhante dissolve semelhante",d:"É a regra das <b>micelas</b> do dia 08: água (polar) não mistura com óleo (apolar). Coisa apolar vai para onde tem coisa apolar, ou seja, <b>gordura</b>.",
+   s:()=>svg(R(90,40,170,150,C("--a-soft"),C("--a"),4)+T(175,30,"água (polar)",{c:C("--a"),w:700})+`<circle cx="175" cy="70" r="16" fill="${C("--hi")}"/>`+T(175,175,"o poluente boia, não mistura",{fs:12,c:C("--muted")})+R(340,40,170,150,C("--hi-soft"),C("--hi"),4)+T(425,30,"gordura (apolar)",{c:C("--hi"),w:700})+`<circle cx="425" cy="120" r="16" fill="${C("--hi")}"/>`+T(425,175,"o poluente se dissolve",{fs:12,c:C("--muted")}),205)},
+  {t:"Passo 3 · Qual tecido é gordura?",d:"No corpo, o tecido feito de gordura (o \"estoque\") é o <b>tecido adiposo → D</b>. É por isso que DDT e microplástico com poluente se acumulam na gordura dos animais e sobem na cadeia alimentar.",
+   s:()=>svg(cell(140,110,C("--hi-soft"),34)+cell(215,95,C("--hi-soft"),30)+cell(190,160,C("--hi-soft"),28)+`<circle cx="150" cy="100" r="7" fill="${C("--bad")}"/><circle cx="205" cy="160" r="7" fill="${C("--bad")}"/><circle cx="220" cy="88" r="7" fill="${C("--bad")}"/>`+T(185,212,"tecido adiposo: o poluente gruda aqui",{fs:13,w:700,c:C("--ok")})+T(450,90,"vermelho = poluente apolar",{fs:13,c:C("--bad")})+T(450,115,"amarelo = célula de gordura",{fs:13,c:C("--hi")}),225)},
+  {t:"Passo 4 · As armadilhas",d:"<b>E (sanguíneo)</b>: o sangue é quase tudo água, que é polar, então não segura apolar. <b>A, B, C</b> (ósseo, nervoso, epitelial) não são o tecido de <b>reserva</b> de gordura. O texto fala em \"acumular\", e quem acumula gordura é o adiposo.",
+   s:()=>svg(R(50,60,150,90,C("--a-soft"),C("--a"))+T(125,100,"sangue",{fs:16,w:700})+T(125,125,"= água = polar ✗",{fs:13,c:C("--bad")})+R(225,60,150,90,C("--card"),C("--line"))+T(300,100,"osso / nervo",{fs:16,w:700})+T(300,125,"não é reserva ✗",{fs:13,c:C("--bad")})+R(400,60,150,90,C("--hi-soft"),C("--hi"))+T(475,100,"adiposo",{fs:16,w:700})+T(475,125,"= gordura ✓",{fs:13,c:C("--ok")}))}
+ ],
+ apelido:"Lipo = gordura → vai pra gordura.",
+ v:{q:"O DDT é um inseticida apolar e lipossolúvel. Uma pessoa exposta a ele por anos terá a maior concentração de DDT",alts:["na urina, porque o rim filtra o sangue.","no sangue, porque ele circula pelo corpo.","no tecido adiposo, junto da gordura.","na saliva, porque é eliminado pela boca.","no suor, porque sai pela pele."],g:2,why:"Apolar e lipossolúvel = gosta de gordura. Urina, sangue, saliva e suor são água (polar)."}},
+
+{id:"q135",n:"135",tag:"Química · proporção e potência de 10",img:"img/q135.png",g:"D",
+ steps:[
+  {t:"Passo 1 · Quanto alumínio foi reciclado",d:"Latas vendidas: <b>4,0 × 10⁵ t</b>. Recicladas: <b>97,4%</b>, quase tudo. <b>Dica de conta:</b> 4 × 0,974 ≈ 4 − 0,1 = <b>3,9 × 10⁵ t de alumínio</b>.",
+   s:()=>svg(R(40,70,220,80,C("--a-soft"),C("--a"))+T(150,103,"latas vendidas",{fs:14})+T(150,130,"4,0 × 10⁵ t",{fs:20,w:700})+Ar(270,110,330,110,C("--muted"))+T(300,95,"× 97,4%",{fs:13,c:C("--muted")})+R(340,70,220,80,C("--ok-soft"),C("--ok"))+T(450,103,"alumínio reciclado",{fs:14})+T(450,130,"≈ 3,9 × 10⁵ t",{fs:20,w:700}))},
+  {t:"Passo 2 · Quanta bauxita vira 1 de alumínio",d:"50 kg de bauxita → 10 kg de alumínio. Divide os dois por 10: <b>5 de bauxita para 1 de alumínio</b>. Cada tonelada de alumínio reciclado poupa <b>5 t de bauxita</b>.",
+   s:()=>svg(`${[0,1,2,3,4].map(k=>R(60+k*60,80,50,50,C("--hi-soft"),C("--hi"),6)).join("")}`+T(205,160,"5 de bauxita",{w:700,c:C("--hi")})+Ar(370,105,430,105,C("--muted"))+R(450,80,50,50,C("--ok-soft"),C("--ok"),6)+T(475,160,"1 de alumínio",{w:700,c:C("--ok")}))},
+  {t:"Passo 3 · Multiplica por 5",d:"3,9 × 10⁵ × 5. <b>Dica de conta:</b> 3,9 × 5 = 4 × 5 − 0,1 × 5 = 20 − 0,5 = 19,5. Fica 19,5 × 10⁵ = <b>1,95 × 10⁶ ≈ 1,9 × 10⁶ t → D</b>.",
+   s:()=>svg(R(40,70,200,80,C("--ok-soft"),C("--ok"))+T(140,103,"alumínio",{fs:14})+T(140,130,"3,9 × 10⁵ t",{fs:20,w:700})+Ar(250,110,330,110,C("--muted"))+T(290,95,"× 5",{fs:16,w:700,c:C("--muted")})+R(340,70,220,80,C("--hi-soft"),C("--hi"))+T(450,103,"bauxita poupada",{fs:14})+T(450,130,"≈ 1,9 × 10⁶ t",{fs:20,w:700}))},
+  {t:"Passo 4 · As armadilhas = passo esquecido",d:"<b>B (3,9 × 10⁵)</b>: parou no alumínio e esqueceu o × 5. <b>E (2,0 × 10⁷)</b>: multiplicou por 50 em vez de 5 (esqueceu que os 50 kg dão 10 kg, não 1 kg). <b>Conferência:</b> bauxita tem que dar mais que alumínio, uns 5 vezes mais.",
+   s:()=>svg(T(300,60,"3,9 × 10⁵",{fs:18,w:700})+T(300,85,"B: parou aqui (esqueceu × 5)",{fs:13,c:C("--bad")})+T(300,130,"1,9 × 10⁶",{fs:18,w:700,c:C("--ok")})+T(300,155,"D: × 5 ✓",{fs:13,c:C("--ok")})+T(300,190,"2,0 × 10⁷  ← E: × 50 (um zero a mais)",{fs:13,c:C("--bad")}))}
+ ],
+ apelido:"Porcentagem primeiro, receita depois: quanto sobrou × quanto rende.",
+ v:{q:"Foram vendidas 2,0 × 10⁵ t de latas, com reciclagem de 90%. Para produzir 1 kg de alumínio são necessários 4 kg de bauxita. A massa de bauxita que deixou de ser extraída é mais próxima de",alts:["1,8 × 10⁵ t","4,5 × 10⁴ t","7,2 × 10⁵ t","8,0 × 10⁵ t","7,2 × 10⁶ t"],g:2,why:"2,0 × 10⁵ × 0,9 = 1,8 × 10⁵ t de alumínio; × 4 = 7,2 × 10⁵ t. A (parou no alumínio), D (esqueceu os 90%), E (potência errada)."}},
+
+{id:"q120",n:"120",tag:"Biologia · vírus e imunidade",img:"img/q120.png",g:"B",
+ steps:[
+  {t:"Passo 1 · Os dois vírus atacam a mesma célula",d:"HIV e HTLV-1 entram no mesmo alvo: o <b>linfócito T</b>, a célula de defesa. O que muda é <b>o que cada um faz</b> com ela.",
+   s:()=>svg(cell(300,100,C("--a-soft"),40)+T(300,175,"linfócito T (célula de defesa)",{w:700,c:C("--a")}))},
+  {t:"Passo 2 · HIV destrói → aids",d:"O HIV <b>mata</b> os linfócitos. Sem defesa, qualquer infecção vira grave: isso é a <b>aids</b>. É o que a alternativa A descreve, mas é do vírus <b>errado</b>.",
+   s:()=>svg(cell(120,100,C("--a-soft"),30)+Ar(165,100,235,100,C("--muted"))+T(200,85,"HIV",{w:700,c:C("--bad")})+`<circle cx="300" cy="100" r="30" fill="none" stroke="${C("--bad")}" stroke-width="2" stroke-dasharray="5 5"/>`+T(300,105,"✕",{fs:26,c:C("--bad")})+T(300,175,"some a defesa = aids",{w:700,c:C("--bad")}))},
+  {t:"Passo 3 · HTLV-1 faz multiplicar sem parar",d:"O texto diz que o HTLV-1 <b>estimula o aumento da produção</b> dos linfócitos. Célula se multiplicando <b>sem controle</b> é a definição de <b>câncer</b> (aqui, leucemia/linfoma) → <b>B</b>.",
+   s:()=>svg(cell(90,100,C("--a-soft"),26)+Ar(125,100,175,100,C("--muted"))+T(150,85,"HTLV",{w:700,c:C("--hi")})+[[230,70],[270,120],[310,75],[350,125],[390,70],[430,120],[470,80],[510,125],[550,80]].map(([x,y])=>cell(x,y,C("--hi-soft"),20)).join("")+T(390,185,"multiplica sem controle = câncer",{w:700,c:C("--hi")}))},
+  {t:"Passo 4 · As armadilhas",d:"<b>A (aids)</b>: é o que o HIV faz, e o texto diz que o HTLV faz o <b>contrário</b>. <b>C (diabetes)</b> é pâncreas e insulina. <b>D (hepatite B)</b> é outro vírus, que ataca o fígado. <b>E (hemorragia)</b> é sangramento, sem relação com linfócito.",
+   s:()=>svg(R(60,60,220,100,C("--bad-soft"),C("--bad"))+T(170,95,"destrói",{fs:18,w:700})+T(170,125,"→ aids (HIV)",{fs:16,c:C("--bad")})+R(320,60,220,100,C("--hi-soft"),C("--hi"))+T(430,95,"multiplica sem parar",{fs:18,w:700})+T(430,125,"→ câncer (HTLV-1) ✓",{fs:16,c:C("--ok")}))}
+ ],
+ apelido:"Destrói = aids; multiplica sem parar = câncer.",
+ v:{q:"Um vírus X destrói as células de defesa do corpo. Um vírus Y faz essas mesmas células se multiplicarem sem controle. As doenças esperadas para X e Y são, respectivamente,",alts:["câncer e aids.","aids e câncer.","aids e aids.","diabetes e câncer.","câncer e hepatite."],g:1,why:"Destrói = some a defesa = aids. Multiplica sem controle = câncer."}},
+
+{id:"q118",n:"118",tag:"Química · equilíbrio e pH",img:"img/q118.png",g:"D",
+ steps:[
+  {t:"Passo 1 · Ache o H⁺ na equação",d:"Desmineralização (→): <b>dente + H⁺</b> vira íons soltos, ou seja, o dente se desmancha. O <b>H⁺ está do lado do dente</b>, como reagente. É ele que \"come\" o esmalte.",
+   s:()=>svg(R(30,60,200,90,C("--a-soft"),C("--a"))+T(130,98,"dente (esmalte)",{fs:15,w:700})+T(130,125,"+ H⁺",{fs:20,w:700,c:C("--bad")})+Ar(245,105,345,105,C("--muted"))+T(295,90,"desmineraliza",{fs:12,c:C("--muted")})+R(360,60,210,90,C("--card"),C("--line"))+T(465,98,"Ca²⁺ + PO₄³⁻ + H₂O",{fs:15})+T(465,125,"(dente dissolvido)",{fs:12,c:C("--muted")}))},
+  {t:"Passo 2 · Mais H⁺ empurra pra direita",d:"Equilíbrio é uma balança: <b>se chega mais de um lado, a reação anda pro outro</b> para gastar o excesso. Mais H⁺ chegando na esquerda → anda pra direita → <b>mais dente dissolvido</b>.",
+   s:()=>svg(`<line x1="300" y1="160" x2="300" y2="70" stroke="${C("--ink")}" stroke-width="3"/><line x1="140" y1="${105}" x2="460" y2="${75}" stroke="${C("--ink")}" stroke-width="4"/>`+R(110,105,90,40,C("--bad-soft"),C("--bad"))+T(155,131,"H⁺ H⁺ H⁺",{fs:13,w:700,c:C("--bad")})+Ar(330,190,470,190,C("--bad"))+T(400,212,"anda pra direita = dente sai",{fs:13,c:C("--bad"),w:700}),225)},
+  {t:"Passo 3 · Mais H⁺ = pH menor",d:"A régua do pH (do dia 08): <b>quanto menor o pH, mais H⁺, mais ácido</b>. Então a pergunta vira: <b>qual creme tem o menor pH?</b>",
+   s:()=>svg(`<defs><linearGradient id="ph" x1="0" x2="1"><stop offset="0" stop-color="${C("--bad")}"/><stop offset=".5" stop-color="${C("--ok")}"/><stop offset="1" stop-color="${C("--a")}"/></linearGradient></defs>`+R(60,80,480,30,"url(#ph)",null,6)+T(60,140,"0",{fs:13})+T(300,140,"7",{fs:13})+T(540,140,"14",{fs:13})+T(130,60,"muito H⁺ (ácido)",{fs:13,c:C("--bad"),w:700})+T(470,60,"pouco H⁺ (básico)",{fs:13,c:C("--a"),w:700})+T(300,185,"menor pH = mais H⁺ = mais desmineralização",{fs:14,w:700}))},
+  {t:"Passo 4 · Lê a tabela",d:"pH dos cremes: I 9,5 · II 11,0 · III 7,7 · <b>IV 6,9</b> · V 7,3. O menor é o <b>IV (6,9) → D</b>. <b>Armadilha B (11,0):</b> é o maior pH, o que <b>mais protege</b> (inverteu a régua). <b>E</b> (fosfato de cálcio) devolve íons do dente, então também protege.",
+   s:()=>svg([["I",9.5],["II",11],["III",7.7],["IV",6.9],["V",7.3]].map(([n,p],k)=>R(50+k*105,190-p*14,80,p*14,n==="IV"?C("--bad-soft"):C("--a-soft"),n==="IV"?C("--bad"):C("--a"),4)+T(90+k*105,190-p*14-8,p,{fs:13,w:700})+T(90+k*105,210,n,{fs:14,w:700})).join(""),220)}
+ ],
+ apelido:"H⁺ come o dente; menor pH = mais H⁺ = mais cárie.",
+ v:{q:"Considerando o mesmo equilíbrio, qual bebida, consumida com frequência, mais favorece a desmineralização do esmalte?",alts:["Água mineral, pH 7,0.","Leite, pH 6,7.","Suco de laranja, pH 3,8.","Refrigerante de cola, pH 2,5.","Água com gás, pH 5,0."],g:3,why:"Menor pH = mais H⁺ = equilíbrio anda pra direita. O refrigerante (2,5) é o mais ácido."}},
+
+{id:"q130",n:"130",tag:"Física · termodinâmica",img:"img/q130.png",g:"C",
+ steps:[
+  {t:"Passo 1 · O que é \"energia útil\" num motor",d:"No carro, útil é <b>empurrar o pistão</b> (que gira a roda). Empurrar = <b>trabalho</b>. A pergunta é: em qual etapa o gás quente <b>empurra</b>?",
+   s:()=>svg(R(220,40,160,140,C("--card"),C("--ink"),4)+R(224,110,152,66,C("--hi-soft"),null,2)+T(300,148,"gás quente",{fs:14,c:C("--hi"),w:700})+R(224,96,152,14,C("--ink"),null,2)+`<line x1="300" y1="96" x2="300" y2="20" stroke="${C("--ink")}" stroke-width="6"/>`+Ar(420,150,420,70,C("--ok"))+T(470,115,"empurra = trabalho",{fs:13,c:C("--ok"),w:700}),200)},
+  {t:"Passo 2 · No gráfico P-V, empurrar = volume aumentando",d:"O gás só empurra o pistão quando <b>se expande</b> (V aumenta, andando pra direita no gráfico). Volume parado (linha em pé) = ninguém se mexe = <b>zero trabalho</b>.",
+   s:()=>pv([],"→ V aumenta = gás empurra")},
+  {t:"Passo 3 · Separa as etapas",d:"<b>2→3</b>: o calor entra, mas a linha está <b>em pé</b> (V parado): é o \"abastecer\", ainda não empurra. <b>3→4</b>: <b>expansão</b> depois da explosão; a linha vai pra direita, então o gás quente empurra o pistão. É aqui que calor vira trabalho: <b>etapa IV → C</b>.",
+   s:()=>pv(["23","34"],"")},
+  {t:"Passo 4 · As armadilhas",d:"<b>B (III, 2→3)</b>: é onde o calor <b>entra</b>, e não onde ele <b>vira trabalho</b>. É a armadilha mais comum. <b>A (II, compressão)</b>: aqui o motor <b>gasta</b> trabalho para apertar o gás. <b>D (V)</b> e <b>E (VI)</b>: soltar calor e gases é o descarte.",
+   s:()=>pv(["12","23","34"],"")}
+ ],
+ apelido:"Calor entra no 2→3 (em pé); vira trabalho no 3→4 (expansão empurra).",
+ v:{q:"No mesmo ciclo de Otto, em qual etapa o combustível queima e o gás recebe calor SEM que o pistão se mova?",alts:["I, admissão da mistura.","II, compressão adiabática.","III, introdução de calor da combustão.","IV, expansão adiabática.","VI, liberação dos gases."],g:2,why:"2→3 é a linha em pé: o volume não muda, então entra calor mas ainda não há trabalho. O trabalho vem logo depois, no 3→4."}},
+
+{id:"q102",n:"102",tag:"Biologia · enzimas",img:"img/q102.png",g:"A",
+ steps:[
+  {t:"Passo 1 · O que estraga o doce do milho",d:"Depois de colhido, o milho continua vivo e transforma <b>glicose (doce) em amido (sem gosto doce)</b>. No ser vivo, <b>quem faz transformação é enzima</b>.",
+   s:()=>svg(`${[0,1,2].map(k=>`<circle cx="${90+k*40}" cy="100" r="14" fill="${C("--hi")}"/>`).join("")}`+T(130,145,"glicose (doce)",{fs:14,c:C("--hi"),w:700})+Ar(200,100,290,100,C("--muted"))+T(245,85,"enzima",{fs:13,w:700,c:C("--a")})+`<path d="M330,100 ${[0,1,2,3,4].map(k=>`L${350+k*40},${k%2?85:115}`).join(" ")}" fill="none" stroke="${C("--muted")}" stroke-width="10" stroke-linecap="round"/>`+T(430,145,"amido (sem doce)",{fs:14,c:C("--muted"),w:700}))},
+  {t:"Passo 2 · Enzima é proteína, e calor desmonta proteína",d:"A enzima funciona pelo <b>formato</b> (chave e fechadura). Água fervendo <b>deforma</b> a proteína: é a <b>desnaturação</b>. Sem formato, ela para de funcionar, como clara de ovo frita que nunca volta a ser crua.",
+   s:()=>svg(`<path d="M80,130 L80,80 L120,80 L120,105 L150,105 L150,80 L190,80 L190,130 Z" fill="${C("--a-soft")}" stroke="${C("--a")}" stroke-width="3"/>`+T(135,160,"enzima com formato",{fs:13,w:700,c:C("--a")})+Ar(220,105,300,105,C("--bad"))+T(260,90,"fervura",{fs:13,c:C("--bad"),w:700})+`<path d="M340,110 C360,60 390,150 410,90 S450,140 470,80 S510,130 520,100" fill="none" stroke="${C("--bad")}" stroke-width="5"/>`+T(430,160,"desnaturada: não funciona",{fs:13,w:700,c:C("--bad")}),190)},
+  {t:"Passo 3 · E a água gelada?",d:"A água gelada só serve pra <b>parar o cozimento</b> na hora, e o milho não fica mole. Quem salvou o doce foi a <b>fervura desnaturando a enzima → A</b>. Esse processo tem nome: <b>branqueamento</b>, usado em vegetal congelado.",
+   s:()=>svg(R(70,60,180,100,C("--bad-soft"),C("--bad"))+T(160,100,"fervendo",{fs:16,w:700})+T(160,128,"mata a enzima ✓",{fs:13,c:C("--ok")})+Ar(265,110,335,110,C("--muted"))+R(350,60,180,100,C("--a-soft"),C("--a"))+T(440,100,"gelada",{fs:16,w:700})+T(440,128,"para o cozimento",{fs:13,c:C("--muted")}))},
+  {t:"Passo 4 · As armadilhas",d:"<b>B</b>: frio não converte nada, só deixa tudo mais lento. <b>C</b>: degradar as reservas seria <b>perder</b> o doce. <b>D</b>: oxigênio não é quem transforma glicose em amido. <b>E</b>: o milho estava <b>dentro da água</b>, não tem como desidratar.",
+   s:()=>svg(T(300,100,"Pergunta-chave: QUEM faz a transformação?",{fs:17,w:700})+T(300,135,"→ enzima → calor desmonta enzima → A",{fs:15,c:C("--ok"),w:700}),180)}
+ ],
+ apelido:"Calor forte desmonta enzima (ovo frito não volta a ser cru).",
+ v:{q:"Maçã cortada escurece por ação de uma enzima. Mergulhar os pedaços rapidamente em água fervente e depois em água gelada evita o escurecimento porque",alts:["o calor desnatura a enzima responsável.","a água quente lava o oxigênio da fruta.","o calor transforma o amido em açúcar.","o frio faz a enzima trabalhar mais devagar para sempre.","a fervura desidrata a superfície da fruta."],g:0,why:"Mesmo branqueamento: a fervura deforma a enzima e ela para de agir. A água gelada só para o cozimento."}},
+
+{id:"q113",n:"113",tag:"Química · redox nos ciclos",img:"img/q113.png",g:"E",
+ steps:[
+  {t:"Passo 1 · Redox pelo jeito rápido",d:"No ENEM dá pra decidir pelo O e pelo H: <b>ganhou O ou perdeu H = OXIDOU</b> (como fogo e ferrugem). <b>Ganhou H ou perdeu O = REDUZIU</b>.",
+   s:()=>svg(R(50,60,230,100,C("--bad-soft"),C("--bad"))+T(165,98,"OXIDA",{fs:22,w:700,c:C("--bad")})+T(165,128,"+ O  ou  − H",{fs:16})+R(320,60,230,100,C("--a-soft"),C("--a"))+T(435,98,"REDUZ",{fs:22,w:700,c:C("--a")})+T(435,128,"+ H  ou  − O",{fs:16}))},
+  {t:"Passo 2 · O que os nitrificantes fazem",d:"NH₃ (cheio de H) → NO₂⁻ / NO₃⁻ (cheio de O). <b>Perdeu H e ganhou O = OXIDAÇÃO</b>. A pergunta quer outra etapa com <b>o mesmo tipo</b>: uma oxidação.",
+   s:()=>svg(T(150,110,"NH₃",{fs:32,w:700})+T(150,140,"3 H",{fs:13,c:C("--muted")})+Ar(210,100,370,100,C("--bad"))+T(290,85,"oxida",{fs:15,w:700,c:C("--bad")})+T(450,110,"NO₃⁻",{fs:32,w:700})+T(450,140,"3 O",{fs:13,c:C("--muted")}))},
+  {t:"Passo 3 · Classifica cada número",d:"1: N₂ → NH₃ (ganhou H) = reduz. 2: NO₃⁻ → N₂ (perdeu O) = reduz. 3 e 4: CO₂ → matéria orgânica (açúcar, ganha H) = reduz. <b>5: matéria orgânica → CO₂ (ganha O) = OXIDA → E</b>. É o mesmo que respirar ou queimar.",
+   s:()=>svg([["1","N₂→NH₃","reduz"],["2","NO₃⁻→N₂","reduz"],["3","CO₂→orgânico","reduz"],["4","CO₂→orgânico","reduz"],["5","orgânico→CO₂","OXIDA"]].map(([n,r,k],i)=>R(20+i*116,50,104,120,k==="OXIDA"?C("--bad-soft"):C("--a-soft"),k==="OXIDA"?C("--bad"):C("--a"))+T(72+i*116,80,n,{fs:20,w:700})+T(72+i*116,112,r,{fs:12})+T(72+i*116,145,k,{fs:14,w:700,c:k==="OXIDA"?C("--bad"):C("--a")})).join(""),200)},
+  {t:"Passo 4 · A armadilha",d:"Quem procura no <b>mesmo ciclo</b> (nitrogênio) marca <b>1 ou 2</b>, mas as duas são redução. O ENEM pede o mesmo <b>tipo de reação</b>, e não o mesmo ciclo. Fixar CO₂ (3 e 4) é o <b>contrário</b> de oxidar.",
+   s:()=>svg(T(300,95,"mesmo TIPO de reação ≠ mesmo ciclo",{fs:19,w:700})+T(300,135,"nitrificante oxida N  ↔  decompositor oxida C (5)",{fs:15,c:C("--ok"),w:700}),180)}
+ ],
+ apelido:"Ganhou O = oxidou (fogo, ferrugem, respiração); ganhou H = reduziu (fotossíntese).",
+ v:{q:"Qual destes processos é uma oxidação do carbono, do mesmo tipo da etapa 5?",alts:["Fotossíntese, que transforma CO₂ em glicose.","Queima da madeira, que libera CO₂.","Fixação de CO₂ por algas marinhas.","Produção de amido a partir de glicose na batata.","Absorção de CO₂ pelas folhas."],g:1,why:"Madeira (orgânica) → CO₂: o carbono ganha O, oxida. As outras transformam CO₂ em matéria orgânica (reduz) ou só juntam açúcares."}}
+];
+// diagrama P-V do ciclo de Otto; hl = trechos a destacar ("12","23","34")
+function pv(hl,note){
+  const p={0:[150,185],1:[470,185],2:[150,140],3:[150,35],4:[470,160]};
+  const col=k=>hl.includes(k)?(k==="34"?C("--ok"):C("--bad")):C("--muted");
+  const w=k=>hl.includes(k)?5:2.5;
+  let s=`<line x1="110" y1="210" x2="560" y2="210" stroke="${C("--ink")}" stroke-width="2"/><line x1="110" y1="210" x2="110" y2="15" stroke="${C("--ink")}" stroke-width="2"/>`+T(560,230,"V",{fs:14,w:700})+T(98,20,"P",{fs:14,w:700});
+  s+=`<path d="M150,140 L150,35 Q190,140 470,160 L470,185 Q250,175 150,140 Z" fill="${C("--hi-soft")}"/>`;
+  s+=`<line x1="150" y1="185" x2="470" y2="185" stroke="${C("--muted")}" stroke-width="2" stroke-dasharray="6 5"/>`;
+  s+=`<path d="M470,185 Q250,175 150,140" fill="none" stroke="${col("12")}" stroke-width="${w("12")}"/>`;
+  s+=`<line x1="150" y1="140" x2="150" y2="35" stroke="${col("23")}" stroke-width="${w("23")}"/>`;
+  s+=`<path d="M150,35 Q190,140 470,160" fill="none" stroke="${col("34")}" stroke-width="${w("34")}"/>`;
+  s+=`<line x1="470" y1="160" x2="470" y2="185" stroke="${C("--muted")}" stroke-width="2.5"/>`;
+  for(const k in p){s+=`<circle cx="${p[k][0]}" cy="${p[k][1]}" r="6" fill="${C("--ink")}"/>`+T(p[k][0]+(k==="1"||k==="4"?16:-16),p[k][1]+5,k,{fs:14,w:700})}
+  if(hl.includes("23"))s+=T(215,95,"III: calor entra",{fs:12,c:C("--bad"),w:700,a:"start"})+T(215,111,"(V parado)",{fs:12,c:C("--bad"),a:"start"});
+  if(hl.includes("34"))s+=T(330,120,"IV: expande e empurra",{fs:13,c:C("--ok"),w:700});
+  if(hl.includes("12"))s+=T(330,205,"II: compressão (gasta)",{fs:12,c:C("--bad")});
+  if(note)s+=Ar(250,60,420,60,C("--ok"))+T(335,48,note,{fs:13,c:C("--ok"),w:700});
+  return svg(s,240);
+}
+
+const L="ABCDE",list=document.getElementById("list"),renders=[];
+Q.forEach(q=>{
+  const c=document.createElement("article");c.className="q";c.id=q.id;
+  c.innerHTML=`<h2>Questão ${q.n}</h2><div class="tag">${q.tag}</div>
+  <details><summary>Ver a questão original</summary><img src="${q.img}" alt="Questão ${q.n}"></details>
+  <div class="draw"></div><div class="step-n"></div><p class="step-t"></p>
+  <div class="ctrl"><button type="button" data-p>Voltar</button><button type="button" class="main" data-n>Próximo passo</button><div class="dots"></div></div>
+  <div class="apelido">Apelido: ${q.apelido}</div>
+  <div class="var"><p><b>Variação, sozinho:</b> ${q.v.q}</p><div class="alts"></div><div class="fb"></div></div>`;
+  let i=0;const dr=c.querySelector(".draw"),sn=c.querySelector(".step-n"),st=c.querySelector(".step-t"),dots=c.querySelector(".dots"),pb=c.querySelector("[data-p]"),nb=c.querySelector("[data-n]");
+  q.steps.forEach(()=>dots.appendChild(document.createElement("span")));
+  const show=()=>{const s=q.steps[i];dr.innerHTML=s.s();sn.textContent=s.t;st.innerHTML=s.d;pb.disabled=i===0;nb.textContent=i===q.steps.length-1?"Recomeçar":"Próximo passo";[...dots.children].forEach((d,k)=>d.className=k<=i?"on":"")};
+  pb.onclick=()=>{if(i>0){i--;show()}};nb.onclick=()=>{i=i===q.steps.length-1?0:i+1;show()};
+  renders.push(show);
+  const a=c.querySelector(".alts"),fb=c.querySelector(".fb");
+  q.v.alts.forEach((t,j)=>{const b=document.createElement("button");b.type="button";b.textContent=`${L[j]}) ${t}`;
+    b.onclick=()=>{if(a.dataset.done)return;
+      if(j===q.v.g){b.className="right";fb.className="fb ok";fb.textContent="Certa. "+q.v.why;a.dataset.done=1}
+      else{b.className="wrong";fb.className="fb bad";fb.textContent="Não é essa. Volta no passo que decide e tenta de novo."}};
+    a.appendChild(b)});
+  list.appendChild(c);show();
+});
+const redraw=()=>renders.forEach(f=>f());
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",redraw);
+new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+</script>

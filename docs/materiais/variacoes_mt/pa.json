@@ -1,0 +1,819 @@
+{
+ "2023_azul_176": [
+  {
+   "tipo": "numeros",
+   "ctx": "Os números pentagonais são obtidos com pontos arrumados em pentágonos encaixados. Os seis primeiros são 1, 5, 12, 22, 35 e 51, e os demais seguem o mesmo padrão: a diferença entre um número e o anterior aumenta sempre 3 (4, 7, 10, 13, 16, ...).\nO décimo número pentagonal é",
+   "alts": [
+    "37",
+    "117",
+    "145",
+    "150",
+    "176"
+   ],
+   "gab": "C",
+   "exp": "Diferenças: 4, 7, 10, 13, 16, 19, 22, 25, 28. Continuando de 51: 70 (7º), 92 (8º), 117 (9º), 145 (10º). Fórmula: n(3n − 1)/2 = 10 × 29/2 = 145. 117 é o 9º; 176 é o 11º; 37 = 1 + 9 × 4 trata como PA de razão 4."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Os números hexagonais são formados por pontos em hexágonos encaixados. Os seis primeiros são 1, 6, 15, 28, 45 e 66, e a diferença entre termos consecutivos aumenta sempre 4 (5, 9, 13, 17, 21, ...).\nO sétimo número hexagonal é",
+   "alts": [
+    "87",
+    "91",
+    "95",
+    "108",
+    "120"
+   ],
+   "gab": "B",
+   "exp": "A próxima diferença é 21 + 4 = 25 → 66 + 25 = 91 (ou n(2n − 1) = 7 × 13 = 91). 87 repete a diferença 21; 95 soma 29 (pulou uma diferença); 120 é o 8º."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "A sequência dos números pentagonais começa com 1, 5, 12, 22, 35, 51, ... Atenção: ela NÃO é uma progressão aritmética; quem forma uma PA são as diferenças entre termos vizinhos (4, 7, 10, 13, 16, ...).\nO nono número pentagonal é",
+   "alts": [
+    "33",
+    "92",
+    "99",
+    "117",
+    "145"
+   ],
+   "gab": "D",
+   "exp": "Diferenças seguintes: 19, 22, 25. 51 + 19 = 70 (7º); + 22 = 92 (8º); + 25 = 117 (9º). 33 = 1 + 8 × 4 trata como PA de razão 4; 99 = 51 + 3 × 16 repete a última diferença; 92 é o 8º; 145 é o 10º."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Os números pentagonais começam com 1, 5, 12, 22, 35, 51, ..., e a diferença entre termos consecutivos aumenta sempre 3 (4, 7, 10, 13, ...). O termo geral é Pₙ = n(3n − 1)/2.\nQual é a posição do número pentagonal igual a 145?",
+   "alts": [
+    "9ª",
+    "10ª",
+    "11ª",
+    "12ª",
+    "29ª"
+   ],
+   "gab": "B",
+   "exp": "n(3n − 1)/2 = 145 → 3n² − n − 290 = 0 → n = 10 (testando: 10 × 29/2 = 145). 29 é o fator 3n − 1, não a posição; 9ª e 11ª correspondem a 117 e 176."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um estudante decidiu resolver questões todos os dias: 1 questão no 1º dia, 4 no 2º, 7 no 3º, e assim por diante, sempre 3 a mais que no dia anterior.\nAo final do 8º dia, quantas questões ele terá resolvido no total?",
+   "alts": [
+    "22",
+    "70",
+    "85",
+    "92",
+    "176"
+   ],
+   "gab": "D",
+   "exp": "Questões por dia: 1, 4, 7, 10, 13, 16, 19, 22. Soma da PA: (1 + 22) × 8 / 2 = 92 (é o mesmo padrão dos números pentagonais). 22 é só o 8º dia; 70 é o total de 7 dias; 176 = 8 × 22 esquece de dividir por 2."
+  }
+ ],
+ "2021_azul_173": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um lava-rápido cobra R$ 25,00 pela lavagem simples e R$ 40,00 pela completa. Para não ter prejuízo, precisa faturar pelo menos R$ 450,00 por dia.\nO menor número de lavagens diárias que garante isso é",
+   "alts": [
+    "11",
+    "12",
+    "14",
+    "18",
+    "20"
+   ],
+   "gab": "B",
+   "exp": "Menos lavagens = só as completas (mais caras): 450 / 40 = 11,25 → arredonda PARA CIMA: 12 (12 × 40 = 480). 11 arredonda para baixo (440 < 450); 18 usa só a simples; 14 = 7 pares simples + completa (450/65 ≈ 6,9)."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um lava-rápido cobra R$ 30,00 pela lavagem simples e R$ 50,00 pela completa e precisa de uma receita diária de, pelo menos, R$ 400,00.\nO menor número de lavagens diárias para atingir essa receita é",
+   "alts": [
+    "5",
+    "7",
+    "8",
+    "10",
+    "14"
+   ],
+   "gab": "C",
+   "exp": "Usa só a mais cara: 400 / 50 = 8 lavagens completas (exato). 14 usa só simples (400/30 ≈ 13,3 → 14); 5 = 400/80 conta pares (uma de cada); 10 = 5 pares × 2."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um lava-rápido cobra R$ 20,00 pela lavagem simples e R$ 45,00 pela completa e precisa faturar pelo menos R$ 400,00 por dia. Atenção: \"pelo menos\" exige chegar a 400, então não dá para arredondar para baixo; e para usar o MENOR número de lavagens, convém fazer as mais caras.\nO menor número de lavagens diárias é",
+   "alts": [
+    "6",
+    "8",
+    "9",
+    "14",
+    "20"
+   ],
+   "gab": "C",
+   "exp": "400 / 45 ≈ 8,9 → 9 completas (405 ≥ 400). 8 arredonda para baixo (360, prejuízo); 20 usa só simples; 14 combina pares de uma de cada (400/65 ≈ 6,2 → 7 pares); 6 é 400/65 arredondado para baixo."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um lava-rápido cobra R$ 20,00 pela lavagem simples e precisa faturar pelo menos R$ 300,00 por dia. O dono quer definir o preço da lavagem completa de modo que o menor número de lavagens diárias para atingir os R$ 300,00 seja exatamente 6.\nQual destes preços para a lavagem completa cumpre essa condição?",
+   "alts": [
+    "R$ 40,00",
+    "R$ 45,00",
+    "R$ 49,00",
+    "R$ 55,00",
+    "R$ 60,00"
+   ],
+   "gab": "D",
+   "exp": "Com 6 completas é preciso 6p ≥ 300 → p ≥ 50, e com 5 não pode bastar: 5p < 300 → p < 60. Só R$ 55,00 está em 50 ≤ p < 60. R$ 60,00 faria 5 bastarem; R$ 49,00 e abaixo exigem 7 ou mais."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma pizzaria vende a pizza média por R$ 40,00 e a grande por R$ 65,00. Para pagar as contas do dia, ela precisa vender pelo menos R$ 500,00.\nQual é o menor número de pizzas que precisam ser vendidas no dia?",
+   "alts": [
+    "7",
+    "8",
+    "13",
+    "15",
+    "26"
+   ],
+   "gab": "B",
+   "exp": "Menos pizzas = só grandes: 500 / 65 ≈ 7,7 → 8 (520). 7 arredonda para baixo (455 < 500); 13 usa só médias (500/40 = 12,5 → 13); 15 é misturar sem critério; 26 dobra o 13."
+  }
+ ],
+ "2023_azul_179": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um povo conta usando apenas duas palavras. Os números de 1 a 6 são ditos assim:\n1: tika; 2: tika tika; 3: lomo; 4: lomo tika; 5: lomo tika tika; 6: lomo lomo.\nSeguindo o mesmo padrão, os números oito e dez são ditos, respectivamente,",
+   "alts": [
+    "Lomo lomo lomo tika e lomo lomo lomo lomo.",
+    "Lomo lomo tika tika e lomo lomo lomo tika.",
+    "Lomo tika tika tika tika tika e lomo lomo lomo tika.",
+    "Lomo lomo tika e lomo lomo lomo.",
+    "Tika lomo lomo tika e tika lomo lomo lomo."
+   ],
+   "gab": "B",
+   "exp": "Lomo vale 3 e tika vale 1; usa-se o máximo de lomos e depois tikas. 8 = 3 + 3 + 1 + 1 (lomo lomo tika tika); 10 = 3 + 3 + 3 + 1 (lomo lomo lomo tika). \"Lomo tika×5\" soma 8, mas não usa o máximo de lomos; as outras dão 7 e 9 ou mudam a ordem das palavras."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um povo conta assim:\n1: urapum; 2: okosa; 3: okosa urapum; 4: okosa okosa; 6: okosa okosa okosa.\nSeguindo o mesmo padrão, os numerais nove e onze são, respectivamente,",
+   "alts": [
+    "Okosa okosa okosa urapum urapum e okosa okosa okosa okosa okosa urapum.",
+    "Okosa okosa okosa okosa e okosa okosa okosa okosa okosa.",
+    "Urapum okosa okosa okosa okosa e urapum okosa okosa okosa okosa okosa.",
+    "Okosa okosa okosa okosa urapum e okosa okosa okosa okosa okosa.",
+    "Okosa okosa okosa okosa urapum e okosa okosa okosa okosa okosa urapum."
+   ],
+   "gab": "E",
+   "exp": "Okosa vale 2 e urapum vale 1; urapum aparece no máximo uma vez, no fim. 9 = 4 × 2 + 1; 11 = 5 × 2 + 1. A primeira opção soma 8 e 11 mas usa dois urapuns; a segunda dá 8 e 10; a terceira inverte a ordem; a quarta erra o onze (dá 10)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um povo conta assim:\n1: urapum; 2: okosa; 3: okosa urapum; 4: okosa okosa; 6: okosa okosa okosa.\nObserve bem: a palavra urapum nunca aparece repetida, e o povo usa sempre o maior número possível de okosas. Seguindo esse padrão, os numerais oito e dez são, respectivamente,",
+   "alts": [
+    "Okosa okosa okosa okosa e okosa okosa okosa okosa okosa.",
+    "Okosa okosa okosa urapum urapum e okosa okosa okosa okosa urapum urapum.",
+    "Okosa okosa okosa okosa urapum e okosa okosa okosa okosa okosa urapum.",
+    "Urapum urapum urapum urapum urapum urapum urapum urapum e okosa okosa okosa okosa okosa.",
+    "Okosa okosa okosa urapum e okosa okosa okosa okosa urapum."
+   ],
+   "gab": "A",
+   "exp": "8 = 4 okosas; 10 = 5 okosas (números pares não têm urapum). A segunda opção soma 8 e 10, mas repete urapum (armadilha); a quarta escreve 8 só com urapuns; a terceira dá 9 e 11; a quinta dá 7 e 9."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um povo conta usando duas palavras: 1 é \"urapum\", 2 é \"okosa\", 3 é \"okosa urapum\", 4 é \"okosa okosa\" e 6 é \"okosa okosa okosa\", sempre seguindo o mesmo padrão.\nNessa cultura, a expressão \"okosa okosa okosa okosa okosa urapum\" representa o número",
+   "alts": [
+    "6",
+    "7",
+    "10",
+    "11",
+    "12"
+   ],
+   "gab": "D",
+   "exp": "Cada okosa vale 2 e o urapum vale 1: 5 × 2 + 1 = 11. 6 conta o número de palavras; 10 esquece o urapum; 12 vale urapum como 2; 7 soma 5 + 2."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma máquina de lanches devolve troco apenas com moedas de R$ 2,00 e de R$ 1,00. Ela sempre usa o maior número possível de moedas de R$ 2,00 e completa com R$ 1,00 só se precisar. Por exemplo: troco de R$ 3,00 = 1 moeda de R$ 2,00 e 1 de R$ 1,00; troco de R$ 4,00 = 2 moedas de R$ 2,00.\nPara trocos de R$ 7,00 e de R$ 10,00, a máquina devolve, respectivamente,",
+   "alts": [
+    "3 moedas de R$ 2,00 e 1 de R$ 1,00; 5 moedas de R$ 2,00",
+    "3 moedas de R$ 2,00 e 1 de R$ 1,00; 4 moedas de R$ 2,00 e 1 de R$ 1,00",
+    "2 moedas de R$ 2,00 e 3 de R$ 1,00; 5 moedas de R$ 2,00",
+    "7 moedas de R$ 1,00; 10 moedas de R$ 1,00",
+    "3 moedas de R$ 2,00 e 1 de R$ 1,00; 4 moedas de R$ 2,00 e 2 de R$ 1,00"
+   ],
+   "gab": "A",
+   "exp": "Mesma lógica de contar de 2 em 2: 7 = 3 × 2 + 1; 10 = 5 × 2. A primeira opção dá R$ 9,00 no segundo troco; a segunda e a quinta somam certo, mas não usam o máximo de moedas de R$ 2,00; só moedas de R$ 1,00 ignora a regra."
+  }
+ ],
+ "2023_azul_137": [
+  {
+   "tipo": "numeros",
+   "ctx": "Os 100 funcionários de uma empresa estão em dois setores, e no mesmo setor todos ganham o mesmo salário:\n• Produção: 80 funcionários, salário de R$ 1 500,00;\n• Administração: 20 funcionários, salário de R$ 6 000,00.\nA média dos salários dos 100 funcionários, em real, é",
+   "alts": [
+    "1 500,00",
+    "2 400,00",
+    "3 750,00",
+    "6 000,00",
+    "7 500,00"
+   ],
+   "gab": "B",
+   "exp": "Média ponderada: (80 × 1 500 + 20 × 6 000) / 100 = (120 000 + 120 000) / 100 = 2 400. 3 750 é a média simples dos dois salários (ignora quantos ganham cada um); 7 500 é a soma dos dois salários."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma empresa tem 100 funcionários: 60 na produção, ganhando R$ 2 000,00 cada, e 40 na administração, ganhando R$ 4 500,00 cada.\nA média salarial dos 100 funcionários, em real, é",
+   "alts": [
+    "2 000,00",
+    "2 500,00",
+    "3 000,00",
+    "3 250,00",
+    "6 500,00"
+   ],
+   "gab": "C",
+   "exp": "(60 × 2 000 + 40 × 4 500) / 100 = (120 000 + 180 000) / 100 = 3 000. 3 250 é a média simples (2 000 + 4 500)/2; 6 500 é a soma; 2 500 dá peso 40 ao salário menor (troca os pesos)."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma loja tem 40 funcionários: 30 vendedores, que ganham R$ 1 800,00 cada, e 10 gerentes, que ganham R$ 5 400,00 cada. Atenção: há muito mais vendedores que gerentes, então os dois salários não pesam igual na média.\nA média salarial dos 40 funcionários, em real, é",
+   "alts": [
+    "1 800,00",
+    "2 700,00",
+    "3 600,00",
+    "5 400,00",
+    "7 200,00"
+   ],
+   "gab": "B",
+   "exp": "(30 × 1 800 + 10 × 5 400) / 40 = (54 000 + 54 000) / 40 = 2 700. 3 600 é a média simples (armadilha: ignora as quantidades); 7 200 é a soma dos salários; 1 800 e 5 400 são os salários de cada grupo."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma empresa tem 100 funcionários: 80 na produção, cada um ganhando R$ 1 500,00, e 20 na administração, todos com o mesmo salário. A média salarial dos 100 funcionários é R$ 2 400,00.\nQual é o salário de cada funcionário da administração, em real?",
+   "alts": [
+    "2 400,00",
+    "3 300,00",
+    "6 000,00",
+    "9 000,00",
+    "12 000,00"
+   ],
+   "gab": "C",
+   "exp": "Folha total: 100 × 2 400 = 240 000. Produção: 80 × 1 500 = 120 000. Sobra 120 000 para 20 pessoas: 6 000. 3 300 = 2 × 2 400 − 1 500 trata como média simples; 12 000 = 240 000/20 esquece de tirar a produção."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma cafeteria mistura 3 kg de um café que custa R$ 40,00 o quilo com 1 kg de outro café que custa R$ 80,00 o quilo.\nQual é o preço médio, em real, do quilo da mistura?",
+   "alts": [
+    "30,00",
+    "40,00",
+    "45,00",
+    "50,00",
+    "60,00"
+   ],
+   "gab": "D",
+   "exp": "Custo total: 3 × 40 + 1 × 80 = 200 reais por 4 kg → 200 / 4 = 50. 60 é a média simples (40 + 80)/2, que ignora as quantidades; 30 = (40 + 80)/4 soma só os preços; 40 é o preço do café mais barato."
+  }
+ ],
+ "2023_azul_166": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma pessoa pratica quatro atividades físicas por semana. As horas diárias de cada atividade são:\n• Segunda-feira: caminhar 1,0 h; correr 0,5 h; andar de bicicleta 0,0 h; jogar futebol 1,5 h;\n• Terça-feira: caminhar 0,0 h; correr 1,0 h; andar de bicicleta 1,0 h; jogar futebol 0,5 h;\n• Quarta-feira: caminhar 0,5 h; correr 1,5 h; andar de bicicleta 0,0 h; jogar futebol 0,5 h;\n• Quinta-feira: caminhar 2,0 h; correr 0,0 h; andar de bicicleta 1,0 h; jogar futebol 0,0 h;\n• Sexta-feira: caminhar 0,0 h; correr 1,0 h; andar de bicicleta 0,5 h; jogar futebol 1,5 h;\nO gasto calórico por hora (cal/h) é: caminhar 250, correr 700, andar de bicicleta 400, jogar futebol 500.\nEla vai comemorar o aniversário no dia da semana em que o gasto calórico com as atividades for o maior.\nEsse dia é",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "E",
+   "exp": "Multiplica horas × cal/h e soma por dia: seg 1 350; ter 1 350; qua 1 425; qui 900; sex 700 + 200 + 750 = 1 650 → sexta. Olhar só o dia com mais horas (segunda ou quinta, 3 h) leva ao erro.",
+   "fig": "variacoes_fig/2023_azul_166_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Uma pessoa pratica quatro atividades físicas por semana. As horas diárias de cada atividade são:\n• Segunda-feira: caminhar 1,0 h; correr 1,0 h; andar de bicicleta 0,0 h; jogar futebol 0,0 h;\n• Terça-feira: caminhar 0,0 h; correr 0,0 h; andar de bicicleta 2,0 h; jogar futebol 1,0 h;\n• Quarta-feira: caminhar 2,0 h; correr 0,0 h; andar de bicicleta 1,0 h; jogar futebol 0,0 h;\n• Quinta-feira: caminhar 0,0 h; correr 1,5 h; andar de bicicleta 0,0 h; jogar futebol 1,0 h;\n• Sexta-feira: caminhar 1,0 h; correr 0,0 h; andar de bicicleta 0,0 h; jogar futebol 2,0 h;\nO gasto calórico por hora (cal/h) é: caminhar 300, correr 600, andar de bicicleta 400, jogar futebol 500.\nEla vai comemorar o aniversário no dia da semana em que o gasto calórico com as atividades for o maior.\nEsse dia é",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "D",
+   "exp": "Gasto por dia: seg 900; ter 800 + 500 = 1 300; qua 600 + 400 = 1 000; qui 900 + 500 = 1 400; sex 300 + 1 000 = 1 300 → quinta. Terça, quarta e sexta têm mais horas (3 h), mas gastam menos.",
+   "fig": "variacoes_fig/2023_azul_166_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma pessoa pratica quatro atividades físicas por semana. As horas diárias de cada atividade são:\n• Segunda-feira: caminhar 3,0 h; correr 0,0 h; andar de bicicleta 0,0 h; jogar futebol 0,0 h;\n• Terça-feira: caminhar 0,0 h; correr 1,0 h; andar de bicicleta 0,0 h; jogar futebol 1,0 h;\n• Quarta-feira: caminhar 1,0 h; correr 0,5 h; andar de bicicleta 1,0 h; jogar futebol 0,0 h;\n• Quinta-feira: caminhar 0,0 h; correr 0,0 h; andar de bicicleta 2,0 h; jogar futebol 1,0 h;\n• Sexta-feira: caminhar 2,0 h; correr 0,0 h; andar de bicicleta 0,0 h; jogar futebol 1,0 h;\nO gasto calórico por hora (cal/h) é: caminhar 200, correr 800, andar de bicicleta 300, jogar futebol 500.\nAtenção: o dia com mais horas de exercício não é, necessariamente, o de maior gasto calórico, porque cada atividade queima um valor diferente por hora.\nEla vai comemorar o aniversário no dia da semana em que o gasto calórico com as atividades for o maior.\nEsse dia é",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "B",
+   "exp": "Gasto: seg 3 × 200 = 600; ter 800 + 500 = 1 300; qua 200 + 400 + 300 = 900; qui 600 + 500 = 1 100; sex 400 + 500 = 900 → terça, com só 2 h. Segunda, quinta e sexta têm 3 h (armadilha das horas).",
+   "fig": "variacoes_fig/2023_azul_166_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma pessoa, numa segunda-feira, caminhou durante 1 hora e jogou futebol durante 2 horas, gastando no total 1 232 calorias. Sabe-se que caminhar gasta 248 cal/h.\nQuantas calorias por hora gasta o futebol?",
+   "alts": [
+    "368",
+    "492",
+    "616",
+    "984",
+    "1 480"
+   ],
+   "gab": "B",
+   "exp": "1 232 − 248 (caminhada) = 984 para 2 h de futebol → 984 / 2 = 492 cal/h. 984 esquece de dividir pelas 2 horas; 616 = 1 232 / 2 não tira a caminhada; 368 conta a caminhada duas vezes; 1 480 soma em vez de subtrair."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma cantina escolar vende quatro produtos: pão de queijo a R$ 3,00, sanduíche a R$ 8,00, suco a R$ 4,00 e salada de frutas a R$ 5,00. As unidades vendidas por um aluno em cada dia da semana foram:\n• Segunda-feira: 10 pão de queijo; 1 sanduíche; 0 suco; 1 salada de frutas;\n• Terça-feira: 0 pão de queijo; 5 sanduíche; 2 suco; 0 salada de frutas;\n• Quarta-feira: 4 pão de queijo; 0 sanduíche; 3 suco; 2 salada de frutas;\n• Quinta-feira: 0 pão de queijo; 4 sanduíche; 0 suco; 4 salada de frutas;\n• Sexta-feira: 6 pão de queijo; 1 sanduíche; 1 suco; 1 salada de frutas;\nO dia em que esse aluno mais gastou na cantina foi",
+   "alts": [
+    "Segunda-feira.",
+    "Terça-feira.",
+    "Quarta-feira.",
+    "Quinta-feira.",
+    "Sexta-feira."
+   ],
+   "gab": "D",
+   "exp": "Gasto = Σ unidades × preço: seg 30 + 8 + 5 = 43; ter 40 + 8 = 48; qua 12 + 12 + 10 = 34; qui 32 + 20 = 52; sex 18 + 8 + 4 + 5 = 35 → quinta. Segunda tem mais itens (12), mas são os mais baratos.",
+   "fig": "variacoes_fig/2023_azul_166_4.svg"
+  }
+ ],
+ "2023_azul_139": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um gerente acompanha as vendas mensais de dois produtos:\n• produto I: 50 unidades em janeiro, 65 em fevereiro e 80 em março;\n• produto II: 200 unidades em janeiro, 180 em fevereiro e 160 em março.\nEle decidiu parar de produzir o produto II no mês seguinte àquele em que as vendas do I superarem as do II. Suponha que as variações mensais se mantenham.\nEm qual mês o produto II parou de ser produzido?",
+   "alts": [
+    "Maio.",
+    "Junho.",
+    "Julho.",
+    "Agosto.",
+    "Setembro."
+   ],
+   "gab": "C",
+   "exp": "I sobe 15 por mês e II cai 20. Maio: I 110, II 120. Junho: I 125, II 100 → I supera em junho; a produção para no mês seguinte: julho. Junho é o mês da ultrapassagem (esqueceu o \"mês seguinte\"); maio ainda não superou."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Vendas mensais de dois produtos:\n• produto I: 120 em março, 130 em abril, 140 em maio;\n• produto II: 200 em março, 190 em abril, 180 em maio.\nA produção do II será encerrada no mês seguinte àquele em que as vendas do I superarem as do II, mantidas as variações mensais.\nEm que mês a produção do II será encerrada?",
+   "alts": [
+    "Agosto.",
+    "Setembro.",
+    "Outubro.",
+    "Novembro.",
+    "Dezembro."
+   ],
+   "gab": "B",
+   "exp": "I: +10 por mês; II: −10. Julho: 160 e 160 (empate, ainda não supera). Agosto: I 170, II 150 → I supera em agosto; encerra em setembro. Agosto é o mês da ultrapassagem; julho é o empate."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Vendas mensais de dois produtos:\n• produto I: 100 em abril, 110 em maio, 120 em junho;\n• produto II: 180 em abril, 170 em maio, 160 em junho.\nA fábrica vai parar de produzir o II no mês SEGUINTE àquele em que as vendas do I SUPERAREM (ficarem estritamente maiores que) as do II. Mantidas as variações, em que mês o II deixa de ser produzido?",
+   "alts": [
+    "Julho.",
+    "Agosto.",
+    "Setembro.",
+    "Outubro.",
+    "Novembro."
+   ],
+   "gab": "D",
+   "exp": "I: 130 (jul), 140 (ago), 150 (set). II: 150 (jul), 140 (ago), 130 (set). Agosto é empate (não supera); em setembro I supera; para em outubro. Agosto e setembro são as duas armadilhas (empate e mês da ultrapassagem)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O produto I vendeu 80 unidades em abril, 90 em maio e 100 em junho, sempre +10 por mês. O produto II vendeu 190 unidades em abril e, desde então, suas vendas caem a mesma quantidade a cada mês. Sabe-se que as vendas do I superaram as do II pela primeira vez em julho.\nDentre os valores abaixo, qual pode ser a queda mensal nas vendas do II?",
+   "alts": [
+    "20",
+    "25",
+    "30",
+    "50",
+    "60"
+   ],
+   "gab": "C",
+   "exp": "Julho é 3 meses após abril: precisa 110 > 190 − 3d → d > 26,7. Em junho ainda não superava: 100 ≤ 190 − 2d → d ≤ 45. Só 30 está entre 26,7 e 45. Com 25, em julho II = 115 (não supera); com 50 ou 60, I já superaria em junho."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Em janeiro, Ana tinha R$ 500,00 guardados e Bia tinha R$ 200,00. A partir de fevereiro, todo mês Ana guarda mais R$ 50,00 e Bia guarda mais R$ 80,00.\nEm qual mês o saldo de Bia ficou maior que o de Ana pela primeira vez?",
+   "alts": [
+    "Setembro.",
+    "Outubro.",
+    "Novembro.",
+    "Dezembro.",
+    "Janeiro do ano seguinte."
+   ],
+   "gab": "D",
+   "exp": "Diferença inicial 300, que cai 30 por mês. Após 10 meses (novembro) a diferença é 0: empate. Em dezembro Bia passa à frente. Novembro é o empate (não é \"maior\"); outubro ainda tem diferença de 30."
+  }
+ ],
+ "2023_azul_175": [
+  {
+   "tipo": "numeros",
+   "ctx": "O metrô de uma cidade vende tíquetes azuis e vermelhos em cartelas de 10 tíquetes da mesma cor. Duas cartelas azuis e uma vermelha custam, juntas, R$ 42,00. O preço de um tíquete azul menos o de um vermelho é igual ao preço de um vermelho mais dez centavos.\nQual é o preço, em real, de uma cartela de tíquetes vermelhos?",
+   "alts": [
+    "0,80",
+    "4,20",
+    "8,00",
+    "8,40",
+    "17,00"
+   ],
+   "gab": "C",
+   "exp": "a − v = v + 0,10 → a = 2v + 0,10. Por tíquete: 2a + v = 42/10 = 4,20 → 5v + 0,20 = 4,20 → v = 0,80. Cartela: 10 × 0,80 = 8,00. 0,80 é o tíquete (esqueceu a cartela); 17,00 é a cartela azul; 8,40 ignora os 10 centavos."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um ônibus vende tíquetes azuis e vermelhos em cartelas de 5 tíquetes iguais. Uma cartela azul e duas vermelhas custam R$ 21,00. Um tíquete azul custa o mesmo que dois vermelhos mais vinte centavos.\nQual é o preço, em real, de uma cartela vermelha?",
+   "alts": [
+    "1,00",
+    "2,20",
+    "5,00",
+    "5,25",
+    "11,00"
+   ],
+   "gab": "C",
+   "exp": "a = 2v + 0,20. Por tíquete: a + 2v = 21/5 = 4,20 → 4v + 0,20 = 4,20 → v = 1,00. Cartela: 5,00. 1,00 é o tíquete; 2,20 é o tíquete azul; 11,00 é a cartela azul; 5,25 ignora os 20 centavos."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Tíquetes de metrô azuis e vermelhos são vendidos em cartelas de 9 tíquetes da mesma cor. Duas cartelas azuis e uma vermelha custam R$ 41,40. Leia com cuidado: o preço de um tíquete azul MENOS o de um vermelho é igual ao preço de um VERMELHO MAIS cinco centavos (e não apenas a cinco centavos).\nQual é o preço, em real, de uma cartela vermelha?",
+   "alts": [
+    "0,90",
+    "8,10",
+    "13,50",
+    "16,65",
+    "41,40"
+   ],
+   "gab": "B",
+   "exp": "a − v = v + 0,05 → a = 2v + 0,05. 2a + v = 41,40/9 = 4,60 → 5v + 0,10 = 4,60 → v = 0,90 → cartela 8,10. 13,50 vem de ler a − v = 0,05 (armadilha); 0,90 é o tíquete; 16,65 é a cartela azul."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "No metrô, tíquetes azuis e vermelhos são vendidos em cartelas de 9 tíquetes da mesma cor. Uma cartela vermelha custa R$ 6,30, e o preço de um tíquete azul menos o de um vermelho é igual ao preço de um vermelho mais cinco centavos.\nQuanto custam, juntas, duas cartelas azuis e uma vermelha?",
+   "alts": [
+    "13,05",
+    "19,35",
+    "26,10",
+    "32,40",
+    "38,70"
+   ],
+   "gab": "D",
+   "exp": "Vermelho: 6,30/9 = 0,70. Azul: 2 × 0,70 + 0,05 = 1,45 → cartela azul 13,05. Total: 2 × 13,05 + 6,30 = 32,40. 13,05 é uma cartela azul; 19,35 usa só uma azul; 26,10 esquece a vermelha; 38,70 põe duas vermelhas."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma lanchonete vende pacotes com 6 coxinhas ou com 6 pães de queijo. Dois pacotes de coxinha e um de pão de queijo custam R$ 46,20. O preço de uma coxinha menos o de um pão de queijo é igual ao preço de um pão de queijo mais dez centavos.\nQual é o preço, em real, de um pacote de coxinhas?",
+   "alts": [
+    "1,50",
+    "3,10",
+    "9,00",
+    "18,60",
+    "46,20"
+   ],
+   "gab": "D",
+   "exp": "c − p = p + 0,10 → c = 2p + 0,10. Por unidade: 2c + p = 46,20/6 = 7,70 → 5p + 0,20 = 7,70 → p = 1,50; c = 3,10. Pacote de coxinha: 6 × 3,10 = 18,60. 3,10 é a unidade; 9,00 é o pacote de pão de queijo; 1,50 é um pão de queijo."
+  }
+ ],
+ "2021_azul_164": [
+  {
+   "tipo": "numeros",
+   "ctx": "Uma companhia aérea despacha de graça uma mala de até 10 kg. Uma pessoa usou a mesma mala em duas viagens e, nas duas, a mala (com os itens) pesou exatamente 10 kg:\n• viagem I: 10 camisetas, 3 calças e 2 sapatos;\n• viagem II: 16 camisetas, 2 calças e 1 sapato.\nItens do mesmo tipo têm a mesma massa. Agora ela quer levar a mesma mala com 1 calça, nenhum sapato e o máximo de camisetas, totalizando 10 kg.\nQuantas camisetas ela poderá levar?",
+   "alts": [
+    "16",
+    "20",
+    "22",
+    "26",
+    "33"
+   ],
+   "gab": "C",
+   "exp": "I − II: −6 camisetas + 1 calça + 1 sapato = 0 → calça + sapato = 6 camisetas. Da viagem I, troque 2 calças e 2 sapatos (= 2 × 6 = 12 camisetas): 10 + 12 = 22 camisetas com 1 calça. 16 é a viagem II; 20 e 26 erram a troca; 33 tenta achar cada massa isolada."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Em duas viagens, uma pessoa usou a mesma mala, que pesou exatamente 10 kg nas duas vezes:\n• viagem I: 8 camisetas, 5 calças e 2 sapatos;\n• viagem II: 14 camisetas, 3 calças e 1 sapato.\nItens do mesmo tipo têm a mesma massa. Ela quer levar a mesma mala com 1 calça, nenhum sapato e o máximo de camisetas, também com 10 kg.\nQuantas camisetas ela poderá levar?",
+   "alts": [
+    "12",
+    "14",
+    "18",
+    "20",
+    "24"
+   ],
+   "gab": "D",
+   "exp": "I − II: 6 camisetas = 2 calças + 1 sapato. Da viagem I, tire 4 calças e 2 sapatos = 2 × (2 calças + 1 sapato) = 12 camisetas: 8 + 12 = 20. 14 é a viagem II; 24 e 18 erram quantas vezes cabe a troca."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Uma pessoa usou a mesma mala em duas viagens; nas duas, mala + itens deram exatamente 10 kg:\n• viagem I: 12 camisetas, 4 calças e 3 sapatos;\n• viagem II: 18 camisetas, 3 calças e 2 sapatos.\nItens do mesmo tipo têm a mesma massa. Atenção: a massa da própria mala está dentro dos 10 kg e não é conhecida, e não dá para descobrir a massa de cada item sozinho; é preciso comparar as viagens.\nCom a mesma mala, 1 calça, nenhum sapato e o máximo de camisetas, quantas camisetas ela pode levar?",
+   "alts": [
+    "24",
+    "26",
+    "30",
+    "33",
+    "36"
+   ],
+   "gab": "C",
+   "exp": "II − I: 6 camisetas = 1 calça + 1 sapato. Da viagem I, troque 3 calças e 3 sapatos por 3 × 6 = 18 camisetas: 12 + 18 = 30. 24 é a resposta para 2 calças e 1 sapato; 36 troca 4 pares (esqueceu a calça que fica); 33 tenta dividir 10 kg sem considerar a mala."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Uma pessoa usou a mesma mala em duas viagens; nas duas, mala + itens pesaram exatamente 10 kg:\n• viagem I: 12 camisetas, 4 calças e 3 sapatos;\n• viagem II: 24 camisetas, 2 calças e 1 sapato.\nItens do mesmo tipo têm a mesma massa. Numa terceira viagem, com a mesma mala e 10 kg, ela levou 3 calças e 2 sapatos.\nQuantas camisetas ela levou nessa terceira viagem?",
+   "alts": [
+    "9",
+    "12",
+    "15",
+    "18",
+    "24"
+   ],
+   "gab": "D",
+   "exp": "II − I: 12 camisetas = 2 calças + 2 sapatos → 1 calça + 1 sapato = 6 camisetas. Da viagem I para a terceira, sai 1 calça + 1 sapato, que vira 6 camisetas: 12 + 6 = 18. 12 repete a viagem I; 24 repete a II; 15 acha que o par vale 3 camisetas."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Numa lanchonete, todo pedido paga uma taxa de entrega fixa. Dois pedidos custaram exatamente R$ 60,00 cada um, já com a taxa:\n• pedido A: 5 coxinhas, 3 sucos e 2 bolos;\n• pedido B: 9 coxinhas, 2 sucos e 1 bolo.\nProdutos iguais têm o mesmo preço. Um cliente quer gastar exatamente R$ 60,00, com a taxa, pedindo 1 suco, nenhum bolo e o máximo de coxinhas.\nQuantas coxinhas ele vai pedir?",
+   "alts": [
+    "7",
+    "9",
+    "11",
+    "13",
+    "17"
+   ],
+   "gab": "D",
+   "exp": "B − A: 4 coxinhas = 1 suco + 1 bolo. Do pedido A, troque 2 sucos e 2 bolos por 2 × 4 = 8 coxinhas: 5 + 8 = 13. 9 é o pedido B; 17 troca 3 pares (tirou o suco que deveria ficar); 11 e 7 erram o valor da troca."
+  }
+ ],
+ "2023_azul_169": [
+  {
+   "tipo": "numeros",
+   "ctx": "Num lago, a intensidade luminosa na superfície é L₀. A cada metro de profundidade, a intensidade passa a ser 3/4 da intensidade do metro anterior: a 1 m é (3/4)L₀, a 2 m é (9/16)L₀, e assim por diante.\nA intensidade luminosa a 4 m de profundidade é",
+   "alts": [
+    "81/256 L₀",
+    "1/256 L₀",
+    "3/16 L₀",
+    "27/64 L₀",
+    "243/1024 L₀"
+   ],
+   "gab": "A",
+   "exp": "Multiplica por 3/4 a cada metro: L₀ · (3/4)⁴ = 81/256 L₀. 27/64 é a 3 m (um metro a menos); 243/1024 é a 5 m; 1/256 usa a fração perdida (1/4)⁴; 3/16 divide 3/4 por 4."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Num rio, a intensidade luminosa na superfície é L₀. A cada metro de profundidade, a intensidade fica igual a 4/5 da intensidade do metro anterior.\nA intensidade luminosa a 3 m de profundidade é",
+   "alts": [
+    "1/125 L₀",
+    "2/5 L₀",
+    "16/25 L₀",
+    "256/625 L₀",
+    "64/125 L₀"
+   ],
+   "gab": "E",
+   "exp": "L₀ · (4/5)³ = 64/125 L₀. 2/5 é a armadilha linear (tirar 1/5 de L₀ três vezes: 1 − 3/5); 16/25 é a 2 m; 256/625 é a 4 m; 1/125 usa a parte perdida (1/5)³."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Num rio, a intensidade luminosa na superfície é L₀. A cada metro a mais de profundidade, a intensidade passa a ser 2/3 da intensidade que havia no metro ANTERIOR (e não 2/3 da intensidade da superfície): a 1 m é (2/3)L₀, a 2 m é (4/9)L₀, a 3 m é (8/27)L₀.\nA intensidade luminosa a 5 m de profundidade é",
+   "alts": [
+    "1/243 L₀",
+    "2/15 L₀",
+    "32/243 L₀",
+    "16/81 L₀",
+    "64/729 L₀"
+   ],
+   "gab": "C",
+   "exp": "É uma PG de razão 2/3: L₀ · (2/3)⁵ = 32/243 L₀. 16/81 é a 4 m; 64/729 é a 6 m; 2/15 divide 2/3 por 5 em vez de elevar; 1/243 eleva a fração perdida (1/3)⁵."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Num lago, a intensidade luminosa na superfície é L₀ e, a cada metro de profundidade, a intensidade é multiplicada sempre pela mesma fração. A 2 m de profundidade, a intensidade medida foi (9/16)L₀.\nPor qual fração a intensidade é multiplicada a cada metro?",
+   "alts": [
+    "9/32",
+    "1/4",
+    "9/16",
+    "3/4",
+    "7/8"
+   ],
+   "gab": "D",
+   "exp": "Dois metros = duas multiplicações: r² = 9/16 → r = 3/4. 9/32 divide 9/16 por 2 (trata como linear); 9/16 é o valor a 2 m, não a razão; 1/4 é a parte que se perde por metro."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Um carro novo custa R$ 50 000,00. A cada ano, ele passa a valer 4/5 do valor que tinha no ano anterior.\nQual será o valor do carro, em real, após 3 anos?",
+   "alts": [
+    "400",
+    "20 000",
+    "25 600",
+    "30 000",
+    "32 000"
+   ],
+   "gab": "C",
+   "exp": "50 000 × (4/5)³ = 50 000 × 64/125 = 25 600. 20 000 é a armadilha linear (perder 10 000 por ano); 32 000 é após 2 anos; 400 usa a parte perdida (1/5)³; 30 000 multiplica por 3/5."
+  }
+ ],
+ "2022_azul_168": [
+  {
+   "tipo": "numeros",
+   "ctx": "As ruas de um bairro formam uma malha de quadras quadradas. Um carro vai de P até Q pelo trajeto (descrito por pontos cardeais) a seguir: 1 quadra para o norte, 3 quadras para o leste, 2 quadras para o sul, 1 quadra para o leste, 3 quadras para o norte. Em cada cruzamento por onde passa, o motorista registra uma letra: E (vira à esquerda), F (segue em frente) ou D (vira à direita), em relação ao sentido em que o carro está andando. Não se registra letra em P nem em Q.\nA sequência de letras desse trajeto é",
+   "alts": [
+    "EFFEFDDFF.",
+    "DDEE.",
+    "DFFDEEFF.",
+    "DFFEDEFF.",
+    "DFFDFEEFF."
+   ],
+   "gab": "E",
+   "exp": "Indo para o norte, virar para o leste é D; 3 quadras para o leste = 2 cruzamentos em frente (FF) e, no fim, virar para o sul (D); 2 quadras para o sul = 1 F. Indo para o sul, virar para o leste é à ESQUERDA (E); do leste para o norte, E; e mais 2 F. Resultado: DFFDFEEFF. Trocar E por D dá o espelho; tirar os F esquece os cruzamentos intermediários.",
+   "fig": "variacoes_fig/2022_azul_168_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "As ruas de um bairro formam uma malha de quadras quadradas. Um carro vai de P até Q pelo trajeto (descrito por pontos cardeais) a seguir: 2 quadras para o leste, 2 quadras para o norte, 1 quadra para o oeste, 1 quadra para o norte, 3 quadras para o leste. Em cada cruzamento por onde passa, o motorista registra uma letra: E (vira à esquerda), F (segue em frente) ou D (vira à direita), em relação ao sentido em que o carro está andando. Não se registra letra em P nem em Q.\nA sequência de letras desse trajeto é",
+   "alts": [
+    "FEFEDDFF.",
+    "FDFDEEFF.",
+    "FEFEEDFF.",
+    "FDFEDDFF.",
+    "EEDD."
+   ],
+   "gab": "A",
+   "exp": "Leste 2 quadras: 1 F; leste→norte: E; 1 F; norte→oeste: E; oeste→norte: D; norte→leste: D; leste 3 quadras: FF. Resultado: FEFEDDFF. O espelho troca E e D; FEFEEDFF erra a virada do oeste para o norte (é D); FDFEDDFF erra a primeira virada; sem os F esquece os cruzamentos intermediários.",
+   "fig": "variacoes_fig/2022_azul_168_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "As ruas de um bairro formam uma malha de quadras quadradas. Um carro vai de P até Q pelo trajeto (descrito por pontos cardeais) a seguir: 2 quadras para o norte, 1 quadra para o leste, 2 quadras para o sul, 2 quadras para o leste, 1 quadra para o norte. Em cada cruzamento por onde passa, o motorista registra uma letra: E (vira à esquerda), F (segue em frente) ou D (vira à direita), em relação ao sentido em que o carro está andando. Não se registra letra em P nem em Q.\nAtenção: esquerda e direita são sempre do ponto de vista do motorista. Quem está indo para o SUL e vira para o LESTE está virando à ESQUERDA, embora no mapa pareça \"para a direita\".\nA sequência de letras desse trajeto é",
+   "alts": [
+    "FDDFEFE.",
+    "FEEFDFD.",
+    "FDDFDFE.",
+    "FDDFEFD.",
+    "DDEE."
+   ],
+   "gab": "A",
+   "exp": "Norte 2 quadras: F; norte→leste: D; leste→sul: D; sul 2 quadras: F; sul→leste: E (armadilha); leste 2 quadras: F; leste→norte: E. Resultado: FDDFEFE. FDDFDFE e FDDFEFD erram as viradas a partir do sul (olham o mapa, não o motorista).",
+   "fig": "variacoes_fig/2022_azul_168_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "As ruas de um bairro formam uma malha de quadras quadradas. Um carro sai de P andando para o norte. Em cada cruzamento, o motorista registra E (vira à esquerda), F (segue em frente) ou D (vira à direita); entre dois cruzamentos seguidos há sempre exatamente uma quadra, e depois do último cruzamento ele anda mais uma quadra até chegar a Q. A sequência registrada foi:\nD F E F D D E E F F D\nEm relação a P, o ponto Q fica a",
+   "alts": [
+    "3 quadras a leste e 3 ao norte de P.",
+    "4 quadras a leste e 4 ao norte de P.",
+    "5 quadras a leste e 5 ao norte de P.",
+    "5 quadras a oeste e 5 ao norte de P.",
+    "6 quadras a leste e 6 ao norte de P."
+   ],
+   "gab": "C",
+   "exp": "Reconstrói o caminho: norte 1, D → leste 2, E → norte 2, D → leste 1, D → sul 1, E → leste 1, E → norte 3, D → leste 1. Leste: 2 + 1 + 1 + 1 = 5; norte: 1 + 2 − 1 + 3 = 5. Contar só as letras (11 quadras) ou esquecer a quadra final leva a 4 ou 6; trocar o sentido das viradas manda para o oeste."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Num armazém, os corredores formam uma malha quadriculada. Um robô de entrega vai do ponto de carga ao ponto de entrega pelo trajeto: 1 quadra para o leste, 2 quadras para o sul, 2 quadras para o leste, 3 quadras para o norte, 1 quadra para o oeste (direções no mapa). A cada cruzamento, o robô recebe um comando: E (vira à esquerda), F (segue em frente) ou D (vira à direita), sempre em relação ao sentido em que ele está andando. Não há comando no ponto de partida nem no de chegada.\nA sequência de comandos é",
+   "alts": [
+    "DEEE.",
+    "EFDFDFFD.",
+    "DFDFEFFE.",
+    "DFEFDFFE.",
+    "DFEFEFFE."
+   ],
+   "gab": "E",
+   "exp": "Leste→sul: D; sul 2 quadras: F; sul→leste: E; leste 2: F; leste→norte: E; norte 3: FF; norte→oeste: E. Resultado: DFEFEFFE. DFDFEFFE erra a virada do sul para o leste (é E, olhando pelo robô); DFEFDFFE erra a do leste para o norte; o espelho troca tudo; sem os F esquece os cruzamentos.",
+   "fig": "variacoes_fig/2022_azul_168_4.svg"
+  }
+ ],
+ "2021_azul_176": [
+  {
+   "tipo": "numeros",
+   "ctx": "O sistema de numeração romano usa sete letras: I (1), V (5), X (10), L (50), C (100), D (500) e M (1 000). Os símbolos I, X, C e M podem se repetir até três vezes, somando seus valores. Uma letra à esquerda de outra de maior valor é subtraída (IX = 9); à direita, é somada (XI = 11).\nUma placa indica o ano de fundação de uma cidade: MDCCXLIV.\nQuantos anos de fundação a cidade comemorará em 2050?",
+   "alts": [
+    "284",
+    "286",
+    "304",
+    "306",
+    "316"
+   ],
+   "gab": "D",
+   "exp": "M + DCC + XL + IV = 1 000 + 700 + 40 + 4 = 1 744. 2 050 − 1 744 = 306. 286 lê XL como 60 (1 764); 304 lê IV como 6 (1 746); 284 erra os dois."
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "O sistema de numeração romano usa sete letras: I (1), V (5), X (10), L (50), C (100), D (500) e M (1 000). Os símbolos I, X, C e M podem se repetir até três vezes, somando seus valores. Uma letra à esquerda de outra de maior valor é subtraída (IX = 9); à direita, é somada (XI = 11).\nUm prédio tem gravado na fachada o ano de sua inauguração: MCMXCIX.\nQuantos anos de inauguração o prédio completará em 2050?",
+   "alts": [
+    "29",
+    "31",
+    "49",
+    "51",
+    "71"
+   ],
+   "gab": "D",
+   "exp": "M + CM + XC + IX = 1 000 + 900 + 90 + 9 = 1 999. 2 050 − 1 999 = 51. 31 lê XC como 110 (2 019); 49 lê IX como 11 (2 001); 29 erra os dois."
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "O sistema de numeração romano usa sete letras: I (1), V (5), X (10), L (50), C (100), D (500) e M (1 000). Os símbolos I, X, C e M podem se repetir até três vezes, somando seus valores. Uma letra à esquerda de outra de maior valor é subtraída (IX = 9); à direita, é somada (XI = 11).\nAtenção: em CD, XC e IV a letra menor vem ANTES da maior, então ela é subtraída, não somada.\nUma placa indica o ano de fundação de uma cidade: MCDXCIV. Quantos anos de fundação a cidade comemorará em 2050?",
+   "alts": [
+    "334",
+    "356",
+    "536",
+    "554",
+    "556"
+   ],
+   "gab": "E",
+   "exp": "M + CD + XC + IV = 1 000 + 400 + 90 + 4 = 1 494 → 2 050 − 1 494 = 556. 356 lê CD como 600; 536 lê XC como 110; 554 lê IV como 6; 334 soma tudo (1 716)."
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "O sistema de numeração romano usa sete letras: I (1), V (5), X (10), L (50), C (100), D (500) e M (1 000). Os símbolos I, X, C e M podem se repetir até três vezes, somando seus valores. Uma letra à esquerda de outra de maior valor é subtraída (IX = 9); à direita, é somada (XI = 11).\nUma cidade comemorará 581 anos de fundação em 2050. Na placa da entrada, o ano de fundação está escrito em algarismos romanos, seguindo as regras.\nO que está escrito na placa?",
+   "alts": [
+    "MCDLXIX.",
+    "MDCLXIX.",
+    "MCDLXXI.",
+    "MCCCCLXIX.",
+    "MCDXLIX."
+   ],
+   "gab": "A",
+   "exp": "2 050 − 581 = 1 469 = 1 000 + 400 + 60 + 9 = M CD LX IX. MDCLXIX é 1 669 (DC no lugar de CD); MCDLXXI é 1 471; MCCCCLXIX vale 1 469 mas repete C quatro vezes (proibido); MCDXLIX é 1 449."
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "O sistema de numeração romano usa sete letras: I (1), V (5), X (10), L (50), C (100), D (500) e M (1 000). Os símbolos I, X, C e M podem se repetir até três vezes, somando seus valores. Uma letra à esquerda de outra de maior valor é subtraída (IX = 9); à direita, é somada (XI = 11).\nOs capítulos de um livro são numerados em algarismos romanos. Ana acabou de ler o capítulo XLIV, e o último capítulo do livro é o LXXXIX.\nQuantos capítulos ainda faltam para ela terminar o livro?",
+   "alts": [
+    "25",
+    "43",
+    "45",
+    "47",
+    "65"
+   ],
+   "gab": "C",
+   "exp": "XLIV = 40 + 4 = 44; LXXXIX = 50 + 30 + 9 = 89. Faltam 89 − 44 = 45. 25 lê XL como 60; 43 lê IV como 6; 47 lê IX como 11."
+  }
+ ],
+ "2021_azul_174": [
+  {
+   "tipo": "numeros",
+   "ctx": "Um paciente precisa comprar três medicamentos, X, Y e Z, e pesquisou os preços em três farmácias:\n• Farmácia 1: X R$ 30,00; Y R$ 50,00; Z R$ 40,00;\n• Farmácia 2: X R$ 40,00; Y R$ 45,00; Z R$ 35,00;\n• Farmácia 3: X R$ 35,00; Y R$ 55,00; Z R$ 30,00;\nDescontos:\n• na Farmácia 2, comprando X e Y juntos ali, há 20% de desconto nesses dois produtos (Z não tem desconto);\n• na Farmácia 3, comprando os três medicamentos ali, há 20% de desconto no total da compra.\nPara gastar o mínimo possível, ele deve comprar",
+   "alts": [
+    "X, Y e Z na Farmácia 1.",
+    "X e Y na Farmácia 1, e Z na Farmácia 3.",
+    "X e Y na Farmácia 2, e Z na Farmácia 3.",
+    "X na Farmácia 1, Y na Farmácia 2 e Z na Farmácia 3.",
+    "X, Y e Z na Farmácia 3."
+   ],
+   "gab": "E",
+   "exp": "Testa os planos: tudo na F1 = 120; X e Y na F1 + Z na F3 = 110; X e Y na F2 (0,8 × 85 = 68) + Z na F3 = 98; tudo na F3 = 0,8 × 120 = 96 → mais barato. Comprar cada item onde é mais barato (X F1, Y F2, Z F3) dá 105, porque perde os descontos.",
+   "fig": "variacoes_fig/2021_azul_174_0.svg"
+  },
+  {
+   "tipo": "numeros",
+   "ctx": "Um paciente precisa comprar três medicamentos, X, Y e Z, e pesquisou os preços em três farmácias:\n• Farmácia 1: X R$ 60,00; Y R$ 40,00; Z R$ 30,00;\n• Farmácia 2: X R$ 50,00; Y R$ 45,00; Z R$ 40,00;\n• Farmácia 3: X R$ 55,00; Y R$ 50,00; Z R$ 35,00;\nDescontos:\n• na Farmácia 2, comprando X e Y juntos ali, há 20% de desconto nesses dois produtos (Z não tem desconto);\n• na Farmácia 3, comprando os três medicamentos ali, há 20% de desconto no total da compra.\nPara gastar o mínimo possível, ele deve comprar",
+   "alts": [
+    "X, Y e Z na Farmácia 1.",
+    "Z na Farmácia 1, e X e Y na Farmácia 2.",
+    "X e Y na Farmácia 2, e Z na Farmácia 3.",
+    "X, Y e Z na Farmácia 3.",
+    "Y e Z na Farmácia 1, e X na Farmácia 2."
+   ],
+   "gab": "B",
+   "exp": "X e Y na F2: 0,8 × 95 = 76; com Z na F1 (30): 106. Com Z na F3: 111. Tudo na F3: 0,8 × 140 = 112. Tudo na F1: 130. X na F2 sem Y lá perde o desconto: 120. Mínimo: 106.",
+   "fig": "variacoes_fig/2021_azul_174_1.svg"
+  },
+  {
+   "tipo": "pegadinha",
+   "ctx": "Um paciente precisa comprar três medicamentos, X, Y e Z, e pesquisou os preços em três farmácias:\n• Farmácia 1: X R$ 20,00; Y R$ 30,00; Z R$ 40,00;\n• Farmácia 2: X R$ 25,00; Y R$ 25,00; Z R$ 45,00;\n• Farmácia 3: X R$ 30,00; Y R$ 35,00; Z R$ 30,00;\nDescontos:\n• na Farmácia 2, comprando X e Y juntos ali, há 20% de desconto nesses dois produtos (Z não tem desconto);\n• na Farmácia 3, comprando os três medicamentos ali, há 20% de desconto no total da compra.\nAtenção: o desconto da Farmácia 2 só vale se X e Y forem comprados JUNTOS lá, e o da Farmácia 3 só vale se os TRÊS forem comprados lá. Escolher cada produto onde ele é mais barato pode fazer perder os descontos.\nPara gastar o mínimo possível, ele deve comprar",
+   "alts": [
+    "X e Y na Farmácia 2, e Z na Farmácia 3.",
+    "X na Farmácia 1, Y na Farmácia 2 e Z na Farmácia 3.",
+    "X e Y na Farmácia 1, e Z na Farmácia 3.",
+    "X, Y e Z na Farmácia 3.",
+    "Z na Farmácia 1, e X e Y na Farmácia 2."
+   ],
+   "gab": "A",
+   "exp": "Item por item no mais barato (X F1, Y F2, Z F3) = 20 + 25 + 30 = 75, sem desconto (armadilha). X e Y na F2: 0,8 × 50 = 40, + Z na F3 = 70 → mínimo. Tudo na F3: 0,8 × 95 = 76. X e Y na F1 + Z na F3 = 80.",
+   "fig": "variacoes_fig/2021_azul_174_2.svg"
+  },
+  {
+   "tipo": "contrario",
+   "ctx": "Um paciente precisa comprar três medicamentos, X, Y e Z, e pesquisou os preços em três farmácias:\n• Farmácia 1: X R$ 45,00; Y R$ 40,00; Z R$ 50,00;\n• Farmácia 2: X R$ 50,00; Y R$ 50,00; Z R$ 40,00;\n• Farmácia 3: X R$ 65,00; Y R$ 45,00; Z R$ 35,00;\nNa Farmácia 2, quem compra X e Y juntos ganha p% de desconto nesses dois produtos. Na Farmácia 3, quem compra os três ganha 20% de desconto no total. O paciente descobriu que o menor gasto possível é R$ 115,00, comprando X e Y na Farmácia 2 e Z na Farmácia 3.\nQual é o valor de p?",
+   "alts": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "gab": "C",
+   "exp": "Z na F3 custa 35, então X e Y na F2 custam 115 − 35 = 80. Sem desconto seriam 50 + 50 = 100 → desconto de 20 em 100 = 20%. 15 e 25 erram a conta; 30 aplica o desconto também no Z.",
+   "fig": "variacoes_fig/2021_azul_174_3.svg"
+  },
+  {
+   "tipo": "contexto",
+   "ctx": "Uma pessoa vai comprar um pacote de arroz, um de feijão e uma garrafa de óleo e pesquisou três mercados:\n• Mercado 1: arroz R$ 20,00; feijão R$ 10,00; óleo R$ 12,00;\n• Mercado 2: arroz R$ 22,00; feijão R$ 13,00; óleo R$ 11,00;\n• Mercado 3: arroz R$ 26,00; feijão R$ 14,00; óleo R$ 9,00;\nPromoções:\n• no Mercado 2, levando arroz e feijão juntos ali, há 20% de desconto nesses dois itens;\n• no Mercado 3, levando os três itens ali, há 20% de desconto no total.\nPara gastar o mínimo possível, ela deve comprar",
+   "alts": [
+    "Arroz, feijão e óleo no Mercado 1.",
+    "Arroz e feijão no Mercado 1, e óleo no Mercado 3.",
+    "Arroz, feijão e óleo no Mercado 3.",
+    "Arroz no Mercado 1, feijão no Mercado 2 e óleo no Mercado 3.",
+    "Arroz e feijão no Mercado 2, e óleo no Mercado 3."
+   ],
+   "gab": "E",
+   "exp": "Arroz e feijão no M2: 0,8 × 35 = 28, + óleo no M3 (9) = 37 → mínimo. Item mais barato em cada lugar (arroz e feijão no M1, óleo no M3) = 39. Tudo no M3: 0,8 × 49 = 39,20. Tudo no M1: 42.",
+   "fig": "variacoes_fig/2021_azul_174_4.svg"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 name: pr
-description: Leva uma mudança do ENEM GI até o master pelo fluxo combinado com o Gabriel (branch, lint, testes, /code-review, PR com descrição no padrão, resposta aos comentários, merge só com CI verde e "pode mergear"). Use quando ele pedir /pr, "abre o PR", "sobe isso", "manda pro GitHub" ou quando um trabalho de código/doc estiver pronto pra virar PR.
+description: Leva uma mudança do JunctionED (antigo ENEM GI) até o master pelo fluxo combinado com o Gabriel (branch, lint, testes, /code-review, PR com descrição no padrão, resposta aos comentários, merge só com CI verde e "pode mergear"). Use quando ele pedir /pr, "abre o PR", "sobe isso", "manda pro GitHub" ou quando um trabalho de código/doc estiver pronto pra virar PR.
 ---
 
 # /pr — do trabalho pronto ao merge
@@ -24,7 +24,7 @@ Antes de tudo, siga o passo 0 de `docs/modelo_por_tarefa.md` com a linha de PR (
 
 1. `git status` e `git branch --show-current`. Se estiver em `master`, crie `feat-<assunto>` / `fix-<assunto>` / `docs-<assunto>` a partir de `origin/master`.
 2. **1 PR = 1 assunto.** Se o working tree mistura assuntos (ex.: código + pesquisa), separe em branches/PRs diferentes e diga quais.
-3. **Nunca adicionar**: `.env`, `mobile/.env`, `core/enem.db`, `core/corpus_analise.db`, `docs/registro_estudo.csv`, `docs/sessao_estudo_chat.md`, `docs/plano_*`, `docs/linkedin_projeto.md`, `docs/redacao_pesquisa/banco_1000/`, `docs/redacao_pesquisa/cartilhas/`. Confira com `git status --short` e `git check-ignore` antes do `git add` (adicione por caminho, nunca `git add -A`).
+3. **Nunca adicionar**: `.env`, `mobile/.env`, `core/enem.db`, `core/corpus_analise.db`, `docs/registro_estudo.csv`, `docs/sessao_estudo_chat.md`, `docs/plano_*`, `docs/linkedin_projeto.md`, `docs/redacao_pesquisa/03_dados/banco_1000/`, `docs/redacao_pesquisa/02_fontes/cartilhas/`. Confira com `git status --short` e `git check-ignore` antes do `git add` (adicione por caminho, nunca `git add -A`).
 
 ## 2. Checagens locais (as mesmas do CI em `.github/workflows/`)
 
@@ -39,7 +39,8 @@ Rode a skill `code-review` sobre a branch. Achado real → corrija, rode as chec
 
 ## 4. Commit e PR
 
-- Commit em Conventional Commits, português, curto (`feat(redacao): ...`), com as linhas de atribuição da sessão.
+- Commit em Conventional Commits, português, curto (`feat(redacao): ...`), sem nenhuma marca do Claude (sem Co-Authored-By nem "Generated with"; regra F3). Mudança que deixa algo mais rápido ou menor usa `perf(...)`.
+- Mudou tempo, tamanho ou contagem? Meça **antes e depois com o mesmo comando** (rode no master e na branch) e preencha a seção "Número" do PR. Não mediu → escreva "não medido"; nunca estime.
 - `git push -u origin <branch>`.
 - `gh pr create --base master` com este corpo:
 
@@ -55,6 +56,9 @@ Rode a skill `code-review` sobre a branch. Achado real → corrija, rode as chec
 
 ## Pontos pra revisar
 1. (onde vale ele olhar: decisão discutível, limite conhecido, regra de negócio)
+
+## Número
+(antes → depois, com o comando usado: ex. "busca por tema: 820 ms → 140 ms, `python -m timeit ...`"; ou "não medido")
 
 ## Gancho de conteúdo
 (uma frase que vira vídeo/post, pra skill /conteudo)

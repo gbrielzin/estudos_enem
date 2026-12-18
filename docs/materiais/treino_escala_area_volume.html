@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escala: área e volume</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#e2e0d8;--blue:#2457c5;--orange:#c4610f;--ok:#1f7a3a;--okbg:#e5f4e9;--bad:#b3261e;--badbg:#fbe7e5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}}
+:root[data-theme="dark"]{--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a19f97;--line:#34332f;--blue:#7ea2ff;--orange:#f0a35c;--ok:#6fd08a;--okbg:#1b3324;--bad:#ff8a80;--badbg:#3a1f1d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.lead{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.kit ol{margin:8px 0 0;padding-left:22px}
+.kit li{margin:4px 0}
+.b{color:var(--blue);font-weight:600}.o{color:var(--orange);font-weight:600}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;text-align:center}
+.ladder div{border:1px solid var(--line);border-radius:10px;padding:10px 6px}
+.ladder small{display:block;color:var(--mute)}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.eyebrow{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lvl{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:1px 10px;color:var(--mute)}
+.alts{display:grid;gap:8px;margin:12px 0}
+.alts button{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.alts button:hover{border-color:var(--blue)}
+.alts button.ok{background:var(--okbg);border-color:var(--ok)}
+.alts button.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{min-height:1.2em;margin:4px 0}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+details{margin-top:6px}summary{cursor:pointer;color:var(--blue)}
+details ol{margin:6px 0 0;padding-left:22px}
+.score{position:sticky;top:0;background:var(--bg);padding:8px 0;font-weight:600;z-index:1}
+</style>
+</head>
+<body>
+<main>
+<h1>Escala: área e volume</h1>
+<p class="lead">Treino depois da 151 (ENEM 2024). Cinco questões, da mais parecida para a mais diferente. 4 min cada.</p>
+
+<section class="card kit">
+<b>O kit: régua primeiro, conta depois</b>
+<ol>
+<li><span class="b">Régua de comprimento:</span> 1 : 200 → 1 cm no papel = 200 cm = <b>2 m</b> reais.</li>
+<li><span class="o">Régua de área (tapete):</span> quadradinho de 1 cm × 1 cm vira 2 m × 2 m → <b>1 cm² = 4 m²</b>.</li>
+<li><span class="o">Régua de volume (caixa):</span> cubinho de 1 cm vira 2 × 2 × 2 → <b>1 cm³ = 8 m³</b>.</li>
+<li>Conta final: divide (real → papel) ou multiplica (papel → real) pela régua certa.</li>
+</ol>
+<div class="ladder">
+<div><small>comprimento</small>× 2</div>
+<div><small>área (tapete)</small>× 2² = 4</div>
+<div><small>volume (caixa)</small>× 2³ = 8</div>
+</div>
+<p style="margin:12px 0 0">Apelido: <b>"a régua sobe junto com a dimensão."</b> Área usa a régua ao quadrado; volume, ao cubo.</p>
+</section>
+
+<div class="score" id="score">Placar: 0 / 5</div>
+<div id="qs"></div>
+</main>
+<script>
+const Q=[
+ {lvl:'fácil',q:'Uma maquete tem escala <b>1 : 100</b>. Um salão real tem área de <b>300 m²</b>. A área desse salão na maquete, em cm², é',
+  alts:['3','30','300','3 000','30 000'],right:2,
+  traps:['Dividiu 300 por 100, como se fosse comprimento. Área usa a régua ao quadrado.','Errou a régua: 1 cm = 1 m, então 1 cm² = 1 m².',null,'Multiplicou por 10 sem motivo. Refaça a régua: 1 cm = 100 cm = 1 m.','Multiplicou por 100. Real → maquete diminui, não aumenta.'],
+  conta:['1 : 100 → 1 cm = 100 cm = 1 m','Área: 1 cm² = 1 m × 1 m = 1 m²','300 m² ÷ 1 = <b>300 cm²</b>']},
+ {lvl:'fácil',q:'Uma planta de terreno tem escala <b>1 : 500</b>. O terreno real tem <b>2 000 m²</b>. A área do terreno na planta, em cm², é',
+  alts:['0,8','4','8','80','400'],right:3,
+  traps:['Errou a conversão no fim. Confira: 2 000 ÷ 25.','Dividiu 2 000 por 500, como se fosse comprimento. Faltou elevar a régua ao quadrado.','Errou a régua de área: 5 × 5 = 25, não 250.',null,'Dividiu só por 5 (régua de comprimento). Área usa 5 × 5 = 25.'],
+  conta:['1 : 500 → 1 cm = 500 cm = 5 m','Área: 1 cm² = 5 m × 5 m = 25 m²','2 000 ÷ 25 = <b>80 cm²</b> (dica: 2 000 ÷ 25 = 20 × 100 ÷ 25 = 20 × 4)']},
+ {lvl:'médio',q:'Ao contrário: numa planta de escala <b>1 : 50</b>, um quarto aparece com <b>12 cm²</b>. A área real do quarto, em m², é',
+  alts:['0,6','3','6','30','600'],right:1,
+  traps:['Usou 0,05 em vez de 0,5 m. Refaça: 50 cm = 0,5 m.',null,'Multiplicou por 0,5 (régua de comprimento). Área usa 0,5 × 0,5 = 0,25.','Errou a vírgula. 0,5 × 0,5 = 0,25.','Fez 12 × 50 sem converter nem elevar ao quadrado.'],
+  conta:['1 : 50 → 1 cm = 50 cm = 0,5 m','Área: 1 cm² = 0,5 m × 0,5 m = 0,25 m² (= um quarto de m²)','Papel → real multiplica: 12 × 0,25 = <b>3 m²</b>']},
+ {lvl:'médio',q:'Um mapa tem escala <b>1 : 1 000</b>. Um parque aparece no mapa com <b>6 cm²</b>. A área real do parque, em m², é',
+  alts:['6','60','600','6 000','60 000'],right:2,
+  traps:['Esqueceu de aplicar a régua.','Multiplicou por 10 (régua de comprimento). Área usa 10 × 10 = 100.',null,'Fez 6 × 1 000 sem converter cm para m nem elevar ao quadrado.','Errou a régua de área: 10 × 10 = 100, não 10 000.'],
+  conta:['1 : 1 000 → 1 cm = 1 000 cm = 10 m','Área: 1 cm² = 10 m × 10 m = 100 m²','6 × 100 = <b>600 m²</b>']},
+ {lvl:'difícil',q:'Volume (caixa): a maquete de uma caixa-d\'água tem escala <b>1 : 20</b> e volume de <b>500 cm³</b>. O volume da caixa-d\'água real, em litros, é (use <b>1 L = 1 000 cm³</b>)',
+  alts:['10','200','400','4 000','40 000'],right:3,
+  traps:['Usou a régua de comprimento (× 20). Volume usa 20 × 20 × 20.','Usou a régua de área (× 400). Volume é caixa: ao cubo.','Usou 20 × 20 e esqueceu um fator, ou errou a conversão para litros.',null,'Errou a conversão no fim: 4 000 000 cm³ ÷ 1 000 = 4 000 L.'],
+  conta:['1 : 20 → 1 cm = 20 cm (aqui fica em cm mesmo)','Volume: 1 cm³ = 20 × 20 × 20 = 8 000 cm³','500 × 8 000 = 4 000 000 cm³','÷ 1 000 → <b>4 000 L</b>']}
+];
+let pts=0;const done=new Set();
+const box=document.getElementById('qs');
+Q.forEach((v,k)=>{
+ const el=document.createElement('section');el.className='card';
+ el.innerHTML=`<div class="row"><span class="eyebrow">Questão ${k+1}</span><span class="lvl">${v.lvl}</span></div>
+ <div>${v.q}</div><div class="alts"></div><div class="fb"></div>
+ <details><summary>Ver a conta</summary><ol>${v.conta.map(c=>`<li>${c}</li>`).join('')}</ol></details>`;
+ const alts=el.querySelector('.alts'),fb=el.querySelector('.fb');
+ v.alts.forEach((a,i)=>{
+  const b=document.createElement('button');b.innerHTML=`<b>${'ABCDE'[i]})</b> ${a}`;
+  b.onclick=()=>{
+   alts.querySelectorAll('button').forEach(x=>x.classList.remove('ok','bad'));
+   if(i===v.right){b.classList.add('ok');fb.className='fb ok';fb.textContent='Certo!';
+     if(!done.has(k)){done.add(k);pts++;document.getElementById('score').textContent=`Placar: ${pts} / 5`;}}
+   else{b.classList.add('bad');fb.className='fb bad';fb.textContent=v.traps[i];done.add(k);}
+  };
+  alts.appendChild(b);
+ });
+ box.appendChild(el);
+});
+</script>
+</body>
+</html>

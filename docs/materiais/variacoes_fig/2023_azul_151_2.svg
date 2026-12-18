@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#fff"/>
+<line x1="65.0" y1="300.0" x2="70.0" y2="300.0" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">0</text>
+<line x1="70.0" y1="264.3" x2="520.0" y2="264.3" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="264.3" x2="70.0" y2="264.3" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="269.3" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">1</text>
+<line x1="70.0" y1="228.6" x2="520.0" y2="228.6" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="228.6" x2="70.0" y2="228.6" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="233.6" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">2</text>
+<line x1="70.0" y1="192.9" x2="520.0" y2="192.9" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="192.9" x2="70.0" y2="192.9" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="197.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">3</text>
+<line x1="70.0" y1="157.1" x2="520.0" y2="157.1" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="157.1" x2="70.0" y2="157.1" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="162.1" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">4</text>
+<line x1="70.0" y1="121.4" x2="520.0" y2="121.4" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="121.4" x2="70.0" y2="121.4" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="126.4" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">5</text>
+<line x1="70.0" y1="85.7" x2="520.0" y2="85.7" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="85.7" x2="70.0" y2="85.7" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="90.7" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">6</text>
+<line x1="70.0" y1="50.0" x2="520.0" y2="50.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="65.0" y1="50.0" x2="70.0" y2="50.0" stroke="#000" stroke-width="1.5"/>
+<text x="61.0" y="55.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" fill="#000">7</text>
+<line x1="95.0" y1="50.0" x2="95.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="95.0" y1="300.0" x2="95.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="95.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">9 h</text>
+<line x1="145.0" y1="50.0" x2="145.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="145.0" y1="300.0" x2="145.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="145.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">10 h</text>
+<line x1="195.0" y1="50.0" x2="195.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="195.0" y1="300.0" x2="195.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="195.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">11 h</text>
+<line x1="245.0" y1="50.0" x2="245.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="245.0" y1="300.0" x2="245.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="245.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">12 h</text>
+<line x1="295.0" y1="50.0" x2="295.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="295.0" y1="300.0" x2="295.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="295.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">13 h</text>
+<line x1="345.0" y1="50.0" x2="345.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="345.0" y1="300.0" x2="345.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="345.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">14 h</text>
+<line x1="395.0" y1="50.0" x2="395.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="395.0" y1="300.0" x2="395.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="395.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">15 h</text>
+<line x1="445.0" y1="50.0" x2="445.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="445.0" y1="300.0" x2="445.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="445.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">16 h</text>
+<line x1="495.0" y1="50.0" x2="495.0" y2="300.0" stroke="#d0d0d0" stroke-width="0.8"/>
+<line x1="495.0" y1="300.0" x2="495.0" y2="305.0" stroke="#000" stroke-width="1.5"/>
+<text x="495.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000">17 h</text>
+<line x1="70.0" y1="300.0" x2="534.0" y2="300.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="534.0,300.0 525.7,303.5 525.7,296.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="70.0" y1="300.0" x2="70.0" y2="36.0" stroke="#000" stroke-width="1.8"/>
+<polygon points="70.0,36.0 73.5,44.3 66.5,44.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="295.0" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Horário</text>
+<text x="62.0" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000" font-weight="bold">Valor (milhar de real)</text>
+<polyline points="95.0,192.9 145.0,157.1 195.0,121.4 245.0,192.9 295.0,264.3 345.0,228.6 395.0,157.1 445.0,192.9 495.0,228.6" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="95.0" cy="192.9" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="145.0" cy="157.1" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="195.0" cy="121.4" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="245.0" cy="192.9" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="295.0" cy="264.3" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="345.0" cy="228.6" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="395.0" cy="157.1" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="445.0" cy="192.9" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="495.0" cy="228.6" r="3.8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<polyline points="95.0,228.6 145.0,157.1 195.0,264.3 245.0,228.6 295.0,121.4 345.0,228.6 395.0,192.9 445.0,85.7 495.0,264.3" fill="none" stroke="#1f3a5f" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="95.0" cy="228.6" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="145.0" cy="157.1" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="195.0" cy="264.3" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="245.0" cy="228.6" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="295.0" cy="121.4" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="345.0" cy="228.6" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="395.0" cy="192.9" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="445.0" cy="85.7" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<circle cx="495.0" cy="264.3" r="3.8" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.5"/>
+<line x1="70.0" y1="381.0" x2="100.0" y2="381.0" stroke="#000" stroke-width="2.2"/>
+<text x="106.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">Criptomoeda A</text>
+<line x1="227.9" y1="381.0" x2="257.9" y2="381.0" stroke="#1f3a5f" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="263.9" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#000">Criptomoeda B</text>
+</svg>
