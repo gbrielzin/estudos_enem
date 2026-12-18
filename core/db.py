@@ -23,7 +23,7 @@ import math
 import re
 import sqlite3
 import unicodedata
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from contextvars import ContextVar
 from datetime import date, timedelta
 from pathlib import Path
@@ -382,6 +382,18 @@ def _conectar():
         conn.close()
 
 
+def copiar_banco(origem: Path, destino: Path) -> None:
+    """Copia um banco SQLite inteiro para `destino` como um arquivo único.
+
+    Usa a API de backup do SQLite, não uma cópia do arquivo: em modo WAL
+    (ver inicializar_banco) gravações recentes podem estar só no -wal, e
+    copiar só o .db as perderia. A cópia sai em journal DELETE, sem -wal/-shm
+    ao lado, para poder ser restaurada ou baixada sem replay de WAL velho."""
+    with closing(sqlite3.connect(origem)) as conn_origem, closing(sqlite3.connect(destino)) as conn_destino:
+        conn_origem.backup(conn_destino)
+        conn_destino.execute("PRAGMA journal_mode = DELETE")
+
+
 def inicializar_banco() -> None:
     """Cria as tabelas (idempotente — CREATE TABLE IF NOT EXISTS) e
     popula topicos_validos a partir de TAXONOMIA_VALIDA. Também aplica
@@ -393,7 +405,14 @@ def inicializar_banco() -> None:
         # então basta ligar uma vez aqui (a API chama isto ao subir, para
         # cada banco), não a cada conexão: repetir o PRAGMA em toda conexão
         # deixou a gravação isolada 23% mais lenta na medição.
-        conn.execute("PRAGMA journal_mode = WAL")
+        # Trocar o modo pede trava exclusiva: se outro processo estiver com
+        # o banco aberto, o SQLite devolve "database is locked". Isso não
+        # pode derrubar a subida da API; o banco segue no modo atual e a
+        # troca é tentada de novo na próxima inicialização.
+        try:
+            conn.execute("PRAGMA journal_mode = WAL")
+        except sqlite3.OperationalError:
+            pass
         # Migra coluna nova em `questoes` ANTES de rodar schema.sql:
         # schema.sql cria índice sobre `origem` (idx_questoes_origem),
         # e CREATE INDEX falha se a coluna ainda não existe numa
