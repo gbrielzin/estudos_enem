@@ -15,9 +15,10 @@ ao lado de cada backup na tela Admin.
 
 Uso: python backup_db.py
 """
+from contextlib import closing
 from datetime import datetime
 from pathlib import Path
-import shutil
+import sqlite3
 
 import db
 
@@ -34,7 +35,11 @@ def fazer_backup() -> Path:
     PASTA_BACKUPS.mkdir(exist_ok=True)
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     destino = PASTA_BACKUPS / f"enem_{timestamp}.db"
-    shutil.copy2(db.DB_PATH, destino)
+    # API de backup do SQLite em vez de copiar o arquivo: em modo WAL
+    # (ver db._conectar) gravações recentes podem estar só no enem.db-wal,
+    # e uma cópia simples do .db sairia sem elas.
+    with closing(sqlite3.connect(db.DB_PATH)) as origem, closing(sqlite3.connect(destino)) as copia:
+        origem.backup(copia)
     return destino
 
 

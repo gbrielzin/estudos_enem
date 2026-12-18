@@ -12,6 +12,8 @@ core/scratch_enunciados_*.txt
 # clonar o repo do zero recria via `python reconstruir_base.py` (ver
 # README).
 core/enem.db
+core/*.db-wal
+core/*.db-shm
 core/bancos/
 core/enem.db.bak_pre_import
 
