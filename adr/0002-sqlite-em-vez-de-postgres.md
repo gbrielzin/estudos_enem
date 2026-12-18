@@ -28,10 +28,13 @@ versionado no git junto com o resto do repositório.
 ## Consequências
 
 Ganha: zero servidor de banco pra manter, arquivo único fácil de dar backup
-(`backup_db.py`) e versionar no git (necessário porque é assim que o banco
-chega no deploy do Streamlit Community Cloud, ver `DEPLOY.md`). Custa: SQLite
-permite um único escritor por vez no banco inteiro (nem WAL está configurado
-hoje — só `PRAGMA foreign_keys=ON`); pra 1 usuário isso nunca aparece.
+(`backup_db.py`). Custa: SQLite permite um único escritor por vez no banco
+inteiro; pra 1 usuário isso nunca aparece.
+
+> **Atualização 2026-12-18 (PR #64):** o banco liga o modo WAL na
+> inicialização, então leitura não espera escrita. Medido com 20 usuários
+> simultâneos: p90 de gravação 1.350 → 217 ms. O banco não é mais
+> versionado no git (dado pessoal); cópia só via `db.copiar_banco`.
 
 ## Quando revisitar
 

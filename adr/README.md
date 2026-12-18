@@ -1,4 +1,4 @@
-# ADRs — ENEM GI
+# ADRs — JunctionED
 
 Architecture Decision Records: um arquivo por decisão de arquitetura/produto
 que valha a pena lembrar *por quê* foi tomada, não só *o quê* foi feito. O

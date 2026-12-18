@@ -1,6 +1,8 @@
 # Deploy
 
-O app roda na Railway: uma imagem só (`Dockerfile` na raiz) com a API
+**Fora do ar desde 04/11/2026.** Para voltar, é refazer os passos da seção Railway abaixo (login na Railway é com o Gabriel).
+
+O app rodava na Railway: uma imagem só (`Dockerfile` na raiz) com a API
 e o app web. O deploy antigo pelo Streamlit Community Cloud saiu junto
 com o app Streamlit em 17/11/2026 (ver `adr/0007`, seção "Status").
 

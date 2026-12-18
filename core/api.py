@@ -7,8 +7,7 @@ test_db.py. Este módulo só traduz chamada HTTP em chamada de função Python
 e devolve o resultado como JSON. Mesma regra de camadas do resto de core/:
 importa de db.py, nunca o contrário (ver CLAUDE.md).
 
-Cresce endpoint por endpoint junto com cada fase do app de celular (ver
-plano em C:\\Users\\WIN\\.claude\\plans\\validated-leaping-umbrella.md) --
+Cresce endpoint por endpoint junto com cada fase do app de celular --
 não expõe todo o db.py de uma vez, só o que a fase atual do app usa.
 
 Rodar (de dentro de core/, ou da raiz do projeto -- ver o --app-dir abaixo):
@@ -299,8 +298,7 @@ def missoes_do_dia() -> list[dict]:
 
 
 # ============================================================
-# FASE 2 — Explore e Perfil (ver plano de implementação das 8 telas do
-# design_handoff em C:\Users\WIN\.claude\plans\validated-leaping-umbrella.md).
+# FASE 2 — Explore e Perfil (plano das 8 telas do design_handoff).
 # Mesma regra das fases anteriores: só expõe função que já existe em
 # db.py, exceto explorar_materias (nova, mas pura leitura agregada,
 # sem regra de negócio nova).

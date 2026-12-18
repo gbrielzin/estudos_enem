@@ -1,6 +1,6 @@
 ---
 name: conteudo
-description: Transforma um PR mergeado do ENEM GI em roteiro de vídeo curto (TikTok/Reels/Shorts) e post de LinkedIn no formato build in public do Gabriel — gancho, problema real, o erro/pergunta dele, solução, número, aprendizado. Use quando ele pedir /conteudo <n>, "vira vídeo", "post do PR", ou logo depois de um merge.
+description: Transforma um PR mergeado do JunctionED (antigo ENEM GI) em roteiro de vídeo curto (TikTok/Reels/Shorts) e post de LinkedIn no formato build in public do Gabriel — gancho, problema real, o erro/pergunta dele, solução, número, aprendizado. Use quando ele pedir /conteudo <n>, "vira vídeo", "post do PR", ou logo depois de um merge.
 ---
 
 # /conteudo <número do PR>

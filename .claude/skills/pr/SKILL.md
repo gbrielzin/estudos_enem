@@ -1,6 +1,6 @@
 ---
 name: pr
-description: Leva uma mudança do ENEM GI até o master pelo fluxo combinado com o Gabriel (branch, lint, testes, /code-review, PR com descrição no padrão, resposta aos comentários, merge só com CI verde e "pode mergear"). Use quando ele pedir /pr, "abre o PR", "sobe isso", "manda pro GitHub" ou quando um trabalho de código/doc estiver pronto pra virar PR.
+description: Leva uma mudança do JunctionED (antigo ENEM GI) até o master pelo fluxo combinado com o Gabriel (branch, lint, testes, /code-review, PR com descrição no padrão, resposta aos comentários, merge só com CI verde e "pode mergear"). Use quando ele pedir /pr, "abre o PR", "sobe isso", "manda pro GitHub" ou quando um trabalho de código/doc estiver pronto pra virar PR.
 ---
 
 # /pr — do trabalho pronto ao merge
